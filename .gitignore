@@ -24,3 +24,6 @@ font/build/
 
 # Rendered card outputs (regenerable) — keep .html sources, ignore PDFs
 *.pdf
+
+# Transient drop folder for hand-off artifacts
+_incoming/
