@@ -1,1 +1,149 @@
-<!-- TODO: drop font-specimen.html here (rename to specimen.html) — artifact from planning sessions, not present in `_incoming/`. -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Circuit Font — glyph specimen</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --faint:#b9b6ad; --hair:#e2dfd8; --tint:#f5f3ee;
+    --mono:"DejaVu Sans Mono","Consolas",monospace;
+    --sans:"Charter","Georgia",serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#edebe5;color:var(--ink);font-family:var(--sans);padding:28px}
+  header{max-width:1100px;margin:0 auto 18px}
+  h1{font-size:26px;margin:0 0 4px;letter-spacing:.2px}
+  .sub{font-family:var(--mono);font-size:12px;color:#6c6a62;line-height:1.6}
+  .key{display:flex;gap:18px;flex-wrap:wrap;font-family:var(--mono);font-size:11px;
+       color:#6c6a62;margin-top:8px}
+  .key b{color:var(--ink)}
+  main{max-width:1100px;margin:0 auto}
+  .group{background:#fff;border:1px solid var(--hair);border-radius:8px;
+         padding:16px 18px 20px;margin:0 0 16px;box-shadow:0 1px 8px rgba(0,0,0,.05)}
+  .group h2{font-family:var(--mono);font-size:12px;letter-spacing:.16em;
+            text-transform:uppercase;color:#444;margin:0 0 14px;
+            border-bottom:1px solid var(--ink);padding-bottom:8px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:14px}
+  figure{margin:0;text-align:center}
+  svg.g{width:100%;height:auto;aspect-ratio:1;background:var(--tint);
+        border-radius:6px;display:block;
+        stroke:var(--ink);stroke-width:4;fill:none;
+        stroke-linecap:round;stroke-linejoin:round}
+  figure code{display:block;font-family:var(--mono);font-size:12px;font-weight:700;
+              margin-top:7px}
+  figure .nm{display:block;font-size:11.5px;color:#54524b;line-height:1.25;margin-top:1px}
+  figure .var{display:block;font-family:var(--mono);font-size:9.5px;color:#9a978e;margin-top:2px}
+  .chars{font-family:var(--mono);font-size:20px;letter-spacing:3px;line-height:1.9;color:var(--ink)}
+  .chars .u{font-size:22px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Circuit Font · glyph specimen</h1>
+  <div class="sub">Each cell is one monospace grid square. Stubs attach at the edge midpoints (N / E / S / W).<br>
+  Drawings are placeholders for orientation only — real shapes &amp; the colour/variable layers are yours.</div>
+  <div class="key">
+    <span><b>□ dashed</b> = the grid cell</span>
+    <span><b>○ ring</b> = an active stub (connection point)</span>
+    <span><b>handle</b> = the id I author against</span>
+    <span><b>(+v / ×4)</b> = extra orientation variants, not drawn</span>
+  </div>
+</header>
+<main></main>
+
+<script>
+const M = {N:[50,3],E:[97,50],S:[50,97],W:[3,50]};
+const DATA = [
+ ["A · Topology (map to box-drawing)", [
+   ["wire.h","horizontal wire","EW","", `<path d="M0 50H100"/>`],
+   ["wire.v","vertical wire","NS","", `<path d="M50 0V100"/>`],
+   ["cnr.tl","corner ┌","ES","", `<path d="M100 50H50V100"/>`],
+   ["cnr.tr","corner ┐","WS","", `<path d="M0 50H50V100"/>`],
+   ["cnr.bl","corner └","NE","", `<path d="M50 0V50H100"/>`],
+   ["cnr.br","corner ┘","NW","", `<path d="M50 0V50H0"/>`],
+   ["tee.t","tee ┬","EWS","", `<path d="M0 50H100M50 50V100"/>`],
+   ["tee.b","tee ┴","EWN","", `<path d="M0 50H100M50 50V0"/>`],
+   ["tee.l","tee ├","NSE","", `<path d="M50 0V100M50 50H100"/>`],
+   ["tee.r","tee ┤","NSW","", `<path d="M50 0V100M50 50H0"/>`],
+   ["cross","crossing ┼","NESW","", `<path d="M0 50H100M50 0V100"/>`],
+   ["node","junction (joined)","NESW","", `<path d="M0 50H100M50 0V100"/><circle cx="50" cy="50" r="8" fill="#1a1a1a" stroke="none"/>`],
+   ["hop.h","crossover, no-connect","NESW","+v", `<path d="M50 0V100"/><path d="M0 50H37A13 13 0 0 1 63 50H100"/>`],
+   ["term.e","terminal / clip point","E","×4", `<path d="M100 50H64"/><circle cx="52" cy="50" r="10" fill="#fff"/>`],
+ ]],
+ ["B · Two-terminal passives & sources", [
+   ["res.h","resistor","EW","+v", `<path d="M0 50H22L28 36L36 64L44 36L52 64L60 36L68 64L74 50H100"/>`],
+   ["pot.h","potentiometer","EW","+v", `<path d="M0 50H22L28 36L36 64L44 36L52 64L60 36L68 64L74 50H100"/><path d="M50 92L50 64M44 74L50 64L56 74" stroke-width="3"/>`],
+   ["cap.h","capacitor","EW","+v", `<path d="M0 50H44M44 30V70M56 30V70M56 50H100"/>`],
+   ["ecap.h","electrolytic (polarised)","EW","+v", `<path d="M0 50H42M42 28V72M58 50H100"/><path d="M58 32Q66 50 58 68"/><text x="30" y="26" font-size="18" stroke="none" fill="#1a1a1a">+</text>`],
+   ["led.r","LED","EW","×4", `<path d="M0 50H44M66 50H100"/><path d="M44 32V68L66 50Z" fill="#1a1a1a"/><path d="M66 32V68"/><path d="M54 24L64 14M58 12H66V20M70 28L80 18M74 16H82V24" stroke-width="3"/>`],
+   ["dio.r","diode","EW","×4", `<path d="M0 50H44M66 50H100"/><path d="M44 32V68L66 50Z" fill="#1a1a1a"/><path d="M66 32V68"/>`],
+   ["batt.h+","battery cell","EW","×4", `<path d="M0 50H42M42 30V70M60 50H100"/><path d="M60 40V60" stroke-width="9"/><text x="30" y="26" font-size="18" stroke="none" fill="#1a1a1a">+</text>`],
+   ["lamp.h","bulb ⊗","EW","+v", `<path d="M0 50H30M70 50H100"/><circle cx="50" cy="50" r="20"/><path d="M36 36L64 64M64 36L36 64"/>`],
+ ]],
+ ["C · Switches · electromechanical · sensors", [
+   ["sw.ho","switch — open","EW","+v ×states", `<path d="M0 50H36M72 50H100"/><circle cx="36" cy="50" r="4" fill="#1a1a1a" stroke="none"/><circle cx="72" cy="50" r="4" fill="#1a1a1a" stroke="none"/><path d="M36 50L66 28"/>`],
+   ["sw.hc","switch — closed","EW","", `<path d="M0 50H36M36 50H72M72 50H100"/><circle cx="36" cy="50" r="4" fill="#1a1a1a" stroke="none"/><circle cx="72" cy="50" r="4" fill="#1a1a1a" stroke="none"/>`],
+   ["btn.h","push button","EW","+v", `<path d="M0 50H36M64 50H100"/><circle cx="36" cy="50" r="4" fill="#1a1a1a" stroke="none"/><circle cx="64" cy="50" r="4" fill="#1a1a1a" stroke="none"/><path d="M28 34H72M50 34V24"/>`],
+   ["reed.h","reed switch","EW","+v", `<path d="M0 50H22M78 50H100"/><ellipse cx="50" cy="50" rx="28" ry="15"/><path d="M26 50H54M74 50L48 50"/>`],
+   ["motor.h","DC motor","EW","+v", `<path d="M0 50H30M70 50H100"/><circle cx="50" cy="50" r="20"/><text x="50" y="58" font-size="22" text-anchor="middle" stroke="none" fill="#1a1a1a">M</text>`],
+   ["coil.h","coil / electromagnet","EW","+v", `<path d="M0 50H20"/><path d="M20 50q8 -18 16 0q8 -18 16 0q8 -18 16 0q8 -18 16 0" /><path d="M84 50H100"/>`],
+   ["spk.h","speaker / piezo","EW","+v", `<path d="M0 50H22M22 40V60H40L56 30V70L40 60"/><path d="M22 40H40" /><path d="M66 38Q74 50 66 62M76 32Q88 50 76 68"/>`],
+   ["ldr.h","photoresistor (LDR)","EW","+v", `<circle cx="50" cy="50" r="24"/><path d="M0 50H28M72 50H100"/><path d="M38 40L62 60" /><path d="M22 22L34 32M30 22H34V26M16 34L28 44M24 34H28V38" stroke-width="2.5"/>`],
+   ["ther.h","thermistor","EW","+v", `<path d="M0 50H30M70 50H100"/><rect x="32" y="40" width="36" height="20" rx="3"/><path d="M24 70L78 34"/>`],
+ ]],
+ ["D · Active · logic gates", [
+   ["npn.r","transistor (NPN)","WNS","+rot", `<path d="M0 50H50M50 30V70M50 40L70 18V0M50 60L70 82V100"/><path d="M64 78L70 82L66 73" stroke-width="3"/>`],
+   ["gate.and","AND","in×2 / out","", `<path d="M34 28V72H50A22 22 0 0 0 50 28Z"/><path d="M10 38H34M10 62H34M72 50H100"/>`],
+   ["gate.or","OR","in×2 / out","", `<path d="M28 28Q42 50 28 72Q60 72 74 50Q60 28 28 28Z"/><path d="M10 38H32M10 62H32M74 50H100"/>`],
+   ["gate.xor","XOR","in×2 / out","", `<path d="M30 28Q44 50 30 72Q62 72 76 50Q62 28 30 28Z"/><path d="M22 28Q36 50 22 72"/><path d="M10 38H28M10 62H28M76 50H100"/>`],
+   ["gate.not","NOT / inverter","in / out","", `<path d="M34 28V72L66 50Z"/><circle cx="72" cy="50" r="6"/><path d="M10 50H34M78 50H100"/>`],
+   ["gate.nand","NAND","in×2 / out","", `<path d="M30 28V72H46A22 22 0 0 0 46 28Z"/><circle cx="74" cy="50" r="6"/><path d="M10 38H30M10 62H30M80 50H100"/>`],
+   ["gate.nor","NOR","in×2 / out","", `<path d="M26 28Q40 50 26 72Q58 72 72 50Q58 28 26 28Z"/><circle cx="78" cy="50" r="6"/><path d="M10 38H30M10 62H30M84 50H100"/>`],
+ ]],
+ ["E · ICs · boxes · displays · reference", [
+   ["box.tl","chip corner ┏","ES","×4", `<path d="M30 100V30H100" stroke-width="5"/>`],
+   ["box.h","chip edge (top/bot)","EW","+v", `<path d="M0 32H100" stroke-width="5"/>`],
+   ["pin.r","chip pin","E","×4", `<path d="M40 0V100" stroke-width="5"/><path d="M40 50H100"/>`],
+   ["seg7","7-segment digit","—","", `<rect x="34" y="18" width="32" height="64" rx="5"/><path d="M34 50H66"/>`],
+   ["gnd","ground ⏚","N","", `<path d="M50 0V54M32 54H68M39 66H61M45 78H55"/>`],
+   ["vcc","supply marker","S","", `<path d="M50 100V42M34 42H66"/><path d="M44 30L50 22L56 30"/>`],
+ ]],
+];
+
+const main = document.querySelector("main");
+function stubs(s){
+  return [...(s||"")].filter(c=>M[c]).map(c=>{
+    const [x,y]=M[c];
+    return `<circle cx="${x}" cy="${y}" r="4.5" fill="#fff" stroke="${'#c69'}" stroke-width="2.5"/>`
+      .replace('#c69','#a8a49a');
+  }).join("");
+}
+for(const [title,items] of DATA){
+  const g=document.createElement("section"); g.className="group";
+  g.innerHTML=`<h2>${title}</h2><div class="grid"></div>`;
+  const grid=g.querySelector(".grid");
+  for(const [h,n,st,v,svg] of items){
+    const fig=document.createElement("figure");
+    fig.innerHTML=
+      `<svg class="g" viewBox="0 0 100 100">`+
+      `<rect x="3" y="3" width="94" height="94" rx="6" fill="none" stroke="#ddd" stroke-width="1.5" stroke-dasharray="4 4"/>`+
+      svg + stubs(st)+
+      `</svg>`+
+      `<code>${h}</code><span class="nm">${n}</span>`+
+      (v?`<span class="var">${v}</span>`:`<span class="var">&nbsp;</span>`);
+    grid.appendChild(fig);
+  }
+  main.appendChild(g);
+}
+// text & units card
+const t=document.createElement("section"); t.className="group";
+t.innerHTML=`<h2>F · Text &amp; units (from the monospace base)</h2>
+  <div class="chars">A B C D E F … X Y Z &nbsp; 0 1 2 3 4 5 6 7 8 9<br>
+  <span class="u">Ω µ × · ° ≈ → + − / ( ) [ ] | V A F</span></div>
+  <p style="font-family:var(--mono);font-size:11px;color:#6c6a62;margin:10px 0 0">
+  Labels (values, pin numbers, IC names) are set in the same monospace font so they align to the grid.
+  Lowercase &amp; Cyrillic optional.</p>`;
+main.appendChild(t);
+</script>
+</body>
+</html>

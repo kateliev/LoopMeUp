@@ -1,1 +1,231 @@
-<!-- TODO: drop card-EL3.html here — artifact from planning sessions, not present in `_incoming/`. -->
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>EL3 · Светлина в една посока</title>
+<!--
+  TEMPLATE NOTES (English, for tooling — not printed):
+  - A4, black & white laser. No colour; only ink, greys, light tints that print clean.
+  - Circuit region uses box-drawing as a PLACEHOLDER for the grid-locked font (same grid).
+  - Card language: Bulgarian. Page-number slot (.page) is hidden for a single sheet
+    (front+back = 1 A4); show it only when a handout runs to multiple sheets.
+  - Fonts are placeholders; swap for the house stack once chosen.
+-->
+<style>
+  :root{
+    --ink:#141414; --gray:#4a4a4a; --faint:#8d8a83; --hair:#d2cfc8;
+    --tint:#f3f1ec; --pad:14mm;
+    --serif:"Charter","Georgia",serif;
+    --mono:"Iosevka","DejaVu Sans Mono","Consolas",monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{background:#e7e5df;color:var(--ink);font-family:var(--serif);
+       font-size:10.8pt;line-height:1.42;-webkit-font-smoothing:antialiased}
+
+  .sheet{position:relative;width:210mm;min-height:297mm;background:#fff;
+         padding:var(--pad);margin:8mm auto;display:flex;flex-direction:column;
+         box-shadow:0 2px 18px rgba(0,0,0,.18)}
+  /* corner registration ticks — quiet lab-sheet detail */
+  .sheet::before,.sheet::after{content:"";position:absolute;width:5mm;height:5mm;
+    border:.4pt solid var(--faint)}
+  .sheet::before{top:6mm;left:6mm;border-right:0;border-bottom:0}
+  .sheet::after{bottom:6mm;right:6mm;border-left:0;border-top:0}
+
+  /* ---------- header ---------- */
+  .crumb{font-family:var(--mono);font-size:8.2pt;letter-spacing:.03em;
+         color:var(--faint);text-transform:none}
+  .crumb b{color:var(--gray);font-weight:600}
+  .titlerow{display:flex;justify-content:space-between;align-items:flex-start;
+            margin-top:3mm;gap:6mm}
+  .lhs{display:flex;align-items:baseline;gap:4mm}
+  .badge{font-family:var(--mono);font-weight:700;font-size:12pt;
+         border:1.4pt solid var(--ink);border-radius:4px;padding:1.2mm 2.4mm;
+         letter-spacing:.02em}
+  h1{font-family:var(--serif);font-weight:700;font-size:19pt;line-height:1.05;margin:0}
+  h1 small{display:block;font-size:10pt;font-weight:400;color:var(--gray);
+           font-family:var(--mono);letter-spacing:.02em;margin-top:1.5mm}
+  .page{font-family:var(--mono);font-size:9pt;color:var(--faint);white-space:nowrap}
+  .single .page{visibility:hidden}
+  .rule{height:0;border-top:1.1pt solid var(--ink);margin:3mm 0 0}
+
+  /* ---------- circuit region (≈ half page) ---------- */
+  .circuit{position:relative;border:.6pt solid var(--hair);margin-top:4mm;
+           min-height:104mm;display:flex;flex-direction:column;
+           align-items:center;justify-content:center;padding:8mm 6mm 6mm}
+  .circuit .tag{position:absolute;top:3mm;left:4mm;font-family:var(--mono);
+     font-size:8pt;letter-spacing:.18em;color:var(--faint)}
+  pre.diagram{font-family:var(--mono);font-size:19pt;line-height:1.18;margin:0;
+     white-space:pre;color:var(--ink)}
+  .netlist{position:absolute;bottom:3mm;left:0;right:0;text-align:center;
+     font-family:var(--mono);font-size:8.4pt;color:var(--gray)}
+
+  /* ---------- three columns ---------- */
+  .cols{display:grid;grid-template-columns:1fr 1fr .82fr;margin-top:5mm;
+        border-top:.6pt solid var(--hair);flex:1}
+  .col{padding:4mm 4.5mm}
+  .col + .col{border-left:.6pt solid var(--hair)}
+  .col.adv{background:var(--tint)}
+  .ch{display:flex;align-items:baseline;gap:2mm;margin:0 0 2.5mm}
+  .ch .age{font-family:var(--mono);font-weight:700;font-size:8.5pt;
+     border:1pt solid var(--ink);border-radius:3px;padding:.4mm 1.6mm}
+  .ch .lab{font-family:var(--mono);font-size:8pt;letter-spacing:.1em;
+     text-transform:uppercase;color:var(--gray)}
+  .col p{margin:0 0 2.4mm}
+  .eq{display:block;font-family:var(--mono);font-size:9.6pt;color:var(--ink);
+     margin:1.6mm 0;padding-left:2mm;border-left:2pt solid var(--hair)}
+  .parts{list-style:none;margin:0;padding:0;font-family:var(--mono);font-size:9pt}
+  .parts li{padding:1.6mm 0;border-bottom:.5pt dotted var(--hair);
+     display:flex;gap:2mm}
+  .parts li::before{content:"\2610";color:var(--gray)}
+  .tier1{font-family:var(--mono);font-size:8pt;color:var(--faint);margin-top:3mm}
+
+  /* ---------- back ---------- */
+  .sec{margin-top:5mm}
+  .seclab{font-family:var(--mono);font-size:8.4pt;letter-spacing:.14em;
+     text-transform:uppercase;color:var(--gray);
+     border-bottom:1pt solid var(--ink);padding-bottom:1.4mm;margin-bottom:2.6mm}
+  .twocol{column-count:2;column-gap:8mm}
+  .sec ol,.sec ul{margin:0;padding-left:5mm}
+  .sec li{margin:0 0 1.6mm}
+  .gloss{font-family:var(--mono);font-size:9pt;line-height:1.5}
+  .gloss b{font-weight:700}
+  .treelinks{font-family:var(--mono);font-size:9pt;line-height:1.7}
+  .treelinks .k{color:var(--faint)}
+  footer{margin-top:auto;padding-top:4mm;border-top:.6pt solid var(--hair);
+     font-family:var(--mono);font-size:7.8pt;color:var(--faint);
+     display:flex;justify-content:space-between}
+
+  @media print{
+    body{background:none}
+    .sheet{margin:0;box-shadow:none;page-break-after:always}
+    .sheet:last-child{page-break-after:auto}
+  }
+  @page{size:A4;margin:0}
+</style>
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet single">
+  <header>
+    <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL3</b></div>
+    <div class="titlerow">
+      <div class="lhs">
+        <span class="badge">EL3</span>
+        <h1>Светлина в една посока<small>светодиод + резистор</small></h1>
+      </div>
+      <div class="page">1&thinsp;/&thinsp;2</div>
+    </div>
+    <div class="rule"></div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<pre class="diagram">   ┌──╱ ──[R 220Ω]──▷|──┐
+   │                    │
+   └─────[ + 4.5V − ]───┘</pre>
+    <div class="netlist">BAT.+ → SW → R(220Ω) → LED.anode → LED.cathode → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="col">
+      <div class="ch"><span class="age">8–14</span><span class="lab">с думи</span></div>
+      <p>Светодиодът свети само в едната посока. Токът е като вода: тръгва от „+“, обикаля примката и се връща в „−“.</p>
+      <p>Светодиодът е портичка, която пуска водата само в едната посока — обърнеш ли го, става тъмно.</p>
+      <p>Резисторът е тясна тръба: не дава да мине твърде много вода наведнъж, иначе светодиодът ще изгори.</p>
+    </div>
+
+    <div class="col adv">
+      <div class="ch"><span class="age">14+</span><span class="lab">с математика</span></div>
+      <p>Батерията дава 4.5&nbsp;V. Светодиодът пада около 2&nbsp;V върху себе си (право напрежение U<sub>LED</sub>&nbsp;≈&nbsp;2&nbsp;V). Останалото е върху резистора:</p>
+      <span class="eq">U<sub>R</sub> = 4.5 − 2 = 2.5 V</span>
+      <span class="eq">I = U / R  (закон на Ом)</span>
+      <span class="eq">I = 2.5 V / 220 Ω ≈ 11 mA</span>
+      <p>11&nbsp;mA е безопасно за обикновен светодиод (10–20&nbsp;mA). По-голям резистор → по-малък ток → по-слаба светлина.</p>
+    </div>
+
+    <div class="col">
+      <div class="ch"><span class="lab">Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Светодиод 5&nbsp;mm</li>
+        <li>Резистор 220&nbsp;Ω</li>
+        <li>Ключе</li>
+        <li>4 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet single">
+  <header>
+    <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL3</b>&nbsp;/&nbsp;още</div>
+    <div class="titlerow">
+      <div class="lhs">
+        <span class="badge">EL3</span>
+        <h1>Още по темата<small>задача · внимание · опити</small></h1>
+      </div>
+      <div class="page">2&thinsp;/&thinsp;2</div>
+    </div>
+    <div class="rule"></div>
+  </header>
+
+  <div class="sec">
+    <div class="seclab">Задача</div>
+    <ol>
+      <li>Свържи както е на схемата — светодиодът светва.</li>
+      <li>Преди да натиснеш ключето — предположи: ще светне ли? Защо?</li>
+      <li>Обърни светодиода (размени крачетата). Тъмно! Върни го.</li>
+      <li>Запомни: дългото краче е „+“ (анод); плоската страна / късото краче е „−“ (катод).</li>
+    </ol>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">Внимавай</div>
+    <ul>
+      <li>Никога светодиод без резистора му — твърде много ток и изгаря.</li>
+      <li>Светодиодът работи само правилно ориентиран.</li>
+      <li>Не свързвай „+“ право към „−“ — това е късо съединение.</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">Опитай още</div>
+    <ul class="twocol">
+      <li>Прехвърли за кратко кабелче през резистора (прескочи го) — светодиодът става рязко по-ярък; спри веднага. Затова е тръбата.</li>
+      <li>Смени светодиода с друг цвят — пада ли същото напрежение? (червен ≈ 1.8 V, син/бял ≈ 3 V)</li>
+      <li>Сложи две кабелчета на едно краче — пречи ли на светенето?</li>
+      <li>Махни ключето и виж дали можеш да направиш същото с EL2.</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; Електроника / EL / <b>EL2</b> · Ключе и светлина<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>EL4</b> Две поред&nbsp;·&nbsp;<b>EL5</b> Две едно до друго&nbsp;·&nbsp;<b>EL6</b> Какво провежда?&nbsp;·&nbsp;<b>EL7</b> Затъмнителят
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">Речник</div>
+    <div class="gloss twocol">
+      <b>анод</b> — дългото „+“ краче на светодиода<br>
+      <b>катод</b> — късото „−“ краче (плоската страна)<br>
+      <b>полярност</b> — има значение коя посока<br>
+      <b>съпротивление</b> — колко „тясна“ е тръбата (Ω)<br>
+      <b>закон на Ом</b> — I = U / R
+    </div>
+  </div>
+
+  <footer>
+    <span>Електроника · направление EL · карта EL3</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>
