@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*~
+.vscode/
+.idea/
+
+# Node (if any tooling is added)
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Font build outputs (keep sources, ignore builds)
+font/build/
+*.otf
+*.ttf
+*.woff
+*.woff2
+
+# Rendered card outputs (regenerable) — keep .html sources, ignore PDFs
+*.pdf
