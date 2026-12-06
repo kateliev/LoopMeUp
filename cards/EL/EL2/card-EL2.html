@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>EL2 · Ключе и светлина</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet single">
+  <header>
+    <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL2</b></div>
+    <div class="titlerow">
+      <div class="lhs">
+        <span class="badge">EL2</span>
+        <h1>Ключе и светлина<small>ключе + крушка</small></h1>
+      </div>
+      <div class="page">1&thinsp;/&thinsp;2</div>
+    </div>
+    <div class="rule"></div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<pre class="diagram">┌───────./.───────────(*)───────┐
+│                               │
+│      КЛЮЧЕ        &thinsp;КРУШКА&thinsp;     │
+│                               │
+│                               │
+│                               │
+└─────────────+|||-─────────────┘
+
+          БАТЕРИЯ 4.5 V</pre>
+    <div class="netlist">BAT.+ → SW → LAMP → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="col">
+      <div class="ch"><span class="age">8–14</span><span class="lab">с думи</span></div>
+      <p>Ключето е като подвижен мост в примката.</p>
+      <p>Мостът е спуснат — водата тече и крушката свети. Мостът е вдигнат — примката е прекъсната и няма светлина.</p>
+      <p>На схемата мостът е вдигнат. Свети ли крушката сега?</p>
+    </div>
+
+    <div class="col adv">
+      <div class="ch"><span class="age">14+</span><span class="lab">с математика</span></div>
+      <p>Отворено ключе: примката е прекъсната и няма ток.</p>
+      <span class="eq">I = 0 A</span>
+      <p>Без ток крушката не получава напрежение. Цялото напрежение е върху отвореното ключе:</p>
+      <span class="eq">U<sub>ключе</sub> = 4.5 V</span>
+      <p>Затворено ключе: съпротивлението му е почти 0&nbsp;Ω и цялото напрежение отива върху крушката.</p>
+      <span class="eq">U<sub>ключе</sub> ≈ 0 V</span>
+    </div>
+
+    <div class="col">
+      <div class="ch"><span class="lab">Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Крушка с фасунга</li>
+        <li>Ключе</li>
+        <li>3 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet single">
+  <header>
+    <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL2</b>&nbsp;/&nbsp;още</div>
+    <div class="titlerow">
+      <div class="lhs">
+        <span class="badge">EL2</span>
+        <h1>Още по темата<small>задача · внимание · опити</small></h1>
+      </div>
+      <div class="page">2&thinsp;/&thinsp;2</div>
+    </div>
+    <div class="rule"></div>
+  </header>
+
+  <div class="sec">
+    <div class="seclab">Задача</div>
+    <ol>
+      <li>Свържи както е на схемата. Пали и гаси.</li>
+      <li>Предположи: ако преместиш ключето от другата страна на крушката, пак ли ще работи?</li>
+      <li>Премести го и пробвай. Защо мястото на ключето в примката няма значение?</li>
+    </ol>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">Внимавай</div>
+    <ul>
+      <li>Отворено ключе не значи „счупено“ — мостът просто е вдигнат.</li>
+      <li>Не свързвай само ключето между „+“ и „−“. Затвориш ли го, става късо съединение.</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">Опитай още</div>
+    <ul>
+      <li>Добави второ ключе в примката. Сега и двете трябва да са затворени, за да свети. (Тихичко: това е „И“ — ще го срещнем пак като LO1.)</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL1</b> Първа светлина<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>EL3</b> Светлина в една посока&nbsp;·&nbsp;по-късно <b>LO1</b>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">Речник</div>
+    <div class="gloss twocol">
+      <b>ключе</b> — мост, който затваря или отваря веригата<br>
+      <b>отворена верига</b> — мостът е вдигнат, ток няма<br>
+      <b>затворена верига</b> — мостът е спуснат, токът тече
+    </div>
+  </div>
+
+  <footer>
+    <span>Електроника · направление EL · карта EL2</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

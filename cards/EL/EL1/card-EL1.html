@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>EL1 · Първа светлина</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet single">
+  <header>
+    <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL1</b></div>
+    <div class="titlerow">
+      <div class="lhs">
+        <span class="badge">EL1</span>
+        <h1>Първа светлина<small>батерия + крушка</small></h1>
+      </div>
+      <div class="page">1&thinsp;/&thinsp;2</div>
+    </div>
+    <div class="rule"></div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<pre class="diagram">┌────────────(*)────────────┐
+│                           │
+│          &thinsp;КРУШКА&thinsp;          │
+│                           │
+│                           │
+│                           │
+└───────────+|||-───────────┘
+
+        БАТЕРИЯ 4.5 V</pre>
+    <div class="netlist">BAT.+ → LAMP → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="col">
+      <div class="ch"><span class="age">8–14</span><span class="lab">с думи</span></div>
+      <p>Токът е като вода в тръба: излиза от „+“, минава през крушката и се връща в „−“.</p>
+      <p>Той тече само когато пътят е затворена примка. Прекъснеш ли примката някъде, водата спира навсякъде и крушката угасва.</p>
+      <p>Проследи схемата с пръст: тръгни от „+“ и виж дали ще се върнеш в „−“.</p>
+    </div>
+
+    <div class="col adv">
+      <div class="ch"><span class="age">14+</span><span class="lab">с математика</span></div>
+      <p>Три батерии по 1.5&nbsp;V една след друга дават:</p>
+      <span class="eq">U = 3 × 1.5 = 4.5 V</span>
+      <p>На цокъла на крушката пише за какво е направена, например 4.5&nbsp;V&nbsp;/&nbsp;0.3&nbsp;A. Тогава:</p>
+      <span class="eq">R = U / I = 4.5 / 0.3 = 15 Ω</span>
+      <span class="eq">P = U × I ≈ 1.4 W</span>
+      <p>R е съпротивлението на крушката, докато свети. P е нейната мощност.</p>
+    </div>
+
+    <div class="col">
+      <div class="ch"><span class="lab">Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Крушка с фасунга</li>
+        <li>2 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet single">
+  <header>
+    <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL1</b>&nbsp;/&nbsp;още</div>
+    <div class="titlerow">
+      <div class="lhs">
+        <span class="badge">EL1</span>
+        <h1>Още по темата<small>задача · внимание · опити</small></h1>
+      </div>
+      <div class="page">2&thinsp;/&thinsp;2</div>
+    </div>
+    <div class="rule"></div>
+  </header>
+
+  <div class="sec">
+    <div class="seclab">Задача</div>
+    <ol>
+      <li>Закачи едно кабелче от „+“ към крушката.</li>
+      <li>Преди да закачиш второто — предположи: ще светне ли вече? Защо?</li>
+      <li>Закачи второто кабелче от крушката обратно към „−“. Светва!</li>
+      <li>Разкачи единия край. Какво става? Закачи го пак на друго място на същото краче — пак ли свети?</li>
+    </ol>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">Внимавай</div>
+    <ul>
+      <li>Не свързвай „+“ право към „−“ без нищо между тях — това е късо съединение и кабелчетата се нагряват.</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">Опитай още</div>
+    <ul>
+      <li>Добави трето кабелче някъде в примката. Има ли значение колко жички има, или важи само примката да е затворена?</li>
+      <li>Размени двете кабелчета при батерията. Крушката свети ли и наобратно?</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">В дървото</div>
+    <div class="treelinks">
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>EL2</b> Ключе и светлина
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">Речник</div>
+    <div class="gloss twocol">
+      <b>верига</b> — пътят на тока; свети само затворена<br>
+      <b>ток</b> — „водата“, която обикаля (I)<br>
+      <b>напрежение</b> — напорът на батерията (U)<br>
+      <b>късо съединение</b> — „+“ право към „−“
+    </div>
+  </div>
+
+  <footer>
+    <span>Електроника · направление EL · карта EL1</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

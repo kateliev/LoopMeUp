@@ -3,7 +3,7 @@
 A multi-year, hands-on electronics curriculum for a child (8+), delivered as printable
 A4 handout cards in Bulgarian, built from a reusable palette of discrete components,
 progressing from simple circuits to binary logic and a micro:bit capstone. Schematics use
-a custom grid-locked circuit font (in progress).
+a custom grid-locked circuit font (v0.1 in `font/`).
 
 ## Two environments
 - **Web Claude (chat):** planning, curriculum, card authoring → documents.
@@ -23,7 +23,7 @@ a custom grid-locked circuit font (in progress).
 ## Status
 | Strand | State |
 | --- | --- |
-| EL Electricity | source drafted; example card EL3 built |
+| EL Electricity | source drafted; cards EL1–EL3 built |
 | MO MO TI SO SE TR LO BI MB | pending |
 
 ## License
