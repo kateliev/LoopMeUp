@@ -23,7 +23,7 @@ a custom grid-locked circuit font (v0.1 in `font/`).
 ## Status
 | Strand | State |
 | --- | --- |
-| EL Electricity | source drafted; cards EL1–EL3 built |
+| EL Electricity | source drafted; cards EL1–EL3, EL6, EL7 built |
 | MO MO TI SO SE TR LO BI MB | pending |
 
 ## License

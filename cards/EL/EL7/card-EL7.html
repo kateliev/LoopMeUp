@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>EL7 · Затъмнителят</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet single">
+  <header>
+    <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL7</b></div>
+    <div class="titlerow">
+      <div class="lhs">
+        <span class="badge">EL7</span>
+        <h1>Затъмнителят<small>потенциометър (копчето)</small></h1>
+      </div>
+      <div class="page">1&thinsp;/&thinsp;2</div>
+    </div>
+    <div class="rule"></div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<pre class="diagram">┌────./.───────[/]───────[=]───────*>|────┐
+│                       220 Ω             │
+│   КЛЮЧЕ     КОПЧЕ   &thinsp;РЕЗИСТОР&thinsp; СВЕТОДИОД │
+│                                         │
+│                                         │
+│                                         │
+└──────────────────+|||-──────────────────┘
+
+               БАТЕРИЯ 4.5 V</pre>
+    <div class="netlist">BAT.+ → SW → POT.wiper → R(220Ω) → LED.anode → LED.cathode → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="col">
+      <div class="ch"><span class="age">8–14</span><span class="lab">с думи</span></div>
+      <p>Потенциометърът е тръба, която можеш да притискаш с копче.</p>
+      <p>Завърташ натам — тръбата е широко отворена и светодиодът е ярък. Завърташ обратно — почти е затворена и той едва мъждука.</p>
+      <p>На схемата копчето е правоъгълник като резистора, но със стрелка. Стрелката значи: „това се променя“.</p>
+    </div>
+
+    <div class="col adv">
+      <div class="ch"><span class="age">14+</span><span class="lab">с математика</span></div>
+      <p>Копчето и резисторът са в една редица, затова съпротивленията се събират:</p>
+      <span class="eq">I = 2.5 V / (220 + R<sub>копче</sub>)</span>
+      <p>Копче 10&nbsp;kΩ, завъртяно до 0&nbsp;Ω:</p>
+      <span class="eq">I = 2.5 / 220 ≈ 11 mA</span>
+      <p>Завъртяно докрай, до 10&nbsp;000&nbsp;Ω:</p>
+      <span class="eq">I = 2.5 / 10&nbsp;220 ≈ 0.24 mA</span>
+      <p>Токът става около 46 пъти по-малък. При 0&nbsp;Ω светодиода го пази само резисторът.</p>
+    </div>
+
+    <div class="col">
+      <div class="ch"><span class="lab">Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Светодиод 5&nbsp;mm</li>
+        <li>Резистор 220&nbsp;Ω</li>
+        <li>Потенциометър (например 10&nbsp;kΩ)</li>
+        <li>Ключе</li>
+        <li>5 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet single">
+  <header>
+    <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL7</b>&nbsp;/&nbsp;още</div>
+    <div class="titlerow">
+      <div class="lhs">
+        <span class="badge">EL7</span>
+        <h1>Още по темата<small>задача · внимание · опити</small></h1>
+      </div>
+      <div class="page">2&thinsp;/&thinsp;2</div>
+    </div>
+    <div class="rule"></div>
+  </header>
+
+  <div class="sec">
+    <div class="seclab">Задача</div>
+    <ol>
+      <li>Копчето има три крачета. Закачи едно кабелче на средното и едно на някое от крайните. Третото остава свободно.</li>
+      <li>Свържи всичко както е на схемата и затвори ключето.</li>
+      <li>Върти бавно. Гледай как светодиодът плавно се усилва и отслабва.</li>
+      <li>Намери мястото, където едва-едва мъждука.</li>
+    </ol>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">Внимавай</div>
+    <ul>
+      <li>Остави и резистора 220&nbsp;Ω. Копчето може да се завърти чак до нула, а резисторът пак пази светодиода.</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">Опитай още</div>
+    <ul>
+      <li>Премести кабелчето от едното крайно краче на другото. Какво се промени, когато въртиш?</li>
+      <li>Можеш ли с копчето да накараш двата успоредни светодиода от EL5 да отслабват заедно?</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL6</b> Какво провежда?<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; копчето се връща в <b>TI4</b> (ритъм) и <b>SO3</b> (височина на тона)
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">Речник</div>
+    <div class="gloss twocol">
+      <b>потенциометър</b> — резистор с копче<br>
+      <b>плъзгач</b> — средното краче на копчето<br>
+      <b>kΩ</b> — килоом, 1000&nbsp;Ω
+    </div>
+  </div>
+
+  <footer>
+    <span>Електроника · направление EL · карта EL7</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>EL6 · Какво провежда?</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet single">
+  <header>
+    <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL6</b></div>
+    <div class="titlerow">
+      <div class="lhs">
+        <span class="badge">EL6</span>
+        <h1>Какво провежда?<small>уред за изпитване</small></h1>
+      </div>
+      <div class="page">1&thinsp;/&thinsp;2</div>
+    </div>
+    <div class="rule"></div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<pre class="diagram">┌──────[=]─────────*>|─────────...──────┐
+│     220 Ω                     ?       │
+│   &thinsp;РЕЗИСТОР&thinsp;   СВЕТОДИОД     ЩИПКИ     │
+│                                       │
+│                                       │
+│                                       │
+└─────────────────+|||-─────────────────┘
+
+              БАТЕРИЯ 4.5 V</pre>
+    <div class="netlist">BAT.+ → R(220Ω) → LED.anode → LED.cathode → PROBE1 … PROBE2 → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="col">
+      <div class="ch"><span class="age">8–14</span><span class="lab">с думи</span></div>
+      <p>В примката има дупка. Светодиодът свети само ако нещо между щипките пропусне тока.</p>
+      <p>Едни материали пускат водата да мине. Те са проводници. Други я спират. Те са изолатори.</p>
+      <p>Дупката е вдигнат мост. Предметът, който изпитваш, решава дали мостът ще се спусне.</p>
+    </div>
+
+    <div class="col adv">
+      <div class="ch"><span class="age">14+</span><span class="lab">с математика</span></div>
+      <p>Предметът между щипките има съпротивление R<sub>x</sub>. То се събира с резистора:</p>
+      <span class="eq">I = 2.5 V / (220 + R<sub>x</sub>)</span>
+      <p>Монета: R<sub>x</sub> ≈ 0&nbsp;Ω</p>
+      <span class="eq">I ≈ 11 mA — ярко</span>
+      <p>Пръст: R<sub>x</sub> е например 100&nbsp;000&nbsp;Ω</p>
+      <span class="eq">I ≈ 0.025 mA — тъмно</span>
+      <p>Значи „тъмно“ невинаги е „никакъв ток“. Понякога токът е твърде малък, за да го видиш.</p>
+    </div>
+
+    <div class="col">
+      <div class="ch"><span class="lab">Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Светодиод 5&nbsp;mm</li>
+        <li>Резистор 220&nbsp;Ω</li>
+        <li>4 × кабелче с крокодилче</li>
+        <li>Предмети за изпитване</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet single">
+  <header>
+    <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL6</b>&nbsp;/&nbsp;още</div>
+    <div class="titlerow">
+      <div class="lhs">
+        <span class="badge">EL6</span>
+        <h1>Още по темата<small>задача · внимание · опити</small></h1>
+      </div>
+      <div class="page">2&thinsp;/&thinsp;2</div>
+    </div>
+    <div class="rule"></div>
+  </header>
+
+  <div class="sec">
+    <div class="seclab">Задача</div>
+    <ol>
+      <li>Свържи както е на схемата. Допри двете щипки една до друга — светва ли? Значи уредът работи.</li>
+      <li>Събери предмети: монета, ключ, молив (дървото и графита), мокра гъба, пластмаса, хартия. Изпитай и пръста си.</li>
+      <li>За всеки предмет първо предположи: ще светне ли?</li>
+      <li>Допри щипките до предмета. Подреди всичко на две купчинки: „свети“ и „тъмно“.</li>
+    </ol>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">Внимавай</div>
+    <ul>
+      <li>Изпитвай така само с малката батерия. Никога не пъхай нищо в контакт!</li>
+      <li>Не махай резистора — при допрени щипки той пази светодиода.</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">Опитай още</div>
+    <ul>
+      <li>Солена вода провежда ли по-добре от обикновена?</li>
+      <li>Премести щипките по-далече една от друга върху графита. Светодиодът отслабва ли? (По-дълга тръба = повече съпротивление.)</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL5</b> Две едно до друго<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>EL7</b> Затъмнителят
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="seclab">Речник</div>
+    <div class="gloss twocol">
+      <b>проводник</b> — пропуска тока (метал, графит)<br>
+      <b>изолатор</b> — спира тока (пластмаса, дърво)<br>
+      <b>съпротивление</b> — колко „тясна“ е тръбата (Ω)
+    </div>
+  </div>
+
+  <footer>
+    <span>Електроника · направление EL · карта EL6</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>
