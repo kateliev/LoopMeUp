@@ -14,12 +14,12 @@ Cell standard and tokens: `encoding.md`. See it: open `proof.html`.
 ## Build
 1. Edit and save the VFJ in FontLab. Or close it, run `python font/draw.py`, and open it again.
 2. Run `export_fontlab.py` in FontLab (Scripting panel or MCP). Over MCP the call can report a
-   timeout although the file is written. `finish.py` stops if the OTF is older than the VFJ.
+   timeout although the file is written. Right after opening the VFJ it can also time out with
+   no file: run it again. `finish.py` stops if the OTF is older than the VFJ.
 3. Run `python font/finish.py` (needs `fonttools` and `brotli`).
 
 `python font/draw.py --redraw res.h` draws a glyph again and **discards hand edits** to it.
 
 ## Scope
-v0.1 has the parts and letters for cards EL1-EL3, plus tees, which also carry EL4 and EL5.
-Next for strand EL: potentiometer (EL7) and open clips (EL6).
+The set has every part of strand EL (EL1-EL7).
 Plans: `wght` axis, then COLR colour with a mono fallback, `SCHM` and `LIT`.

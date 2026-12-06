@@ -144,25 +144,29 @@ glyph('lamp.h', 0xE100, ('wire', [h(WW, CX - r), h(CX + r, R5)]),
       ('body', [ring(CX, AXIS, r), path((CX - d, AXIS - d), (CX + d, AXIS + d)),
                 path((CX - d, AXIS + d), (CX + d, AXIS - d))]), cells=5, token='─(*)─')
 
-glyph('res.h', 0xE102, ('wire', [h(WW, 330), h(C5 - 330, R5)]),
-      ('body', [path((330, AXIS - 390), (C5 - 330, AXIS - 390), (C5 - 330, AXIS + 390), (330, AXIS + 390), closed=True)]),
-      cells=5, token='─[=]─')
+res = (('wire', [h(WW, 330), h(C5 - 330, R5)]),
+       ('body', [path((330, AXIS - 390), (C5 - 330, AXIS - 390), (C5 - 330, AXIS + 390), (330, AXIS + 390), closed=True)]))
+glyph('res.h', 0xE102, *res, cells=5, token='─[=]─')
 
 SWL, SWR, SWK = 480, C5 - 480, 135      # contacts and their radius
 def switch(arm):
     return (('wire', [h(WW, SWL - SWK), h(SWR + SWK, R5)]),
-            ('body', [ring(SWL, AXIS, SWK), ring(SWR, AXIS, SWK), arm]))
+            ('body', [ring(SWL, AXIS, SWK), ring(SWR, AXIS, SWK)] + ([arm] if arm else [])))
 a = math.radians(28)
 glyph('sw.ho', 0xE104, *switch(path((SWL + SWK * math.cos(a), AXIS + SWK * math.sin(a)),
                                     (SWL + 1600 * math.cos(a), AXIS + 1600 * math.sin(a)))), cells=5, token='─./.─')
 glyph('sw.hc', 0xE105, *switch(h(SWL + SWK, SWR - SWK)), cells=5, token='─.-.─')
 
+glyph('gap.h', 0xE116, *switch(None), cells=5, token='─...─')     # open clips: a switch with no arm
+
 def ray(x, y, length=520, angle=50, head=250):
-    '''Light arrow from (x, y).'''
+    '''Arrow from (x, y): light, or the knob of the potentiometer.'''
     g = math.radians(angle)
     tip = (x + length * math.cos(g), y + length * math.sin(g))
     back = lambda k: (tip[0] - head * math.cos(g + k), tip[1] - head * math.sin(g + k))
     return [path((x, y), tip), path(back(.7), tip, back(-.7))]
+
+glyph('pot.h', 0xE114, *res, ('fine', ray(CX - 590, AXIS - 640, 1980, 50, 300)), cells=5, token='─[/]─')
 
 LA, LK, LH = 660, 1840, 690             # anode side, cathode bar, half height
 led = (('wire', [h(WW, LA), h(LK, R5)]),
@@ -186,7 +190,7 @@ for name, uni, width, cells, token in (('batt', 0xE10C, C5, 1, '─+|-─'), ('p
     glyph(name + '.hp', uni, *tile, cells=width // W, token=token)
     glyph(name + '.hm', uni + 1, *flip(tile, width), cells=width // W, token=token[::-1])
 
-# Letters: only what the labels of EL1-EL3 need.
+# Letters: only what the labels of EL1-EL7 need.
 L, R = 100, 400
 CT, CB = T + OV, B - OV
 bowl = lambda x, y0, y1, r: path((L, y1), (x, y1, r), (x, y0, r), (L, y0))
@@ -212,9 +216,11 @@ text('Ze-cy', 'З', path((L + 8, 432), (L + 8, CT, 104), (380, CT, 122), (380, 2
      path((215, 290), (400, 290, 133), (400, CB, 133), (L, CB, 108), (L, 132)))
 text('Ii-cy', 'И', path((L, T), (L, B), (R, T), (R, B)))
 text('El-cy', 'Л', path((75, B), (MID, T), (425, B)))     # Bulgarian: triangular
+text('Pe-cy', 'П', path((L, B), (L, T), (R, T), (R, B)))
 text('U-cy', 'У', path((405, T), (220, B, 70), (115, B)), path((90, T), (278.4, 188.6)))
 text('Che-cy', 'Ч', v(B, T, R), path((L, T), (L, 236, BEND), (R, 236)))
 text('Sha-cy', 'Ш', path((75, T), (75, B), (425, B), (425, T)), v(B, T))
+text('Shcha-cy', 'Щ', path((65, T), (65, B), (450, B), (450, -75)), v(B, T, 225), v(B, T, 385))
 text('Iu-cy', 'Ю', v(B, T, 70), h(70, 195), loop(195, CB, 435, CT, 120))
 text('Ia-cy', 'Я', v(B, T, R), path((R, T), (105, T, 146), (105, 236, 146), (R, 236)), path((250, 236), (95, B)))
 
@@ -241,6 +247,8 @@ glyph('period', ord('.'), ('dot', [ring(MID, 46, 46)]))
 text('plus', '+', h(110, 390), v(AXIS - 140, AXIS + 140))
 text('minus', '−', h(110, 390))
 text('hyphen', '-', h(150, 350))
+glyph('question', ord('?'), ('text', [path((110, 415), (110, CT, 121), (390, CT, 140), (390, 300, 90), (MID, 250, 60), (MID, 175))]),
+      ('dot', [ring(MID, 46, 46)]))
 text('equal', '=', h(110, 390, AXIS + 75), h(110, 390, AXIS - 75))
 text('slash', '/', path((110, -20), (390, 580)))
 text('bar', '|', v(-60, 620))

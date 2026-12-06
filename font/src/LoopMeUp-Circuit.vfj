@@ -1,7 +1,7 @@
 {
  "version": 8,
  "font": {
-  "glyphsCount": 78,
+  "glyphsCount": 83,
   "upm": 1000,
   "glyphs": [
    {
@@ -4168,6 +4168,365 @@
       ]
      }
     ]
+   },
+   {
+    "name": "gap.h",
+    "unicode": "e116",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 2500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "345 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "2155 280",
+            "2510 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "345 280 s",
+            "345 205.4  405.4 145  480 145 s",
+            "554.6 145  615 205.4  615 280 s",
+            "615 354.6  554.6 415  480 415 s",
+            "405.4 415  345 354.6 c"
+           ]
+          },
+          {
+           "nodes": [
+            "1885 280 s",
+            "1885 205.4  1945.4 145  2020 145 s",
+            "2094.6 145  2155 205.4  2155 280 s",
+            "2155 354.6  2094.6 415  2020 415 s",
+            "1945.4 415  1885 354.6 c"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 110
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 110
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "pot.h",
+    "unicode": "e114",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 2500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "330 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "2170 280",
+            "2510 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "330 -110",
+            "2170 -110",
+            "2170 670",
+            "330 670"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 110
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 110
+        }
+       },
+       {
+        "name": "fine",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "660 -360",
+            "1932.7 1156.8"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1933.3 856.8",
+            "1932.7 1156.8",
+            "1637.2 1105.2"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 84
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Pe-cy",
+    "unicode": "041f",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "100 32",
+            "100 528",
+            "400 528",
+            "400 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Shcha-cy",
+    "unicode": "0429",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "65 528",
+            "65 32",
+            "450 32",
+            "450 -75"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "225 32",
+            "225 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "385 32",
+            "385 528"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "question",
+    "unicode": "003f",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "110 415",
+            "110 481.8  164.2 536  231 536 s",
+            "250 536 s",
+            "327.3 536  390 473.3  390 396 s",
+            "390 363.4 s",
+            "390 325.4  366.1 291.5  330.3 278.7 s",
+            "289.8 264.2 s",
+            "265.9 255.7  250 233.1  250 207.7 s",
+            "250 175"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       },
+       {
+        "name": "dot",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "204 46 s",
+            "204 20.6  224.6 0  250 0 s",
+            "275.4 0  296 20.6  296 46 s",
+            "296 71.4  275.4 92  250 92 s",
+            "224.6 92  204 71.4 c"
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     }
+    ]
    }
   ],
   "defaultMaster": "Regular",
@@ -4217,7 +4576,7 @@
   },
   "openTypeFeatures": [
    {
-    "feature": "languagesystem DFLT dflt;\nlanguagesystem latn dflt;\nlanguagesystem cyrl dflt;\n\nfeature liga { # tokens, written by draw.py\n    sub wire.h parenleft asterisk parenright wire.h by lamp.h;\n    sub wire.h bracketleft equal bracketright wire.h by res.h;\n    sub wire.h period slash period wire.h by sw.ho;\n    sub wire.h period hyphen period wire.h by sw.hc;\n    sub wire.h asterisk greater bar wire.h by led.r;\n    sub wire.h bar less asterisk wire.h by led.l;\n    sub wire.h plus bar hyphen wire.h by batt.hp;\n    sub wire.h hyphen bar plus wire.h by batt.hm;\n    sub wire.h plus bar bar bar hyphen wire.h by pack3.hp;\n    sub wire.h hyphen bar bar bar plus wire.h by pack3.hm;\n} liga;\n"
+    "feature": "languagesystem DFLT dflt;\nlanguagesystem latn dflt;\nlanguagesystem cyrl dflt;\n\nfeature liga { # tokens, written by draw.py\n    sub wire.h parenleft asterisk parenright wire.h by lamp.h;\n    sub wire.h bracketleft equal bracketright wire.h by res.h;\n    sub wire.h period slash period wire.h by sw.ho;\n    sub wire.h period hyphen period wire.h by sw.hc;\n    sub wire.h period period period wire.h by gap.h;\n    sub wire.h bracketleft slash bracketright wire.h by pot.h;\n    sub wire.h asterisk greater bar wire.h by led.r;\n    sub wire.h bar less asterisk wire.h by led.l;\n    sub wire.h plus bar hyphen wire.h by batt.hp;\n    sub wire.h hyphen bar plus wire.h by batt.hm;\n    sub wire.h plus bar bar bar hyphen wire.h by pack3.hp;\n    sub wire.h hyphen bar bar bar plus wire.h by pack3.hm;\n} liga;\n"
    }
   ]
  }

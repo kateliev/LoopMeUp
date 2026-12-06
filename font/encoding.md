@@ -1,6 +1,6 @@
 # Encoding & Cell Standard
 
-Proposal v0.1, built and working. Not final until Vassil signs it off.
+Agreed with Vassil on 2026-12-06 (v0.1).
 
 ## Cell
 - UPM 1000. One cell = **500 x 1000** (1:2), line height 1. Ascender 780, descender -220.
@@ -19,6 +19,8 @@ many characters as the part has cells, so the plain text lines up in any monospa
 | `─[=]─` | `res.h` | E102 | resistor (IEC box) |
 | `─./.─` | `sw.ho` | E104 | switch, open |
 | `─.-.─` | `sw.hc` | E105 | switch, closed |
+| `─...─` | `gap.h` | E116 | open clips: a gap to fill |
+| `─[/]─` | `pot.h` | E114 | potentiometer, used as a variable resistor |
 | `─*>\|─` | `led.r` | E108 | LED, current to the right |
 | `─\|<*─` | `led.l` | E109 | LED, current to the left |
 | `─+\|-─` | `batt.hp` | E10C | one cell, plus on the left |
