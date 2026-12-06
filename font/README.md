@@ -1,13 +1,25 @@
 # Circuit Font
 
-A monospace base + a circuit-tile layer. Each glyph is one grid cell; stubs attach at the
-N/E/S/W edge midpoints; adjacency = connection. Wires reuse Unicode box-drawing; components
-are new glyphs referenced by handle.
+**LoopMeUp Circuit**: a monospace font that draws circuits. Type `──(*)──` and get a lamp.
+Cell standard and tokens: `encoding.md`. See it: open `proof.html`.
 
-- `glyph-inventory.md` — the full glyph list (handles, variants, stubs).
-- `specimen.html` — visual reference of the glyphs.
-- `encoding.md` — the handle→codepoint (+ ligature) map and cell standard (to fill).
-- `src/` — font sources (.glyphs/.ufo/.fea) later.
+## Files
+- `src/LoopMeUp-Circuit.vfj`: the source, for FontLab. All strokes are live, one element per
+  pen (`wire`, `body`, `plate`, `fine`, `text`).
+- `draw.py`: draws new glyphs into the VFJ. It leaves existing glyphs alone.
+- `export_fontlab.py`: runs inside FontLab, exports the OTF to `build/` (not in git).
+- `finish.py`: checks the grid and writes `../cards/circuit-font.css`, with the font inside.
+- `glyph-inventory.md`: the full plan. `specimen.html`: the old placeholder drawings.
 
-Plans: COLR/CPAL colour with automatic mono fallback for B&W print; variable axes
-`wght` (v1), `SCHM` detail and `LIT` energize (later).
+## Build
+1. Edit and save the VFJ in FontLab. Or close it, run `python font/draw.py`, and open it again.
+2. Run `export_fontlab.py` in FontLab (Scripting panel or MCP). Over MCP the call can report a
+   timeout although the file is written. `finish.py` stops if the OTF is older than the VFJ.
+3. Run `python font/finish.py` (needs `fonttools` and `brotli`).
+
+`python font/draw.py --redraw res.h` draws a glyph again and **discards hand edits** to it.
+
+## Scope
+v0.1 has the parts and letters for cards EL1-EL3, plus tees, which also carry EL4 and EL5.
+Next for strand EL: potentiometer (EL7) and open clips (EL6).
+Plans: `wght` axis, then COLR colour with a mono fallback, `SCHM` and `LIT`.

@@ -1,5 +1,8 @@
 # Circuit Font — Glyph Inventory & Spec
 
+> The plan for the full set. What is built, and where it differs from this plan (cell size,
+> 5-cell parts, tokens), is in `encoding.md`.
+
 A monospace base typeface **+ a circuit-tile layer**. Wires reuse Unicode box-drawing
 codepoints (U+2500–257F); components are new glyphs. Each glyph is one cell with
 connection stubs at the **N / E / S / W edge-midpoints** — adjacency makes the connection,

@@ -17,9 +17,9 @@ Strand prefix + number. Strands: EL MO TI SO SE TR LO BI MB. Example: EL3.
 - Canonical example: cards/EL/EL3/card-EL3.html.
 
 ## Schematics
-- Now: monospace box-drawing; wires reuse Unicode box-drawing codepoints.
-- Later: grid-locked circuit font; component glyphs via handles (font/glyph-inventory.md).
-- Cell model: one glyph per cell; stubs attach at N/E/S/W edge midpoints.
+- Built cards use the circuit font: box-drawing wires + part tokens such as `─(*)─` (font/encoding.md).
+- Cards link `cards/circuit-font.css` (generated, font inside) and `cards/card.css`.
+- Cell model: text and wires take one cell, parts take five; wires meet at the cell edge midpoints.
 
 ## Netlist
 - Arrow form: `A → B → C`.

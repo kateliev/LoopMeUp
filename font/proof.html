@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>LoopMeUp Circuit: proof</title>
+<link rel="stylesheet" href="../cards/circuit-font.css">
+<!-- Proof of the real font (specimen.html is the old placeholder plan). The left side shows
+     the source as typed, the right side the same text in the font. -->
+<style>
+  body{margin:0;padding:32px;background:#fff;color:#141414;font:14px/1.4 Consolas,"DejaVu Sans Mono",monospace;width:1240px}
+  h2{font-size:13px;margin:28px 0 12px;border-bottom:1px solid #141414;padding-bottom:6px}
+  .c{font-family:"LoopMeUp Circuit";line-height:1;white-space:pre;margin:0}
+  /* one cell = .5em x 1em; the grid makes any drift visible */
+  .grid{background-image:linear-gradient(#cfe0ea 1px,transparent 1px),linear-gradient(90deg,#cfe0ea 1px,transparent 1px);
+        background-size:.5em 1em;width:max-content}
+  .tiles{display:flex;flex-wrap:wrap;gap:36px 28px;font-size:13px;padding-top:20px}
+  .tiles .c{font-size:64px;margin-bottom:10px}
+  .pair{display:grid;grid-template-columns:430px 1fr;gap:20px;align-items:center;margin-bottom:26px}
+  .pair pre{margin:0}
+  .pair .c{font-size:26px;padding:26px 0}
+</style>
+</head>
+<body>
+<h2>Tiles: type the token, get the part</h2>
+<div class="tiles">
+  <div><div class="c grid">     
+─(*)─
+     </div>─(*)─ lamp.h</div>
+  <div><div class="c grid">     
+─[=]─
+     </div>─[=]─ res.h</div>
+  <div><div class="c grid">     
+─*&gt;|─
+     </div>─*&gt;|─ led.r</div>
+  <div><div class="c grid">     
+─|&lt;*─
+     </div>─|&lt;*─ led.l</div>
+  <div><div class="c grid">     
+─./.─
+     </div>─./.─ sw.ho</div>
+  <div><div class="c grid">     
+─.-.─
+     </div>─.-.─ sw.hc</div>
+  <div><div class="c grid">     
+─+|-─
+     </div>─+|-─ batt.hp</div>
+  <div><div class="c grid">     
+─-|+─
+     </div>─-|+─ batt.hm</div>
+  <div><div class="c grid">       
+─+|||-─
+       </div>─+|||-─ pack3.hp</div>
+  <div><div class="c grid">       
+─-|||+─
+       </div>─-|||+─ pack3.hm</div>
+  <div><div class="c grid">┌┬┐
+├┼┤
+└┴┘</div>wires</div>
+</div>
+
+<h2>Text</h2>
+<div class="c" style="font-size:72px">АБВДЕЗИКЛОРСТУЧШЮЯ
+ABCEKOPRTV 0123456789
+220Ω 4.5V + − - / | &lt; &gt; * ( ) [ ]
+КЛЮЧЕ КРУШКА БАТЕРИЯ</div>
+
+<h2>Source and result</h2>
+<div id="pairs"></div>
+<script>
+// EL4 and EL5 need no new parts: they test that the set carries on.
+const D = [`
+┌─────./.─────────[=]─────────*>|─────────*>|─────┐
+│                220 Ω                            │
+│                                                 │
+│                                                 │
+│                                                 │
+└─────────────────────+|||-───────────────────────┘
+
+                      4.5 V`,`
+                ┌─────[=]───────*>|─────┐
+                │    220 Ω              │
+                │                       │
+┌─────./.───────┤                       ├───┐
+│               │                       │   │
+│               │                       │   │
+│               └─────[=]───────*>|─────┘   │
+│                    220 Ω                  │
+│                                           │
+└───────────────────+|||-───────────────────┘
+
+                    4.5 V`];
+for (const t of D) {
+  const p = document.createElement('div'); p.className = 'pair';
+  for (const c of ['', 'c']) { const e = document.createElement('pre'); e.className = c; e.textContent = t.slice(1); p.append(e); }
+  document.getElementById('pairs').append(p);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,4224 @@
+{
+ "version": 8,
+ "font": {
+  "glyphsCount": 78,
+  "upm": 1000,
+  "glyphs": [
+   {
+    "name": "wire.h",
+    "unicode": "2500",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "510 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "wire.v",
+    "unicode": "2502",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "250 -230",
+            "250 790"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "cnr.tl",
+    "unicode": "250c",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "510 280",
+            "490 280 s",
+            "357.5 280  250 172.5  250 40 s",
+            "250 -230"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "cnr.tr",
+    "unicode": "2510",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "10 280 s",
+            "142.5 280  250 172.5  250 40 s",
+            "250 -230"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "cnr.bl",
+    "unicode": "2514",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "510 280",
+            "490 280 s",
+            "357.5 280  250 387.5  250 520 s",
+            "250 790"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "cnr.br",
+    "unicode": "2518",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "10 280 s",
+            "142.5 280  250 387.5  250 520 s",
+            "250 790"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "tee.l",
+    "unicode": "251c",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "250 -230",
+            "250 790"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "250 280",
+            "510 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "dot",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "115 280 s",
+            "115 205.4  175.4 145  250 145 s",
+            "324.6 145  385 205.4  385 280 s",
+            "385 354.6  324.6 415  250 415 s",
+            "175.4 415  115 354.6 c"
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "tee.r",
+    "unicode": "2524",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "250 -230",
+            "250 790"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "250 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "dot",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "115 280 s",
+            "115 205.4  175.4 145  250 145 s",
+            "324.6 145  385 205.4  385 280 s",
+            "385 354.6  324.6 415  250 415 s",
+            "175.4 415  115 354.6 c"
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "tee.t",
+    "unicode": "252c",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "510 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "250 -230",
+            "250 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "dot",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "115 280 s",
+            "115 205.4  175.4 145  250 145 s",
+            "324.6 145  385 205.4  385 280 s",
+            "385 354.6  324.6 415  250 415 s",
+            "175.4 415  115 354.6 c"
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "tee.b",
+    "unicode": "2534",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "510 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "250 280",
+            "250 790"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "dot",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "115 280 s",
+            "115 205.4  175.4 145  250 145 s",
+            "324.6 145  385 205.4  385 280 s",
+            "385 354.6  324.6 415  250 415 s",
+            "175.4 415  115 354.6 c"
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "cross",
+    "unicode": "253c",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "510 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "250 -230",
+            "250 790"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "dot",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "115 280 s",
+            "115 205.4  175.4 145  250 145 s",
+            "324.6 145  385 205.4  385 280 s",
+            "385 354.6  324.6 415  250 415 s",
+            "175.4 415  115 354.6 c"
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "lamp.h",
+    "unicode": "e100",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 2500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "330 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "2170 280",
+            "2510 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "330 280 s",
+            "330 -228.1  741.9 -640  1250 -640 s",
+            "1758.1 -640  2170 -228.1  2170 280 s",
+            "2170 788.1  1758.1 1200  1250 1200 s",
+            "741.9 1200  330 788.1 c"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "599.5 -370.5",
+            "1900.5 930.5"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "599.5 930.5",
+            "1900.5 -370.5"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 110
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 110
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "res.h",
+    "unicode": "e102",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 2500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "330 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "2170 280",
+            "2510 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "330 -110",
+            "2170 -110",
+            "2170 670",
+            "330 670"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 110
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 110
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "sw.ho",
+    "unicode": "e104",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 2500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "345 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "2155 280",
+            "2510 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "345 280 s",
+            "345 205.4  405.4 145  480 145 s",
+            "554.6 145  615 205.4  615 280 s",
+            "615 354.6  554.6 415  480 415 s",
+            "405.4 415  345 354.6 c"
+           ]
+          },
+          {
+           "nodes": [
+            "1885 280 s",
+            "1885 205.4  1945.4 145  2020 145 s",
+            "2094.6 145  2155 205.4  2155 280 s",
+            "2155 354.6  2094.6 415  2020 415 s",
+            "1945.4 415  1885 354.6 c"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "599.2 343.4",
+            "1892.7 1031.2"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 110
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 110
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "sw.hc",
+    "unicode": "e105",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 2500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "345 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "2155 280",
+            "2510 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "345 280 s",
+            "345 205.4  405.4 145  480 145 s",
+            "554.6 145  615 205.4  615 280 s",
+            "615 354.6  554.6 415  480 415 s",
+            "405.4 415  345 354.6 c"
+           ]
+          },
+          {
+           "nodes": [
+            "1885 280 s",
+            "1885 205.4  1945.4 145  2020 145 s",
+            "2094.6 145  2155 205.4  2155 280 s",
+            "2155 354.6  2094.6 415  2020 415 s",
+            "1945.4 415  1885 354.6 c"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "615 280",
+            "1885 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 110
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 110
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "led.r",
+    "unicode": "e108",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 2500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "660 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1840 280",
+            "2510 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "660 -410",
+            "1840 280",
+            "660 970"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1840 -410",
+            "1840 970"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 110
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 110
+        }
+       },
+       {
+        "name": "fine",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "960 1020",
+            "1294.2 1418.3"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1294.7 1168.3",
+            "1294.2 1418.3",
+            "1048 1375.4"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1420 1020",
+            "1754.2 1418.3"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1754.7 1168.3",
+            "1754.2 1418.3",
+            "1508 1375.4"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 84
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "led.l",
+    "unicode": "e109",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 2500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "2510 280",
+            "1840 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "660 280",
+            "-10 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "1840 -410",
+            "660 280",
+            "1840 970"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "660 -410",
+            "660 970"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 110
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 110
+        }
+       },
+       {
+        "name": "fine",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "1540 1020",
+            "1205.8 1418.3"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1205.3 1168.3",
+            "1205.8 1418.3",
+            "1452 1375.4"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1080 1020",
+            "745.8 1418.3"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "745.3 1168.3",
+            "745.8 1418.3",
+            "992 1375.4"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 84
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "batt.hp",
+    "unicode": "e10c",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 2500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "1090 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1410 280",
+            "2510 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "1090 -520",
+            "1090 1080"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 110
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 110
+        }
+       },
+       {
+        "name": "plate",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "1410 -120",
+            "1410 680"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 200
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 200
+        }
+       },
+       {
+        "name": "fine",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "490 720",
+            "810 720"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "650 560",
+            "650 880"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1690 720",
+            "2010 720"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 84
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "batt.hm",
+    "unicode": "e10d",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 2500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "2510 280",
+            "1410 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1090 280",
+            "-10 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "1410 -520",
+            "1410 1080"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 110
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 110
+        }
+       },
+       {
+        "name": "plate",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "1090 -120",
+            "1090 680"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 200
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 200
+        }
+       },
+       {
+        "name": "fine",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "2010 720",
+            "1690 720"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1850 560",
+            "1850 880"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "810 720",
+            "490 720"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 84
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "pack3.hp",
+    "unicode": "e110",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 3500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-10 280",
+            "830 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1150 280",
+            "1590 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1910 280",
+            "2350 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "2670 280",
+            "3510 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "830 -520",
+            "830 1080"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1590 -520",
+            "1590 1080"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "2350 -520",
+            "2350 1080"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 110
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 110
+        }
+       },
+       {
+        "name": "plate",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "1150 -120",
+            "1150 680"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1910 -120",
+            "1910 680"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "2670 -120",
+            "2670 680"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 200
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 200
+        }
+       },
+       {
+        "name": "fine",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "230 720",
+            "550 720"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "390 560",
+            "390 880"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "2950 720",
+            "3270 720"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 84
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "pack3.hm",
+    "unicode": "e111",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 3500,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "3510 280",
+            "2670 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "2350 280",
+            "1910 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1590 280",
+            "1150 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "830 280",
+            "-10 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "2670 -520",
+            "2670 1080"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1910 -520",
+            "1910 1080"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1150 -520",
+            "1150 1080"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 110
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 110
+        }
+       },
+       {
+        "name": "plate",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "2350 -120",
+            "2350 680"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1590 -120",
+            "1590 680"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "830 -120",
+            "830 680"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 200
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 200
+        }
+       },
+       {
+        "name": "fine",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "3270 720",
+            "2950 720"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "3110 560",
+            "3110 880"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "550 720",
+            "230 720"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 84
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "A",
+    "unicode": "0041",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "75 32",
+            "250 528",
+            "425 32"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "130 190",
+            "370 190"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "B",
+    "unicode": "0042",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "100 292",
+            "100 528",
+            "257 528 s",
+            "322.2 528  375 475.2  375 410 s",
+            "375 344.8  322.2 292  257 292 s",
+            "100 292"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "100 292",
+            "265 292 s",
+            "336.8 292  395 233.8  395 162 s",
+            "395 90.2  336.8 32  265 32 s",
+            "100 32",
+            "100 292"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "C",
+    "unicode": "0043",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "400 400",
+            "400 475.1  339.1 536  264 536 s",
+            "250 536 s",
+            "167.2 536  100 468.8  100 386 s",
+            "100 174 s",
+            "100 91.2  167.2 24  250 24 s",
+            "264 24 s",
+            "339.1 24  400 84.9  400 160 s",
+            "400 160"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "E",
+    "unicode": "0045",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "380 528",
+            "100 528",
+            "100 32",
+            "380 32"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "100 280",
+            "345 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "K",
+    "unicode": "004b",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "100 32",
+            "100 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "390 528",
+            "100 225"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "200 329.5",
+            "410 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "O",
+    "unicode": "004f",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "100 174 s",
+            "100 91.2  167.2 24  250 24 s",
+            "332.8 24  400 91.2  400 174 s",
+            "400 386 s",
+            "400 468.8  332.8 536  250 536 s",
+            "167.2 536  100 468.8  100 386 s"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "P",
+    "unicode": "0050",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "100 32",
+            "100 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "100 528",
+            "249 528 s",
+            "329.6 528  395 462.6  395 382 s",
+            "395 301.4  329.6 236  249 236 s",
+            "100 236"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "R",
+    "unicode": "0052",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "100 32",
+            "100 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "100 528",
+            "249 528 s",
+            "329.6 528  395 462.6  395 382 s",
+            "395 301.4  329.6 236  249 236 s",
+            "100 236"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "250 236",
+            "405 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "T",
+    "unicode": "0054",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "80 528",
+            "420 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "250 32",
+            "250 528"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "V",
+    "unicode": "0056",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "75 528",
+            "250 32",
+            "425 528"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "A-cy",
+    "unicode": "0410",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "A"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Ve-cy",
+    "unicode": "0412",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "B"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Ie-cy",
+    "unicode": "0415",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "E"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Ka-cy",
+    "unicode": "041a",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "K"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "O-cy",
+    "unicode": "041e",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "O"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Er-cy",
+    "unicode": "0420",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "P"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Es-cy",
+    "unicode": "0421",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "C"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Te-cy",
+    "unicode": "0422",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "T"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Be-cy",
+    "unicode": "0411",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "375 528",
+            "100 528",
+            "100 32"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "100 320",
+            "256 320 s",
+            "335.5 320  400 255.5  400 176 s",
+            "400 96.5  335.5 32  256 32 s",
+            "100 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "De-cy",
+    "unicode": "0414",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "115 32",
+            "250 528",
+            "385 32"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "65 -75",
+            "65 32",
+            "435 32",
+            "435 -75"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Ze-cy",
+    "unicode": "0417",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "108 432",
+            "108 489.4  154.6 536  212 536 s",
+            "258 536 s",
+            "325.4 536  380 481.4  380 414 s",
+            "380 412 s",
+            "380 344.6  325.4 290  258 290 s",
+            "215 290"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "215 290",
+            "267 290 s",
+            "340.5 290  400 230.5  400 157 s",
+            "400 83.5  340.5 24  267 24 s",
+            "208 24 s",
+            "148.4 24  100 72.4  100 132 s",
+            "100 132"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Ii-cy",
+    "unicode": "0418",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "100 528",
+            "100 32",
+            "400 528",
+            "400 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "El-cy",
+    "unicode": "041b",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "75 32",
+            "250 528",
+            "425 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "U-cy",
+    "unicode": "0423",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "405 528",
+            "237 77.5 s",
+            "226.8 50.2  200.6 32  171.4 32 s",
+            "115 32"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "90 528",
+            "278.4 188.6"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Che-cy",
+    "unicode": "0427",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "400 32",
+            "400 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "100 528",
+            "100 386 s",
+            "100 303.2  167.2 236  250 236 s",
+            "400 236"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Sha-cy",
+    "unicode": "0428",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "75 528",
+            "75 32",
+            "425 32",
+            "425 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "250 32",
+            "250 528"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Iu-cy",
+    "unicode": "042e",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "70 32",
+            "70 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "70 280",
+            "195 280"
+           ]
+          },
+          {
+           "nodes": [
+            "195 144 s",
+            "195 77.7  248.7 24  315 24 s",
+            "381.3 24  435 77.7  435 144 s",
+            "435 416 s",
+            "435 482.3  381.3 536  315 536 s",
+            "248.7 536  195 482.3  195 416 s"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Ia-cy",
+    "unicode": "042f",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "400 32",
+            "400 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "400 528",
+            "251 528 s",
+            "170.4 528  105 462.6  105 382 s",
+            "105 301.4  170.4 236  251 236 s",
+            "400 236"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "250 236",
+            "95 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "zero",
+    "unicode": "0030",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "110 164 s",
+            "110 86.7  172.7 24  250 24 s",
+            "327.3 24  390 86.7  390 164 s",
+            "390 396 s",
+            "390 473.3  327.3 536  250 536 s",
+            "172.7 536  110 473.3  110 396 s"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "one",
+    "unicode": "0031",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "135 410",
+            "275 528",
+            "275 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "two",
+    "unicode": "0032",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "105 415",
+            "105 481.8  159.2 536  226 536 s",
+            "252 536 s",
+            "329.3 536  392 473.3  392 396 s",
+            "392 357.6 s",
+            "392 333.6  382.3 310.5  365.2 293.6 s",
+            "100 32",
+            "402 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "three",
+    "unicode": "0033",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "110 528",
+            "385 528",
+            "230 322",
+            "252 322 s",
+            "333.7 322  400 255.7  400 174 s",
+            "400 172 s",
+            "400 90.3  333.7 24  252 24 s",
+            "208 24 s",
+            "148.4 24  100 72.4  100 132 s",
+            "100 132"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "four",
+    "unicode": "0034",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "285 528",
+            "85 160",
+            "415 160"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "325 32",
+            "325 320"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "five",
+    "unicode": "0035",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "380 528",
+            "115 528",
+            "115 330",
+            "252 330 s",
+            "333.7 330  400 263.7  400 182 s",
+            "400 172 s",
+            "400 90.3  333.7 24  252 24 s",
+            "208 24 s",
+            "148.4 24  100 72.4  100 132 s",
+            "100 132"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "six",
+    "unicode": "0036",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "390 432",
+            "390 489.4  343.4 536  286 536 s",
+            "250 536 s",
+            "167.2 536  100 468.8  100 386 s",
+            "100 174"
+           ]
+          },
+          {
+           "nodes": [
+            "100 172 s",
+            "100 90.3  166.3 24  248 24 s",
+            "252 24 s",
+            "333.7 24  400 90.3  400 172 s",
+            "400 253.7  333.7 320  252 320 s",
+            "248 320 s",
+            "166.3 320  100 253.7 c"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "seven",
+    "unicode": "0037",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "95 528",
+            "405 528",
+            "205 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "eight",
+    "unicode": "0038",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "114 414 s",
+            "114 346.6  168.6 292  236 292 s",
+            "264 292 s",
+            "331.4 292  386 346.6  386 414 s",
+            "386 481.4  331.4 536  264 536 s",
+            "236 536 s",
+            "168.6 536  114 481.4 c"
+           ]
+          },
+          {
+           "nodes": [
+            "100 158 s",
+            "100 84  160 24  234 24 s",
+            "266 24 s",
+            "340 24  400 84  400 158 s",
+            "400 232  340 292  266 292 s",
+            "234 292 s",
+            "160 292  100 232 c"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "nine",
+    "unicode": "0039",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "110 128",
+            "110 70.6  156.6 24  214 24 s",
+            "250 24 s",
+            "332.8 24  400 91.2  400 174 s",
+            "400 386"
+           ]
+          },
+          {
+           "nodes": [
+            "400 388 s",
+            "400 469.7  333.7 536  252 536 s",
+            "248 536 s",
+            "166.3 536  100 469.7  100 388 s",
+            "100 306.3  166.3 240  248 240 s",
+            "252 240 s",
+            "333.7 240  400 306.3 c"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ohm",
+    "unicode": "03a9",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "80 32",
+            "195 32",
+            "195 89.9 s",
+            "195 102.7  189.5 114.9  180 123.4 s",
+            "120 177.1 s",
+            "107.3 188.5  100 204.8  100 221.8 s",
+            "100 386 s",
+            "100 468.8  167.2 536  250 536 s",
+            "332.8 536  400 468.8  400 386 s",
+            "400 221.8 s",
+            "400 204.8  392.7 188.5  380 177.1 s",
+            "320 123.4 s",
+            "310.5 114.9  305 102.7  305 89.9 s",
+            "305 32",
+            "420 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "period",
+    "unicode": "002e",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "dot",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "204 46 s",
+            "204 20.6  224.6 0  250 0 s",
+            "275.4 0  296 20.6  296 46 s",
+            "296 71.4  275.4 92  250 92 s",
+            "224.6 92  204 71.4 c"
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "plus",
+    "unicode": "002b",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "110 280",
+            "390 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "250 140",
+            "250 420"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "minus",
+    "unicode": "2212",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "110 280",
+            "390 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "hyphen",
+    "unicode": "002d",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "150 280",
+            "350 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "slash",
+    "unicode": "002f",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "110 -20",
+            "390 580"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "bar",
+    "unicode": "007c",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "250 -60",
+            "250 620"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "less",
+    "unicode": "003c",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "380 440",
+            "120 280",
+            "380 120"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "greater",
+    "unicode": "003e",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "120 440",
+            "380 280",
+            "120 120"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "asterisk",
+    "unicode": "002a",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "250 150",
+            "250 410"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "137 215",
+            "363 345"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "137 345",
+            "363 215"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "parenleft",
+    "unicode": "0028",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "350 620",
+            "345.5 610.9 s",
+            "241.3 402.6  241.3 157.4  345.5 -50.9 s",
+            "350 -60"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "parenright",
+    "unicode": "0029",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "150 620",
+            "154.5 610.9 s",
+            "258.7 402.6  258.7 157.4  154.5 -50.9 s",
+            "150 -60"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "bracketleft",
+    "unicode": "005b",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "350 620",
+            "180 620",
+            "180 -60",
+            "350 -60"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "bracketright",
+    "unicode": "005d",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "150 620",
+            "320 620",
+            "320 -60",
+            "150 -60"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "space",
+    "unicode": "0020",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": []
+     }
+    ]
+   },
+   {
+    "name": "uni00A0",
+    "unicode": "00a0",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": []
+     }
+    ]
+   },
+   {
+    "name": ".notdef",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "100 32",
+            "400 32",
+            "400 528",
+            "100 528"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "half",
+    "unicode": "2009",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 250,
+      "elements": []
+     }
+    ]
+   },
+   {
+    "name": "equal",
+    "unicode": "003d",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 500,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "110 355",
+            "390 355"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "110 205",
+            "390 205"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 64
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 64
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "defaultMaster": "Regular",
+  "masters": [
+   {
+    "fontMaster": {
+     "name": "Regular",
+     "tsn": "Regular",
+     "sgn": "LoopMeUp Circuit",
+     "ffn": "LoopMeUp Circuit Regular",
+     "psn": "LoopMeUpCircuit-Regular",
+     "weight_name": "Regular",
+     "width_name": "Normal",
+     "slope_name": "Plain",
+     "ascender": 780,
+     "descender": -220,
+     "capsHeight": 560,
+     "xHeight": 430,
+     "lineGap": 0,
+     "weight": 400,
+     "width": 5,
+     "monospaced": true,
+     "measurements": {
+      "Ascender": "780",
+      "Descender": "-220",
+      "CapsHeight": "560",
+      "XHeight": "430"
+     },
+     "guidelines": [
+      {
+       "name": "axis",
+       "style": "custom",
+       "horizontal": true,
+       "position": 280
+      }
+     ]
+    }
+   }
+  ],
+  "info": {
+   "tfn": "LoopMeUp Circuit",
+   "sgn": "LoopMeUp Circuit",
+   "versionMajor": 0,
+   "versionMinor": 100,
+   "version": "Version 0.100",
+   "embedding": "0000"
+  },
+  "openTypeFeatures": [
+   {
+    "feature": "languagesystem DFLT dflt;\nlanguagesystem latn dflt;\nlanguagesystem cyrl dflt;\n\nfeature liga { # tokens, written by draw.py\n    sub wire.h parenleft asterisk parenright wire.h by lamp.h;\n    sub wire.h bracketleft equal bracketright wire.h by res.h;\n    sub wire.h period slash period wire.h by sw.ho;\n    sub wire.h period hyphen period wire.h by sw.hc;\n    sub wire.h asterisk greater bar wire.h by led.r;\n    sub wire.h bar less asterisk wire.h by led.l;\n    sub wire.h plus bar hyphen wire.h by batt.hp;\n    sub wire.h hyphen bar plus wire.h by batt.hm;\n    sub wire.h plus bar bar bar hyphen wire.h by pack3.hp;\n    sub wire.h hyphen bar bar bar plus wire.h by pack3.hm;\n} liga;\n"
+   }
+  ]
+ }
+}
