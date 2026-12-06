@@ -14,6 +14,7 @@ a custom grid-locked circuit font (v0.1 in `font/`).
 - `CONVENTIONS.md` — language split, IDs, card format, netlist & schematic rules.
 - `docs/` — curriculum index, tech tree, card spec, netlist schema, learning graph.
 - `cards/` — per-strand source content (`exercises-<S>.md`) and built cards (`<ID>/`).
+  Open `cards/index.html` in a browser for the contents page.
 - `font/` — the grid-locked circuit font: glyph inventory, specimen, encoding, sources.
 - `tool/` — rendering helpers (later). `kit/` — BOM & buying lists (later).
 
