@@ -42,9 +42,17 @@ h1 small{display:block;font-size:10pt;font-weight:400;color:var(--gray);
          align-items:center;justify-content:center;padding:8mm 6mm 6mm}
 .circuit .tag{position:absolute;top:3mm;left:4mm;font-family:var(--mono);
    font-size:8pt;letter-spacing:.18em;color:var(--faint)}
-/* the circuit font: one cell = .5em x 1em, so 22pt gives 43 cells across the box */
-pre.diagram{font-family:"LoopMeUp Circuit",var(--mono);font-size:22pt;line-height:1;margin:0;
-   white-space:pre;color:var(--ink)}
+/* the circuit font: one tile = 1em x 1em, so 52pt gives 9 tiles across the box.
+   Labels are normal text under their tile: --r and --c are its row and column, from 1. */
+.diagram{--tile:52pt;position:relative;margin-bottom:14pt}
+.diagram pre{margin:0;white-space:pre;font:var(--tile)/1 "LoopMeUp Circuit";font-variant-ligatures:normal}
+.diagram span{position:absolute;left:calc((var(--c) - .5)*var(--tile));top:calc(var(--r)*var(--tile) - 2pt);
+   transform:translateX(-50%);text-align:center;white-space:nowrap;font:600 13pt/1.2 var(--mono)}
+/* inside the tile: node names left and right of a vertical wire, the "?" of EL6 in the middle */
+.diagram .nw,.diagram .ne,.diagram .mid{margin-top:-47pt;font-size:15pt}
+.diagram .nw{margin-left:-14pt}
+.diagram .ne{margin-left:14pt}
+.diagram .mid{margin-top:-33pt}
 .netlist{position:absolute;bottom:3mm;left:0;right:0;text-align:center;
    font-family:var(--mono);font-size:8.4pt;color:var(--gray)}
 

@@ -24,15 +24,16 @@
 
   <section class="circuit">
     <span class="tag">СХЕМА</span>
-<pre class="diagram">┌──────./.─────────[=]─────────*>|──────┐
-│                 220 Ω                 │
-│     КЛЮЧЕ     &thinsp;РЕЗИСТОР&thinsp;   СВЕТОДИОД   │
-│                                       │
-│                                       │
-│                                       │
-└─────────────────+|||-─────────────────┘
-
-              БАТЕРИЯ 4.5 V</pre>
+<div class="diagram">
+<pre>┌./.──[=]──*>|┐
+│       │
+│       │
+└───+|||-───┘</pre>
+<span style="--r:1;--c:2">КЛЮЧЕ</span>
+<span style="--r:1;--c:5">РЕЗИСТОР<br>220&nbsp;Ω</span>
+<span style="--r:1;--c:8">СВЕТОДИОД</span>
+<span style="--r:4;--c:5">БАТЕРИЯ 4.5&nbsp;V</span>
+</div>
     <div class="netlist">BAT.+ → SW → R(220Ω) → LED.anode → LED.cathode → BAT.−</div>
   </section>
 

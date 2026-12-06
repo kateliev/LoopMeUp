@@ -2,7 +2,7 @@
 """LoopMeUp Circuit: draws the glyph set as live strokes into a FontLab VFJ.
 
     python font/draw.py                 add the glyphs that the VFJ does not have yet
-    python font/draw.py --redraw A res.h    redraw these glyphs (hand edits to them are lost)
+    python font/draw.py --redraw lamp.h res.h    redraw these glyphs (hand edits to them are lost)
     python font/draw.py --redraw all        redraw everything, font info included
 
 The VFJ is the source: edit it in FontLab freely. This script never touches a glyph
@@ -20,29 +20,25 @@ import re
 from pathlib import Path
 
 HERE = Path(__file__).parent
-VFJ = HERE / 'src' / 'LoopMeUp-Circuit.vfj'
+VFJ = HERE / 'src' / 'LoopMeUp-Circuit-Tile.vfj'
 FEA = HERE / 'src' / 'liga.fea'
-FAMILY, MASTER = 'LoopMeUp Circuit', 'Regular'
+FAMILY, MASTER = 'LoopMeUp Circuit Tile', 'Regular'
 
-# - Cell ----------------------------------------------------------------------
-W, H = 500, 1000            # one cell: advance x line height (1:2)
-AXIS = 280                  # wires run here = middle of the capitals = middle of the cell
+# - Tile ----------------------------------------------------------------------
+W = H = 1000                # every glyph is one square tile: advance = line height
+AXIS = 280                  # wires run here = middle of the tile
 TOP, BOT = AXIS + H // 2, AXIS - H // 2     # 780, -220 = ascender, descender
-CAP = 2 * AXIS              # 560, ink height of the capitals
 MID = W // 2
-LAP = 10                    # wires pass the cell edge by this much: no hairline gaps on screen
-BEND = 150                  # bend of the round letters
-WBEND = 240                 # bend of the wire corners, the most a cell can hold
+LAP = 5                     # wires pass the tile edge by this much: no hairline gaps on screen
+BEND = 160                  # bend of the wire corners
 
 # - Pens ----------------------------------------------------------------------
 # name: (thickness, round caps?)
-PENS = {'wire': (84, False),    # wires and component leads
-        'body': (110, True),    # component bodies
-        'plate': (200, False),  # short (minus) battery plate
-        'fine': (84, True),     # light rays, polarity signs
-        'text': (64, True)}     # letters, figures, punctuation
-T, B = CAP - PENS['text'][0] // 2, PENS['text'][0] // 2     # 528, 32: text centrelines
-OV = 8                      # overshoot of round letters
+PENS = {'wire': (36, False),    # wires and component leads
+        'body': (46, True),     # component bodies
+        'plate': (84, False),   # short (minus) battery plate
+        'pack': (66, False),    # the same in the 3xAA pack, where it is tighter
+        'fine': (36, True)}     # light rays, polarity signs, half-typed tokens
 
 # - Centreline primitives -----------------------------------------------------
 def num(v):
@@ -90,179 +86,118 @@ def v(y0, y1, x=MID):
     return path((x, y0), (x, y1))
 
 # - Glyphs --------------------------------------------------------------------
-GLYPHS = []                 # (name, unicode or None, cells, [(pen, [contours])] or component name)
+GLYPHS = []                 # (name, unicode or None, [(pen, [contours])] or component name)
 LIGA = []                   # (ASCII token, glyph)
 
-def glyph(name, uni, *parts, cells=1, token=None):
-    GLYPHS.append((name, uni, cells, parts))
+def glyph(name, uni, *parts, token=None):
+    GLYPHS.append((name, uni, parts))
     if token:
-        assert len(token) == cells, token           # the plain text keeps its columns
-        assert not any(c.isalpha() for c in token), token
         LIGA.append((token, name))
 
-def text(name, uni, *contours):
-    glyph(name, ord(uni), ('text', contours))
-
 def same(name, uni, source):
-    GLYPHS.append((name, ord(uni), 1, source))
+    """A second way to type a tile."""
+    GLYPHS.append((name, ord(uni), source))
 
-def flip(parts, width):
+def flip(parts):
     """Mirror a tile left-right."""
     def node(s):
         tail = s[-2:] if s[-2:] in (' s', ' c') else ''
         pairs = [q.split() for q in s[:len(s) - len(tail)].split('  ')]
-        return '  '.join('{} {}'.format(num(width - float(x)), y) for x, y in pairs) + tail
+        return '  '.join('{} {}'.format(num(W - float(x)), y) for x, y in pairs) + tail
     return [(pen, [dict(c, nodes=[node(s) for s in c['nodes']]) for c in cs]) for pen, cs in parts]
 
 # Topology. Tees and the cross carry the dot: a dot always means "joined".
 N, S, E, WW = TOP + LAP, BOT - LAP, W + LAP, -LAP
-DOT = ('dot', [ring(MID, AXIS, 135)])
+DOT = ('dot', [ring(MID, AXIS, 60)])
 glyph('wire.h', 0x2500, ('wire', [h(WW, E)]))
 glyph('wire.v', 0x2502, ('wire', [v(S, N)]))
-glyph('cnr.tl', 0x250C, ('wire', [path((E, AXIS), (MID, AXIS, WBEND), (MID, S))]))
-glyph('cnr.tr', 0x2510, ('wire', [path((WW, AXIS), (MID, AXIS, WBEND), (MID, S))]))
-glyph('cnr.bl', 0x2514, ('wire', [path((E, AXIS), (MID, AXIS, WBEND), (MID, N))]))
-glyph('cnr.br', 0x2518, ('wire', [path((WW, AXIS), (MID, AXIS, WBEND), (MID, N))]))
+glyph('cnr.tl', 0x250C, ('wire', [path((E, AXIS), (MID, AXIS, BEND), (MID, S))]))
+glyph('cnr.tr', 0x2510, ('wire', [path((WW, AXIS), (MID, AXIS, BEND), (MID, S))]))
+glyph('cnr.bl', 0x2514, ('wire', [path((E, AXIS), (MID, AXIS, BEND), (MID, N))]))
+glyph('cnr.br', 0x2518, ('wire', [path((WW, AXIS), (MID, AXIS, BEND), (MID, N))]))
 glyph('tee.l', 0x251C, ('wire', [v(S, N), h(MID, E)]), DOT)
 glyph('tee.r', 0x2524, ('wire', [v(S, N), h(WW, MID)]), DOT)
 glyph('tee.t', 0x252C, ('wire', [h(WW, E), v(S, AXIS)]), DOT)
 glyph('tee.b', 0x2534, ('wire', [h(WW, E), v(AXIS, N)]), DOT)
 glyph('cross', 0x253C, ('wire', [h(WW, E), v(S, N)]), DOT)
 
-# Components: 5 cells wide (the battery pack 7), centred on the axis. A part may reach
-# 1200 above and below it, so it hangs over the rows next to its own. Names go two rows
-# down, all on one line. A part up to 400 high (resistor) has room for its value one row down.
-# Token = the drawing in ASCII, with one wire cell on each side. NO LETTERS in tokens: browsers
-# cut the text where the script changes, so after a Cyrillic label or an ohm sign a Latin
-# letter is shaped apart from its wire and the ligature never forms.
-C5 = 5 * W
-R5 = C5 + LAP
-CX = C5 // 2
+# The same wires from the keyboard: letters and signs that look like them.
+for name, char, source in (('hyphen', '-', 'wire.h'), ('bar', '|', 'wire.v'), ('r', 'r', 'cnr.tl'), ('seven', '7', 'cnr.tr'),
+                           ('L', 'L', 'cnr.bl'), ('J', 'J', 'cnr.br'), ('E', 'E', 'tee.l'), ('three', '3', 'tee.r'),
+                           ('T', 'T', 'tee.t'), ('asciicircum', '^', 'tee.b'), ('plus', '+', 'cross')):
+    same(name, char, source)
 
-r, d = 920, 920 * math.sqrt(.5)
-glyph('lamp.h', 0xE100, ('wire', [h(WW, CX - r), h(CX + r, R5)]),
-      ('body', [ring(CX, AXIS, r), path((CX - d, AXIS - d), (CX + d, AXIS + d)),
-                path((CX - d, AXIS + d), (CX + d, AXIS - d))]), cells=5, token='─(*)─')
+# Components: one tile each, leads to the left and right edge. Token = the drawing in ASCII.
+r, d = 370, 370 * math.sqrt(.5)
+glyph('lamp.h', 0xE100, ('wire', [h(WW, MID - r), h(MID + r, E)]),
+      ('body', [ring(MID, AXIS, r), path((MID - d, AXIS - d), (MID + d, AXIS + d)),
+                path((MID - d, AXIS + d), (MID + d, AXIS - d))]), token='(*)')
+same('circletimes', '⊗', 'lamp.h')
 
-res = (('wire', [h(WW, 330), h(C5 - 330, R5)]),
-       ('body', [path((330, AXIS - 390), (C5 - 330, AXIS - 390), (C5 - 330, AXIS + 390), (330, AXIS + 390), closed=True)]))
-glyph('res.h', 0xE102, *res, cells=5, token='─[=]─')
+RX, RY = 130, 160                       # resistor: side margin, half height
+res = (('wire', [h(WW, RX), h(W - RX, E)]),
+       ('body', [path((RX, AXIS - RY), (W - RX, AXIS - RY), (W - RX, AXIS + RY), (RX, AXIS + RY), closed=True)]))
+glyph('res.h', 0xE102, *res, token='[=]')
+same('uni25AD', '▭', 'res.h')
 
-SWL, SWR, SWK = 480, C5 - 480, 135      # contacts and their radius
+SWL, SWR, SWK = 190, W - 190, 56        # contacts and their radius
 def switch(arm):
-    return (('wire', [h(WW, SWL - SWK), h(SWR + SWK, R5)]),
+    return (('wire', [h(WW, SWL - SWK), h(SWR + SWK, E)]),
             ('body', [ring(SWL, AXIS, SWK), ring(SWR, AXIS, SWK)] + ([arm] if arm else [])))
 a = math.radians(28)
 glyph('sw.ho', 0xE104, *switch(path((SWL + SWK * math.cos(a), AXIS + SWK * math.sin(a)),
-                                    (SWL + 1600 * math.cos(a), AXIS + 1600 * math.sin(a)))), cells=5, token='─./.─')
-glyph('sw.hc', 0xE105, *switch(h(SWL + SWK, SWR - SWK)), cells=5, token='─.-.─')
+                                    (SWL + 650 * math.cos(a), AXIS + 650 * math.sin(a)))), token='./.')
+glyph('sw.hc', 0xE105, *switch(h(SWL + SWK, SWR - SWK)), token='.-.')
+glyph('gap.h', 0xE116, *switch(None), token='...')     # open clips: a switch with no arm
 
-glyph('gap.h', 0xE116, *switch(None), cells=5, token='─...─')     # open clips: a switch with no arm
-
-def ray(x, y, length=520, angle=50, head=250):
+def ray(x, y, length=210, angle=50, head=100):
     '''Arrow from (x, y): light, or the knob of the potentiometer.'''
     g = math.radians(angle)
     tip = (x + length * math.cos(g), y + length * math.sin(g))
     back = lambda k: (tip[0] - head * math.cos(g + k), tip[1] - head * math.sin(g + k))
     return [path((x, y), tip), path(back(.7), tip, back(-.7))]
 
-glyph('pot.h', 0xE114, *res, ('fine', ray(CX - 590, AXIS - 640, 1980, 50, 300)), cells=5, token='─[/]─')
+glyph('pot.h', 0xE114, *res, ('fine', ray(MID - 236, AXIS - 256, 792, 50, 125)), token='[/]')
 
-LA, LK, LH = 660, 1840, 690             # anode side, cathode bar, half height
-led = (('wire', [h(WW, LA), h(LK, R5)]),
+LA, LK, LH = 264, 736, 276              # anode side, cathode bar, half height
+led = (('wire', [h(WW, LA), h(LK, E)]),
        ('body', [path((LA, AXIS - LH), (LK, AXIS), (LA, AXIS + LH), closed=True), v(AXIS - LH, AXIS + LH, LK)]),
-       ('fine', ray(960, AXIS + 740) + ray(1420, AXIS + 740)))
-glyph('led.r', 0xE108, *led, cells=5, token='─*>|─')
-glyph('led.l', 0xE109, *flip(led, C5), cells=5, token='─|<*─')
+       ('fine', ray(384, AXIS + 296) + ray(568, AXIS + 296)))
+glyph('led.r', 0xE108, *led, token='*>|')
+glyph('led.l', 0xE109, *flip(led), token='|<*')
 
-def battery(width, cells, pitch=760, gap=320):
-    '''One long (+) and one short (-) plate per cell, plus on the left.'''
-    first = (width - (cells - 1) * pitch - gap) / 2
+def battery(cells, pitch, gap, plate, sx):
+    '''One long (+) and one short (-) plate per cell, plus on the left; the signs stand at sx.'''
+    first = (W - (cells - 1) * pitch - gap) / 2
     plates = [first + i * pitch for i in range(cells)]
-    ends = [WW] + [x + e for x in plates for e in (0, gap)] + [width + LAP]
-    sx, sy, k = first - 440, AXIS + 440, 160
+    ends = [WW] + [x + e for x in plates for e in (0, gap)] + [E]
+    sy, k = AXIS + 235, 62
     return (('wire', [h(ends[i], ends[i + 1]) for i in range(0, len(ends), 2)]),
-            ('body', [v(AXIS - 800, AXIS + 800, x) for x in plates]),
-            ('plate', [v(AXIS - 400, AXIS + 400, x + gap) for x in plates]),
-            ('fine', [h(sx - k, sx + k, sy), v(sy - k, sy + k, sx), h(width - sx - k, width - sx + k, sy)]))
-for name, uni, width, cells, token in (('batt', 0xE10C, C5, 1, '─+|-─'), ('pack3', 0xE110, 7 * W, 3, '─+|||-─')):
-    tile = battery(width, cells)
-    glyph(name + '.hp', uni, *tile, cells=width // W, token=token)
-    glyph(name + '.hm', uni + 1, *flip(tile, width), cells=width // W, token=token[::-1])
+            ('body', [v(AXIS - 320, AXIS + 320, x) for x in plates]),
+            (plate, [v(AXIS - 160, AXIS + 160, x + gap) for x in plates]),
+            ('fine', [h(sx - k, sx + k, sy), v(sy - k, sy + k, sx), h(W - sx - k, W - sx + k, sy)]))
+for name, uni, tile, token in (('batt', 0xE10C, battery(1, 0, 140, 'plate', 250), '+|-'),
+                               ('pack3', 0xE110, battery(3, 238, 100, 'pack', 100), '+|||-')):
+    glyph(name + '.hp', uni, *tile, token=token)
+    glyph(name + '.hm', uni + 1, *flip(tile), token=token[::-1])
 
-# Letters: only what the labels of EL1-EL7 need.
-L, R = 100, 400
-CT, CB = T + OV, B - OV
-bowl = lambda x, y0, y1, r: path((L, y1), (x, y1, r), (x, y0, r), (L, y0))
-stem = v(B, T, L)
-text('A', 'A', path((75, B), (MID, T), (425, B)), h(130, 370, 190))
-text('B', 'B', path((L, 292), (L, T), (375, T, 118), (375, 292, 118), (L, 292)),
-     path((L, 292), (395, 292, 130), (395, B, 130), (L, B), (L, 292)))
-text('C', 'C', path((R, 400), (R, CT, 136), (L, CT, BEND), (L, CB, BEND), (R, CB, 136), (R, 160)))
-text('E', 'E', path((380, T), (L, T), (L, B), (380, B)), h(L, 345))
-text('K', 'K', stem, path((390, T), (L, 225)), path((200, 329.5), (410, B)))
-text('O', 'O', loop(L, CB, R, CT, BEND))
-text('P', 'P', stem, bowl(395, 236, T, 146))
-text('R', 'R', stem, bowl(395, 236, T, 146), path((250, 236), (405, B)))
-text('T', 'T', h(80, 420, T), v(B, T))
-text('V', 'V', path((75, T), (MID, B), (425, T)))
-
-for cy, lat, src in (('A-cy', 'А', 'A'), ('Ve-cy', 'В', 'B'), ('Ie-cy', 'Е', 'E'), ('Ka-cy', 'К', 'K'), ('O-cy', 'О', 'O'),
-                     ('Er-cy', 'Р', 'P'), ('Es-cy', 'С', 'C'), ('Te-cy', 'Т', 'T')):
-    same(cy, lat, src)
-text('Be-cy', 'Б', path((375, T), (L, T), (L, B)), bowl(400, B, 320, 144))
-text('De-cy', 'Д', path((115, B), (MID, T), (385, B)), path((65, -75), (65, B), (435, B), (435, -75)))     # Bulgarian: triangular
-text('Ze-cy', 'З', path((L + 8, 432), (L + 8, CT, 104), (380, CT, 122), (380, 290, 122), (215, 290)),
-     path((215, 290), (400, 290, 133), (400, CB, 133), (L, CB, 108), (L, 132)))
-text('Ii-cy', 'И', path((L, T), (L, B), (R, T), (R, B)))
-text('El-cy', 'Л', path((75, B), (MID, T), (425, B)))     # Bulgarian: triangular
-text('Pe-cy', 'П', path((L, B), (L, T), (R, T), (R, B)))
-text('U-cy', 'У', path((405, T), (220, B, 70), (115, B)), path((90, T), (278.4, 188.6)))
-text('Che-cy', 'Ч', v(B, T, R), path((L, T), (L, 236, BEND), (R, 236)))
-text('Sha-cy', 'Ш', path((75, T), (75, B), (425, B), (425, T)), v(B, T))
-text('Shcha-cy', 'Щ', path((65, T), (65, B), (450, B), (450, -75)), v(B, T, 225), v(B, T, 385))
-text('Iu-cy', 'Ю', v(B, T, 70), h(70, 195), loop(195, CB, 435, CT, 120))
-text('Ia-cy', 'Я', v(B, T, R), path((R, T), (105, T, 146), (105, 236, 146), (R, 236)), path((250, 236), (95, B)))
-
-six = [path((390, 432), (390, CT, 104), (L, CT, BEND), (L, 174)), loop(L, CB, R, 320, 148)]
-turn = lambda c: dict(c, nodes=[node_turn(s) for s in c['nodes']])
-def node_turn(s):
-    tail = s[-2:] if s[-2:] in (' s', ' c') else ''
-    return '  '.join('{} {}'.format(num(W - float(x)), num(CAP - float(y)))
-                     for x, y in (q.split() for q in s[:len(s) - len(tail)].split('  '))) + tail
-text('zero', '0', loop(110, CB, 390, CT, 140))
-text('one', '1', path((135, 410), (275, T), (275, B)))
-text('two', '2', path((105, 415), (105, CT, 121), (392, CT, 140), (392, 320, 90), (L, B), (402, B)))
-text('three', '3', path((110, T), (385, T), (230, 322), (400, 322, 148), (400, CB, 148), (L, CB, 108), (L, 132)))
-text('four', '4', path((285, T), (85, 160), (415, 160)), v(B, 320, 325))
-text('five', '5', path((380, T), (115, T), (115, 330), (400, 330, 148), (400, CB, 148), (L, CB, 108), (L, 132)))
-text('six', '6', *six)
-text('seven', '7', path((95, T), (405, T), (205, B)))
-text('eight', '8', loop(114, 292, 386, CT, 122), loop(L, CB, R, 292, 134))
-text('nine', '9', *map(turn, six))
-
-text('ohm', 'Ω', path((80, B), (195, B), (195, 110, 45), (L, 195, 60), (L, CT, BEND), (R, CT, BEND), (R, 195, 60),
-                      (305, 110, 45), (305, B), (420, B)))
-glyph('period', ord('.'), ('dot', [ring(MID, 46, 46)]))
-text('plus', '+', h(110, 390), v(AXIS - 140, AXIS + 140))
-text('minus', '−', h(110, 390))
-text('hyphen', '-', h(150, 350))
-glyph('question', ord('?'), ('text', [path((110, 415), (110, CT, 121), (390, CT, 140), (390, 300, 90), (MID, 250, 60), (MID, 175))]),
-      ('dot', [ring(MID, 46, 46)]))
-text('equal', '=', h(110, 390, AXIS + 75), h(110, 390, AXIS - 75))
-text('slash', '/', path((110, -20), (390, 580)))
-text('bar', '|', v(-60, 620))
-text('less', '<', path((380, AXIS + 160), (120, AXIS), (380, AXIS - 160)))
-text('greater', '>', path((120, AXIS + 160), (380, AXIS), (120, AXIS - 160)))
-text('asterisk', '*', v(AXIS - 130, AXIS + 130), path((137, AXIS - 65), (363, AXIS + 65)), path((137, AXIS + 65), (363, AXIS - 65)))
-text('parenleft', '(', path((350, 620), (180, AXIS, 740), (350, -60)))
-text('parenright', ')', path((150, 620), (320, AXIS, 740), (150, -60)))
-text('bracketleft', '[', path((350, 620), (180, 620), (180, -60), (350, -60)))
-text('bracketright', ']', path((150, 620), (320, 620), (320, -60), (150, -60)))
+# The other characters of the tokens. They show only while a token is half typed. Labels are
+# not set in this font: they are a layer of normal text over the diagram (encoding.md).
+def sign(name, char, *contours):
+    glyph(name, ord(char), ('fine', contours))
+sign('period', '.', h(MID - 1, MID + 1, AXIS))
+sign('equal', '=', h(380, 620, AXIS + 60), h(380, 620, AXIS - 60))
+sign('slash', '/', path((400, AXIS - 200), (600, AXIS + 200)))
+sign('less', '<', path((590, AXIS + 130), (410, AXIS), (590, AXIS - 130)))
+sign('greater', '>', path((410, AXIS + 130), (590, AXIS), (410, AXIS - 130)))
+sign('asterisk', '*', v(AXIS - 120, AXIS + 120), path((396, AXIS - 60), (604, AXIS + 60)), path((396, AXIS + 60), (604, AXIS - 60)))
+sign('parenleft', '(', path((560, AXIS + 200), (440, AXIS, 350), (560, AXIS - 200)))
+sign('parenright', ')', path((440, AXIS + 200), (560, AXIS, 350), (440, AXIS - 200)))
+sign('bracketleft', '[', path((560, AXIS + 200), (450, AXIS + 200), (450, AXIS - 200), (560, AXIS - 200)))
+sign('bracketright', ']', path((440, AXIS + 200), (550, AXIS + 200), (550, AXIS - 200), (440, AXIS - 200)))
 glyph('space', 0x20)
 glyph('uni00A0', 0xA0)
-glyph('half', 0x2009, cells=.5)     # thin space: centres an even-length label under a tile
-glyph('.notdef', None, ('text', [path((L, B), (R, B), (R, T), (L, T), closed=True)]))
+glyph('.notdef', None, ('fine', [path((200, AXIS - 300), (800, AXIS - 300), (800, AXIS + 300), (200, AXIS + 300), closed=True)]))
 
 # - VFJ -----------------------------------------------------------------------
 def element(pen, contours):
@@ -276,7 +211,7 @@ def element(pen, contours):
     out['stroke'] = {'cap0': cap, 'cap1': cap, 'join': 'round', 'thickness': width}
     return out
 
-def glyph_dict(name, uni, cells, parts):
+def glyph_dict(name, uni, parts):
     if isinstance(parts, str):
         elements = [{'component': {'glyphName': parts}}]
     else:
@@ -284,15 +219,15 @@ def glyph_dict(name, uni, cells, parts):
     out = {'name': name}
     if uni is not None:
         out['unicode'] = '{:04x}'.format(uni)
-    out['layers'] = [{'name': MASTER, 'advanceWidth': int(cells * W), 'elements': elements}]
+    out['layers'] = [{'name': MASTER, 'advanceWidth': W, 'elements': elements}]
     return out
 
 def new_font():
     master = {'name': MASTER, 'tsn': MASTER, 'sgn': FAMILY, 'ffn': FAMILY + ' ' + MASTER,
-              'psn': 'LoopMeUpCircuit-Regular', 'weight_name': MASTER, 'width_name': 'Normal', 'slope_name': 'Plain',
-              'ascender': TOP, 'descender': BOT, 'capsHeight': CAP, 'xHeight': 430, 'lineGap': 0,
+              'psn': 'LoopMeUpCircuitTile-Regular', 'weight_name': MASTER, 'width_name': 'Normal', 'slope_name': 'Plain',
+              'ascender': TOP, 'descender': BOT, 'capsHeight': TOP, 'xHeight': AXIS, 'lineGap': 0,
               'weight': 400, 'width': 5, 'monospaced': True,
-              'measurements': {'Ascender': str(TOP), 'Descender': str(BOT), 'CapsHeight': str(CAP), 'XHeight': '430'},
+              'measurements': {'Ascender': str(TOP), 'Descender': str(BOT), 'CapsHeight': str(TOP), 'XHeight': str(AXIS)},
               'guidelines': [{'name': 'axis', 'style': 'custom', 'horizontal': True, 'position': AXIS}]}
     return {'version': 8, 'font': {'glyphsCount': 0, 'upm': 1000, 'glyphs': [], 'defaultMaster': MASTER,
                                    'masters': [{'fontMaster': master}],
@@ -300,12 +235,12 @@ def new_font():
                                             'version': 'Version 0.100', 'embedding': '0000'}}}
 
 def write_liga(font):
-    names = {chr(u): n for n, u, _, _ in GLYPHS if u}
+    names = {chr(u): n for n, u, _ in GLYPHS if u}
     rules = ['    sub {} by {};'.format(' '.join(names[c] for c in token), name) for token, name in LIGA]
     liga = '\n'.join(['feature liga { # tokens, written by draw.py'] + rules + ['} liga;'])
     old = '\n'.join(f['feature'] for f in font.get('openTypeFeatures', []) if 'feature' in f)
     if not old:
-        old = 'languagesystem DFLT dflt;\nlanguagesystem latn dflt;\nlanguagesystem cyrl dflt;\n'
+        old = 'languagesystem DFLT dflt;\nlanguagesystem latn dflt;\n'
     new, hits = re.subn(r'feature liga \{.*?\} liga;', lambda m: liga, old, flags=re.S)
     font['openTypeFeatures'] = [{'feature': new if hits else old + '\n' + liga + '\n'}]
     FEA.write_text(liga + '\n', 'utf-8', newline='\n')

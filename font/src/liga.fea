@@ -1,14 +1,14 @@
 feature liga { # tokens, written by draw.py
-    sub wire.h parenleft asterisk parenright wire.h by lamp.h;
-    sub wire.h bracketleft equal bracketright wire.h by res.h;
-    sub wire.h period slash period wire.h by sw.ho;
-    sub wire.h period hyphen period wire.h by sw.hc;
-    sub wire.h period period period wire.h by gap.h;
-    sub wire.h bracketleft slash bracketright wire.h by pot.h;
-    sub wire.h asterisk greater bar wire.h by led.r;
-    sub wire.h bar less asterisk wire.h by led.l;
-    sub wire.h plus bar hyphen wire.h by batt.hp;
-    sub wire.h hyphen bar plus wire.h by batt.hm;
-    sub wire.h plus bar bar bar hyphen wire.h by pack3.hp;
-    sub wire.h hyphen bar bar bar plus wire.h by pack3.hm;
+    sub parenleft asterisk parenright by lamp.h;
+    sub bracketleft equal bracketright by res.h;
+    sub period slash period by sw.ho;
+    sub period hyphen period by sw.hc;
+    sub period period period by gap.h;
+    sub bracketleft slash bracketright by pot.h;
+    sub asterisk greater bar by led.r;
+    sub bar less asterisk by led.l;
+    sub plus bar hyphen by batt.hp;
+    sub hyphen bar plus by batt.hm;
+    sub plus bar bar bar hyphen by pack3.hp;
+    sub hyphen bar bar bar plus by pack3.hm;
 } liga;

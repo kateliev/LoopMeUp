@@ -1,43 +1,56 @@
-# Encoding & Cell Standard
+# Encoding & Tile Standard
 
-Agreed with Vassil on 2026-12-06 (v0.1).
+Alternative version, on branch `font-tile`, to compare with the 500 x 1000 cell on `main`.
 
-## Cell
-- UPM 1000. One cell = **500 x 1000** (1:2), line height 1. Ascender 780, descender -220.
-- The wire axis is y = 280: the middle of the cell and the middle of the capitals (560 high).
-- Text and wires take one cell. **A part takes 5 cells** (the 3xAA pack takes 7).
-- A part may reach 1200 above and below the axis. It hangs over the rows next to its own.
-- Wires pass the cell edge by 10 units, so no gaps show on screen.
+## Tile
+- UPM 1000. Every glyph is one square tile, **1000 x 1000**, line height 1. Nothing hangs out.
+- Ascender 780, descender -220. Wires run at y = 280, the middle of the tile.
+- Wires pass the tile edge by 5 units, so no gaps show on screen.
 
-## Tokens
-Type the token inside a wire. The `liga` feature swaps it for the part. The token has as
-many characters as the part has cells, so the plain text lines up in any monospace editor.
+## Parts
+Each part has a token (`liga`) and a code. The whole token becomes **one** tile.
 
 | Token | Handle | Code | Part |
 | --- | --- | --- | --- |
-| `─(*)─` | `lamp.h` | E100 | lamp |
-| `─[=]─` | `res.h` | E102 | resistor (IEC box) |
-| `─./.─` | `sw.ho` | E104 | switch, open |
-| `─.-.─` | `sw.hc` | E105 | switch, closed |
-| `─...─` | `gap.h` | E116 | open clips: a gap to fill |
-| `─[/]─` | `pot.h` | E114 | potentiometer, used as a variable resistor |
-| `─*>\|─` | `led.r` | E108 | LED, current to the right |
-| `─\|<*─` | `led.l` | E109 | LED, current to the left |
-| `─+\|-─` | `batt.hp` | E10C | one cell, plus on the left |
-| `─-\|+─` | `batt.hm` | E10D | one cell, plus on the right |
-| `─+\|\|\|-─` | `pack3.hp` | E110 | 3xAA pack, plus on the left |
-| `─-\|\|\|+─` | `pack3.hm` | E111 | 3xAA pack, plus on the right |
+| `(*)` | `lamp.h` | E100, `⊗` | lamp |
+| `[=]` | `res.h` | E102, `▭` | resistor (IEC box) |
+| `[/]` | `pot.h` | E114 | potentiometer, used as a variable resistor |
+| `./.` | `sw.ho` | E104 | switch, open |
+| `.-.` | `sw.hc` | E105 | switch, closed |
+| `...` | `gap.h` | E116 | open clips: a gap to fill |
+| `*>\|` | `led.r` | E108 | LED, current to the right |
+| `\|<*` | `led.l` | E109 | LED, current to the left |
+| `+\|-` | `batt.hp` | E10C | one cell, plus on the left |
+| `-\|+` | `batt.hm` | E10D | one cell, plus on the right |
+| `+\|\|\|-` | `pack3.hp` | E110 | 3xAA pack, plus on the left |
+| `-\|\|\|+` | `pack3.hm` | E111 | 3xAA pack, plus on the right |
 
-- `─` is U+2500. Each part needs its own `─` on both sides; two parts cannot share one.
-- **No letters in tokens.** Browsers cut the text where the script changes. After a Cyrillic
-  label or `Ω`, a Latin letter is shaped apart from its wire and the token stays plain text.
-- Wires are the normal box-drawing codes: `─ │ ┌ ┐ └ ┘ ├ ┤ ┬ ┴ ┼`. Tees and `┼` include the
-  dot. A dot always means "joined".
+## Wires
+Box-drawing characters, or the keyboard characters that look like them:
+
+| Wire | `─` | `│` | `┌` | `┐` | `└` | `┘` | `├` | `┤` | `┬` | `┴` | `┼` |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Key | `-` | `\|` | `r` | `7` | `L` | `J` | `E` | `3` | `T` | `^` | `+` |
+
+Tees and `┼` include the dot. A dot always means "joined".
+
+## Writing a diagram
+Count tiles, not characters: a token is 3 or 5 characters but one tile. So rows with tokens
+look longer in the editor than they are. This is EL3, 9 tiles wide:
+
+```
+┌./.──[=]──*>|┐
+│       │
+│       │
+└───+|||-───┘
+```
 
 ## Labels
-- Names go two rows below the wire, values one row below (only under the resistor).
-- Write a space before the unit: `220 Ω`, `4.5 V`. Five characters centre under a part.
-- For a label with an even number of letters, put `&thinsp;` (U+2009, half a cell) on both sides.
+Labels are normal text (`.diagram span` in `cards/card.css`), not part of the font.
+`--r` and `--c` are the row and column of the tile, from 1. The label centres under it:
+
+    <span style="--r:1;--c:5">РЕЗИСТОР<br>220&nbsp;Ω</span>
 
 ## Later
-- Vertical parts: one cell wide, hanging over both sides, so the source still lines up.
+- Vertical parts: the same tiles, turned.
+- Things that stretch (chips, long coils): left + middle + right tiles.

@@ -1,12 +1,13 @@
 # encoding: utf-8
-"""Runs INSIDE FontLab 9 (Scripting panel or MCP run_python): the open LoopMeUp Circuit
--> font/build/LoopMeUpCircuit/*.otf. FontLab expands the live strokes on export; the
+"""Runs INSIDE FontLab 9 (Scripting panel or MCP run_python): the active LoopMeUp Circuit Tile
+-> font/build/<family>/*.otf. FontLab expands the live strokes on export; the
 source stays live. Then run `python font/finish.py` outside FontLab."""
 import os
 import fontlab as fl
 
 ws = fl.flWorkspace.instance()
 package = ws.currentPackage
+assert package.path.endswith('LoopMeUp-Circuit-Tile.vfj'), 'Make LoopMeUp-Circuit-Tile.vfj the active font first.'
 control = fl.ExportControl()
 control.profileName = 'OpenType PS'
 control.destinationMode = 2     # into destinationFolder

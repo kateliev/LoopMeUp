@@ -17,9 +17,10 @@ Strand prefix + number. Strands: EL MO TI SO SE TR LO BI MB. Example: EL3.
 - Canonical example: cards/EL/EL3/card-EL3.html.
 
 ## Schematics
-- Built cards use the circuit font: box-drawing wires + part tokens such as `─(*)─` (font/encoding.md).
+- Built cards use the circuit font: box-drawing wires + part tokens such as `(*)` (font/encoding.md).
 - Cards link `cards/circuit-font.css` (generated, font inside) and `cards/card.css`.
-- Cell model: text and wires take one cell, parts take five; wires meet at the cell edge midpoints.
+- Tile model: every wire and part is one square tile; wires meet at the tile edge midpoints.
+- Labels are normal text over the diagram, not part of the font.
 
 ## Netlist
 - Arrow form: `A → B → C`.

@@ -22,20 +22,21 @@
     <div class="rule"></div>
   </header>
 
-  <section class="circuit" style="padding:13mm 6mm 12mm">
+  <section class="circuit">
     <span class="tag">СХЕМА</span>
-<pre class="diagram">             ┌─────[=]────────*>|────┐
-             │    220 Ω              │
-           A │  &thinsp;РЕЗИСТОР&thinsp;  СВЕТОДИОД │ B
-┌────./.─────┤                       ├────┐
-│            │                       │    │
-│   КЛЮЧЕ    │                       │    │
-│            └─────[=]────────*>|────┘    │
-│                 220 Ω                   │
-│                                         │
-└──────────────────+|||-──────────────────┘
-
-               БАТЕРИЯ 4.5 V</pre>
+<div class="diagram">
+<pre>  ┌[=]─*>|┐
+┌./.┤   ├─┐
+│ └[=]─*>|┘ │
+└───+|||-───┘</pre>
+<span style="--r:1;--c:4">РЕЗИСТОР<br>220&nbsp;Ω</span>
+<span style="--r:1;--c:6">СВЕТОДИОД</span>
+<span style="--r:2;--c:2">КЛЮЧЕ</span>
+<span class="nw" style="--r:2;--c:3">A</span>
+<span class="ne" style="--r:2;--c:7">B</span>
+<span style="--r:3;--c:4;margin-top:-11pt">220&nbsp;Ω</span>
+<span style="--r:4;--c:5">БАТЕРИЯ 4.5&nbsp;V</span>
+</div>
     <div class="netlist">BAT.+ → SW → A;&ensp;A → R1 → LED1 → B;&ensp;A → R2 → LED2 → B;&ensp;B → BAT.−</div>
   </section>
 
