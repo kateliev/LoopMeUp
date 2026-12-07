@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>BI6 · Гласуване</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">BI6</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>BI6</b></div>
+      <h1>Гласуване</h1>
+      <div class="sub">два транзистора събират три бита</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:25pt">
+<pre>      ┌────┬─┬─┬─┐
+{input_switch}┬{resistor}┐  {resistor_v}    {resistor_v} {resistor_v} {resistor_v} │
+ └{resistor}{hop}┬─┴─┬──{npn} │ {led_down} │
+{input_switch}┬{resistor}┤│   {resistor_v}  {led_down} │ │ │
+ └{resistor}{hop}┤   │  │ │ │ │
+{input_switch}┬{resistor}┤│   ├──{hop}─┴─┘ {battery_plus_up}
+ └{resistor}{hop}┘   │  │     │
+   ├────{npn}  │     │
+   {resistor_v}    │  │     │
+   └────┴──┴─────┘</pre>
+<span class="in" style="--r:2;--c:0.1">А</span>
+<span class="in" style="--r:4;--c:0.1">Б</span>
+<span class="in" style="--r:6;--c:0.1">В</span>
+<span class="in" style="--r:1.45;--c:3.6">6 × 10k</span>
+<span class="e" style="--r:2;--c:7">22k</span>
+<span class="w" style="--r:2;--c:12">470</span>
+<span class="w" style="--r:2;--c:14">1k</span>
+<span class="w" style="--r:2;--c:16">470</span>
+<span class="e" style="--r:4;--c:9">4.7k</span>
+<span class="w" style="--r:4.1;--c:11.9">„1“</span>
+<span class="w" style="--r:3.1;--c:15.9">„2“</span>
+<span class="e" style="--r:9;--c:4">1.5k</span>
+<span class="e" style="--r:8.3;--c:10">Т1</span>
+<span class="in" style="--r:2.4;--c:10.6">Т2</span>
+</div>
+    <div class="netlist">А,Б,В → 10k → Т1.B и Т2.B;&ensp;Т1.C → 4.7k → Т2.B;&ensp;Т2.E → LED„1“;&ensp;LED„2“ → Т1.C</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Всяко ключе, вдигнато нагоре, дава един глас. Резисторите събират гласовете.</p>
+      <p>Първият транзистор пита: „Поне два ли са?“ Ако да, светва лампичката, която струва 2.</p>
+      <p>Вторият пита: „Остана ли един без двойка?“ Ако да, светва лампичката за 1. Събери лампичките и имаш отговора.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Т1 се отваря при поне два гласа:</p>
+      <span class="eq">1 глас:  0.46 V → затворен</span>
+      <span class="eq">2 гласа: 0.92 V → отворен</span>
+      <p>Т2 брои гласовете плюс 2 „бонус“, когато Т1 е затворен. Трябват му поне 3:</p>
+      <span class="eq">1 глас: 1 + 2 = 3 → свети</span>
+      <span class="eq">2 гласа: 2 + 0 = 2 → тъмно</span>
+      <span class="eq">3 гласа: 3 + 0 = 3 → свети</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>2 × Транзистор BC547B (NPN)</li>
+        <li>3 × превключвател (3 крачета)</li>
+        <li>Резистори: 6 × 10k, 2 × 470&nbsp;Ω, 1k, 1.5k, 4.7k, 22k</li>
+        <li>2 × червен светодиод</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">BI6</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>BI6</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Свържи превключвателите: едното крайно краче на „+“, другото на „−“. Средното е А, Б или В.</li>
+      <li>Направи Т1 и лампичката „2“. Провери: тя свети при два и при три гласа.</li>
+      <li>Добави Т2 и лампичката „1“. Провери всички възможности.</li>
+      <li>Запиши кои лампички светят:<span class="fill"><span>0 гласа</span><span>1 глас</span><span>2 гласа</span><span>3 гласа</span></span></li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Батериите трябва да са свежи. Под 4.2&nbsp;V гласуването се обърква.</li>
+      <li>Ползвай червени светодиоди. Другите цветове искат повече напрежение и вторият въпрос не работи.</li>
+      <li>Превключвателят винаги е на „+“ или на „−“, никога във въздуха.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Измери с мултиметър базата на Т1 при 1 и при 2 гласа. Съвпада ли със сметките?</li>
+      <li>Направи машина за гласуване за трима: какво ще гледаме довечера?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>TR4</b> Логика от транзистор&nbsp;· <b>BI1</b>&nbsp;· <b>LO6</b><br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>BI7</b> Калкулаторът
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>суматор</b> — верига, която събира битове<br>
+      <b>пренос</b> — двойката, която отива в следващия разряд<br>
+      <b>праг</b> — колко гласа трябват
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление BI · карта BI6</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

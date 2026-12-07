@@ -25,8 +25,12 @@
 <body>
 <h2>Parts: type the word in braces, get one tile</h2>
 <div id="tiles"></div>
-<h2>Wires: box-drawing characters, or their keyboard lookalikes</h2>
+<h2>Wires: box-drawing characters, or keyboard signs</h2>
 <div id="wires"></div>
+<h2>Letters and figures</h2>
+<pre class="c" style="font-size:66px">ABCDEFGHIJKLMNOPQ
+rstuvwxyz_{}
+0123456789</pre>
 <h2>Source and result</h2>
 <div id="pairs"></div>
 <script>
@@ -96,10 +100,10 @@ for (const [word, name] of [
   ]) {
   const d = add(at('tiles'), '', '', 'div'); add(d, 'c grid', word); add(d, '', word + ' ' + name, 'div');
 }
-for (const t of ['┌┬┐\n├┼┤\n└┴┘', 'rT7\nE+3\nL^J']) { add(at('wires'), '', t); add(at('wires'), 'c grid', t); }
-add(at('wires'), '', 'misspelled:\n{lmp}'); add(at('wires'), 'c grid', '{lmp}');
+for (const t of ['┌┬┐\n├┼┤\n└┴┘', '[~]\n>+<\n(^)']) { add(at('wires'), '', t); add(at('wires'), 'c grid', t); }
+add(at('wires'), '', 'typing:\n{lmp}'); add(at('wires'), 'c grid', '{lmp}');
 for (const t of ['┌{switch_open}─{resistor}─{led_right}┐\n│     │\n└──{battery_plus_left}──┘',
-                 'r{switch_open}-{resistor}-{led_right}7\n|     |\nL--{battery_plus_left}--J',
+                 '[{switch_open}-{resistor}-{led_right}]\n|     |\n(--{battery_plus_left}--)',
                  '  ┌{resistor}─{led_right}┐\n┌{switch_open}┤   ├─┐\n│ └{resistor}─{led_right}┘ │\n└───{battery_plus_left}───┘']) {
   const p = add(at('pairs'), 'pair', '', 'div'); add(p, '', t); add(p, 'c', t);
 }

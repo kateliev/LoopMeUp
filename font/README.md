@@ -5,7 +5,7 @@ Tile standard and words: `encoding.md`. See it: open `proof.html`.
 
 ## Files
 - `src/LoopMeUp-Circuit-Tile.vfj`: the source, for FontLab. All strokes are live, one element per
-  pen (`wire`, `body`, `plate`, `pack`, `fine`).
+  pen (`wire`, `body`, `plate`, `pack`, `fine`, `chip`, `text`).
 - `draw.py`: draws new glyphs into the VFJ. It leaves existing glyphs alone.
 - `export_fontlab.py`: runs inside FontLab, exports the OTF to `build/` (not in git).
 - `finish.py`: checks the grid and writes `../cards/circuit-font.css`, with the font inside.
@@ -21,5 +21,5 @@ Tile standard and words: `encoding.md`. See it: open `proof.html`.
 `python font/draw.py --redraw res.h` draws a glyph again and **discards hand edits** to it.
 
 ## Scope
-The set has every part that the 43 cards use.
+The set has every part that the cards use.
 Plans: `wght` axis, then COLR colour with a mono fallback, `SCHM` and `LIT`.

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>TR3 · Усилвателят</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">TR3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>TR · Транзистор</b>&nbsp;/&nbsp;<b>TR3</b></div>
+      <h1>Усилвателят</h1>
+      <div class="sub">един транзистор прави тихото силно</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:38pt">
+<pre>┌──────┐
+│      {resistor_v}
+│   ┌─{resistor}┼{capacitor}─┐
+{battery_plus_up} ┌{capacitor}┴──{npn}  {earphone_v}
+│ {piezo_v}    │  │
+└─┴────┴──┘</pre>
+<span class="e" style="--r:2;--c:8">4.7&nbsp;kΩ</span>
+<span class="in" style="--r:2.55;--c:6.6">1&nbsp;MΩ</span>
+<span class="in" style="--r:2.5;--c:9.4">100&nbsp;nF</span>
+<span class="in" style="--r:3.45;--c:3.4">100&nbsp;nF</span>
+<span class="e" style="--r:5;--c:3.1">ПИЕЗО<br>(микрофон)</span>
+<span class="in" style="--r:4.45;--c:9.2">BC547</span>
+<span class="w" style="--r:4;--c:10.7">СЛУШАЛКА</span>
+</div>
+    <div class="netlist">PIEZO → 100nF → Q.B;&ensp;+ → 4.7k → Q.C;&ensp;Q.C → 1M → Q.B;&ensp;Q.C → 100nF → EARPHONE → −;&ensp;Q.E → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>В TR1 кранът беше или отворен, или затворен. Тук го държим наполовина отворен.</p>
+      <p>Пиезото усеща почукване и леко помръдва крана. Голямата вода повтаря същото движение, но много по-силно.</p>
+      <p>Така работят усилвателите в радиото, слуховия апарат и китарата.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Резисторът 1&nbsp;MΩ държи колектора около средата:</p>
+      <span class="eq">U_C ≈ 2.3 V</span>
+      <span class="eq">I ≈ (4.5 − 2.3) / 4700 ≈ 0.47 mA</span>
+      <p>Усилването е около:</p>
+      <span class="eq">I × R / 0.026 V</span>
+      <span class="eq">0.00047 × 4700 / 0.026 ≈ 85</span>
+      <p>Със свързана слушалка е по-малко, но пак десетки пъти.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Транзистор BC547B (NPN)</li>
+        <li>Пиезо плочка (за микрофон)</li>
+        <li>Кристална слушалка (високоомна)</li>
+        <li>Резистори 4.7&nbsp;kΩ и 1&nbsp;MΩ</li>
+        <li>2 × кондензатор 100&nbsp;nF (надпис 104)</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">TR3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>TR · Транзистор</b>&nbsp;/&nbsp;<b>TR3</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Първо закачи пиезото право към слушалката. Драскай го с нокът. Чуваш ли нещо?</li>
+      <li>Направи усилвателя: транзистора, 4.7&nbsp;kΩ от „+“ към колектора и 1&nbsp;MΩ от колектора към базата.</li>
+      <li>Свържи пиезото и слушалката, всяко през свой кондензатор. Включи.</li>
+      <li>Драскай пак със същата сила. Каква е разликата?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Сложи слушалката до ухото чак след като включиш. Не удряй силно пиезото.</li>
+      <li>Обикновени слушалки за телефон не стават. Трябва кристална.</li>
+      <li>Провери крачетата на транзистора в листа му (E, B, C). При различните видове са подредени различно.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Залепи пиезото за масата. Чуваш ли как някой пише на другия край?</li>
+      <li>Измери напрежението на колектора. Около средата ли е?</li>
+      <li>Залепи го на китара или на кутия с ластици.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>TR1</b> Малко бутва много<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>TR4</b> Логика от транзистор<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; същият усилвател е в <b>RA3</b>
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>усилване</b> — колко пъти излиза по-голямо<br>
+      <b>работна точка</b> — наполовина отвореният кран<br>
+      <b>MΩ</b> — мегаом, един милион ома
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление TR · карта TR3</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

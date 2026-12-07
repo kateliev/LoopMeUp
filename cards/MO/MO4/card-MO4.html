@@ -21,16 +21,18 @@
 
   <section class="circuit">
     <span class="tag">СХЕМА</span>
-<div class="diagram">
-<pre>┌{switch_open}─{lamp}─{coil}─{switch_closed}┐
+<div class="diagram" style="--tile:48pt">
+<pre>┌────{strip}┐
+│  ┌─{magnet_up}┘
+│  └{lamp}─{switch_open}─┐
 │       │
-│       │
-└───{battery_plus_left}───┘</pre>
-<span style="--r:1;--c:2">КЛЮЧЕ</span>
-<span style="--r:1;--c:4">КРУШКА</span>
-<span style="--r:1;--c:6">НАМОТКА</span>
-<span style="--r:1;--c:8">ПЛАСТИНКА</span>
-<span style="--r:4;--c:5">БАТЕРИЯ 4.5&nbsp;V</span>
+└───{battery_plus_right}───┘</pre>
+<span class="in" style="--r:1.35;--c:3.2">ПЛАСТИНКА</span>
+<span class="in" style="--r:1;--c:8.1">ВИНТ</span>
+<span class="in" style="--r:2;--c:8.3">МАГНИТ</span>
+<span style="--r:3;--c:5">КРУШКА</span>
+<span style="--r:3;--c:7">КЛЮЧЕ</span>
+<span style="--r:5;--c:5">БАТЕРИЯ 4.5&nbsp;V</span>
 </div>
     <div class="netlist">BAT.+ → SW → LAMP → COIL → STRIP … CONTACT → BAT.−</div>
   </section>
@@ -38,7 +40,7 @@
   <section class="cols">
     <div class="box">
       <div class="bar">8–14<small>с думи</small></div>
-      <p>Магнитът дърпа пластинката, а тя е мостът в същата примка.</p>
+      <p>Магнитът стои точно под пластинката и я дърпа. Тя е мостът в същата примка.</p>
       <p>Мостът се вдига и водата спира. Магнитът пуска, мостът пада и водата пак тръгва.</p>
       <p>И така много пъти в секунда. Веригата сама се прекъсва.</p>
     </div>

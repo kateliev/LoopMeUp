@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>TR4 · Логика от транзистор</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">TR4</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>TR · Транзистор</b>&nbsp;/&nbsp;<b>TR4</b></div>
+      <h1>Логика от транзистор</h1>
+      <div class="sub">НЕ-ИЛИ с един транзистор</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:39pt">
+<pre>┌──┬──┬───┐
+│  {switch_open_v}  {switch_open_v}   {resistor_v}
+│  {resistor_v}  {resistor_v}   ├─┐
+{battery_plus_up}  └──┴───{npn} {led_down}
+└─────────┴─┘</pre>
+<span class="w" style="--r:2;--c:3.95">А</span>
+<span class="w" style="--r:2;--c:6.95">Б</span>
+<span class="w" style="--r:3;--c:4">10k</span>
+<span class="w" style="--r:3;--c:7">10k</span>
+<span class="e" style="--r:2;--c:11">220&nbsp;Ω</span>
+<span class="in" style="--r:4.45;--c:9.5">BC547</span>
+</div>
+    <div class="netlist">+ → SW_A → 10k → Q.B;&ensp;+ → SW_B → 10k → Q.B;&ensp;+ → 220Ω → Q.C;&ensp;Q.C → LED → −;&ensp;Q.E → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Това е бутонът от LO3, но го натиска ток, а не пръст.</p>
+      <p>Стига едно от ключетата да е затворено и транзисторът дава лесен път покрай светодиода. Става тъмно.</p>
+      <p>Свети само когато <b>нито</b> А, <b>нито</b> Б. Това е „НЕ-ИЛИ“. От такива части беше направен компютърът на „Аполо“.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Таблицата:</p>
+      <span class="eq">0 0 → 1</span>
+      <span class="eq">1 0 → 0</span>
+      <span class="eq">0 1 → 0</span>
+      <span class="eq">1 1 → 0</span>
+      <p>Токът в базата при едно ключе:</p>
+      <span class="eq">(4.5 − 0.7) / 10 000 ≈ 0.4 mA</span>
+      <p>Той управлява около 20&nbsp;mA през транзистора.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Транзистор BC547B (NPN)</li>
+        <li>2 × ключе</li>
+        <li>2 × резистор 10&nbsp;kΩ</li>
+        <li>Резистор 220&nbsp;Ω</li>
+        <li>Светодиод</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">TR4</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>TR · Транзистор</b>&nbsp;/&nbsp;<b>TR4</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Направи го само с ключе А. Кога свети? Това е „НЕ“.</li>
+      <li>Добави ключе Б със своя резистор. Предположи четирите отговора.</li>
+      <li>Провери и запиши:<span class="fill"><span>А=0 Б=0</span><span>А=1 Б=0</span><span>А=0 Б=1</span><span>А=1 Б=1</span></span></li>
+      <li>Направи „НЕ-И“: сложи втори транзистор под първия (E на първия към C на втория). Ключе Б вече управлява втория. Кога е тъмно сега?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Не махай резисторите 10&nbsp;kΩ. Без тях базата изгаря.</li>
+      <li>Провери крачетата на транзистора в листа му (E, B, C). При различните видове са подредени различно.</li>
+      <li>Първо свържи всичко, после батерията. Ако нещо се нагрява, изключи веднага.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Сложи още един транзистор след светодиода, за да обърнеш отговора. Какво се получи?</li>
+      <li>Сравни „НЕ-И“ с чипа от LO5. Вътре е почти същото.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>TR1</b>&nbsp;· <b>LO3</b> НЕ<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>LO4</b> Чипът го прави&nbsp;· <b>BI6</b> Гласуване
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>НЕ-ИЛИ (NOR)</b> — 1 само ако всички са 0
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление TR · карта TR4</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

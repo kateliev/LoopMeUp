@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>RA3 · Радио с усилвател</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">RA3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>RA · Радио</b>&nbsp;/&nbsp;<b>RA3</b></div>
+      <h1>Радио с усилвател</h1>
+      <div class="sub">RA2 + TR3</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:30pt">
+<pre>            ┌───┐
+{antenna}           {resistor_v}   │
+│        ┌─{resistor}┼{capacitor}┐ │
+├──┬─{diode_right}┬─{capacitor}┴──{npn} {earphone_v} {battery_plus_up}
+{coil_v}  {capacitor_variable_v}  {resistor_v}     │ │ │
+├──┴──┴─────┴─┴─┘
+{ground}</pre>
+<span class="e" style="--r:2;--c:1.3">АНТЕНА</span>
+<span class="e" style="--r:5;--c:7">47k</span>
+<span class="e" style="--r:2;--c:13">4.7k</span>
+<span class="in" style="--r:2.5;--c:11.6">1M</span>
+<span class="in" style="--r:2.45;--c:14.2">100n</span>
+<span class="in" style="--r:3.45;--c:8.6">100n</span>
+<span class="w" style="--r:5;--c:14.95">СЛУШ.</span>
+<span class="e" style="--r:7;--c:1.2">ЗЕМЯ</span>
+<span class="in" style="--r:4.45;--c:12">BC547</span>
+</div>
+    <div class="netlist">RA2 без слушалката;&ensp;B → 100nF → Q.B;&ensp;+ → 4.7k → Q.C;&ensp;Q.C → 1M → Q.B;&ensp;Q.C → 100nF → EARPHONE → −;&ensp;Q.E, GND → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Радиото от RA2 шепне, защото има само енергията на вълната.</p>
+      <p>Усилвателят от TR3 взима този шепот и го повтаря със сила от батерията.</p>
+      <p>Две познати вериги, свързани заедно, правят нещо ново.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Всяко радио има същите стъпки:</p>
+      <span class="eq">лови → избира → отделя → усилва</span>
+      <p>Батерията дава съвсем малко:</p>
+      <span class="eq">I ≈ 0.5 mA</span>
+      <span class="eq">2000 / 0.5 = 4000 часа</span>
+      <p>Това е над 5 месеца без изключване.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Радиото от RA2</li>
+        <li>Усилвателят от TR3 (без пиезото)</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">RA3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>RA · Радио</b>&nbsp;/&nbsp;<b>RA3</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Провери RA2 с мотора, както там. После провери TR3 с драскане.</li>
+      <li>Махни слушалката от RA2 и пиезото от TR3.</li>
+      <li>Свържи изхода на диода с входа на усилвателя през 100&nbsp;nF. Свържи земята с „−“.</li>
+      <li>Сложи слушалката на изхода на усилвателя. Включи и търси станции.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li><b>Никога при буря!</b> Свали антената, ако чуеш гръмотевици.</li>
+      <li>Антената стои далече от електрически жици и никога не минава над тях. Опъва я възрастен.</li>
+      <li>Земята е метален кол във влажна пръст. Никога контакт, нито газова тръба.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Колко къса може да стане антената, преди станцията да изчезне?</li>
+      <li>Добави втори усилвател след първия. Помага ли, или само шуми повече?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>RA2</b> Радио без батерия&nbsp;· <b>TR3</b> Усилвателят
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>приемник</b> — радио, което слуша<br>
+      <b>предавател</b> — радио, което говори
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление RA · карта RA3</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

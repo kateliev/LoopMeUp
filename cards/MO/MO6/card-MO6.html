@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>MO6 · Динамо</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">MO6</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>MO6</b></div>
+      <h1>Динамо</h1>
+      <div class="sub">магнит, намотка и светлина</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:52pt">
+<pre>┌─┬{led_right}┬─┐
+│ └{led_left}┘ │
+│     │
+└──{coil}──┘</pre>
+<span style="--r:2;--c:4">ДВА СВЕТОДИОДА</span>
+<span style="--r:4;--c:4">НАМОТКА с въртящ се магнит</span>
+</div>
+    <div class="netlist">COIL → LED1 → COIL;&ensp;LED2 е успоредно на LED1, но обърнат</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>В MO3 токът правеше магнит. Тук е обратното: движещ се магнит прави ток.</p>
+      <p>Магнитът бута водата в жицата ту натам, ту насам. Затова светодиодите са два: всеки свети в своята посока.</p>
+      <p>Няма батерия. Батерията си ти.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Напрежението зависи от навивките, от силата на магнита и от скоростта:</p>
+      <span class="eq">U ~ N × B × S × обороти</span>
+      <p>Два пъти по-бързо значи два пъти по-голямо напрежение.</p>
+      <p>Светодиодът пали чак при около 1.8&nbsp;V. Затова бавното въртене не свети.</p>
+      <p>Токът, който сменя посоката си, се нарича променлив.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>60&nbsp;m лакирана жица 0.25&nbsp;mm</li>
+        <li>4 еднакви силни магнита (около 2×5&nbsp;cm)</li>
+        <li>Картонена кутийка 8×8×3&nbsp;cm без дъно и капак</li>
+        <li>Дълъг пирон</li>
+        <li>2 × червен светодиод (ярки)</li>
+        <li>Шкурка, здраво тиксо</li>
+        <li>Ръчна бормашина (с възрастен)</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">MO6</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>MO6</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li><span>Направи го <b>с възрастен</b>. Пробий кутийката с пирона през средата на двете широки страни. Магнитите трябва да се въртят вътре, без да закачат.</span></li>
+      <li>Остави 20&nbsp;cm жица и навий останалата около кутийката, от двете страни на пирона: около 250 навивки, все в една посока. Изстържи краищата.</li>
+      <li>Закрепи магнитите здраво за пирона: два отпред и два отзад, така че да се привличат през него.</li>
+      <li>Свържи двата светодиода успоредно, един срещу друг, и ги закачи за жицата. Завърти пирона с пръсти, после с бормашината.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li><b>Не слагай магнити в устата!</b> Глътнати магнити са много опасни — веднага на 112.</li>
+      <li>Силните магнити щипят. Дръж пръстите си встрани, когато се събират.</li>
+      <li>Провери, че магнитите са здраво закрепени. Носи очила и започни бавно.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Измери с мултиметър (променливо напрежение, AC). Колко волта правиш с пръсти?</li>
+      <li>Върти на тъмно и движи динамото встрани. Виждаш ли как светодиодите се редуват?</li>
+      <li>Съедини двата края на намотката. По-трудно ли се върти? Защо?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>MO3</b> Електромагнитът&nbsp;· <b>MO5</b><br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>MO7</b> Моторът наобратно
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>динамо (генератор)</b> — превръща движението в ток<br>
+      <b>променлив ток</b> — тече ту натам, ту насам
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление MO · карта MO6</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

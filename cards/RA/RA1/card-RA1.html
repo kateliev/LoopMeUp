@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>RA1 · Трептящ кръг</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">RA1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>RA · Радио</b>&nbsp;/&nbsp;<b>RA1</b></div>
+      <h1>Трептящ кръг</h1>
+      <div class="sub">люлка за ток</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:37pt">
+<pre>┌─{button}─{resistor}─┬──┬──┐
+{battery_plus_up}     {coil_v}  {capacitor_v}  {piezo_v}
+│     │  │  │
+└─────┴──┴──┘</pre>
+<span style="--r:1;--c:3">БУТОН</span>
+<span style="--r:1;--c:5">470&nbsp;Ω</span>
+<span class="w" style="--r:2;--c:6.95">100&nbsp;mH</span>
+<span class="e" style="--r:2;--c:10.15">100&nbsp;nF</span>
+<span class="w" style="--r:2;--c:12.8">ПИЕЗО</span>
+</div>
+    <div class="netlist">+ → BTN → 470Ω → A;&ensp;A → L(100mH) → −;&ensp;A → C(100nF) → −;&ensp;A → PIEZO → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Намотката и кондензаторът са като люлка. Натискаш бутона — дърпаш люлката. Пускаш го — тя тръгва сама.</p>
+      <p>Токът се люлее: от намотката в кондензатора и обратно, хиляди пъти в секунда.</p>
+      <p>Чуваш кратко „дзън“. Люлката бързо спира, защото жицата я бави.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Честотата на люлката:</p>
+      <span class="eq">f = 1 / (2π × √(L × C))</span>
+      <span class="eq">√(0.1 × 0.0000001) = 0.0001</span>
+      <span class="eq">f ≈ 1 / 0.00063 ≈ 1600 Hz</span>
+      <p>Пиезото също е малък кондензатор, затова чуваш малко по-ниско.</p>
+      <p>4 пъти по-голям C значи 2 пъти по-ниска f.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Дросел (намотка) 100&nbsp;mH</li>
+        <li>Кондензатори 100&nbsp;nF и 1&nbsp;µF, без полярност, поне 50&nbsp;V</li>
+        <li>Резистор 470&nbsp;Ω</li>
+        <li>Пасивно пиезо</li>
+        <li>Бутон</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">RA1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>RA · Радио</b>&nbsp;/&nbsp;<b>RA1</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Свържи намотката, кондензатора и пиезото успоредно.</li>
+      <li>Свържи бутона и резистора към „+“.</li>
+      <li>Натисни и пусни. Кога звъни — при натискане или при пускане?</li>
+      <li>Махни кондензатора. После сложи 1&nbsp;µF. Кое е най-високо и кое най-ниско?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Не пипай оголените крачета, докато пускаш бутона. Напрежението за миг е по-голямо от това на батерията.</li>
+      <li>Не дръж бутона натиснат дълго.</li>
+      <li>Не слагай намотка от трансформатор. Тя може да те удари.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Запиши звука с телефон и го виж с програма за вълни. Виждаш ли как затихва?</li>
+      <li>Люлка, която някой бута навреме, не спира. Коя част би могла да бута? (Виж TR3.)</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>TI1</b> Резервоарът&nbsp;· <b>MO3</b> Електромагнитът<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>RA2</b> Радио без батерия
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>трептящ кръг</b> — намотка и кондензатор заедно<br>
+      <b>резонанс</b> — бутане точно навреме<br>
+      <b>mH</b> — милихенри; колко „тежка“ е намотката
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление RA · карта RA1</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

@@ -7,7 +7,7 @@
 - BG⇄EN technical terms: keep consistent; reference https://slovored.com/polytechnical/.
 
 ## IDs
-Strand prefix + number. Strands: EL MO TI SO SE TR LO BI MB. Example: EL3.
+Strand prefix + number. Strands: EL MO TI SO TR RA SE LO BI MB. Example: EL3.
 
 ## Card format (A4 HTML, B&W laser)
 - Neubrutalism in pure black and white: thick outlines, hard shadows, heavy type. No greys.

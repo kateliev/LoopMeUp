@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>RA2 · Радио без батерия</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">RA2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>RA · Радио</b>&nbsp;/&nbsp;<b>RA2</b></div>
+      <h1>Радио без батерия</h1>
+      <div class="sub">детекторен приемник</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:33pt">
+<pre>{antenna}
+├──┬─{diode_right}┬──┐
+{coil_v}  {capacitor_variable_v}  {resistor_v}  {earphone_v}
+│  │  │  │
+├──┴──┴──┘
+{ground}</pre>
+<span class="e" style="--r:1;--c:1.3">АНТЕНА</span>
+<span class="e" style="--r:3;--c:1.1">НАМОТКА</span>
+<span class="in" style="--r:3.85;--c:5.5">ПРОМЕНЛИВ<br>КОНДЕНЗАТОР</span>
+<span class="in" style="--r:1.4;--c:6">ДИОД</span>
+<span class="e" style="--r:3;--c:7">47k</span>
+<span class="e" style="--r:3;--c:10.1">СЛУШАЛКА</span>
+<span class="e" style="--r:6;--c:1.2">ЗЕМЯ</span>
+</div>
+    <div class="netlist">ANT → A;&ensp;A → L → GND;&ensp;A → Cvar → GND;&ensp;A → D → B;&ensp;B → 47k → GND;&ensp;B → EARPHONE → GND</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Антената лови всички радиовълни наведнъж. Трептящият кръг е люлка, която се люлее само на една честота. Тя избира станцията.</p>
+      <p>Диодът пуска само едната половина от люлеенето. Остава гласът.</p>
+      <p>Няма батерия! Радиото работи с енергията на самата вълна.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Намотка с 80 навивки е около 270&nbsp;µH. С 280&nbsp;pF общо:</p>
+      <span class="eq">f = 1 / (2π × √(L × C))</span>
+      <span class="eq">f ≈ 580 kHz</span>
+      <p>Там е „Хоризонт“ от Видин: 576&nbsp;kHz.</p>
+      <p>С 8 навивки (около 4&nbsp;µH) и 170&nbsp;pF:</p>
+      <span class="eq">f ≈ 6100 kHz</span>
+      <p>Там са късите вълни от Костинброд.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Картонена тръбичка 4.5&nbsp;cm</li>
+        <li>15&nbsp;m лакирана жица 0.3&nbsp;mm</li>
+        <li>Променлив кондензатор от радио (до около 270&nbsp;pF)</li>
+        <li>Германиев диод 1N34A, Д9 или Шотки BAT85</li>
+        <li>Резистор 47&nbsp;kΩ</li>
+        <li>Кристална слушалка</li>
+        <li>10–20&nbsp;m жица за антена</li>
+        <li>Метален кол</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">RA2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>RA · Радио</b>&nbsp;/&nbsp;<b>RA2</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Навий 80 навивки плътно една до друга. Изстържи краищата.</li>
+      <li>Свържи всичко. Опъни антената и забий земята.</li>
+      <li>Първо провери радиото: включи мотора от MO1 на метър от него. Чуваш ли пращене? Това са искрите в мотора.</li>
+      <li>Върти кондензатора бавно, на тихо място. Вечер се чуват и далечни станции.</li>
+      <li>Около София? Навий втора намотка с 8 навивки и пробвай след 21 часа.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li><b>Никога при буря!</b> Свали антената, ако чуеш гръмотевици.</li>
+      <li>Антената стои далече от електрически жици и никога не минава над тях. Опъва я възрастен.</li>
+      <li>Земята е метален кол във влажна пръст. Никога контакт, нито газова тръба.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Не чуваш нищо, освен мотора? Удължи антената и подобри земята. Далече от предавател може да трябва RA3.</li>
+      <li>Закачи антената в средата на намотката вместо в края. По-ясно ли е?</li>
+      <li>Честотите се менят. Виж ги на predavatel.com, „Справочник“.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>RA1</b> Трептящ кръг&nbsp;· <b>EL3</b><br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>RA3</b> Радио с усилвател
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>антена</b> — жица, която лови вълните<br>
+      <b>детектор</b> — диодът, който отделя гласа<br>
+      <b>настройка</b> — избираш на коя честота да се люлее кръгът
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление RA · карта RA2</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

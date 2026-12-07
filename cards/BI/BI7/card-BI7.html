@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>BI7 · Калкулаторът</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">BI7</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>BI7</b></div>
+      <h1>Калкулаторът</h1>
+      <div class="sub">2 + 2 бита с пет транзистора</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:40pt">
+<pre> {chip_tl}{chip_h}{chip_h}{chip_tr}
+{input_switch}{pin_left}  {pin_right}─{gate_not}─┐
+{input_switch}{pin_left}  {chip_v}   │
+ {chip_bl}{chip_h}{chip_h}{chip_br}  {chip_tl}{pin_top}{chip_h}{chip_tr}
+      {input_switch}{pin_left}  {chip_v}
+      {input_switch}{pin_left}  {chip_v}
+       {chip_bl}{chip_h}{chip_h}{chip_br}</pre>
+<span class="chip" style="--r:2.6;--c:3.5">BI6</span>
+<span class="chip" style="--r:6;--c:9.6">BI6</span>
+<span class="in" style="--r:2;--c:0.15">А1</span>
+<span class="in" style="--r:3;--c:0.15">Б1</span>
+<span class="in" style="--r:5;--c:6.1">А2</span>
+<span class="in" style="--r:6;--c:6.1">Б2</span>
+<span class="in" style="--r:1.4;--c:7">Т5</span>
+<span class="in" style="--r:4.8;--c:3.5">свети „1“</span>
+<span class="in" style="--r:7.75;--c:9.5">светят „2“ и „4“</span>
+<span class="pin" style="--r:2;--c:2.42">А</span>
+<span class="pin" style="--r:2;--c:4.58">С</span>
+<span class="pin" style="--r:3;--c:2.42">Б</span>
+<span class="pin" style="--r:4.42;--c:9">В</span>
+<span class="pin" style="--r:5;--c:8.42">А</span>
+<span class="pin" style="--r:6;--c:8.42">Б</span>
+</div>
+    <div class="netlist">BI6(1): В → −;&ensp;Т1.C(1) → 10k → Т5.B;&ensp;+ → 1k → Т5.C;&ensp;Т5.E → −;&ensp;Т5.C → В на BI6(2)</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Първото число е на А, второто на Б. Всяко има две ключета: едното струва 1, другото 2.</p>
+      <p>Първата половина събира единиците. Ако станат две, тя праща пренос към втората. Точно както в училище пренасяш „едно наум“.</p>
+      <p>Събираш до 3 + 3 = 6, без нито един чип.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Пример: 3 + 1</p>
+      <span class="eq">  11₂<br>+ 01₂<br>────<br> 100₂ = 4</span>
+      <p>Т5 е „НЕ“. Когато Т1 се отвори, той изпраща 1 към втората половина.</p>
+      <p>Лампичките струват 1, 2 и 4:</p>
+      <span class="eq">3 + 3 = 110₂ = 4 + 2 = 6</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>2 × суматорът от BI6</li>
+        <li>Общо 5 × BC547B</li>
+        <li>4 × превключвател с три крачета</li>
+        <li>Още 10&nbsp;kΩ и 1&nbsp;kΩ за Т5</li>
+        <li>Голяма макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">BI7</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>BI7</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Направи два суматора от BI6. Провери всеки отделно, с три превключвателя.</li>
+      <li>На първия свържи В с „−“. Той събира само А1 и Б1.</li>
+      <li>Направи Т5: 10&nbsp;kΩ от колектора на Т1 на първия суматор към базата, 1&nbsp;kΩ от „+“ към колектора, емитерът на „−“. Колекторът отива на В на втория.</li>
+      <li>Залепи листчета на лампичките: 1, 2 и 4. Лампичката „2“ на първия суматор показва само преноса. Не я брой.</li>
+      <li>Пробвай 1+1, 2+1, 3+2 и 3+3.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Батериите трябва да са свежи. Под 4.2&nbsp;V гласуването се обърква.</li>
+      <li>Провери половините отделно, преди да ги свържеш.</li>
+      <li>Двете половини и Т5 ползват една и съща батерия.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Колко суматора трябват за числа до 15? А до 255?</li>
+      <li>Направи изваждане наум: кое число трябва да добавиш към 2, за да светнат само 4 и 1?</li>
+      <li>Сложи кутия с надпис „КАЛКУЛАТОР“ и го покажи в училище.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>BI6</b> Гласуване&nbsp;· <b>BI1</b> Броене със светлини
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>двуразрядно число</b> — две двоични цифри: от 0 до 3<br>
+      <b>„наум“</b> — пренос към следващия разряд
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление BI · карта BI7</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

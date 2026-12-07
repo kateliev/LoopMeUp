@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>MO7 · Моторът наобратно</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">MO7</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>MO7</b></div>
+      <h1>Моторът наобратно</h1>
+      <div class="sub">един мотор прави ток за друг</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:50pt">
+<pre>┌─{switch_open}─┐ ┌{resistor}{led_right}┐
+{battery_plus_up}   {motor_v} {motor_v}  │
+└───┘ └──┘</pre>
+<span style="--r:1;--c:3">КЛЮЧЕ</span>
+<span class="in" style="--r:2.5;--c:6">ТРЪБИЧКА</span>
+<span style="--r:3;--c:2.6">МОТОР</span>
+<span style="--r:3;--c:8.6">ДИНАМО</span>
+<span class="in" style="--r:0.42;--c:8">100&nbsp;Ω</span>
+</div>
+    <div class="netlist">BAT.+ → SW → MOTOR → BAT.−&ensp;|&ensp;DYNAMO → R(100Ω) → LED → DYNAMO</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Моторът и динамото са едно и също нещо.</p>
+      <p>Пуснеш ли ток, моторът се върти. Завъртиш ли го, той пуска ток.</p>
+      <p>Тук първият мотор върти втория. Вторият пали светодиода, без да е свързан с батерията.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Нищо не е безплатно. Ако първият мотор взима 0.5&nbsp;A:</p>
+      <span class="eq">P₁ = 4.5 × 0.5 = 2.3 W</span>
+      <p>А светодиодът получава например 3&nbsp;V и 10&nbsp;mA:</p>
+      <span class="eq">P₂ = 3 × 0.01 = 0.03 W</span>
+      <p>Останалото отива в топлина, триене и шум. Затова няма вечен двигател.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>2 еднакви мотора (3–6&nbsp;V)</li>
+        <li>Мека тръбичка, която стяга двете оси</li>
+        <li>Ключе</li>
+        <li>Червен светодиод</li>
+        <li>Резистор 100&nbsp;Ω</li>
+        <li>6 × кабелче с крокодилче</li>
+        <li>Тиксо</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">MO7</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>MO7</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Закрепи двата мотора за масата един срещу друг. Съедини осите им с тръбичката.</li>
+      <li>Свържи първия с батерията и ключето, а втория с резистора и светодиода.</li>
+      <li>Предположи: ще светне ли? Затвори ключето.</li>
+      <li>Не свети? Обърни светодиода. Защо посоката има значение?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Пръстите и косата — далече от въртящите се части.</li>
+      <li>Включвай за по няколко секунди.</li>
+      <li>Батерията се свързва само с първия мотор.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Махни тръбичката и завърти втория мотор с пръсти. Какво показва мултиметърът?</li>
+      <li>Сложи перка на динамото и духай със сешоар на студено. Имаш вятърна централа.</li>
+      <li>Закачи още светодиоди. Забавя ли се първият мотор?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>MO1</b> Въртележката&nbsp;· <b>MO6</b> Динамо
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>коефициент на полезно действие</b> — каква част от енергията стига до целта
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление MO · карта MO7</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

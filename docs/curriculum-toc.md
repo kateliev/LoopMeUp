@@ -24,6 +24,8 @@ Format: **ID · Name** — what it does. *Idea:* the one new concept (water-word
 - **MO3 · Electromagnet** — wind enamelled wire on an iron nail. *Idea:* electricity makes magnetism you can switch off. *Adds:* magnet wire, nails.
 - **MO4 · The Buzzer You Built** `(opt)` — a contact the magnet pulls open, which lets go, which closes again… *Idea:* a thing that interrupts itself — a mechanical blink, before any chip. *Adds:* springy contact strip.
 - **MO5 · Magnet Switch** — a reed switch fires a light when a magnet is near. *Idea:* a magnet can be a no-touch switch. *Adds:* reed switch, magnets.
+- **MO6 · Dynamo** — spinning magnets in a hand-wound coil light two LEDs. *Idea:* movement makes electricity. *Adds:* strong magnets, more magnet wire.
+- **MO7 · The Motor in Reverse** `(opt)` — one motor spins another, which lights an LED. *Idea:* a motor is also a dynamo. *Adds:* 2nd motor.
 
 ## TI · Timing & charge
 - **TI1 · The Tank** — a capacitor charges, then fades an LED as it empties. *Idea:* a capacitor is a tiny tank that fills and drains. *Adds:* electrolytic caps.
@@ -47,6 +49,13 @@ Format: **ID · Name** — what it does. *Idea:* the one new concept (water-word
 ## TR · The transistor (the valve)
 - **TR1 · Tiny Tap, Big Flow** — a trickle into the base switches a motor or lamp. *Idea:* a tiny push controls a big flow — amplification. *Adds:* transistors, flyback diode.
 - **TR2 · The Latch** — two transistors make a thing that *stays on* after one tap. *Idea:* a circuit can **remember**. *Adds:* —
+- **TR3 · The Amplifier** — a scratch on a piezo becomes loud in an earphone. *Idea:* a half-open valve copies a small signal. *Adds:* crystal earphone, piezo disc.
+- **TR4 · Logic from a Transistor** — NOR with one transistor, then NAND with two. *Idea:* gates are only transistors. *Adds:* —
+
+## RA · Radio
+- **RA1 · The Tuned Circuit** — a coil and a capacitor ring like a bell. *Idea:* current can swing. *Adds:* 100 mH choke.
+- **RA2 · Radio without a Battery** — a crystal set. *Idea:* the tuned circuit picks one station. *Adds:* variable capacitor, germanium diode, antenna wire.
+- **RA3 · Radio with an Amplifier** — RA2 + TR3. *Idea:* two known circuits make a new one. *Adds:* —
 
 ## LO · Logic gates
 - **LO1 · Hand Logic: AND** — two switches in a row; light only if **both**. *Idea:* AND = both. *Adds:* 2nd switch.
@@ -63,6 +72,8 @@ Format: **ID · Name** — what it does. *Idea:* the one new concept (water-word
 - **BI3 · Clock + Counter** — feed the 555 blink into the 4017: it counts by itself. *Idea:* a clock drives a counter = automatic sequence. *Adds:* —
 - **BI4 · Show the Digits** — a counter drives a 7-segment display. *Idea:* show the count as a real number. *Adds:* 4026/4511 + 7-seg.
 - **BI5 · Reaction Game** — a fast clock races a counter; a button stops it; the score shows. *Idea:* a whole little machine from parts he knows. *Adds:* —
+- **BI6 · Voting** — two transistors add three bits. *Idea:* resistors can count votes. *Adds:* 2-way switches.
+- **BI7 · The Calculator** — two-bit plus two-bit, five transistors, no chips. *Idea:* carry the one. *Adds:* —
 
 ## MB · micro:bit (the capstone — same clip leads)
 - **MB1 · Hello micro:bit** — clip a button and LED to the pins; light the matrix in MakeCode. *Idea:* a computer you program, on the same clip leads. *Adds:* micro:bit.

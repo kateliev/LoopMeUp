@@ -1,7 +1,7 @@
 {
  "version": 8,
  "font": {
-  "glyphsCount": 113,
+  "glyphsCount": 133,
   "upm": 1000,
   "glyphs": [
    {
@@ -595,125 +595,6 @@
        {
         "component": {
          "glyphName": "wire.v"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "r",
-    "unicode": "0072",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "cnr.tl"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "seven",
-    "unicode": "0037",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "cnr.tr"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "L",
-    "unicode": "004c",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "cnr.bl"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "J",
-    "unicode": "004a",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "cnr.br"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "E",
-    "unicode": "0045",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "tee.l"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "three",
-    "unicode": "0033",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "tee.r"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "T",
-    "unicode": "0054",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "tee.t"
         }
        }
       ]
@@ -2401,472 +2282,6 @@
          "cap1": "round",
          "join": "round",
          "thickness": 36
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "underscore",
-    "unicode": "005f",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "name": "fine",
-        "elementData": {
-         "contours": [
-          {
-           "nodes": [
-            "400 180",
-            "600 180",
-            "600 380",
-            "400 380"
-           ]
-          }
-         ]
-        },
-        "pen": {
-         "penCapStyle": 32,
-         "penJoinStyle": 128,
-         "penWidth": 36
-        },
-        "brush": {
-         "style": 0
-        },
-        "stroke": {
-         "cap0": "round",
-         "cap1": "round",
-         "join": "round",
-         "thickness": 36
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "a",
-    "unicode": "0061",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "b",
-    "unicode": "0062",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "c",
-    "unicode": "0063",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "d",
-    "unicode": "0064",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "e",
-    "unicode": "0065",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "f",
-    "unicode": "0066",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "g",
-    "unicode": "0067",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "h",
-    "unicode": "0068",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "i",
-    "unicode": "0069",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "j",
-    "unicode": "006a",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "k",
-    "unicode": "006b",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "l",
-    "unicode": "006c",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "m",
-    "unicode": "006d",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "n",
-    "unicode": "006e",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "o",
-    "unicode": "006f",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "p",
-    "unicode": "0070",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "q",
-    "unicode": "0071",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "s",
-    "unicode": "0073",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "t",
-    "unicode": "0074",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "u",
-    "unicode": "0075",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "v",
-    "unicode": "0076",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "w",
-    "unicode": "0077",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "x",
-    "unicode": "0078",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "y",
-    "unicode": "0079",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "z",
-    "unicode": "007a",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "underscore"
         }
        }
       ]
@@ -7214,6 +6629,2924 @@
       ]
      }
     ]
+   },
+   {
+    "name": "strip",
+    "unicode": "e14e",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-5 280",
+            "120 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1005 280",
+            "900 280",
+            "900 610",
+            "700 610",
+            "700 340"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 36
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "120 280",
+            "800 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "120 170",
+            "120 390"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "650 410",
+            "700 335",
+            "750 410"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 46
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 46
+        }
+       },
+       {
+        "name": "plate",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "390 218",
+            "610 218"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 84
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 84
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "magnet_up",
+    "unicode": "e14f",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-5 280",
+            "330 280",
+            "330 30"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "1005 280",
+            "670 280",
+            "670 480"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 36
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "430 -140",
+            "430 680",
+            "340 680",
+            "340 740",
+            "660 740",
+            "660 680",
+            "570 680",
+            "570 -140"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "330 30",
+            "670 120"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "330 120",
+            "670 210"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "330 210",
+            "670 300"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "330 300",
+            "670 390"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "330 390",
+            "670 480"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 46
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 46
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "antenna",
+    "unicode": "e150",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "500 -225",
+            "500 610"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 36
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "230 680",
+            "500 340",
+            "770 680"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 46
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 46
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ground",
+    "unicode": "e151",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "500 280",
+            "500 785"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 36
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "230 280",
+            "770 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "330 160",
+            "670 160"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "430 40",
+            "570 40"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 46
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 46
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "capacitor_variable_v",
+    "unicode": "e152",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "500 785",
+            "500 345"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "500 215",
+            "500 -225"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 36
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "230 345",
+            "770 345"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "230 215",
+            "770 215"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 46
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 46
+        }
+       },
+       {
+        "name": "fine",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "230 10",
+            "781.5 561.5"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "770.9 437",
+            "781.5 561.5",
+            "657 550.9"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 36
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "earphone_v",
+    "unicode": "e153",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "500 530",
+            "500 785"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "500 -225",
+            "500 30"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 36
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "250 280 s",
+            "250 141.9  361.9 30  500 30 s",
+            "638.1 30  750 141.9  750 280 s",
+            "750 418.1  638.1 530  500 530 s",
+            "361.9 530  250 418.1 c"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "790 10",
+            "790 550"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 46
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 46
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "supply_plus",
+    "unicode": "e154",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "640 280",
+            "1005 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 36
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "160 280 s",
+            "160 147.5  267.5 40  400 40 s",
+            "532.5 40  640 147.5  640 280 s",
+            "640 412.5  532.5 520  400 520 s",
+            "267.5 520  160 412.5 c"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 46
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 46
+        }
+       },
+       {
+        "name": "fine",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "290 280",
+            "510 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "400 170",
+            "400 390"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 36
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "supply_minus",
+    "unicode": "e155",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-5 280",
+            "360 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 36
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "360 280 s",
+            "360 147.5  467.5 40  600 40 s",
+            "732.5 40  840 147.5  840 280 s",
+            "840 412.5  732.5 520  600 520 s",
+            "467.5 520  360 412.5 c"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 46
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 46
+        }
+       },
+       {
+        "name": "fine",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "490 280",
+            "710 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 36
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "bracketleft",
+    "unicode": "005b",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "cnr.tl"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "bracketright",
+    "unicode": "005d",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "cnr.tr"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "parenleft",
+    "unicode": "0028",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "cnr.bl"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "parenright",
+    "unicode": "0029",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "cnr.br"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "greater",
+    "unicode": "003e",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "tee.l"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "less",
+    "unicode": "003c",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "tee.r"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "asciitilde",
+    "unicode": "007e",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "tee.t"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "input_switch",
+    "unicode": "e156",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "780 280",
+            "1005 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 36
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "668 280 s",
+            "668 249.1  693.1 224  724 224 s",
+            "754.9 224  780 249.1  780 280 s",
+            "780 310.9  754.9 336  724 336 s",
+            "693.1 336  668 310.9 c"
+           ]
+          },
+          {
+           "nodes": [
+            "274 510 s",
+            "274 479.1  299.1 454  330 454 s",
+            "360.9 454  386 479.1  386 510 s",
+            "386 540.9  360.9 566  330 566 s",
+            "299.1 566  274 540.9 c"
+           ]
+          },
+          {
+           "nodes": [
+            "274 50 s",
+            "274 19.1  299.1 -6  330 -6 s",
+            "360.9 -6  386 19.1  386 50 s",
+            "386 80.9  360.9 106  330 106 s",
+            "299.1 106  274 80.9 c"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "676 308",
+            "385 478"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 46
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 46
+        }
+       },
+       {
+        "name": "fine",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "80 510",
+            "200 510"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "140 450",
+            "140 570"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "80 50",
+            "200 50"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 36
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "A",
+    "unicodes": [
+     65,
+     97
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "325 32",
+            "500 528",
+            "675 32"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "380 190",
+            "620 190"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "B",
+    "unicodes": [
+     66,
+     98
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "350 32",
+            "350 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "350 528",
+            "508 528 s",
+            "572.6 528  625 475.6  625 411 s",
+            "625 409 s",
+            "625 344.4  572.6 292  508 292 s",
+            "350 292"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "350 292",
+            "516 292 s",
+            "587.2 292  645 234.2  645 163 s",
+            "645 161 s",
+            "645 89.8  587.2 32  516 32 s",
+            "350 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "C",
+    "unicodes": [
+     67,
+     99
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "650 400",
+            "650 401 s",
+            "650 471.1  593.1 528  523 528 s",
+            "500 528 s",
+            "417.2 528  350 460.8  350 378 s",
+            "350 182 s",
+            "350 99.2  417.2 32  500 32 s",
+            "523 32 s",
+            "593.1 32  650 88.9  650 159 s",
+            "650 160"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "D",
+    "unicodes": [
+     68,
+     100
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "350 32",
+            "350 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "350 528",
+            "470 528 s",
+            "569.4 528  650 447.4  650 348 s",
+            "650 212 s",
+            "650 112.6  569.4 32  470 32 s",
+            "350 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "E",
+    "unicodes": [
+     69,
+     101
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "630 528",
+            "350 528",
+            "350 32",
+            "630 32"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "350 280",
+            "595 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "F",
+    "unicodes": [
+     70,
+     102
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "630 528",
+            "350 528",
+            "350 32"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "350 280",
+            "595 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "G",
+    "unicodes": [
+     71,
+     103
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "650 420",
+            "650 421 s",
+            "650 480.1  602.1 528  543 528 s",
+            "500 528 s",
+            "417.2 528  350 460.8  350 378 s",
+            "350 182 s",
+            "350 99.2  417.2 32  500 32 s",
+            "582.8 32  650 99.2  650 182 s",
+            "650 260",
+            "520 260"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "H",
+    "unicodes": [
+     72,
+     104
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "350 32",
+            "350 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "650 32",
+            "650 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "350 280",
+            "650 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "I",
+    "unicodes": [
+     73,
+     105
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "500 32",
+            "500 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "400 528",
+            "600 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "400 32",
+            "600 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "J",
+    "unicodes": [
+     74,
+     106
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "420 528",
+            "630 528",
+            "630 162 s",
+            "630 90.2  571.8 32  500 32 s",
+            "490 32 s",
+            "418.2 32  360 90.2  360 162 s",
+            "360 180"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "K",
+    "unicodes": [
+     75,
+     107
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "350 32",
+            "350 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "640 528",
+            "350 225"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "450 329",
+            "660 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L",
+    "unicodes": [
+     76,
+     108
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "350 528",
+            "350 32",
+            "640 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "M",
+    "unicodes": [
+     77,
+     109
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "320 32",
+            "320 528",
+            "500 230",
+            "680 528",
+            "680 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "N",
+    "unicodes": [
+     78,
+     110
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "350 32",
+            "350 528",
+            "650 32",
+            "650 528"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "O",
+    "unicodes": [
+     79,
+     111
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "350 181 s",
+            "350 98.7  416.7 32  499 32 s",
+            "501 32 s",
+            "583.3 32  650 98.7  650 181 s",
+            "650 379 s",
+            "650 461.3  583.3 528  501 528 s",
+            "499 528 s",
+            "416.7 528  350 461.3  350 379 s"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "P",
+    "unicodes": [
+     80,
+     112
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "350 32",
+            "350 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "350 528",
+            "500 528 s",
+            "580.1 528  645 463.1  645 383 s",
+            "645 381 s",
+            "645 300.9  580.1 236  500 236 s",
+            "350 236"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Q",
+    "unicodes": [
+     81,
+     113
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "350 181 s",
+            "350 98.7  416.7 32  499 32 s",
+            "501 32 s",
+            "583.3 32  650 98.7  650 181 s",
+            "650 379 s",
+            "650 461.3  583.3 528  501 528 s",
+            "499 528 s",
+            "416.7 528  350 461.3  350 379 s"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "540 150",
+            "680 -10"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "R",
+    "unicodes": [
+     82,
+     114
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "350 32",
+            "350 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "350 528",
+            "500 528 s",
+            "580.1 528  645 463.1  645 383 s",
+            "645 381 s",
+            "645 300.9  580.1 236  500 236 s",
+            "350 236"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "500 236",
+            "655 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "S",
+    "unicodes": [
+     83,
+     115
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "640 440",
+            "640 441 s",
+            "640 489  601 528  553 528 s",
+            "483 528 s",
+            "415.1 528  360 472.9  360 405 s",
+            "360 404 s",
+            "360 338.3  413.3 285  479 285 s",
+            "520 285 s",
+            "589 285  645 229  645 160 s",
+            "645 157 s",
+            "645 88  589 32  520 32 s",
+            "450 32 s",
+            "397.5 32  355 74.5  355 127 s",
+            "355 128"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "T",
+    "unicodes": [
+     84,
+     116
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "330 528",
+            "670 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "500 32",
+            "500 528"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "U",
+    "unicodes": [
+     85,
+     117
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "350 528",
+            "350 181 s",
+            "350 98.7  416.7 32  499 32 s",
+            "501 32 s",
+            "583.3 32  650 98.7  650 181 s",
+            "650 528"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "V",
+    "unicodes": [
+     86,
+     118
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "325 528",
+            "500 32",
+            "675 528"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "W",
+    "unicodes": [
+     87,
+     119
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "300 528",
+            "395 32",
+            "500 380",
+            "605 32",
+            "700 528"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "X",
+    "unicodes": [
+     88,
+     120
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "340 32",
+            "660 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "340 528",
+            "660 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Y",
+    "unicodes": [
+     89,
+     121
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "330 528",
+            "500 270",
+            "670 528"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "500 32",
+            "500 270"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Z",
+    "unicodes": [
+     90,
+     122
+    ],
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "350 528",
+            "650 528",
+            "345 32",
+            "655 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "zero",
+    "unicode": "0030",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "360 171 s",
+            "360 94.2  422.2 32  499 32 s",
+            "501 32 s",
+            "577.8 32  640 94.2  640 171 s",
+            "640 389 s",
+            "640 465.8  577.8 528  501 528 s",
+            "499 528 s",
+            "422.2 528  360 465.8  360 389 s"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "440 200",
+            "560 360"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "one",
+    "unicode": "0031",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "385 410",
+            "525 528",
+            "525 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "two",
+    "unicode": "0032",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "355 415",
+            "355 416 s",
+            "355 477.9  405.1 528  467 528 s",
+            "502 528 s",
+            "579.3 528  642 465.3  642 388 s",
+            "642 347.2 s",
+            "642 329.8  635 313.1  622.6 300.9 s",
+            "350 32",
+            "652 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "three",
+    "unicode": "0033",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "360 528",
+            "635 528",
+            "480 322",
+            "506 322 s",
+            "585.5 322  650 257.5  650 178 s",
+            "650 176 s",
+            "650 96.5  585.5 32  506 32 s",
+            "449 32 s",
+            "394.3 32  350 76.3  350 131 s",
+            "350 132"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "four",
+    "unicode": "0034",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "535 528",
+            "335 160",
+            "665 160"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "575 32",
+            "575 320"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "five",
+    "unicode": "0035",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "630 528",
+            "365 528",
+            "365 330",
+            "502 330 s",
+            "583.7 330  650 263.7  650 182 s",
+            "650 180 s",
+            "650 98.3  583.7 32  502 32 s",
+            "449 32 s",
+            "394.3 32  350 76.3  350 131 s",
+            "350 132"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "six",
+    "unicode": "0036",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "640 432",
+            "640 433 s",
+            "640 485.5  597.5 528  545 528 s",
+            "500 528 s",
+            "417.2 528  350 460.8  350 378 s",
+            "350 174"
+           ]
+          },
+          {
+           "nodes": [
+            "350 175 s",
+            "350 96  414 32  493 32 s",
+            "507 32 s",
+            "586 32  650 96  650 175 s",
+            "650 177 s",
+            "650 256  586 320  507 320 s",
+            "493 320 s",
+            "414 320  350 256  350 177 s"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "seven",
+    "unicode": "0037",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "345 528",
+            "655 528",
+            "455 32"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "eight",
+    "unicode": "0038",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "364 409 s",
+            "364 344.4  416.4 292  481 292 s",
+            "519 292 s",
+            "583.6 292  636 344.4  636 409 s",
+            "636 411 s",
+            "636 475.6  583.6 528  519 528 s",
+            "481 528 s",
+            "416.4 528  364 475.6  364 411 s"
+           ]
+          },
+          {
+           "nodes": [
+            "350 161 s",
+            "350 89.8  407.8 32  479 32 s",
+            "521 32 s",
+            "592.2 32  650 89.8  650 161 s",
+            "650 163 s",
+            "650 234.2  592.2 292  521 292 s",
+            "479 292 s",
+            "407.8 292  350 234.2  350 163 s"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "nine",
+    "unicode": "0039",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "360 128",
+            "360 127 s",
+            "360 74.5  402.5 32  455 32 s",
+            "500 32 s",
+            "582.8 32  650 99.2  650 182 s",
+            "650 386"
+           ]
+          },
+          {
+           "nodes": [
+            "350 383 s",
+            "350 304  414 240  493 240 s",
+            "507 240 s",
+            "586 240  650 304  650 383 s",
+            "650 385 s",
+            "650 464  586 528  507 528 s",
+            "493 528 s",
+            "414 528  350 464  350 385 s"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "underscore",
+    "unicode": "005f",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "text",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "330 -40",
+            "670 -40"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 60
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 60
+        }
+       }
+      ]
+     }
+    ]
    }
   ],
   "defaultMaster": "Regular",
@@ -7263,7 +9596,7 @@
   },
   "openTypeFeatures": [
    {
-    "feature": "languagesystem DFLT dflt;\nlanguagesystem latn dflt;\n\nfeature rlig { # words, written by draw.py\n    sub braceleft l a m p braceright by lamp.h;\n    sub braceleft r e s i s t o r braceright by res.h;\n    sub braceleft s w i t c h underscore o p e n braceright by sw.ho;\n    sub braceleft s w i t c h underscore c l o s e d braceright by sw.hc;\n    sub braceleft c l i p s braceright by gap.h;\n    sub braceleft p o t e n t i o m e t e r braceright by pot.h;\n    sub braceleft l e d underscore r i g h t braceright by led.r;\n    sub braceleft l e d underscore l e f t braceright by led.l;\n    sub braceleft c e l l underscore p l u s underscore l e f t braceright by batt.hp;\n    sub braceleft c e l l underscore p l u s underscore r i g h t braceright by batt.hm;\n    sub braceleft b a t t e r y underscore p l u s underscore l e f t braceright by pack3.hp;\n    sub braceleft b a t t e r y underscore p l u s underscore r i g h t braceright by pack3.hm;\n    sub braceleft m o t o r braceright by motor.h;\n    sub braceleft r e e d underscore o p e n braceright by reed.h;\n    sub braceleft l a m p underscore v braceright by lamp_v;\n    sub braceleft m o t o r underscore v braceright by motor_v;\n    sub braceleft r e s i s t o r underscore v braceright by resistor_v;\n    sub braceleft p o t e n t i o m e t e r underscore v braceright by potentiometer_v;\n    sub braceleft s w i t c h underscore o p e n underscore v braceright by switch_open_v;\n    sub braceleft c l i p s underscore v braceright by clips_v;\n    sub braceleft l e d underscore d o w n braceright by led_down;\n    sub braceleft b a t t e r y underscore p l u s underscore u p braceright by battery_plus_up;\n    sub braceleft c o i l braceright by coil;\n    sub braceleft c o i l underscore v braceright by coil_v;\n    sub braceleft b u t t o n braceright by button;\n    sub braceleft b u t t o n underscore v braceright by button_v;\n    sub braceleft c a p a c i t o r braceright by capacitor;\n    sub braceleft c a p a c i t o r underscore v braceright by capacitor_v;\n    sub braceleft e l e c t r o l y t i c underscore p l u s underscore l e f t braceright by electrolytic_plus_left;\n    sub braceleft e l e c t r o l y t i c underscore p l u s underscore u p braceright by electrolytic_plus_up;\n    sub braceleft d i o d e underscore r i g h t braceright by diode_right;\n    sub braceleft d i o d e underscore u p braceright by diode_up;\n    sub braceleft s p e a k e r braceright by speaker;\n    sub braceleft s p e a k e r underscore v braceright by speaker_v;\n    sub braceleft p i e z o braceright by piezo;\n    sub braceleft p i e z o underscore v braceright by piezo_v;\n    sub braceleft l i g h t underscore s e n s o r braceright by light_sensor;\n    sub braceleft l i g h t underscore s e n s o r underscore v braceright by light_sensor_v;\n    sub braceleft h e a t underscore s e n s o r braceright by heat_sensor;\n    sub braceleft h e a t underscore s e n s o r underscore v braceright by heat_sensor_v;\n    sub braceleft n p n braceright by npn;\n    sub braceleft n p n underscore l e f t braceright by npn_left;\n    sub braceleft i n p u t s braceright by inputs;\n    sub braceleft g a t e underscore a n d braceright by gate_and;\n    sub braceleft g a t e underscore n a n d braceright by gate_nand;\n    sub braceleft g a t e underscore o r braceright by gate_or;\n    sub braceleft g a t e underscore n o r braceright by gate_nor;\n    sub braceleft g a t e underscore x o r braceright by gate_xor;\n    sub braceleft g a t e underscore n o t braceright by gate_not;\n    sub braceleft h o p braceright by hop;\n    sub braceleft c h i p underscore t l braceright by chip_tl;\n    sub braceleft c h i p underscore t r braceright by chip_tr;\n    sub braceleft c h i p underscore b l braceright by chip_bl;\n    sub braceleft c h i p underscore b r braceright by chip_br;\n    sub braceleft c h i p underscore h braceright by chip_h;\n    sub braceleft c h i p underscore v braceright by chip_v;\n    sub braceleft p i n underscore l e f t braceright by pin_left;\n    sub braceleft p i n underscore r i g h t braceright by pin_right;\n    sub braceleft p i n underscore t o p braceright by pin_top;\n    sub braceleft p i n underscore b o t t o m braceright by pin_bottom;\n} rlig;\n"
+    "feature": "languagesystem DFLT dflt;\nlanguagesystem latn dflt;\n\nfeature rlig { # words, written by draw.py\n    sub braceleft L A M P braceright by lamp.h;\n    sub braceleft R E S I S T O R braceright by res.h;\n    sub braceleft S W I T C H underscore O P E N braceright by sw.ho;\n    sub braceleft S W I T C H underscore C L O S E D braceright by sw.hc;\n    sub braceleft C L I P S braceright by gap.h;\n    sub braceleft P O T E N T I O M E T E R braceright by pot.h;\n    sub braceleft L E D underscore R I G H T braceright by led.r;\n    sub braceleft L E D underscore L E F T braceright by led.l;\n    sub braceleft C E L L underscore P L U S underscore L E F T braceright by batt.hp;\n    sub braceleft C E L L underscore P L U S underscore R I G H T braceright by batt.hm;\n    sub braceleft B A T T E R Y underscore P L U S underscore L E F T braceright by pack3.hp;\n    sub braceleft B A T T E R Y underscore P L U S underscore R I G H T braceright by pack3.hm;\n    sub braceleft M O T O R braceright by motor.h;\n    sub braceleft R E E D underscore O P E N braceright by reed.h;\n    sub braceleft L A M P underscore V braceright by lamp_v;\n    sub braceleft M O T O R underscore V braceright by motor_v;\n    sub braceleft R E S I S T O R underscore V braceright by resistor_v;\n    sub braceleft P O T E N T I O M E T E R underscore V braceright by potentiometer_v;\n    sub braceleft S W I T C H underscore O P E N underscore V braceright by switch_open_v;\n    sub braceleft C L I P S underscore V braceright by clips_v;\n    sub braceleft L E D underscore D O W N braceright by led_down;\n    sub braceleft B A T T E R Y underscore P L U S underscore U P braceright by battery_plus_up;\n    sub braceleft C O I L braceright by coil;\n    sub braceleft C O I L underscore V braceright by coil_v;\n    sub braceleft B U T T O N braceright by button;\n    sub braceleft B U T T O N underscore V braceright by button_v;\n    sub braceleft C A P A C I T O R braceright by capacitor;\n    sub braceleft C A P A C I T O R underscore V braceright by capacitor_v;\n    sub braceleft E L E C T R O L Y T I C underscore P L U S underscore L E F T braceright by electrolytic_plus_left;\n    sub braceleft E L E C T R O L Y T I C underscore P L U S underscore U P braceright by electrolytic_plus_up;\n    sub braceleft D I O D E underscore R I G H T braceright by diode_right;\n    sub braceleft D I O D E underscore U P braceright by diode_up;\n    sub braceleft S P E A K E R braceright by speaker;\n    sub braceleft S P E A K E R underscore V braceright by speaker_v;\n    sub braceleft P I E Z O braceright by piezo;\n    sub braceleft P I E Z O underscore V braceright by piezo_v;\n    sub braceleft L I G H T underscore S E N S O R braceright by light_sensor;\n    sub braceleft L I G H T underscore S E N S O R underscore V braceright by light_sensor_v;\n    sub braceleft H E A T underscore S E N S O R braceright by heat_sensor;\n    sub braceleft H E A T underscore S E N S O R underscore V braceright by heat_sensor_v;\n    sub braceleft N P N braceright by npn;\n    sub braceleft N P N underscore L E F T braceright by npn_left;\n    sub braceleft I N P U T S braceright by inputs;\n    sub braceleft G A T E underscore A N D braceright by gate_and;\n    sub braceleft G A T E underscore N A N D braceright by gate_nand;\n    sub braceleft G A T E underscore O R braceright by gate_or;\n    sub braceleft G A T E underscore N O R braceright by gate_nor;\n    sub braceleft G A T E underscore X O R braceright by gate_xor;\n    sub braceleft G A T E underscore N O T braceright by gate_not;\n    sub braceleft H O P braceright by hop;\n    sub braceleft C H I P underscore T L braceright by chip_tl;\n    sub braceleft C H I P underscore T R braceright by chip_tr;\n    sub braceleft C H I P underscore B L braceright by chip_bl;\n    sub braceleft C H I P underscore B R braceright by chip_br;\n    sub braceleft C H I P underscore H braceright by chip_h;\n    sub braceleft C H I P underscore V braceright by chip_v;\n    sub braceleft P I N underscore L E F T braceright by pin_left;\n    sub braceleft P I N underscore R I G H T braceright by pin_right;\n    sub braceleft P I N underscore T O P braceright by pin_top;\n    sub braceleft P I N underscore B O T T O M braceright by pin_bottom;\n    sub braceleft S T R I P braceright by strip;\n    sub braceleft M A G N E T underscore U P braceright by magnet_up;\n    sub braceleft A N T E N N A braceright by antenna;\n    sub braceleft G R O U N D braceright by ground;\n    sub braceleft C A P A C I T O R underscore V A R I A B L E underscore V braceright by capacitor_variable_v;\n    sub braceleft E A R P H O N E underscore V braceright by earphone_v;\n    sub braceleft S U P P L Y underscore P L U S braceright by supply_plus;\n    sub braceleft S U P P L Y underscore M I N U S braceright by supply_minus;\n    sub braceleft I N P U T underscore S W I T C H braceright by input_switch;\n} rlig;\n"
    }
   ]
  }
