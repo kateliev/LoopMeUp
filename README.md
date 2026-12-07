@@ -47,8 +47,12 @@ The circuits are typed as text, in a font made for this project.
 - [`HANDOUT.md`](HANDOUT.md): how to make a card. AI agents read this first.
 
 ## License
-Everything here (cards, font, scripts, documents) is under the
-[PolyForm Noncommercial License 1.0.0](LICENSE). You may use, print, change and share it for any
-noncommercial purpose. Schools and other noncommercial organisations may use it too.
+Copyright 2026 Vassil Kateliev. Free for noncommercial use:
 
-Required Notice: Copyright 2026 Vassil Kateliev (https://github.com/kateliev/LoopMeUp)
+- **Cards, shopping list, documents, pictures and the font:** [CC BY-NC-SA 4.0](LICENSE). Print them, change
+  them and share them. Name the author, do not use them commercially, and share your version under the same licence.
+- **Scripts (all `.py` files):** [PolyForm Noncommercial 1.0.0](LICENSE-CODE.md).
+
+For commercial use, ask the author.
+
+*Картите са свободни за некомерсиална употреба. Можеш да ги печаташ, променяш и споделяш, но не и да печелиш от тях.*

@@ -32,7 +32,8 @@ Strand prefix + number. Strands: ST EL MO TI SO TR RA SE LO BI MB. Example: EL3.
 - Monochrome-first. The colour (COLR) font falls back to mono outline for B&W print.
 
 ## Licence
-PolyForm Noncommercial 1.0.0 for everything. The footer of each printed page carries its address.
+CC BY-NC-SA 4.0 (`LICENSE`) for everything except the `.py` files: those are PolyForm Noncommercial 1.0.0 (`LICENSE-CODE.md`).
+The footer of each printed page names the author and the licence.
 
 ## Principle
 Reusable palette: each card mostly reuses parts introduced earlier.
