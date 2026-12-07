@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>EL8 · Стълбищна лампа</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">EL8</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL8</b></div>
+      <h1>Стълбищна лампа</h1>
+      <div class="sub">една лампа, две ключета</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:44pt">
+<pre>  ┌────┐
+┌─{switch_two_way}    {switch_two_way_left}─{lamp}┐
+│ └────┘  │
+│         │
+└────{battery_plus_left}────┘</pre>
+<span class="in" style="--r:1.5;--c:2.1">ДОЛУ</span>
+<span class="in" style="--r:1.5;--c:8.9">ГОРЕ</span>
+<span style="--r:2;--c:10.1">КРУШКА</span>
+<span style="--r:5;--c:6">БАТЕРИЯ 4.5&nbsp;V</span>
+<span class="in" style="--r:2;--c:5.5">ДВЕ ЖИЦИ МЕЖДУ ЕТАЖИТЕ</span>
+</div>
+    <div class="netlist">BAT.+ → SW1.COM; SW1.A → SW2.A; SW1.B → SW2.B; SW2.COM → LAMP → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Светваш лампата долу, качваш се и я гасиш горе. Как става това?</p>
+      <p>Всяко ключе е стрелка на железопътна линия. То винаги води към едната от двете жици.</p>
+      <p>Ако двете стрелки сочат една и съща жица, пътят е цял. Ако сочат различни, е прекъснат.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Нагоре е 1, надолу е 0:</p>
+      <span class="eq">0 и 0 → свети</span>
+      <span class="eq">1 и 0 → тъмно</span>
+      <span class="eq">0 и 1 → тъмно</span>
+      <span class="eq">1 и 1 → свети</span>
+      <p>Свети, когато са еднакви. Щракнеш ли което и да е ключе, лампата се сменя.</p>
+      <p>В LO6 чипът прави обратното: свети, когато са различни.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Крушка с фасунга</li>
+        <li>2 × превключвател (3 крачета)</li>
+        <li>6 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">EL8</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL8</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Вземи два превключвателя с три крачета. Средното е общото.</li>
+      <li>Свържи средното краче на първия с „+“, а средното на втория с крушката.</li>
+      <li>Свържи крайните крачета с две жици. Другият край на крушката отива на „−“.</li>
+      <li>На схемата и двете ключета са нагоре. Предположи: свети ли?</li>
+      <li><span>Провери и запиши „свети“ или „тъмно“:<span class="fill"><span>долу 0 горе 0</span><span>долу 1 горе 0</span><span>долу 0 горе 1</span><span>долу 1 горе 1</span></span></span></li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Само с нашата батерия! Ключетата на стената са с 230&nbsp;V и убиват. Не ги отваряй.</li>
+      <li>На средните крачета са „+“ и крушката. Не закачай „−“ на ключетата.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Размени двете жици само при едното ключе. Кога свети сега? Това е „различни“ от LO6.</li>
+      <li>Опъни дълги жици и сложи ключетата в двата края на стаята.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL2</b> Ключе и светлина<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; <b>LO6</b> Различни&nbsp;· същите ключета са в <b>BI6</b>
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>превключвател</b> — ключе, което избира един от два пътя<br>
+      <b>общо краче</b> — средното, от което тръгват двата пътя
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление EL · карта EL8</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

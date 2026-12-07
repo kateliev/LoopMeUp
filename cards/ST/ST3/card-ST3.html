@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>ST3 · Не работи! Какво сега?</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">ST3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>ST3</b></div>
+      <h1>Не работи! Какво сега?</h1>
+      <div class="sub">пет проверки за всяка верига</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:48pt">
+<pre>┌{switch_open}──{resistor}──{led_right}┐
+│       │
+│       │
+└───{battery_plus_left}───┘</pre>
+<span class="no" style="--r:2.5;--c:9">1</span>
+<span class="no" style="--r:4.65;--c:5">2</span>
+<span class="no" style="--r:0.75;--c:9.1">3</span>
+<span class="no" style="--r:2.5;--c:1">4</span>
+<span class="no" style="--r:0.75;--c:4">5</span>
+<span style="--r:1;--c:2">КЛЮЧЕ</span>
+<span style="--r:1;--c:5">РЕЗИСТОР</span>
+<span style="--r:1;--c:8">СВЕТОДИОД</span>
+<span class="in" style="--r:2.75;--c:5">1 КЪСО&nbsp;· 2 БАТЕРИЯ&nbsp;· 3 ПОСОКА<br>4 КОНТАКТ&nbsp;· 5 РЕЗИСТОР</span>
+</div>
+    <div class="netlist">BAT.+ → SW → R(220Ω) → LED.anode → LED.cathode → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Не работи? Чудесно! Сега си детектив. При всеки инженер първият опит често не става.</p>
+      <p>Водата трябва да обиколи цялата примка. Тръгни с пръст от „+“ и следвай пътя до „−“. Къде прекъсва?</p>
+      <p>Проверявай само едно нещо наведнъж. Иначе няма да разбереш кое е помогнало.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>С мултиметър (ST2) затвори ключето, мери спрямо „−“ и върви по примката:</p>
+      <span class="eq">след батерията:  4.5 V</span>
+      <span class="eq">след ключето:    4.5 V</span>
+      <span class="eq">след резистора:  около 2 V</span>
+      <span class="eq">след светодиода: 0 V</span>
+      <p>Навсякъде 4.5&nbsp;V до светодиода? Значи след това място пътят е прекъснат или светодиодът е обърнат.</p>
+      <p>Търси там, където числото е грешно за пръв път.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Веригата, която не работи</li>
+        <li>Мултиметър</li>
+        <li>Свежи батерии</li>
+        <li>Едно кабелче, което със сигурност работи</li>
+        <li>Резервен светодиод</li>
+        <li>Търпение</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">ST3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>ST3</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li><span><b>Късо или топло?</b> Мирише ли, топли ли се нещо? Веднага откачи батерията. Търси голи метали, които се допират.</span></li>
+      <li><span><b>Батерия.</b> Всички ли са в правилната посока? Кутийката дава ли над 4&nbsp;V? Пробвай я с крушката от EL1.</span></li>
+      <li><span><b>Посока.</b> Обърни светодиода. Дългото краче е към „+“. Провери и диодите, чиповете и кондензаторите с „+“.</span></li>
+      <li><span><b>Контакт.</b> Мърдай кабелчетата едно по едно. Смени съмнителното с доброто. На платката: в правилния ред ли е крачето?</span></li>
+      <li><span><b>Резистор.</b> Правилният ли е? 220&nbsp;Ω и 220&nbsp;kΩ си приличат, но с 220&nbsp;kΩ е тъмно. Виж ST4.</span></li>
+      <li><span><b>Още нищо?</b> Разглоби всичко и започни от EL1. Добавяй по една част и проверявай.</span></li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Нещо пари или мирише? Не го пипай. Откачи батерията и извикай възрастен.</li>
+      <li>Откачай батерията, преди да местиш части.</li>
+      <li>Не махай резистора „само за проба“. Ще изгориш и здравия светодиод.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Игра за двама: единият тайно разваля веригата на едно място, другият я поправя. После се сменете.</li>
+      <li>Запиши в „Бележки“ всяка повреда, която намериш. Коя се случва най-често?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL3</b> Светлина в една посока&nbsp;· <b>ST2</b> Мултиметърът<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; за всяка карта, която не тръгва
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>късо съединение</b> — път от „+“ до „−“, в който няма какво да спре тока<br>
+      <b>лош контакт</b> — металите почти се допират, но не съвсем
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление ST · карта ST3</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

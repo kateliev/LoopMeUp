@@ -30,10 +30,12 @@ The feature is `rlig`, so it also works where normal ligatures are off.
 
 The second set has glyph names equal to the words, codes from E120:
 
-`{lamp_v}` `{motor_v}` `{resistor_v}` `{potentiometer_v}` `{switch_open_v}` `{clips_v}` `{led_down}` `{battery_plus_up}` `{coil}` `{coil_v}` `{button}` `{button_v}` `{capacitor}` `{capacitor_v}` `{electrolytic_plus_left}` `{electrolytic_plus_up}` `{diode_right}` `{diode_up}` `{speaker}` `{speaker_v}` `{piezo}` `{piezo_v}` `{light_sensor}` `{light_sensor_v}` `{heat_sensor}` `{heat_sensor_v}` `{npn}` `{npn_left}` `{inputs}` `{gate_and}` `{gate_nand}` `{gate_or}` `{gate_nor}` `{gate_xor}` `{gate_not}` `{hop}` `{chip_tl}` `{chip_tr}` `{chip_bl}` `{chip_br}` `{chip_h}` `{chip_v}` `{pin_left}` `{pin_right}` `{pin_top}` `{pin_bottom}` `{strip}` `{magnet_up}` `{antenna}` `{ground}` `{capacitor_variable_v}` `{earphone_v}` `{supply_plus}` `{supply_minus}` `{input_switch}`
+`{lamp_v}` `{motor_v}` `{resistor_v}` `{potentiometer_v}` `{switch_open_v}` `{clips_v}` `{led_down}` `{battery_plus_up}` `{coil}` `{coil_v}` `{button}` `{button_v}` `{capacitor}` `{capacitor_v}` `{electrolytic_plus_left}` `{electrolytic_plus_up}` `{diode_right}` `{diode_up}` `{speaker}` `{speaker_v}` `{piezo}` `{piezo_v}` `{light_sensor}` `{light_sensor_v}` `{heat_sensor}` `{heat_sensor_v}` `{npn}` `{npn_left}` `{inputs}` `{gate_and}` `{gate_nand}` `{gate_or}` `{gate_nor}` `{gate_xor}` `{gate_not}` `{hop}` `{chip_tl}` `{chip_tr}` `{chip_bl}` `{chip_br}` `{chip_h}` `{chip_v}` `{pin_left}` `{pin_right}` `{pin_top}` `{pin_bottom}` `{strip}` `{magnet_up}` `{antenna}` `{ground}` `{capacitor_variable_v}` `{earphone_v}` `{supply_plus}` `{supply_minus}` `{input_switch}` `{switch_two_way}` `{switch_two_way_left}` `{voltmeter}` `{ammeter}` `{ohmmeter}` `{buzzer_plus_left}` `{solar_plus_left}` `{compass}`
 
 - `{strip}` stands right above `{magnet_up}`: the magnet pulls the strip off its screw.
 
+- `{switch_two_way}` has its common terminal on the left and one contact above and one below. `{switch_two_way_left}` is mirrored.
+- `{compass}` is a compass under a wire that runs left to right.
 - `_v` is the standing version of a part. `{led_down}`, `{diode_up}` say where the current goes.
 - `{npn}` has its base on the left, collector on top, emitter below. `{npn_left}` is mirrored.
 - Gates take their inputs from an `{inputs}` tile on their left, which joins the wires from above and below.

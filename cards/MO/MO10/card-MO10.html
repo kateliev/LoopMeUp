@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>MO10 · Реле</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">MO10</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>MO10</b></div>
+      <h1>Реле</h1>
+      <div class="sub">едната верига включва другата</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:40pt">
+<pre>┌──{battery_plus_left}─{led_left}─{resistor}┐
+│       │
+└───{reed_open}───┘
+┌───{coil}───┐
+│       │
+└{switch_open}─{battery_plus_left}──{lamp}─┘</pre>
+<span class="in" style="--r:1.8;--c:4">БАТЕРИЯ 4.5&nbsp;V</span>
+<span class="in" style="--r:1.8;--c:6">СВЕТОДИОД</span>
+<span class="in" style="--r:1.8;--c:8.05">220&nbsp;Ω</span>
+<span class="in" style="--r:2.4;--c:5">МАГНИТНО КЛЮЧЕ</span>
+<span class="in" style="--r:4.65;--c:5">НАМОТКА ОКОЛО КЛЮЧЕТО</span>
+<span style="--r:6;--c:2">КЛЮЧЕ</span>
+<span style="--r:6;--c:4.2">БАТЕРИЯ 4.5&nbsp;V</span>
+<span style="--r:6;--c:7">КРУШКА</span>
+</div>
+    <div class="netlist">A: BAT1.+ → SW → COIL → LAMP → BAT1.− | B: BAT2.+ → REED → R(220Ω) → LED → BAT2.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Долната верига прави магнит. Горната има ключе, което слуша магнити.</p>
+      <p>Натискаш долу, а светва горе. Двете вериги не се допират никъде.</p>
+      <p>Така малка верига може да командва голяма. Първите компютри са били от хиляди релета.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Силата на намотката е навивки по ток:</p>
+      <span class="eq">N × I = 150 × 0.3 = 45</span>
+      <p>Магнитното ключе се затваря например при 10–30. Значи имаме запас.</p>
+      <p>Ако махнем половината навивки:</p>
+      <span class="eq">75 × 0.3 = 22</span>
+      <p>Може да работи, а може и не. Зависи от ключето.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>2 × кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Магнитно ключе (рийд) от MO5</li>
+        <li>Сламка, в която то влиза</li>
+        <li>5&nbsp;m лакирана жица 0.3&nbsp;mm</li>
+        <li>Крушка (около 0.3&nbsp;A)</li>
+        <li>Ключе, светодиод, резистор 220&nbsp;Ω</li>
+        <li>8 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">MO10</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>MO10</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Отрежи 3&nbsp;cm сламка. Навий 150 навивки в средата ѝ, върху 2&nbsp;cm, все в една посока. Закрепи с тиксо.</li>
+      <li>Изстържи лака от двата края. Плъзни магнитното ключе в сламката, точно в средата.</li>
+      <li>Свържи горната верига. Провери с магнит, че светодиодът светва. После махни магнита.</li>
+      <li>Свържи долната верига. Предположи и затвори ключето. Чуваш ли тихо „цък“?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Крушката трябва да е в примката с намотката. Без нея намотката пари.</li>
+      <li>Включвай за по няколко секунди.</li>
+      <li>Магнитното ключе е стъклено. Не огъвай крачетата до стъклото.</li>
+      <li>През него минава само светодиод с резистор. Никога 230&nbsp;V!</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Извади ключето наполовина от сламката. Още ли работи?</li>
+      <li>Направи го с пластинката и винта от MO4: магнитът я дърпа и веригата се прекъсва. Това е „НЕ“ от LO3.</li>
+      <li>Две релета, чиито ключета са в редица, са „И“. Защо?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>MO3</b> Електромагнитът&nbsp;· <b>MO5</b><br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; <b>TR1</b> прави същото без движение&nbsp;· <b>LO3</b>
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>реле</b> — ключе, което се управлява от друга верига<br>
+      <b>рийд</b> — магнитно ключе в стъклена тръбичка
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление MO · карта MO10</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

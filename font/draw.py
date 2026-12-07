@@ -309,6 +309,31 @@ standing('input_switch', [('wire', [h(780, E)]),
                           ('body', [ring(724, AXIS, 56), ring(330, AXIS + 230, 56), ring(330, AXIS - 230, 56), path((676, AXIS + 28), (385, AXIS + 198))]),
                           ('fine', [h(80, 200, AXIS + 230), v(AXIS + 170, AXIS + 290, 140), h(80, 200, AXIS - 230)])])
 
+# Two-way switch (3 terminals): common on the left, contacts above and below. `_left` is mirrored.
+two_way = [('wire', [h(WW, 164), v(AXIS + 286, N), v(S, AXIS - 286)]),
+           ('body', [ring(220, AXIS, 56), ring(MID, AXIS + 230, 56), ring(MID, AXIS - 230, 56), path((263, AXIS + 36), (457, AXIS + 194))])]
+standing('switch_two_way', two_way)
+standing('switch_two_way_left', flip(two_way))
+# Meters: a letter in a circle.
+def meter(word, *letter):
+    standing(word, [('wire', [h(WW, 130), h(870, E)]), ('body', [ring(MID, AXIS, 370), *letter])])
+meter('voltmeter', path((350, AXIS + 180), (MID, AXIS - 180), (650, AXIS + 180)))
+meter('ammeter', path((350, AXIS - 180), (MID, AXIS + 180), (650, AXIS - 180)), h(400, 600, AXIS - 60))
+meter('ohmmeter', path((320, AXIS - 170), (430, AXIS - 170), (430, AXIS - 80), (330, AXIS - 20, 40), (330, AXIS + 190, 165),
+                       (670, AXIS + 190, 165), (670, AXIS - 20, 40), (570, AXIS - 80), (570, AXIS - 170), (680, AXIS - 170)))
+# Ready-made buzzer, solar cell, compass under a wire.
+standing('buzzer_plus_left', [('wire', [h(WW, 220), h(780, E)]),
+                              ('body', [path((220, AXIS - 150), (220, AXIS + 330, 279), (780, AXIS + 330, 279), (780, AXIS - 150), closed=True)]),
+                              ('fine', [h(50, 150, AXIS + 180), v(AXIS + 130, AXIS + 230, 100)])])
+standing('solar_plus_left', [('wire', [h(WW, 430), h(570, E)]), ('body', [ring(MID, AXIS, 300), v(AXIS - 180, AXIS + 180, 430)]),
+                             ('plate', [v(AXIS - 90, AXIS + 90, 570)]),
+                             ('fine', ray(90, AXIS + 440, 200, -50) + ray(270, AXIS + 470, 200, -50)
+                              + [h(68, 192, AXIS - 190), v(AXIS - 252, AXIS - 128, 130), h(808, 932, AXIS - 190)])])
+c_, s_ = math.cos(math.radians(60)), math.sin(math.radians(60))
+at_ = lambda a, b: (MID + a * c_ - b * s_, AXIS + a * s_ + b * c_)      # along and across the needle
+standing('compass', [('wire', [h(WW, E)]), ('body', [ring(MID, AXIS, 370), path(at_(270, 0), at_(0, 80), at_(-270, 0), at_(0, -80), closed=True)]),
+                     ('plate', [path(at_(0, 0), at_(170, 0))])])
+
 # Letters and figures: they show the word while it is being typed. Capitals only: one glyph
 # answers to both the capital and the small letter. Labels on the cards are not set in this
 # font: they are a layer of normal text over the diagram (encoding.md).

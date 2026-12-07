@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>SE5 · Три цвята правят бяло</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">SE5</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>SE5</b></div>
+      <h1>Три цвята правят бяло</h1>
+      <div class="sub">RGB светодиод с три копчета</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:41pt">
+<pre>┌──┬──┬──┐
+│  {potentiometer_v}  {potentiometer_v}  {potentiometer_v}
+│  {resistor_v}  {resistor_v}  {resistor_v}
+{battery_plus_up}  {led_down}  {led_down}  {led_down}
+│  │  │  │
+└──┴──┴──┘</pre>
+<span class="e" style="--r:2;--c:4.1">10&nbsp;kΩ</span>
+<span class="e" style="--r:2;--c:7.1">10&nbsp;kΩ</span>
+<span class="e" style="--r:2;--c:10.1">10&nbsp;kΩ</span>
+<span class="e" style="--r:3;--c:4">220&nbsp;Ω</span>
+<span class="e" style="--r:3;--c:7">220&nbsp;Ω</span>
+<span class="e" style="--r:3;--c:10">220&nbsp;Ω</span>
+<span class="e" style="--r:4;--c:4.15">ЧЕРВЕНО</span>
+<span class="e" style="--r:4;--c:7.15">ЗЕЛЕНО</span>
+<span class="e" style="--r:4;--c:10.15">СИНЬО</span>
+<span class="in" style="--r:5.5;--c:5.5">ЕДИН СВЕТОДИОД</span>
+</div>
+    <div class="netlist">+ → POT(10k) → 220Ω → LED.R / LED.G / LED.B (три пъти); общ катод → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>В този светодиод има три малки: червен, зелен и син. Имат общо краче за „−“.</p>
+      <p>Всяко копче е кран за един цвят. Окото ти смесва светлината.</p>
+      <p>Екранът на телефона прави същото с милиони малки точки.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Червеното взима около 2&nbsp;V, зеленото и синьото около 3&nbsp;V:</p>
+      <span class="eq">червено: 2.5 / 220 ≈ 11 mA</span>
+      <span class="eq">синьо:   1.5 / 220 ≈ 7 mA</span>
+      <p>Копчето на 10&nbsp;kΩ почти гаси:</p>
+      <span class="eq">2.5 / 10 220 ≈ 0.24 mA</span>
+      <p>Ако всеки цвят има 256 степени, както на екрана:</p>
+      <span class="eq">256³ = 16 777 216 цвята</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>RGB светодиод, общ катод, матов</li>
+        <li>3 × потенциометър 10&nbsp;kΩ</li>
+        <li>3 × резистор 220&nbsp;Ω</li>
+        <li>Топче за пинг-понг или бяла хартия</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">SE5</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>SE5</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Най-дългото краче е общият „−“. Свържи го с „−“ на батерията.</li>
+      <li>Направи първо само червеното: копче, резистор, краче. Провери. После добави другите две.</li>
+      <li>Сложи топчето или хартия над светодиода, за да се смесят цветовете.</li>
+      <li><span>Предположи, после провери какво правят заедно:<span class="fill"><span>червено + зелено</span><span>зелено + синьо</span><span>синьо + червено</span></span></span></li>
+      <li>Пусни и трите. Нагласи копчетата, докато стане бяло.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Всеки цвят има свой резистор. Един общ не стига.</li>
+      <li>Не гледай отблизо в светодиода, когато свети силно.</li>
+      <li>Има и светодиоди с общ „+“. Ако нищо не свети, провери кой е твоят.</li>
+      <li>С уморени батерии синьото и зеленото отслабват първи.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Освети ръката си. Сянката цветна ли е?</li>
+      <li>Направи оранжево, лилаво и розово. Запиши къде са копчетата.</li>
+      <li>Смеси същите цветове с боички. Защо не става бяло?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL5</b> Две едно до друго&nbsp;· <b>EL7</b> Затъмнителят<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>SE6</b> Дистанционното
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>RGB</b> — red, green, blue: червено, зелено, синьо<br>
+      <b>общ катод</b> — едно краче „−“ за трите цвята
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление SE · карта SE5</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

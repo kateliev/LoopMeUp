@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>ST4 · Цветовете на резистора</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">ST4</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>ST4</b></div>
+      <h1>Цветовете на резистора</h1>
+      <div class="sub">таен код от четири ивици</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">КАРТИНКА</span>
+<div class="art">
+<svg width="620" height="125" viewBox="0 0 620 125">
+<path d="M20 50H130M490 50H600" stroke-width="5"/><rect x="130" y="15" width="360" height="70" rx="22" stroke-width="4" fill="#fff"/>
+<path d="M185 17V83M245 17V83M305 17V83M435 17V83" stroke-width="24" stroke-linecap="butt"/><path d="M185 19V81M245 19V81M305 19V81M435 19V81" stroke="#fff" stroke-width="19" stroke-linecap="butt"/>
+<text x="185" y="104">1-ва</text><text x="185" y="119">цифра</text><text x="245" y="104">2-ра</text><text x="245" y="119">цифра</text><text x="305" y="104">колко</text><text x="305" y="119">нули</text><text x="435" y="104">златно</text><text x="435" y="119">(±5 %)</text></svg><div class="tab" style="grid-template-columns:repeat(5,1fr);margin-top:4mm">
+<span><u></u><b>0</b>черно</span>
+<span><u></u><b>1</b>кафяво</span>
+<span><u></u><b>2</b>червено</span>
+<span><u></u><b>3</b>оранжево</span>
+<span><u></u><b>4</b>жълто</span>
+<span><u></u><b>5</b>зелено</span>
+<span><u></u><b>6</b>синьо</span>
+<span><u></u><b>7</b>виолетово</span>
+<span><u></u><b>8</b>сиво</span>
+<span><u></u><b>9</b>бяло</span>
+</div>
+</div>
+    <div class="netlist">червено · червено · кафяво · златно → 2, 2 и една нула → 220 Ω</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Резисторът е твърде малък за цифри. Затова числото му е написано с цветове.</p>
+      <p>Завърти го така, че златната ивица да е отдясно. Чети отляво надясно.</p>
+      <p>Първите две ивици са цифри. Третата казва колко нули да допишеш.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Жълто, виолетово, червено:</p>
+      <span class="eq">47 × 10² = 4700 Ω = 4.7 kΩ</span>
+      <p>Златното значи, че истинската стойност е до 5&nbsp;% встрани. За 220&nbsp;Ω:</p>
+      <span class="eq">220 × 0.05 = 11 Ω</span>
+      <span class="eq">от 209 до 231 Ω</span>
+      <p>Сините резистори често имат 5 ивици: три цифри, после нулите, после точността. 220&nbsp;Ω е:</p>
+      <span class="eq">червено червено черно черно</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Резистори от кутията</li>
+        <li>Цветни моливи</li>
+        <li>Лупа</li>
+        <li>Мултиметър (ST2)</li>
+        <li>Лист и тиксо</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">ST4</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>ST4</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Оцвети квадратчетата на лицевата страна с правилния цвят.</li>
+      <li>Вземи един резистор. Прочети го, запиши числото и провери с мултиметъра.</li>
+      <li>Подреди резисторите от най-малкия до най-големия. Залепи ги на лист с надписи.</li>
+    </ol>
+<div class="tab" style="grid-template-columns:repeat(3,1fr);margin:2mm 0 1mm;font-size:10pt">
+<span><span><b>100&nbsp;Ω</b><br>кафяво, черно, кафяво</span></span>
+<span><span><b>220&nbsp;Ω</b><br>червено, червено, кафяво</span></span>
+<span><span><b>470&nbsp;Ω</b><br>жълто, виолетово, кафяво</span></span>
+<span><span><b>1&nbsp;kΩ</b><br>кафяво, черно, червено</span></span>
+<span><span><b>1.5&nbsp;kΩ</b><br>кафяво, зелено, червено</span></span>
+<span><span><b>4.7&nbsp;kΩ</b><br>жълто, виолетово, червено</span></span>
+<span><span><b>10&nbsp;kΩ</b><br>кафяво, черно, оранжево</span></span>
+<span><span><b>22&nbsp;kΩ</b><br>червено, червено, оранжево</span></span>
+<span><span><b>47&nbsp;kΩ</b><br>жълто, виолетово, оранжево</span></span>
+<span><span><b>68&nbsp;kΩ</b><br>синьо, сиво, оранжево</span></span>
+<span><span><b>100&nbsp;kΩ</b><br>кафяво, черно, жълто</span></span>
+<span><span><b>1&nbsp;MΩ</b><br>кафяво, черно, зелено</span></span>
+</div>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Кафяво, червено и оранжево си приличат. Гледай на дневна светлина. Ако се съмняваш, измери.</li>
+      <li>Мери резистора, когато не е свързан в схема.</li>
+      <li>Една ивица разлика е много: 220&nbsp;Ω и 22&nbsp;kΩ се различават 100 пъти.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Какъв е резисторът с цветовете на твоите любими числа?</li>
+      <li>Игра: един казва цветовете, другият казва числото. Кой е по-бърз?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL3</b> Светлина в една посока&nbsp;· <b>ST2</b><br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>EL7</b> Затъмнителят
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>kΩ</b> — килоом, 1000 Ω<br>
+      <b>MΩ</b> — мегаом, 1 000 000 Ω<br>
+      <b>точност (±5 %)</b> — колко може да се различава
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление ST · карта ST4</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

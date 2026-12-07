@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>EL12 · Молив вместо копче</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">EL12</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL12</b></div>
+      <h1>Молив вместо копче</h1>
+      <div class="sub">резистор, който сам рисуваш</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram">
+<pre>┌{switch_open}─{resistor}─{led_right}─{potentiometer}┐
+│       │
+│       │
+└───{battery_plus_left}───┘</pre>
+<span style="--r:1;--c:2">КЛЮЧЕ</span>
+<span style="--r:1;--c:4">РЕЗИСТОР<br>220&nbsp;Ω</span>
+<span style="--r:1;--c:6">СВЕТОДИОД</span>
+<span style="--r:1;--c:8">ЧЕРТА<br>С МОЛИВ</span>
+<span style="--r:4;--c:5">БАТЕРИЯ 4.5&nbsp;V</span>
+</div>
+    <div class="netlist">BAT.+ → SW → R(220Ω) → LED.anode → LED.cathode → PENCIL → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Графитът в молива пропуска ток, но трудно. Чертата ти е тясна тръба върху хартия.</p>
+      <p>Дълга черта значи дълга тясна тръба и слаба светлина. Къса черта значи ярка светлина.</p>
+      <p>Плъзгаш щипката и правиш това, което прави копчето в EL7.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Съпротивлението расте с дължината и намалява с ширината:</p>
+      <span class="eq">R ~ дължина / ширина</span>
+      <p>Ако 1&nbsp;cm от твоята черта е 2&nbsp;kΩ:</p>
+      <span class="eq">1 cm: 2.5 / 2220 ≈ 1.1 mA</span>
+      <span class="eq">8 cm: 2.5 / 16220 ≈ 0.15 mA</span>
+      <p>Измери твоята черта с мултиметър. При всеки молив числото е различно.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Мек молив (6B или по-мек)</li>
+        <li>Лист хартия</li>
+        <li>Ярък червен светодиод</li>
+        <li>Резистор 220&nbsp;Ω</li>
+        <li>Ключе</li>
+        <li>5 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">EL12</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL12</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Начертай лента, дълга 10&nbsp;cm и широка 1&nbsp;cm. Мини я много пъти и натискай силно. Трябва да лъщи.</li>
+      <li>Закачи едната щипка за края на лентата. Металът трябва да опира в графита.</li>
+      <li>Предположи: къде ще свети най-ярко? Затвори ключето и плъзгай другата щипка по лентата.</li>
+      <li>Много слабо? Мини лентата още веднъж и загаси лампата в стаята.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Остави резистора 220&nbsp;Ω. Когато щипките се доближат или допрат, само той пази светодиода.</li>
+      <li>Графитът цапа. Измий си ръцете.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Начертай тънка и дебела лента с една и съща дължина. Коя свети по-ярко?</li>
+      <li>Изтрий с гума малко парче в средата. Какво стана? Поправи го с молива.</li>
+      <li>Подостри молив от двете страни и закачи щипките за графита. Колко свети?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL6</b> Какво провежда?<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>EL7</b> Затъмнителят<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; чертата може да свири в <b>SO3</b>
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>графит</b> — черният материал в молива, вид въглерод<br>
+      <b>6B</b> — много мек молив с много графит
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление EL · карта EL12</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

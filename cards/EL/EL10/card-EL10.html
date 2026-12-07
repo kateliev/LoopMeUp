@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>EL10 · Не докосвай жицата</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">EL10</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL10</b></div>
+      <h1>Не докосвай жицата</h1>
+      <div class="sub">игра за спокойна ръка</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:38pt">
+<pre>  ┌──{buzzer_plus_left}──┐
+┌─┤     ├──{clips}┐
+│ └─{resistor}─{led_right}─┘   │
+│           │
+└─────{battery_plus_left}─────┘</pre>
+<span class="in" style="--r:1.75;--c:6">ЗУМЕР</span>
+<span style="--r:3;--c:5">220&nbsp;Ω</span>
+<span style="--r:3;--c:7.2">СВЕТОДИОД</span>
+<span style="--r:2;--c:12">ХАЛКА<br>И ЖИЦА</span>
+<span style="--r:5;--c:7">БАТЕРИЯ 4.5&nbsp;V</span>
+</div>
+    <div class="netlist">BAT.+ → (BUZZER ∥ R(220Ω) → LED) → LOOP … WIRE → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Халката и кривата жица са двете половини на едно ключе.</p>
+      <p>Докоснат ли се, мостът се спуска. Зумерът писка и светодиодът светва.</p>
+      <p>Целта е да минеш от единия край до другия, без мостът да се спусне.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Двата клона са успоредни (EL5). Всеки получава 4.5&nbsp;V, а токовете се събират:</p>
+      <span class="eq">LED: 2.5 / 220 ≈ 11 mA</span>
+      <span class="eq">зумер: например 30 mA</span>
+      <span class="eq">общо: 11 + 30 = 41 mA</span>
+      <p>Докато не докосваш, токът е 0. Затова играта не хаби батериите.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>1&nbsp;m твърда гола жица (1.5–2&nbsp;mm)</li>
+        <li>Активен зумер 3–5&nbsp;V</li>
+        <li>Светодиод и резистор 220&nbsp;Ω</li>
+        <li>Дъсчица или кутия от обувки</li>
+        <li>Тиксо</li>
+        <li>7 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">EL10</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL10</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Огъни две трети от жицата като змия с планини и долини. От останалата направи халка около 3&nbsp;cm с дръжка.</li>
+      <li>Нанижи халката на змията. После закрепи двата края на змията за кутията.</li>
+      <li>Увий тиксо около двата края. Там халката почива, без да писка.</li>
+      <li>Свържи както е на схемата: едното кабелче е на халката, другото е на змията. Дръжката увий с тиксо.</li>
+      <li><span>Играйте по три пъти. Брой всяко писукане:<span class="fill"><span>играч 1</span><span>играч 2</span><span>играч 3</span></span></span></li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Краищата на жицата са остри. Завий ги и ги увий с тиксо. Пази очите.</li>
+      <li>Само с нашата батерия.</li>
+      <li>Провери, че „+“ и „−“ на зумера и светодиода са правилно.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Направи халката по-малка. Колко по-трудно е?</li>
+      <li>Махни зумера и играйте тихо, само със светлината.</li>
+      <li>Добави паметта от TR2: едно докосване и лампичката остава да свети.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL5</b> Две едно до друго&nbsp;· <b>EL9</b><br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; <b>TR2</b> Веригата, която помни&nbsp;· <b>BI5</b> Игра на рефлекси
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>успоредно</b> — два пътя един до друг<br>
+      <b>контакт</b> — място, където два метала се допират
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление EL · карта EL10</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

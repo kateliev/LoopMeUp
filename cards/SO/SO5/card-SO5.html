@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>SO5 · Говорител от чашка</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">SO5</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SO · Звук</b>&nbsp;/&nbsp;<b>SO5</b></div>
+      <h1>Говорител от чашка</h1>
+      <div class="sub">намотка, магнит и пластмасова чаша</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:46pt">
+<pre>┌{clips}──{resistor}──{coil}┐
+│       │
+│       │
+└───{battery_plus_left}───┘</pre>
+<span style="--r:1;--c:2">ЩИПКИ</span>
+<span style="--r:1;--c:5">РЕЗИСТОР<br>100&nbsp;Ω</span>
+<span style="--r:1;--c:8">НАМОТКА<br>НА ЧАШАТА</span>
+<span style="--r:4;--c:5">БАТЕРИЯ 4.5&nbsp;V</span>
+</div>
+    <div class="netlist">BAT.+ → PROBE1 … PROBE2 → R(100Ω) → COIL → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Намотката е залепена за дъното на чашата, а магнитът стои до нея.</p>
+      <p>Пуснеш ли ток, магнитът дърпа или бута намотката. Дъното мърда и бута въздуха.</p>
+      <p>Чашата е мембраната. Така е направен всеки говорител вкъщи.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>100 навивки с диаметър 3&nbsp;cm са около 9.4&nbsp;m жица. При 0.2&nbsp;mm един метър е 0.55&nbsp;Ω:</p>
+      <span class="eq">R = 9.4 × 0.55 ≈ 5 Ω</span>
+      <p>С резистора токът е:</p>
+      <span class="eq">I = 4.5 / 105 ≈ 43 mA</span>
+      <p>Силата при магнитно поле 0.1&nbsp;T:</p>
+      <span class="eq">F = B × I × L</span>
+      <span class="eq">0.1 × 0.043 × 9.4 ≈ 0.04 N</span>
+      <p>Това е колкото тежат 4 грама.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Тънка пластмасова чаша</li>
+        <li>10&nbsp;m лакирана жица 0.2&nbsp;mm</li>
+        <li>Силен плосък магнит</li>
+        <li>Резистор 100&nbsp;Ω</li>
+        <li>Метална пила</li>
+        <li>Тиксо, шкурка</li>
+        <li>4 × кабелче с крокодилче</li>
+        <li>За музика: усилвател PAM8403</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">SO5</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SO · Звук</b>&nbsp;/&nbsp;<b>SO5</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Навий 100 навивки около нещо кръгло, широко 3&nbsp;cm. Свали намотката, стегни я с тиксо и изстържи краищата.</li>
+      <li>Залепи я отвън на дъното на чашата. Сложи магнита на масата и дръж чашата над него, намотката на 1–2&nbsp;mm от магнита.</li>
+      <li>Свържи както е на схемата. Допри щипките. Чуваш ли щрак?</li>
+      <li>Закачи едната щипка за пилата и плъзгай другата по резките, както в SO1.</li>
+      <li>С възрастен: махни батерията, резистора и щипките. Закачи намотката за единия изход на усилвателя, пусни тиха музика и бавно усилвай.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Не слагай магнити в устата! Глътнати магнити са много опасни — веднага на 112.</li>
+      <li>Не закачай намотката право за телефон или за чип 555. Тя иска твърде много ток.</li>
+      <li>Двете жици отиват на „+“ и „−“ на един и същ изход на усилвателя, никога на „земя“.</li>
+      <li>Ако намотката се затопли, намали звука.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Смени чашата с картонена кутия, чиния или балон. Кое свири най-силно?</li>
+      <li>Обърни магнита. Чува ли се разлика?</li>
+      <li>Закачи намотката за мултиметър с обхват mV~ и почукай по чашата. Прави ли ток? Това е микрофон.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>SO1</b> Щрак и тон&nbsp;· <b>MO3</b><br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; <b>TR3</b> Усилвателят
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>мембрана</b> — тънката част, която бута въздуха<br>
+      <b>усилвател</b> — прави слабия сигнал силен
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление SO · карта SO5</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

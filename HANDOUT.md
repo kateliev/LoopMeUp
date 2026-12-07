@@ -4,7 +4,7 @@ State on 2026-12-07. Read this first, then `CONVENTIONS.md`, `docs/card-spec.md`
 
 ## The project
 Electronics cards in Bulgarian for a child (8+), printed on A4 with a home black-and-white laser.
-52 cards in 10 strands: EL MO TI SO TR RA SE LO BI MB. Open `cards/index.html`.
+69 cards in 11 strands: ST EL MO TI SO TR RA SE LO BI MB. Open `cards/index.html`.
 The circuits are typed in our own font (`{lamp}`, `{resistor}`, wires as `─ │ ┌ ┐ └ ┘`).
 
 Vassil owns the project, is a type designer and knows FontLab well. He writes in Bulgarian or
@@ -12,42 +12,17 @@ English: answer in the language of his last message. He likes simple circuits wi
 (he sent back a 15-transistor calculator; the 5-transistor one was right).
 For the lesson work so far he asked to commit, merge into `main` and push after each stage.
 
-## Your job: 17 new cards
-Vassil approved all of them. The order is a suggestion. IDs are proposals.
-
-### New strand `ST · Първи стъпки` (put it first in `ORDER`)
-| Card | What | Notes |
-| --- | --- | --- |
-| ST1 | Лимонова батерия | Copper coin or wire + galvanised nail, about 0.9 V per lemon, far below 1 mA. 3-4 in series for a bright red LED, **no resistor**. Do not eat the lemon after. |
-| ST2 | Мултиметърът | V, Ω, continuity, mA. Warn: never the A/mA socket across a battery, never a wall socket. |
-| ST3 | Не работи! Какво сега? | Checklist: battery, direction, contact, resistor, short. May become the most used card. |
-| ST4 | Цветовете на резистора | Colour code. The print is black and white: write the colour names. Values we use: 100, 220, 470, 1k, 1.5k, 4.7k, 10k, 22k, 47k, 68k, 100k, 1M. |
-
-### Next to existing strands
-| Card | What | Notes |
-| --- | --- | --- |
-| MO8 | Компасът и жицата | Comes before MO3. Keep the lamp in the loop (about 0.3 A). Keep the strong magnets away from the compass. |
-| MO9 | Мотор, който сам навиваш | Coil, two safety pins, magnet, **one** 1.5 V cell. Scrape the enamel off only half of one end. The coil is nearly a short circuit: seconds only, it gets hot. |
-| MO10 | Реле | MO3 coil + contact. One circuit switches another. MO4's `{strip}` + `{magnet_up}` can be a model. |
-| EL8 | Стълбищна лампа | Two 2-way switches (the ones from BI6). Leads to LO6. Needs a 2-way switch symbol with 3 terminals. |
-| EL9 | Телеграф с Морз | Button, buzzer, long wire, for two players. Use a ready-made 3-5 V active buzzer: MO4 may not work. Print the Morse table (Bulgarian). |
-| EL10 | Не докосвай жицата | Wire-loop game. LED or lamp and buzzer. |
-| EL11 | Викторина | Question and answer contacts behind cardboard. |
-| EL12 | Молив вместо копче | Graphite line (soft pencil, 6B) as a resistor. Keep the 220 Ω. |
-| EL13 | Слънчева клетка | Runs a motor. A normal toy motor needs far more current than a small cell gives: name a low-current solar motor. |
-| EL14 | Статично електричество | Balloon, hair, paper. No circuit: the front needs a picture or a space to draw. |
-| SO5 | Говорител от чашка | Coil, magnet, plastic cup. Drive it from something that can give the current: not from a phone output, not straight from a CMOS 555. |
-| SE5 | Три цвята правят бяло | RGB LED, 3 potentiometers, a resistor per colour. Blue and green need about 3 V. |
-| SE6 | Дистанционното | A phone camera sees the infrared (front cameras often better). Then a phototransistor or a 38 kHz receiver with an LED. |
-
-`MO10` and `EL10` have two-digit numbers: the sorting in `finish()` (by text) and the width of the
-ID block need a look.
-
-**The contents page is full.** 17 more rows need a second page or three columns.
+## Where things stand
+The 17 cards that Vassil approved (ST1-ST4, EL8-EL14, MO8-MO10, SO5, SE5, SE6) are built.
+Not built on the table yet. Choices to know about:
+- MO10 is a coil around the reed switch of MO5, not the strip of MO4: 45 ampere-turns against 10-30 needed.
+- SO5 clicks from the battery through 100 Ω; music needs a small amplifier (PAM8403).
+- SE6 uses a 38 kHz receiver (TSOP38238), not a phototransistor.
+- The contents have two pages: `PAGES` in `tool/cards.py`.
 
 Do not make cards with mains voltage, electrolysis of salt water (chlorine) or burning steel wool.
 
-Vassil said "not yet" to a shopping list for all cards, in the three kit tiers. Ask again after this.
+Next: Vassil said "not yet" to a shopping list for all cards, in the three kit tiers. Ask again.
 
 ## How to make a card
 ```python
@@ -71,6 +46,8 @@ finish()
 
 - Label classes: none = under the tile, `e` / `w` = beside a standing part, `in` = centred on a point
   (fractions allowed), `pin`, `chip`.
+- `art=` puts a picture (SVG) or table under the diagram, or in its place when the rows are `[]`.
+  `extra=` puts a table after the steps of `Задача` (EL9, ST4).
 - In `Задача` and `Части` the list items are grids: text mixed with `<b>` breaks apart. Wrap it in one `<span>`.
 - **The HTML is the source after it is written.** Do not run `card()` again for a card that may have
   been corrected by hand. `cards/*/exercises-*.md` does not update the cards.
@@ -98,8 +75,7 @@ Tokens are lowercase words in braces, in `rlig`. Letters a-z and figures show th
 - **Nothing has been built on the table yet.** BI6 and BI7 were simulated; the others were only calculated.
 - Least certain: MO3 (weak magnet with the lamp in the loop), MO4 (may not buzz), MO6 (needs fast
   spinning), SO4, RA2 (needs a station nearby; the motor test always gives it something to hear).
+- New and uncertain: ST1 (dim, needs a dark room), EL12 (depends on the pencil), MO9 (needs patience), EL13 (needs real sun).
 - Vassil has not yet read all the Bulgarian text.
-- `cards/EL/exercises-EL.md`, EL7, still suggests a motor on the potentiometer. That can burn it.
-  The card does not say it. The line should go.
 - The optional TI3b (two-transistor blinker) in `docs/curriculum-toc.md` was never made.
 - Old local branches are all merged and can be deleted.

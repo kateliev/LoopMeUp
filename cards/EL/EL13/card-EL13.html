@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>EL13 · Слънчева клетка</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">EL13</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL13</b></div>
+      <h1>Слънчева клетка</h1>
+      <div class="sub">мотор без батерия</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram">
+<pre>┌───{motor}───┐
+│       │
+│       │
+└───{solar_plus_left}───┘</pre>
+<span style="--r:1;--c:5">СОЛАРЕН МОТОР</span>
+<span style="--r:4;--c:5">СЛЪНЧЕВА КЛЕТКА 2&nbsp;V</span>
+</div>
+    <div class="netlist">SOLAR.+ → MOTOR → SOLAR.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Слънчевата клетка е помпа, която светлината задвижва.</p>
+      <p>Повече светлина значи повече ток. Сложиш ли ръка отгоре, помпата спира.</p>
+      <p>Обикновеният мотор е твърде жаден за малка клетка. Затова ползваме мотор, който пие малко.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>На силно слънце клетка 2&nbsp;V, 150&nbsp;mA дава най-много:</p>
+      <span class="eq">P = 2 × 0.15 = 0.3 W</span>
+      <p>Соларният мотор се върти с около 20–30&nbsp;mA. Обикновеният взима 200&nbsp;mA и повече:</p>
+      <span class="eq">200 mA > 150 mA</span>
+      <p>В облачен ден светлината е например 10 пъти по-малко:</p>
+      <span class="eq">150 / 10 = 15 mA</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Слънчева клетка 2&nbsp;V, поне 150&nbsp;mA</li>
+        <li>Соларен мотор (например RF-300, тръгва под 1&nbsp;V)</li>
+        <li>Лек картонен диск</li>
+        <li>2 × кабелче с крокодилче</li>
+        <li>Слънце</li>
+        <li>Мултиметър</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">EL13</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL13</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Нарисувай спирала на картонения диск и го сложи на оста на мотора.</li>
+      <li>Свържи както е на схемата и излез на слънце. Не тръгва ли? Бутни диска леко с пръст.</li>
+      <li>Предположи: какво ще стане, ако закриеш половината клетка? Пробвай.</li>
+      <li><span>Измери напрежението на клетката без мотора и запиши:<span class="fill"><span>на слънце</span><span>на сянка</span><span>под лампа</span></span></span></li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Не гледай към слънцето, дори за малко!</li>
+      <li>Не събирай слънцето с лупа или огледало върху клетката. Може да се запали или да се пръсне.</li>
+      <li>Клетката е крехка. Не я огъвай. На слънце се нагрява.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Наклони клетката. При какъв ъгъл моторът е най-бърз?</li>
+      <li>Размени двете кабелчета. Какво прави дискът?</li>
+      <li>Свържи две клетки в редица, после успоредно. Кога е по-бързо?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>MO1</b> Въртележката<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>MO7</b> Моторът наобратно<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; <b>SE1</b> Нощната лампа
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>слънчева клетка</b> — превръща светлината в ток<br>
+      <b>соларен мотор</b> — мотор, който тръгва с малко ток
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление EL · карта EL13</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

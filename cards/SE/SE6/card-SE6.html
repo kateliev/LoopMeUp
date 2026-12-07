@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>SE6 · Дистанционното</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">SE6</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>SE6</b></div>
+      <h1>Дистанционното</h1>
+      <div class="sub">светлина, която окото не вижда</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:44pt">
+<pre>┌─┬────┐
+│ {resistor_v}    │
+│ {led_down}  {chip_tl}{chip_h}{pin_top}{chip_tr}
+{battery_plus_up} └──{pin_left}  {chip_v}
+│    {chip_bl}{chip_h}{pin_bottom}{chip_br}
+└──────┘</pre>
+<span class="e" style="--r:2;--c:3">1&nbsp;kΩ</span>
+<span class="e" style="--r:3;--c:3.3">СВЕТО-<br>ДИОД</span>
+<span class="in" style="--r:4;--c:7.75">ПРИЕМНИК<br>38&nbsp;kHz</span>
+<span class="pin" style="--r:3.42;--c:8">3</span>
+<span class="pin" style="--r:4;--c:6.42">1</span>
+<span class="pin" style="--r:4.58;--c:8">2</span>
+</div>
+    <div class="netlist">TSOP38238: 3 → +; 2 → −; + → 1k → LED.anode → LED.cathode → 1 (OUT)</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Дистанционното има светодиод, който свети с невидим цвят. Нарича се инфрачервен.</p>
+      <p>Натискаш бутон и той мига много бързо, като телеграф. Всеки бутон има свой код.</p>
+      <p>Приемникът вижда мигането и дърпа водата през твоя светодиод. Така невидимото става видимо.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Светлината мига 38&nbsp;000 пъти в секунда. Едно мигане трае:</p>
+      <span class="eq">T = 1 / 38000 ≈ 26 µs</span>
+      <p>Приемникът пуска само този ритъм. Затова слънцето и лампите не го лъжат лесно.</p>
+      <p>Когато вижда код, краче 1 пада почти до 0&nbsp;V:</p>
+      <span class="eq">I = (4.5 − 2) / 1000 = 2.5 mA</span>
+      <p>Приемникът търпи до 5&nbsp;mA. Затова резисторът е 1&nbsp;kΩ, а не 220&nbsp;Ω.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Дистанционно</li>
+        <li>Телефон с камера</li>
+        <li>Приемник TSOP38238 (или TSOP4838)</li>
+        <li>Ярък червен светодиод</li>
+        <li>Резистор 1&nbsp;kΩ</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">SE6</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>SE6</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Насочи дистанционното към камерата на телефона и натисни бутон. Виждаш ли светлинка на екрана? Ако не, пробвай с предната камера.</li>
+      <li>Погледни дистанционното само с очи. Вижда ли се нещо?</li>
+      <li>Провери крачетата в листа на приемника. При TSOP38238 с лице към теб отляво надясно са: 1 изход, 2 „−“, 3 „+“.</li>
+      <li>Свържи както е на схемата и включи. Насочи дистанционното към приемника и натисни.</li>
+      <li>Предположи: ще работи ли през хартия? През ръка? Отразено от стената? Пробвай.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Обърнат приемник изгаря. При другите видове крачетата са подредени различно. Виж листа му.</li>
+      <li>Първо свържи всичко, после батерията. Ако нещо се нагрява, изключи веднага.</li>
+      <li>Не сменяй резистора 1&nbsp;kΩ с по-малък.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>От колко метра работи? Измери.</li>
+      <li>Еднакво ли мига светодиодът при различните бутони? А ако държиш бутона?</li>
+      <li>Не работи ли дистанционното у вас? Вече знаеш как да го провериш.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL9</b> Телеграф с Морз&nbsp;· <b>SE5</b><br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; <b>MB2</b> То усеща
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>инфрачервено</b> — светлина „под червеното“, невидима за окото<br>
+      <b>приемник</b> — част, която чака сигнал<br>
+      <b>38&nbsp;kHz</b> — 38 000 мигания в секунда
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление SE · карта SE6</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

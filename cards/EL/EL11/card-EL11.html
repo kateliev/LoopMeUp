@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>EL11 · Викторина</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">EL11</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL11</b></div>
+      <h1>Викторина</h1>
+      <div class="sub">табло, което знае отговорите</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:44pt">
+<pre>┌{resistor}──{led_right}──{clips}┐
+│       │
+└───{battery_plus_left}───┘</pre>
+<span style="--r:1;--c:2">220&nbsp;Ω</span>
+<span style="--r:1;--c:5">СВЕТОДИОД</span>
+<span style="--r:1;--c:8">ЩИПКИ</span>
+<span style="--r:3;--c:5">БАТЕРИЯ 4.5&nbsp;V</span>
+</div>
+<div class="art">
+<svg width="520" height="150" viewBox="0 0 520 150" style="--t:22px"><rect x="4" y="4" width="512" height="142" stroke-width="3"/>
+<g stroke-dasharray="7 7"><path d="M180 30L340 75M180 75L340 120M180 120L340 30"/></g>
+<g fill="#fff" stroke-width="3"><circle cx="180" cy="30" r="9"/><circle cx="180" cy="75" r="9"/><circle cx="180" cy="120" r="9"/><circle cx="340" cy="30" r="9"/><circle cx="340" cy="75" r="9"/><circle cx="340" cy="120" r="9"/></g>
+<text x="90" y="35">2 + 3</text><text x="90" y="80">4 + 4</text><text x="90" y="125">3 × 3</text><text x="430" y="35">9</text><text x="430" y="80">5</text><text x="430" y="125">8</text></svg>
+</div>
+    <div class="netlist">BAT.+ → R(220Ω) → LED → PROBE1 … въпрос → скрита жица → отговор … PROBE2 → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Отгоре е уредът от EL6. Отдолу е таблото. Пунктирът са жиците, скрити отзад.</p>
+      <p>Всеки въпрос има тайна жица до своя отговор.</p>
+      <p>Допреш ли правилната двойка, жицата затваря моста и светва. Грешната двойка няма път.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>При 3 въпроса и 3 отговора можеш да свържеш жиците по:</p>
+      <span class="eq">3 × 2 × 1 = 6 начина</span>
+      <p>При 6 въпроса:</p>
+      <span class="eq">6 × 5 × 4 × 3 × 2 × 1 = 720</span>
+      <p>Колко е шансът да познаеш един въпрос наслуки?</p>
+      <span class="eq">1 / 6 ≈ 17 %</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Светодиод и резистор 220&nbsp;Ω</li>
+        <li>Картон</li>
+        <li>12 метални сплит-щифта или кламера</li>
+        <li>6 изолирани жички</li>
+        <li>Тиксо</li>
+        <li>4 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">EL11</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL11</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Напиши 6 въпроса отляво и 6 отговора отдясно, но разбъркани.</li>
+      <li>До всеки въпрос и отговор забоди по един щифт през картона.</li>
+      <li>Отзад свържи всеки въпрос с верния отговор с изолирана жичка. Голи са само краищата ѝ.</li>
+      <li>Допри двете щипки една до друга. Светва ли? Сега провери всички двойки.</li>
+      <li>Дай таблото на някого. Едната щипка е на въпроса, другата на отговора.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Жиците отзад се кръстосват. Трябва да са изолирани, иначе таблото ще лъже.</li>
+      <li>Не махай резистора.</li>
+      <li>Щифтовете са остри отзад. Залепи втори картон.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Добави активен зумер успоредно на резистора и светодиода. Верният отговор писука.</li>
+      <li>Как ще направиш въпрос с два верни отговора?</li>
+      <li>Направи таблото със сменяеми листове. Защо играчът скоро ще запомни местата?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL6</b> Какво провежда?<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; <b>LO4</b> Чипът го прави
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>изолация</b> — пластмасата около жицата, която спира тока<br>
+      <b>щифт</b> — метално карфиче с две крачета
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление EL · карта EL11</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

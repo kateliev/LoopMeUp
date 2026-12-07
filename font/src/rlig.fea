@@ -68,4 +68,12 @@ feature rlig { # words, written by draw.py
     sub braceleft S U P P L Y underscore P L U S braceright by supply_plus;
     sub braceleft S U P P L Y underscore M I N U S braceright by supply_minus;
     sub braceleft I N P U T underscore S W I T C H braceright by input_switch;
+    sub braceleft S W I T C H underscore T W O underscore W A Y braceright by switch_two_way;
+    sub braceleft S W I T C H underscore T W O underscore W A Y underscore L E F T braceright by switch_two_way_left;
+    sub braceleft V O L T M E T E R braceright by voltmeter;
+    sub braceleft A M M E T E R braceright by ammeter;
+    sub braceleft O H M M E T E R braceright by ohmmeter;
+    sub braceleft B U Z Z E R underscore P L U S underscore L E F T braceright by buzzer_plus_left;
+    sub braceleft S O L A R underscore P L U S underscore L E F T braceright by solar_plus_left;
+    sub braceleft C O M P A S S braceright by compass;
 } rlig;

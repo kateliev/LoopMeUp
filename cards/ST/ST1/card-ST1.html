@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>ST1 · Лимонова батерия</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">ST1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>ST1</b></div>
+      <h1>Лимонова батерия</h1>
+      <div class="sub">ток от лимони, без батерия</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:44pt">
+<pre>┌────{led_right}────┐
+│         │
+│         │
+└─{cell_plus_left}─{cell_plus_left}─{cell_plus_left}─{cell_plus_left}─┘</pre>
+<span style="--r:1;--c:6">ЧЕРВЕН СВЕТОДИОД</span>
+<span style="--r:4;--c:6">4 ЛИМОНА В РЕДИЦА</span>
+<span class="in" style="--r:3.2;--c:6">„+“ = МЕД&nbsp;&nbsp;&nbsp;„−“ = ПИРОН</span>
+</div>
+    <div class="netlist">LEMON1.Cu(+) → LED.anode → LED.cathode → LEMON4.Zn(−); LEMON1.Zn → LEMON2.Cu и така нататък</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Батерията не е вълшебна кутия. Трябват два различни метала и кисел сок между тях.</p>
+      <p>Пиронът е покрит с цинк. Той бавно се разтваря в сока и така се появява напор. Токът тръгва от медта, минава през светодиода и се връща в пирона.</p>
+      <p>Един лимон бута слабо. Наредиш ли ги един след друг, напорът им се събира.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Един лимон дава около 0.9&nbsp;V. В редица напреженията се събират:</p>
+      <span class="eq">U = 4 × 0.9 = 3.6 V</span>
+      <p>Но сокът е много тясна тръба. Щом светодиодът се включи, напрежението пада до около 1.7&nbsp;V, а токът е например:</p>
+      <span class="eq">I ≈ 0.1 mA</span>
+      <p>В EL3 токът е 11&nbsp;mA:</p>
+      <span class="eq">11 / 0.1 = 110 пъти повече</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>4 лимона</li>
+        <li>4 поцинковани пирона</li>
+        <li>4 парчета дебела медна жица или монети от 5 цента</li>
+        <li>Ярък червен светодиод</li>
+        <li>5 × кабелче с крокодилче</li>
+        <li>Мултиметър (ако имаш)</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">ST1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>ST1</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Натискай и търкаляй лимоните по масата, за да пуснат сок вътре.</li>
+      <li>Във всеки лимон забий пирон и медна жица на 2&nbsp;cm един от друг. Вътре не бива да се допират.</li>
+      <li>Свържи пирона на всеки лимон с медта на следващия. Накрая остават една свободна мед и един свободен пирон.</li>
+      <li>Предположи: колко лимона трябват, за да светне? Закачи дългото краче на светодиода към медта, а късото към пирона.</li>
+      <li>Загаси лампата в стаята и гледай светодиода отблизо.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Не яж лимоните след опита! В сока има разтворен метал. Изхвърли ги.</li>
+      <li>Тук няма резистор, защото лимоните са слаби. С истинска батерия светодиодът винаги е с резистор.</li>
+      <li>Пироните и жицата са остри. Забивай ги към масата, не към ръката си. Накрая измий ръцете си.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Махни един лимон. Още ли свети? А с два?</li>
+      <li>Пробвай картоф, ябълка или чашка с оцет.</li>
+      <li>Забий два еднакви пирона в един лимон. Има ли напрежение? Защо?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>EL1</b> Първа светлина<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; <b>ST2</b> Мултиметърът&nbsp;· <b>EL4</b> Две поред
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>електрод</b> — металът, който влиза в сока<br>
+      <b>електролит</b> — течност, която провежда ток<br>
+      <b>поцинкован</b> — покрит с цинк
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление ST · карта ST1</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

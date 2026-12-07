@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>MO9 · Мотор, който сам навиваш</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">MO9</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>MO9</b></div>
+      <h1>Мотор, който сам навиваш</h1>
+      <div class="sub">намотка, игли и магнит</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">КАРТИНКА</span>
+<div class="art">
+<svg width="640" height="257" viewBox="0 0 560 225"><g stroke-width="4"><rect x="150" y="140" width="250" height="62" rx="8"/><rect x="400" y="157" width="12" height="28"/><rect x="225" y="122" width="100" height="18"/></g>
+<g stroke-width="3"><path d="M143 200V75M419 200V75"/><circle cx="143" cy="62" r="12"/><circle cx="419" cy="62" r="12"/><circle cx="275" cy="62" r="42"/><circle cx="275" cy="62" r="37"/><circle cx="275" cy="62" r="32"/><path d="M110 62H233M317 62H452"/></g>
+<path d="M352 40a10 22 0 1 1-8 40m10 4l-10-4 5-10"/>
+<text x="275" y="178">БАТЕРИЯ 1.5 V</text><text x="165" y="178" style="--t:24px">−</text><text x="385" y="178" style="--t:24px">+</text><text x="275" y="14">НАМОТКА</text><text x="370" y="118">МАГНИТ</text>
+<text x="70" y="130">БЕЗОПАСНА</text><text x="70" y="147">ИГЛА</text><text x="490" y="130">БЕЗОПАСНА</text><text x="490" y="147">ИГЛА</text><text x="65" y="25">изстъргано</text><text x="65" y="42">цялото</text><text x="500" y="25">изстъргано</text><text x="500" y="42">само отгоре</text></svg>
+</div>
+    <div class="netlist">CELL(1.5V).+ → PIN1 → COIL → PIN2 → CELL.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Намотката с ток е магнит. Големият магнит я бута и тя се завърта.</p>
+      <p>Ако бута през цялото време, тя ще спре на половината път. Затова единият край е изстърган само наполовина.</p>
+      <p>Половин оборот има ток и бутане. Другата половина намотката лети сама.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>15 навивки около батерия AA са около 0.75&nbsp;m жица. При 0.5&nbsp;mm един метър е 0.09&nbsp;Ω:</p>
+      <span class="eq">R = 0.75 × 0.09 ≈ 0.07 Ω</span>
+      <p>Това е почти късо съединение. С батерията и контактите общо е например 0.5&nbsp;Ω:</p>
+      <span class="eq">I = 1.5 / 0.5 = 3 A</span>
+      <span class="eq">P = 1.5 × 3 = 4.5 W</span>
+      <p>Затова всичко загрява за секунди.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Една алкална батерия AA 1.5&nbsp;V</li>
+        <li>1&nbsp;m лакирана жица 0.5&nbsp;mm</li>
+        <li>2 големи безопасни игли</li>
+        <li>Плосък магнит</li>
+        <li>Шкурка</li>
+        <li>Тиксо или дебел ластик</li>
+      </ul>
+      <div class="tier1">Ниво 1 — без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">MO9</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>MO9</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Направи го с възрастен. Навий 15 навивки около батерията и ги свали. Остави по 4&nbsp;cm прав край от двете страни и увий всеки край веднъж около намотката.</li>
+      <li>Изстържи единия край целия, от всички страни.</li>
+      <li>Дръж намотката изправена, като колело. На другия край изстържи само горната половина.</li>
+      <li>Закрепи иглите за двата края на батерията с ластик. Сложи магнита отгоре.</li>
+      <li>Пъхни краищата в ушите на иглите. Бутни намотката леко. Не тръгва? Бутни я наобратно.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Намотката и иглите парят! Пускай за 5–10 секунди, после извади намотката. Не оставяй мотора сам.</li>
+      <li>Само една алкална батерия 1.5&nbsp;V. Никога акумулаторна, литиева или кутийката 3×AA.</li>
+      <li>Не слагай магнити в устата! Глътнати магнити са много опасни — веднага на 112.</li>
+      <li>Иглите са остри. Затвори ги, преди да ги закрепиш.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Обърни магнита. Накъде се върти сега?</li>
+      <li>Направи намотка с 10 и с 25 навивки. Коя е по-бърза?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>MO1</b> Въртележката&nbsp;· <b>MO3</b> Електромагнитът<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>MO6</b> Динамо
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>ротор</b> — частта, която се върти<br>
+      <b>комутатор</b> — контактът, който включва и изключва тока при въртене
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление MO · карта MO9</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

@@ -13,9 +13,9 @@ R = REPO / 'cards'
 sys.path.insert(0, str(REPO / 'tool'))
 import check_diagrams
 BASE = (R / 'EL/EL1/card-EL1.html').read_bytes().decode('utf-8').replace('\r\n', '\n')
-STRANDS = {'MO': 'Движение и магнетизъм', 'TI': 'Време и заряд', 'SO': 'Звук', 'SE': 'Сетива', 'TR': 'Транзистор', 'RA': 'Радио', 'LO': 'Логика', 'BI': 'Двоично броене',
+STRANDS = {'ST': 'Първи стъпки', 'EL': 'Електричество', 'MO': 'Движение и магнетизъм', 'TI': 'Време и заряд', 'SO': 'Звук', 'SE': 'Сетива', 'TR': 'Транзистор', 'RA': 'Радио', 'LO': 'Логика', 'BI': 'Двоично броене',
            'MB': 'micro:bit'}
-ORDER = ['EL', 'MO', 'TI', 'SO', 'TR', 'RA', 'SE', 'LO', 'BI', 'MB']
+PAGES = [['ST', 'EL', 'MO', 'TI', 'SO'], ['TR', 'RA', 'SE', 'LO', 'BI', 'MB']]      # the two contents pages
 # One character per tile in the rows of card(); anything else (wires, space) is used as it is.
 SHORT = dict(L='lamp', R='resistor', P='potentiometer', s='switch_open', S='switch_closed', c='clips', b='battery_plus_left', M='motor', e='reed_open',
              K='coil', u='button', C='capacitor', E='electrolytic_plus_left', D='diode_right', Z='speaker', z='piezo', Q='npn', N='npn_left', O='light_sensor',
@@ -24,7 +24,9 @@ SHORT = dict(L='lamp', R='resistor', P='potentiometer', s='switch_open', S='swit
 SHORT.update({'>': 'led_right', '<': 'led_left', '╫': 'hop', '{': 'inputs', '&': 'gate_and', '%': 'gate_nand', '+': 'gate_or', '-': 'gate_nor', '#': 'gate_xor',
               '!': 'gate_not', '1': 'chip_tl', '2': 'chip_tr', '3': 'chip_bl', '4': 'chip_br', '=': 'chip_h', 'I': 'chip_v', '(': 'pin_left', ')': 'pin_right',
               "'": 'pin_top', ',': 'pin_bottom', 'F': 'strip', 'H': 'magnet_up', 'Y': 'antenna', 'G': 'ground', 'V': 'capacitor_variable_v',
-              'f': 'earphone_v', 'B': 'battery_plus_right', 'i': 'input_switch'})
+              'f': 'earphone_v', 'B': 'battery_plus_right', 'i': 'input_switch',
+              'X': 'switch_two_way', 'J': 'switch_two_way_left', 'W': 'voltmeter', 'A': 'ammeter', '0': 'ohmmeter', '9': 'buzzer_plus_left',
+              'h': 'solar_plus_left', 'd': 'compass', '5': 'cell_plus_left'})
 PREV, NEXT, LATER = 'преди&nbsp;◂', 'следва&nbsp;▸', 'по-късно&nbsp;▸'
 T1, T2, T3 = 'Ниво 1 — само с кабелчета, без макетна платка.', 'Ниво 2 — на макетна платка.', 'Ниво 3 — micro:bit и кабелчета.'
 BOX, BAT = 'Кутийка 3×AA (4.5&nbsp;V) + батерии', 'БАТЕРИЯ 4.5&nbsp;V'
@@ -49,9 +51,10 @@ def items(tag, rows, pad):
     return out
 
 
-def card(id, title, sub, rows, labels, net, words, maths, parts, task, care, more, tree, gloss, tile=54, pins=(), tier=T1, opt=False):
+def card(id, title, sub, rows, labels, net, words, maths, parts, task, care, more, tree, gloss, tile=54, pins=(), tier=T1, opt=False, art='', extra=''):
+    """art: HTML (a picture) under the diagram; with rows=[] it replaces the diagram. extra: HTML after the steps of Задача."""
     s = BASE
-    width = max(map(len, rows))
+    width = max(map(len, rows), default=0)
     assert all(len(r.rstrip()) <= width for r in rows)
     diagram = '\n'.join(''.join('{' + SHORT[ch] + '}' if ch in SHORT else ch for ch in r.rstrip()) for r in rows)
     errors, _ = check_diagrams.check(diagram)
@@ -69,12 +72,18 @@ def card(id, title, sub, rows, labels, net, words, maths, parts, task, care, mor
         assert k == 1, (id, pattern, k)
     put(r'(<div class="diagram)">.*?(</div>\n    <div class="netlist">)', '"' + ('' if tile == 54 else f' style="--tile:{tile}pt"') + f'>\n<pre>{diagram}</pre>\n' + ''.join(
         '<span{} style="--r:{};--c:{}">{}</span>\n'.format(f' class="{k}"' if k else '', num(r), num(c), t) for r, c, t, k in labels))
+    if art:
+        if not rows:
+            s = re.sub(r'<div class="diagram".*?</div>\n', '', s, flags=re.S).replace('>СХЕМА<', '>КАРТИНКА<')
+        s = s.replace('    <div class="netlist">', f'<div class="art">\n{art.strip()}\n</div>\n    <div class="netlist">')
     put(r'(<div class="netlist">).*?(</div>)', net)
     put(r'(с думи</small></div>\n).*?(    </div>)', items('p', words, 6))
     put(r'(с математика</small></div>\n).*?(    </div>)', items('p', maths, 6))
     put(r'(<ul class="parts">\n).*?(      </ul>)', items('li', parts, 8))
     put(r'(<div class="tier1">).*?(</div>)', tier)
     put(r'(Задача</div>\n    <ol>\n).*?(    </ol>)', items('li', task, 6))
+    if extra:
+        s = s.replace('    </ol>\n', f'    </ol>\n{extra.strip()}\n', 1)
     put(r'(Внимавай</div>\n    <ul>\n).*?(    </ul>)', items('li', care, 6))
     put(r'(Опитай още</span></div>\n    <ul>\n).*?(    </ul>)', items('li', more, 6))
     put(r'(<div class="treelinks">\n).*?(\n    </div>)', '      ' + '<br>\n      '.join(f'<span class="k">{k}</span>&nbsp; {t}' for k, t in tree))
@@ -94,7 +103,7 @@ def card(id, title, sub, rows, labels, net, words, maths, parts, task, care, mor
     DONE.append((id, f'''## {id} · {title}{' (по избор)' if opt else ''}
 
 ```
-{diagram}
+{diagram or '(картинка, виж картата)'}
 ```
 
 **Свързване:** `{plain(net)}`
@@ -132,14 +141,16 @@ def finish():
     # contents page: rows come from the cards themselves
     f = R / 'index.html'
     s = f.read_bytes().decode('utf-8').replace('\r\n', '\n')
-    nav = ''
-    for S in ORDER:
+    navs = ['' for _ in PAGES]
+    for page, S in [(i, S) for i, page in enumerate(PAGES) for S in page]:
         rows = ''
-        for c in sorted(R.glob(f'{S}/{S}*/card-*.html')):
+        for c in sorted(R.glob(f'{S}/{S}*/card-*.html'), key=lambda c: int(c.parent.name[2:])):
             t = c.read_text('utf-8')
             rows += '      <li><a href="{}"><span class="badge">{}</span><b>{}</b><span class="sub">{}</span></a></li>\n'.format(
                 c.relative_to(R).as_posix(), c.parent.name, re.search('<h1>(.*?)</h1>', t)[1], re.search('<div class="sub">(.*?)</div>', t)[1])
         if rows:
-            nav += f'  <section>\n    <div class="strand">{S} · {STRANDS.get(S, "Електричество")}</div>\n    <ol class="toc">\n{rows}    </ol>\n  </section>\n'
-    s = re.sub(r'  <nav>.*?</nav>', lambda m: '  <nav>\n' + nav + '  </nav>', s, flags=re.S)
+            navs[page] += f'  <section>\n    <div class="strand">{S} · {STRANDS[S]}</div>\n    <ol class="toc">\n{rows}    </ol>\n  </section>\n'
+    todo = iter(navs)
+    s, k = re.subn(r'  <nav>.*?</nav>', lambda m: '  <nav>\n' + next(todo) + '  </nav>', s, flags=re.S)
+    assert k == len(PAGES), 'index.html needs one <nav> per contents page'
     f.write_text(s, 'utf-8', newline='\n')

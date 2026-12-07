@@ -13,7 +13,7 @@ from pathlib import Path
 CARDS = Path(__file__).parent.parent / 'cards'
 WIRES = {' ': '', '─': 'EW', '│': 'NS', '┌': 'ES', '┐': 'WS', '└': 'NE', '┘': 'NW', '├': 'NSE', '┤': 'NSW', '┬': 'EWS', '┴': 'EWN', '┼': 'NESW',
          '{chip_tl}': 'es', '{chip_tr}': 'ws', '{chip_bl}': 'ne', '{chip_br}': 'nw', '{chip_h}': 'ew', '{chip_v}': 'ns'}
-PARTS = {'npn': 'WNS', 'npn_left': 'ENS', 'inputs': 'NSab', 'gate_not': 'WE', 'hop': 'NSEW',
+PARTS = {'npn': 'WNS', 'npn_left': 'ENS', 'switch_two_way': 'WNS', 'switch_two_way_left': 'ENS', 'inputs': 'NSab', 'gate_not': 'WE', 'hop': 'NSEW',
          'magnet_up': 'WE', 'antenna': 'S', 'ground': 'N', 'supply_plus': 'E', 'input_switch': 'E', 'supply_minus': 'W',
          'pin_left': 'nsW', 'pin_right': 'nsE', 'pin_top': 'ewN', 'pin_bottom': 'ewS'}
 STEP = {'N': (-1, 0, 'S'), 'S': (1, 0, 'N'), 'E': (0, 1, 'W'), 'W': (0, -1, 'E'),        # wires

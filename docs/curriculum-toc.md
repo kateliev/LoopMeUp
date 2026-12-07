@@ -9,6 +9,12 @@ Format: **ID · Name** — what it does. *Idea:* the one new concept (water-word
 
 ---
 
+## ST · First steps
+- **ST1 · Lemon Battery** — four lemons light a red LED. *Idea:* two metals and sour juice make a push. *Adds:* lemons, galvanised nails, thick copper wire.
+- **ST2 · The Multimeter** — V, Ω, continuity, mA. *Idea:* where the meter goes depends on what it measures. *Adds:* —
+- **ST3 · It Doesn't Work! Now What?** — five checks. *Idea:* check one thing at a time. *Adds:* —
+- **ST4 · Resistor Colours** — the colour code, with boxes to colour in. *Idea:* two figures and a number of zeros. *Adds:* —
+
 ## EL · Electricity — the foundations
 - **EL1 · First Light** — battery, bulb, two leads; it lights. *Idea:* a circuit is a complete loop; the water has to get all the way round and back. *Adds:* battery pack, bulb + holder, clip leads.
 - **EL2 · Switch & Light** — a switch turns it on and off. *Idea:* the switch is a drawbridge — lift it and the water can't pass. *Adds:* switch.
@@ -17,6 +23,13 @@ Format: **ID · Name** — what it does. *Idea:* the one new concept (water-word
 - **EL5 · Two Side by Side** — two LEDs in parallel. *Idea:* side by side, each gets the full push. *Adds:* —
 - **EL6 · What Conducts?** — a tester with a gap; touch coins, water, a finger. *Idea:* conductors vs insulators. *Adds:* —
 - **EL7 · The Dimmer** — a knob (potentiometer) fades the light. *Idea:* a pipe you can pinch — more/less resistance. *Adds:* potentiometer.
+- **EL8 · Staircase Lamp** — two 2-way switches, one lamp. *Idea:* either switch changes it. *Adds:* 2-way switches.
+- **EL9 · Morse Telegraph** — button, buzzer, long wires, two players. *Idea:* current carries messages. *Adds:* active buzzer.
+- **EL10 · Don't Touch the Wire** — steady-hand game. *Idea:* a loop and a wire are a switch. *Adds:* stiff bare wire.
+- **EL11 · Quiz Board** — hidden wires join questions to answers. *Idea:* only the right pair closes the loop. *Adds:* split pins.
+- **EL12 · Pencil Dimmer** — a graphite line as a resistor; comes before EL7. *Idea:* longer line, more resistance. *Adds:* 6B pencil.
+- **EL13 · Solar Cell** — runs a low-current motor. *Idea:* light pushes current. *Adds:* 2 V solar cell, solar motor.
+- **EL14 · Static Electricity** — balloon, hair, paper. *Idea:* charge can stand still. *Adds:* balloons.
 
 ## MO · Motion & magnetism
 - **MO1 · The Spinner** — a motor with a propeller. *Idea:* electricity can make movement. *Adds:* DC motor, prop.
@@ -26,6 +39,9 @@ Format: **ID · Name** — what it does. *Idea:* the one new concept (water-word
 - **MO5 · Magnet Switch** — a reed switch fires a light when a magnet is near. *Idea:* a magnet can be a no-touch switch. *Adds:* reed switch, magnets.
 - **MO6 · Dynamo** — spinning magnets in a hand-wound coil light two LEDs. *Idea:* movement makes electricity. *Adds:* strong magnets, more magnet wire.
 - **MO7 · The Motor in Reverse** `(opt)` — one motor spins another, which lights an LED. *Idea:* a motor is also a dynamo. *Adds:* 2nd motor.
+- **MO8 · Compass & Wire** — comes before MO3. *Idea:* a current moves a compass needle. *Adds:* compass.
+- **MO9 · Wind Your Own Motor** — coil, two safety pins, magnet, one AA cell. *Idea:* switch the push off for half of each turn. *Adds:* 0.5 mm magnet wire, safety pins.
+- **MO10 · Relay** — a coil around the MO5 reed switch. *Idea:* one circuit switches another without touching it. *Adds:* 2nd battery pack.
 
 ## TI · Timing & charge
 - **TI1 · The Tank** — a capacitor charges, then fades an LED as it empties. *Idea:* a capacitor is a tiny tank that fills and drains. *Adds:* electrolytic caps.
@@ -39,12 +55,15 @@ Format: **ID · Name** — what it does. *Idea:* the one new concept (water-word
 - **SO2 · The Siren** — the 555 blink, sped up until you can *hear* it. *Idea:* the blinker and the siren are the **same circuit** at different speeds. *Adds:* —
 - **SO3 · Tune Knob** `(opt)` — a knob slides the pitch. *Idea:* control the tone. *Adds:* —
 - **SO4 · Two-Tone Warble** — a slow 555 steering a fast one. *Idea:* one circuit controlling another. *Adds:* 2nd 555.
+- **SO5 · Cup Speaker** — coil, magnet, plastic cup. *Idea:* every speaker is a coil and a magnet. *Adds:* 0.2 mm magnet wire, small amplifier (PAM8403).
 
 ## SE · Sensing
 - **SE1 · Night Light** — an LDR + transistor switches an LED on in the dark. *Idea:* a sensor changes its resistance; the transistor acts on it. *Adds:* LDR.
 - **SE2 · Hand Theremin** — wave a hand over the LDR to bend the siren's pitch. *Idea:* sensor + sound = an instrument. *Adds:* —
 - **SE3 · Touch / Moisture** `(opt)` — two probes; a finger or water bridges them. *Idea:* your body conducts a little; amplify it. *Adds:* —
 - **SE4 · Heat Sense** `(opt)` — a thermistor reacts to warmth. *Idea:* temperature changes resistance. *Adds:* thermistor.
+- **SE5 · Three Colours Make White** — RGB LED with three knobs. *Idea:* the eye mixes light. *Adds:* RGB LED, two more potentiometers.
+- **SE6 · The Remote Control** — see infrared with a phone, then with a 38 kHz receiver. *Idea:* invisible light carries a code. *Adds:* TSOP38238.
 
 ## TR · The transistor (the valve)
 - **TR1 · Tiny Tap, Big Flow** — a trickle into the base switches a motor or lamp. *Idea:* a tiny push controls a big flow — amplification. *Adds:* transistors, flyback diode.

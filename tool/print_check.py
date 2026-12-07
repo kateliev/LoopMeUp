@@ -1,5 +1,5 @@
 # encoding: utf-8
-"""Prints cards to PDF with headless Edge and checks them: 2 pages each, all ink inside the margins.
+"""Prints cards to PDF with headless Edge and checks them: 2 pages each (the contents too), all ink inside the margins.
 
     python tool/print_check.py EL1 TI3        or no names = all cards and the contents page
 
@@ -30,7 +30,7 @@ for name in names:
         if pdf.exists():
             break
     doc = pypdfium2.PdfDocument(pdf)
-    notes = [] if len(doc) == (1 if name == 'index' else 2) else [f'{len(doc)} pages']
+    notes = [] if len(doc) == 2 else [f'{len(doc)} pages']
     images = []
     for k, sheet in enumerate(doc, 1):
         image = sheet.render(scale=1.5).to_pil().convert('RGB')

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>ST2 · Мултиметърът</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">ST2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>ST2</b></div>
+      <h1>Мултиметърът</h1>
+      <div class="sub">уред, който вижда тока</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:29pt">
+<pre>┌─{voltmeter}─┐ ┌─{ohmmeter}─┐ ┌{resistor}{led_right}{ammeter}┐
+│   │ │   │ │   │
+│   │ │   │ │   │
+└─{battery_plus_left}─┘ └─{resistor}─┘ └─{battery_plus_left}─┘</pre>
+<span class="in" style="--r:2.4;--c:3">НАПРЕЖЕНИЕ</span>
+<span class="in" style="--r:2.4;--c:9">СЪПРО-<br>ТИВЛЕНИЕ</span>
+<span class="in" style="--r:2.4;--c:15">ТОК</span>
+<span style="--r:4;--c:3">до батерията</span>
+<span style="--r:4;--c:9">без батерия</span>
+<span style="--r:4;--c:15">в примката</span>
+</div>
+    <div class="netlist">V: BAT.+ → V → BAT.− | Ω: R → Ω → R | mA: BAT.+ → R(220Ω) → LED → mA → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Водата в жиците не се вижда. Мултиметърът я мери вместо теб.</p>
+      <p><b>V</b> мери напора. Допираш го отстрани.</p>
+      <p><b>Ω</b> мери колко тясна е тръбата. Батерията е откачена.</p>
+      <p><b>mA</b> мери колко вода тече. Затова тя трябва да мине през самия уред.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Волтметърът е огромно съпротивление и почти не пуска ток:</p>
+      <span class="eq">4.5 / 10 000 000 ≈ 0 A</span>
+      <p>Амперметърът е почти гола жица. Например при 1&nbsp;Ω, допрян право до батерията:</p>
+      <span class="eq">I = 4.5 / 1 = 4.5 A</span>
+      <p>Това е късо съединение. Бушонът в уреда изгаря. Затова mA се мери само в примка с резистор.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Мултиметър с две сонди</li>
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Резистор 220&nbsp;Ω</li>
+        <li>Светодиод</li>
+        <li>4 × кабелче с крокодилче</li>
+        <li>Стари батерии за проверка</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">ST2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>ST2</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Черната сонда е в COM, червената е в дупката с V и Ω. Завърти на постоянно напрежение: V⎓, 20.</li>
+      <li>Червената сонда на „+“, черната на „−“ на кутийката. Колко волта са? После мери всяка стара батерия отделно.</li>
+      <li>Завърти на знака за звук. Допри сондите — пиука. Провери кабелчетата. Кое не пиука?</li>
+      <li>Завърти на Ω, 2000 (или 2k). Измери резистора, без да е свързан с нищо. Точно 220 ли е?</li>
+      <li>С възрастен: премести червената сонда в дупката mA, ако е отделна. Избери 200&nbsp;mA и включи уреда в примката. После веднага върни сондата и избери V.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Никога в контакт на стената! Този уред е само за нашите батерии.</li>
+      <li>Никога mA или A право между „+“ и „−“ на батерия. Това е късо съединение.</li>
+      <li>Съпротивление и звук се мерят само при откачена батерия.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Размени сондите върху батерията. Какъв знак се появи?</li>
+      <li>Измери пръста си: дръж сондите в двете ръце на Ω, 2M. После намокри пръстите.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL3</b> Светлина в една посока<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>ST3</b> Не работи! Какво сега?&nbsp;· <b>ST4</b> Цветовете на резистора
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>сонда</b> — жицата с острия връх<br>
+      <b>COM</b> — общата дупка, винаги за черната сонда<br>
+      <b>V⎓</b> — постоянно напрежение, като от батерия<br>
+      <b>mA</b> — милиампер, една хилядна от ампера
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление ST · карта ST2</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

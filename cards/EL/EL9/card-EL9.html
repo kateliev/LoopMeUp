@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>EL9 · Телеграф с Морз</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">EL9</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL9</b></div>
+      <h1>Телеграф с Морз</h1>
+      <div class="sub">тайни съобщения по жица</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:50pt">
+<pre>┌─{button}───{buzzer_plus_left}─┐
+│       │
+│       │
+└───{battery_plus_left}───┘</pre>
+<span style="--r:1;--c:3">БУТОН</span>
+<span style="--r:1;--c:7">ЗУМЕР</span>
+<span style="--r:4;--c:5">БАТЕРИЯ 4.5&nbsp;V</span>
+<span class="in" style="--r:2.6;--c:5">ДЪЛГИ ЖИЦИ ДО ДРУГАТА СТАЯ</span>
+</div>
+    <div class="netlist">BAT.+ → BTN → BUZZER.+ → BUZZER.− → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Преди телефона хората са писали с ток. Къс натиск е точка, дълъг натиск е тире.</p>
+      <p>Всяка буква е малка мелодия от точки и тирета.</p>
+      <p>Ти пускаш водата тук, а зумерът я чува в другата стая. Жицата може да е много дълга.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Точката трае 1 единица, а тирето 3. Паузата в буквата е 1, между буквите е 3, между думите е 7.</p>
+      <p>За СОС (без края):</p>
+      <span class="eq">5 + 3 + 11 + 3 + 5 = 27</span>
+      <p>При точка от 0.2&nbsp;s:</p>
+      <span class="eq">27 × 0.2 = 5.4 s</span>
+      <p>20&nbsp;m тънка жица (отиване и връщане) са около 2&nbsp;Ω. При 30&nbsp;mA се губят само:</p>
+      <span class="eq">U = 2 × 0.03 = 0.06 V</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Активен зумер 3–5&nbsp;V (със свой генератор)</li>
+        <li>Бутон</li>
+        <li>2 дълги жици (по 5–10&nbsp;m)</li>
+        <li>4 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">EL9</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>EL9</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Свържи както е на схемата. Плюсът на зумера е към бутона.</li>
+      <li>Натисни кратко, после дълго. Чува ли се разликата?</li>
+      <li>Научете първо С и О. Изпрати СОС, после името си. Другият записва точки и тирета и търси буквите.</li>
+    </ol>
+<div class="tab" style="grid-template-columns:repeat(6,1fr);margin:2mm 0 1mm">
+<span><b>А</b><i>•–</i></span>
+<span><b>Б</b><i>–•••</i></span>
+<span><b>В</b><i>•––</i></span>
+<span><b>Г</b><i>––•</i></span>
+<span><b>Д</b><i>–••</i></span>
+<span><b>Е</b><i>•</i></span>
+<span><b>Ж</b><i>•••–</i></span>
+<span><b>З</b><i>––••</i></span>
+<span><b>И</b><i>••</i></span>
+<span><b>Й</b><i>•–––</i></span>
+<span><b>К</b><i>–•–</i></span>
+<span><b>Л</b><i>•–••</i></span>
+<span><b>М</b><i>––</i></span>
+<span><b>Н</b><i>–•</i></span>
+<span><b>О</b><i>–––</i></span>
+<span><b>П</b><i>•––•</i></span>
+<span><b>Р</b><i>•–•</i></span>
+<span><b>С</b><i>•••</i></span>
+<span><b>Т</b><i>–</i></span>
+<span><b>У</b><i>••–</i></span>
+<span><b>Ф</b><i>••–•</i></span>
+<span><b>Х</b><i>••••</i></span>
+<span><b>Ц</b><i>–•–•</i></span>
+<span><b>Ч</b><i>–––•</i></span>
+<span><b>Ш</b><i>––––</i></span>
+<span><b>Щ</b><i>––•–</i></span>
+<span><b>Ъ</b><i>–••–</i></span>
+<span><b>Ь</b><i>–•––</i></span>
+<span><b>Ю</b><i>••––</i></span>
+<span><b>Я</b><i>•–•–</i></span>
+</div>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Зумерът не се дърпа и не се лепи до ухото. Силен е.</li>
+      <li>Жиците по пода спъват. Опъни ги до стената и ги прибери след играта.</li>
+      <li>Обърнат зумер мълчи. Размени двете му крачета.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Сложи светодиод с резистор 220&nbsp;Ω успоредно на зумера. Предавай със светлина.</li>
+      <li>Направете втори бутон при другия играч. Може ли да отговаря? Къде ще го свържеш?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL2</b> Ключе и светлина<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>EL10</b> Не докосвай жицата<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; <b>MO4</b> Зумерът
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>телеграф</b> — писане на разстояние<br>
+      <b>активен зумер</b> — свири сам, щом получи ток
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление EL · карта EL9</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>
