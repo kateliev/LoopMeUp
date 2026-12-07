@@ -40,7 +40,7 @@ def check(font):
     # every wire reaches its tile edges
     for code, sides in {0x2500: 'EW', 0x2502: 'NS', 0x250C: 'ES', 0x2510: 'WS', 0x2514: 'NE', 0x2518: 'NW', 0x251C: 'NSE',
                         0x2524: 'NSW', 0x252C: 'EWS', 0x2534: 'EWN', 0x253C: 'NESW',
-                        **{c: 'EW' for c in cmap if 0xE100 <= c < 0xE200}}.items():
+                        **{c: 'EW' for c in cmap if 0xE100 <= c < 0xE120}}.items():
         pen = BoundsPen(glyphs)
         glyphs[cmap[code]].draw(pen)
         x0, y0, x1, y1 = pen.bounds

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>SO4 · Двугласната сирена</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">SO4</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SO · Звук</b>&nbsp;/&nbsp;<b>SO4</b></div>
+      <h1>Двугласната сирена</h1>
+      <div class="sub">бавен чип управлява бърз</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:37pt">
+<pre>┌──┬──────┐
+│ {chip_tl}{pin_top}{chip_h}{chip_tr}   {chip_tl}{pin_top}{chip_h}{chip_tr}
+│ {chip_v}  {chip_v}   {chip_v}  {pin_right}┐
+{battery_plus_up} {chip_v}  {pin_right}─{resistor}─{pin_left}  {chip_v}{piezo_v}
+│ {chip_v}  {chip_v}   {chip_v}  {chip_v}│
+│ {chip_bl}{pin_bottom}{chip_h}{chip_br}   {chip_bl}{pin_bottom}{chip_h}{chip_br}│
+└──┴──────┴──┘</pre>
+<span class="chip" style="--r:3.1;--c:4.5">555<br>БАВЕН</span>
+<span class="chip" style="--r:5;--c:11.5">555<br>БЪРЗ</span>
+<span style="--r:4;--c:8">100&nbsp;kΩ</span>
+<span class="in" style="--r:2.15;--c:13.95">ПИЕЗО</span>
+<span class="pin" style="--r:2.42;--c:4">8,4</span>
+<span class="pin" style="--r:2.42;--c:11">8,4</span>
+<span class="pin" style="--r:3;--c:12.58">3</span>
+<span class="pin" style="--r:4;--c:5.58">3</span>
+<span class="pin" style="--r:4;--c:10.42">5</span>
+<span class="pin" style="--r:5.58;--c:4">1</span>
+<span class="pin" style="--r:5.58;--c:11">1</span>
+</div>
+    <div class="netlist">555(TI3).3 → 100k → 555(SO2).5;&ensp;555(SO2).3 → PIEZO → −;&ensp;R и C са както в TI3 и SO2</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Първият чип мига бавно, както в TI3. Вторият пищи, както в SO2.</p>
+      <p>Бавният казва на бързия кога да пищи по-високо и кога по-ниско. Чуваш „ни-но, ни-но“.</p>
+      <p>Едната верига управлява другата.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Краче 5 определя докъде се пълни резервоарът. Обикновено това са две трети:</p>
+      <span class="eq">4.5 × 2 / 3 = 3 V</span>
+      <p>Бавният чип мести това ниво нагоре и надолу. По-високо ниво значи по-дълго пълнене:</p>
+      <span class="eq">по-голямо T → по-малка f</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>2 × 555 (CMOS: TLC555 или ICM7555)</li>
+        <li>Всичко за TI3 (без светодиода)</li>
+        <li>Всичко за SO2</li>
+        <li>Резистор 100&nbsp;kΩ</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">SO4</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SO · Звук</b>&nbsp;/&nbsp;<b>SO4</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Събери мигача от TI3 в единия край на платката. Провери го със светодиод.</li>
+      <li>Събери сирената от SO2 в другия край. Провери я отделно.</li>
+      <li>Изключи батерията. Свържи краче 3 на бавния с краче 5 на бързия през резистора 100&nbsp;kΩ.</li>
+      <li>Двете вериги ползват една и съща батерия. Включи и слушай.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>На схемата липсват резисторите и кондензаторите на двата чипа. Те са както в TI3 и SO2.</li>
+      <li>Провери всяка половина отделно, преди да ги свържеш.</li>
+      <li>Първо свържи всичко, после батерията. Обърнат чип се нагрява — изключи веднага.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Смени 100&nbsp;kΩ с 47&nbsp;kΩ. По-голяма ли е разликата между двата тона?</li>
+      <li>Смени 10&nbsp;µF на бавния с 1&nbsp;µF. На какво прилича звукът?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>SO2</b> Сирената&nbsp;· <b>TI3</b> Сърцето<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; чип, който управлява чип, се връща в <b>BI3</b>
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>управлявам</b> — едната верига казва на другата какво да прави<br>
+      <b>сигнал</b> — напрежение, което носи съобщение
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление SO · карта SO4</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

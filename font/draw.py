@@ -38,6 +38,7 @@ PENS = {'wire': (36, False),    # wires and component leads
         'body': (46, True),     # component bodies
         'plate': (84, False),   # short (minus) battery plate
         'pack': (66, False),    # the same in the 3xAA pack, where it is tighter
+        'chip': (60, False),    # chip body
         'fine': (36, True)}     # light rays, polarity signs, unfinished words
 
 # - Centreline primitives -----------------------------------------------------
@@ -187,6 +188,103 @@ glyph('motor.h', 0xE118, ('wire', [h(WW, MID - r), h(MID + r, E)]),
 glyph('reed.h', 0xE11A, ('wire', [h(WW, 250), h(750, E)]),
       ('body', [path((250, AXIS), (330, AXIS + 88), (570, AXIS + 88)), path((750, AXIS), (670, AXIS - 88), (430, AXIS - 88))]),
       ('fine', [loop(110, AXIS - 220, 890, AXIS + 220, 219)]), word='reed_open')
+
+# - The second set: coils, timing, sound, sensors, transistor, gates, chips -----
+def turn(parts):
+    """Turn a tile a quarter clockwise: left becomes top."""
+    def node(s):
+        tail = s[-2:] if s[-2:] in (' s', ' c') else ''
+        pairs = [q.split() for q in s[:len(s) - len(tail)].split('  ')]
+        return '  '.join('{} {}'.format(num(MID + float(y) - AXIS), num(AXIS - float(x) + MID)) for x, y in pairs) + tail
+    return [(pen, [dict(c, nodes=[node(s) for s in c['nodes']]) for c in cs]) for pen, cs in parts]
+
+CODE = iter(range(0xE120, 0xE200))
+def part(word, parts, vertical=None):
+    """A new tile, and its vertical version."""
+    glyph(word, next(CODE), *parts, word=word)
+    if vertical:
+        glyph(vertical, next(CODE), *turn(parts), word=vertical)
+def standing(word, parts):
+    glyph(word, next(CODE), *parts, word=word)
+def signs(x, y, k=62):
+    """Upright + and - beside a standing part."""
+    return ('fine', [h(x - k, x + k, AXIS + y), v(AXIS + y - k, AXIS + y + k, x), h(x - k, x + k, AXIS - y)])
+
+standing('lamp_v', turn([('wire', [h(WW, MID - r), h(MID + r, E)]), ('body', [ring(MID, AXIS, r), path((MID - d, AXIS - d), (MID + d, AXIS + d)),
+                                                                        path((MID - d, AXIS + d), (MID + d, AXIS - d))])]))
+standing('motor_v', [('wire', [v(AXIS + r, N), v(S, AXIS - r)]),
+                     ('body', [ring(MID, AXIS, r), path((MID - 155, AXIS - 165), (MID - 155, AXIS + 165), (MID, AXIS - 40),
+                                                        (MID + 155, AXIS + 165), (MID + 155, AXIS - 165))])])
+standing('resistor_v', turn(res))
+standing('potentiometer_v', turn(res) + [('fine', ray(MID - 256, AXIS - 236, 792, 40, 125))])
+standing('switch_open_v', turn(switch(path((SWL + SWK * math.cos(a), AXIS + SWK * math.sin(a)), (SWL + 650 * math.cos(a), AXIS + 650 * math.sin(a))))))
+standing('clips_v', turn(switch(None)))
+standing('led_down', turn(led))
+standing('battery_plus_up', turn(battery(3, 238, 100, 'pack', 100)[:3]) + [signs(MID + 235, 400)])
+
+hump = [(140, AXIS)]
+for i in range(4):
+    hump += [(140 + 180 * i, AXIS + 190, 89), (320 + 180 * i, AXIS + 190, 89), (320 + 180 * i, AXIS)]
+part('coil', [('wire', [h(WW, 140), h(860, E)]), ('body', [path(*hump)])], 'coil_v')
+part('button', [*switch(None), ('body', [h(170, 830, AXIS + 140), v(AXIS + 140, AXIS + 330), h(400, 600, AXIS + 330)])], 'button_v')
+part('capacitor', [('wire', [h(WW, 435), h(565, E)]), ('body', [v(AXIS - 270, AXIS + 270, 435), v(AXIS - 270, AXIS + 270, 565)])], 'capacitor_v')
+electro = [('wire', [h(WW, 370), h(600, E)]), ('plate', [v(AXIS - 270, AXIS + 270, 600)]),
+           ('fine', [path((370, AXIS - 252), (450, AXIS - 252), (450, AXIS + 252), (370, AXIS + 252), closed=True)])]
+plus = lambda x, y: ('fine', [h(x - 62, x + 62, y), v(y - 62, y + 62, x)])
+part('electrolytic_plus_left', [*electro, plus(230, AXIS + 190)])
+standing('electrolytic_plus_up', turn(electro) + [plus(MID + 190, AXIS + 270)])
+diode = [('wire', [h(WW, LA), h(LK, E)]), ('body', [path((LA, AXIS - LH), (LK, AXIS), (LA, AXIS + LH), closed=True), v(AXIS - LH, AXIS + LH, LK)])]
+part('diode_right', diode)
+standing('diode_up', turn(flip(diode)))
+part('speaker', [('wire', [h(WW, 350), h(650, E)]),
+                 ('body', [path((350, AXIS - 140), (650, AXIS - 140), (650, AXIS + 140), (350, AXIS + 140), closed=True),
+                           path((350, AXIS + 140), (190, AXIS + 390), (810, AXIS + 390), (650, AXIS + 140))])], 'speaker_v')
+part('piezo', [('wire', [h(WW, 310), h(690, E)]),
+               ('body', [v(AXIS - 200, AXIS + 200, 310), v(AXIS - 200, AXIS + 200, 690),
+                         path((410, AXIS - 280), (590, AXIS - 280), (590, AXIS + 280), (410, AXIS + 280), closed=True)])], 'piezo_v')
+part('light_sensor', [*res, ('fine', ray(290, AXIS + 400, 230, -50) + ray(480, AXIS + 400, 230, -50))], 'light_sensor_v')
+part('heat_sensor', [*res, ('fine', [path((170, AXIS - 290), (320, AXIS - 290), (740, AXIS + 300))])], 'heat_sensor_v')
+
+npn = [('wire', [h(WW, 340), path((340, AXIS + 80), (MID, AXIS + 230), (MID, N)), path((340, AXIS - 80), (MID, AXIS - 230), (MID, S))]),
+       ('body', [ring(MID, AXIS, 370), v(AXIS - 200, AXIS + 200, 340)]),
+       ('fine', [path((392, AXIS - 205), (482, AXIS - 214), (462, AXIS - 126))])]
+standing('npn', npn)
+standing('npn_left', flip(npn))
+
+# Gates: two inputs at +-150 on the left edge. The tile before them, {inputs}, brings the wires from above and below.
+standing('inputs', [('wire', [path((MID, N), (MID, AXIS + 150, 100), (E, AXIS + 150)), path((MID, S), (MID, AXIS - 150, 100), (E, AXIS - 150))])])
+def gate(word, back, shape, bubble=None, tip=750):
+    out = tip
+    body = [shape]
+    if bubble:
+        body.append(ring(tip + 55, AXIS, 55))
+        out = tip + 110
+    standing(word, [('wire', [h(WW, back, AXIS + 150), h(WW, back, AXIS - 150), h(out, E)]), ('body', body)])
+def and_(tip):
+    return path((220, AXIS - 270), (tip, AXIS - 270, 269), (tip, AXIS + 270, 269), (220, AXIS + 270), closed=True)
+def or_(tip):
+    return path((200, AXIS + 270), (tip - 270, AXIS + 270, 420), (tip, AXIS), (tip - 270, AXIS - 270, 420), (200, AXIS - 270), (300, AXIS, 500), closed=True)
+gate('gate_and', 220, and_(740), tip=740)
+gate('gate_nand', 220, and_(720), True, 720)
+gate('gate_or', 262, or_(770), tip=770)
+gate('gate_nor', 262, or_(730), True, 730)
+xor = or_(780)
+standing('gate_xor', [('wire', [h(WW, 162, AXIS + 150), h(WW, 162, AXIS - 150), h(780, E)]),
+                      ('body', [xor, path((100, AXIS + 270), (200, AXIS, 500), (100, AXIS - 270))])])
+standing('gate_not', [('wire', [h(WW, 250), h(790, E)]), ('body', [path((250, AXIS - 270), (680, AXIS), (250, AXIS + 270), closed=True), ring(735, AXIS, 55)])])
+
+# Wires that cross without touching.
+standing('hop', [('wire', [v(S, N), path((WW, AXIS), (350, AXIS), (350, AXIS + 150, 149), (650, AXIS + 150, 149), (650, AXIS), (E, AXIS))])])
+
+# Chip body: four corners, two edges, four edges with a pin.
+for word, x, y in (('chip_tl', E, S), ('chip_tr', WW, S), ('chip_bl', E, N), ('chip_br', WW, N)):
+    standing(word, [('chip', [path((x, AXIS), (MID, AXIS), (MID, y))])])
+standing('chip_h', [('chip', [h(WW, E)])])
+standing('chip_v', [('chip', [v(S, N)])])
+standing('pin_left', [('chip', [v(S, N)]), ('wire', [h(WW, MID)])])
+standing('pin_right', [('chip', [v(S, N)]), ('wire', [h(MID, E)])])
+standing('pin_top', [('chip', [h(WW, E)]), ('wire', [v(AXIS, N)])])
+standing('pin_bottom', [('chip', [h(WW, E)]), ('wire', [v(S, AXIS)])])
 
 # The characters of the words. They show only while a word is unfinished or misspelled: a row
 # of small boxes between braces. (r is the exception: it is also a wire corner.) Labels are not

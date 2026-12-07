@@ -45,7 +45,7 @@ h1{font:1000 29pt/1 var(--head);letter-spacing:-.015em;margin:1mm 0 0}
 .box li{margin:0 0 1.8mm;break-inside:avoid}
 
 /* ---------- circuit: takes the height that the text leaves ---------- */
-.circuit{position:relative;border:var(--line);box-shadow:var(--shadow);min-height:98mm;flex:1;
+.circuit{position:relative;border:var(--line);box-shadow:var(--shadow);min-height:98mm;flex:1 0 auto;
          display:flex;flex-direction:column}
 .circuit .tag{position:absolute;top:-2.4mm;left:5mm;transform:rotate(-3deg);background:#fff;
    border:var(--line);padding:.8mm 3mm 1.1mm;font:1000 14pt/1 var(--head)}
@@ -60,6 +60,12 @@ h1{font:1000 29pt/1 var(--head);letter-spacing:-.015em;margin:1mm 0 0}
 .diagram .nw{margin-left:-15pt}
 .diagram .ne{margin-left:15pt}
 .diagram .mid{margin-top:-35pt}
+/* centred on a point (--r and --c may be fractions): .in = value, .pin = pin number, .chip = chip name; .e and .w = beside a standing part */
+.diagram :is(.in,.pin,.chip,.e,.w){top:calc((var(--r) - .5)*var(--tile) + 2mm);transform:translate(-50%,-50%);font-size:11pt;line-height:1}
+.diagram .pin{font:800 9pt/1 var(--mono)}
+.diagram .chip{font-weight:1000;font-size:16pt}
+.diagram .e{left:calc((var(--c) - .14)*var(--tile));transform:translateY(-50%);text-align:left}
+.diagram .w{left:auto;right:calc(100% - (var(--c) - .78)*var(--tile));transform:translateY(-50%);text-align:right}
 .netlist{border-top:var(--thin);padding:1.4mm 3mm;text-align:center;font:500 8.5pt/1.3 var(--mono)}
 
 /* ---------- front: three columns ---------- */
@@ -79,6 +85,7 @@ h1{font:1000 29pt/1 var(--head);letter-spacing:-.015em;margin:1mm 0 0}
 .task li{display:grid;grid-template-columns:7mm 1fr;gap:3mm;align-items:start;counter-increment:n;font-size:13pt}
 .task li::before{content:counter(n);background:#000;color:#fff;font:1000 13pt/6.6mm var(--head);height:7mm;text-align:center}
 .task li{padding-top:.2mm}
+.code{font:500 8.6pt/1.35 var(--mono);border:var(--thin);padding:1.2mm 1.6mm;margin:0 0 2mm;white-space:pre-wrap}
 /* boxes to fill in, inside a step (MO2) */
 .fill{grid-column:2;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:3mm;margin:1.5mm 0 1mm}
 .fill span{border:var(--thin);height:15mm;padding:.5mm 2mm;font-weight:800;font-size:11pt}

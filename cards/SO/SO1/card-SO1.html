@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>SO1 · Щрак и тон</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">SO1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SO · Звук</b>&nbsp;/&nbsp;<b>SO1</b></div>
+      <h1>Щрак и тон</h1>
+      <div class="sub">високоговорител</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram">
+<pre>┌{clips}──{resistor}──{speaker}┐
+│       │
+│       │
+└───{battery_plus_left}───┘</pre>
+<span style="--r:1;--c:2">ЩИПКИ</span>
+<span style="--r:1;--c:5">РЕЗИСТОР<br>100&nbsp;Ω</span>
+<span style="--r:1;--c:8">ГОВОРИТЕЛ</span>
+<span style="--r:4;--c:5">БАТЕРИЯ 4.5&nbsp;V</span>
+</div>
+    <div class="netlist">BAT.+ → PROBE1 … PROBE2 → R(100Ω) → SPEAKER → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>В говорителя има намотка и магнит, като в MO3. Токът дърпа мембраната и тя бута въздуха. Чуваш „щрак“.</p>
+      <p>Едно бутане е щрак. Много бутания едно след друго са тон.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Най-големият ток е:</p>
+      <span class="eq">I = 4.5 / (100 + 8) ≈ 42 mA</span>
+      <p>Ако пилата има 20 резки на сантиметър и я минаваш с 10&nbsp;cm за секунда:</p>
+      <span class="eq">f = 20 × 10 = 200 Hz</span>
+      <p>Ухото чува тон от около 20&nbsp;Hz нагоре.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Малък говорител 8&nbsp;Ω</li>
+        <li>Резистор 100&nbsp;Ω</li>
+        <li>Метална пила</li>
+        <li>4 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">SO1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SO · Звук</b>&nbsp;/&nbsp;<b>SO1</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Свържи както е на схемата. Допри двете щипки и ги раздели. Чуваш ли щрак?</li>
+      <li>Кога щрака — при допиране, при разделяне или и двата пъти?</li>
+      <li>Закачи едната щипка за дръжката на пилата (за метала).</li>
+      <li>Плъзгай другата щипка по резките — бавно, после бързо. Как се променя звукът?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Остави резистора. Без него през говорителя минава твърде много ток.</li>
+      <li>Не дръж говорителя до ухото си.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Сложи няколко оризови зърна в говорителя. Какво правят при щрак?</li>
+      <li>Смени говорителя с пиезо. По-силно ли е, или по-тихо?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>MO3</b> Електромагнитът&nbsp;· <b>EL6</b> Какво провежда?<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>SO2</b> Сирената
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>говорител</b> — превръща тока в движение на въздуха<br>
+      <b>мембрана</b> — тънкият конус, който се движи<br>
+      <b>тон</b> — много равни трептения в секунда
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление SO · карта SO1</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

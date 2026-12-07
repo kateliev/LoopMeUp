@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>SO3 · Копчето за тона</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">SO3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SO · Звук</b>&nbsp;/&nbsp;<b>SO3</b></div>
+      <h1>Копчето за тона</h1>
+      <div class="sub">сирена с копче</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:33pt">
+<pre>┌─┬──┬─┐
+│ {resistor_v}  │ │
+│ │ {chip_tl}{pin_top}{chip_h}{pin_top}{chip_tr}
+│ ├─{pin_left}   {chip_v}
+{battery_plus_up} {resistor_v} {chip_v}   {pin_right}─┐
+│ {potentiometer_v} {chip_v}   {chip_v} │
+│ ├─{pin_left}   {chip_v} {resistor_v}
+│ ├─{pin_left}   {chip_v} {piezo_v}
+│ {capacitor_v} {chip_bl}{chip_h}{pin_bottom}{chip_h}{chip_br} │
+└─┴───┴───┘</pre>
+<span class="e" style="--r:2;--c:3">10&nbsp;kΩ</span>
+<span class="w" style="--r:5;--c:3">10&nbsp;kΩ</span>
+<span class="chip" style="--r:6;--c:7">555</span>
+<span class="w" style="--r:9;--c:2.86">10&nbsp;nF</span>
+<span class="e" style="--r:7;--c:11">470&nbsp;Ω</span>
+<span class="e" style="--r:8;--c:11.1">ПИЕЗО</span>
+<span class="w" style="--r:6;--c:2.8">КОПЧЕ<br>100&nbsp;kΩ</span>
+<span class="pin" style="--r:3.42;--c:6">8</span>
+<span class="pin" style="--r:3.42;--c:8">4</span>
+<span class="pin" style="--r:4;--c:5.42">7</span>
+<span class="pin" style="--r:5;--c:8.58">3</span>
+<span class="pin" style="--r:7;--c:5.42">6</span>
+<span class="pin" style="--r:8;--c:5.42">2</span>
+<span class="pin" style="--r:8.58;--c:7">1</span>
+</div>
+    <div class="netlist">+ → 10k → 7 → 10k → POT(100k) → 6,2 → C(10nF) → −;&ensp;3 → 470Ω → PIEZO → −;&ensp;8,4 → +;&ensp;1 → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Копчето от TI4 променяше колко бързо мига. Тук променя колко висок е тонът.</p>
+      <p>Бързо трептене е висок тон. Бавно трептене е нисък тон.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Копчето на 100&nbsp;kΩ:</p>
+      <span class="eq">f ≈ 1.44 / (230 000 × 10 nF)</span>
+      <span class="eq">f ≈ 630 Hz</span>
+      <p>Копчето на 0&nbsp;Ω:</p>
+      <span class="eq">f ≈ 1.44 / (30 000 × 10 nF)</span>
+      <span class="eq">f ≈ 4800 Hz</span>
+      <p>Двойна честота е една октава нагоре.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Сирената от SO2</li>
+        <li>Потенциометър 100&nbsp;kΩ</li>
+        <li>Още един резистор 10&nbsp;kΩ</li>
+        <li>Жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">SO3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SO · Звук</b>&nbsp;/&nbsp;<b>SO3</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Изключи батерията. Смени резистора 47&nbsp;kΩ с резистор 10&nbsp;kΩ и копчето в редица.</li>
+      <li>Включи и върти бавно. Намери най-ниския и най-високия тон.</li>
+      <li>Намери място, където пиезото е най-силно. То си има любим тон.</li>
+      <li>Опитай да изсвириш „Зайченцето бяло“.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Най-високите тонове са неприятни. Не ги пускай за дълго.</li>
+      <li>Остави резистора 10&nbsp;kΩ в редица с копчето.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Залепи хартиена скала около копчето и отбележи нотите.</li>
+      <li>Сложи бутон между краче 3 и резистора. Вече имаш инструмент.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>SO2</b> Сирената&nbsp;· <b>TI4</b> Бързо и бавно<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>SO4</b> Двугласната сирена&nbsp;· <b>SE2</b> Теремин с ръка
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>октава</b> — два пъти по-висока честота<br>
+      <b>скала</b> — черти с числа или ноти
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление SO · карта SO3</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

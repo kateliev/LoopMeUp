@@ -5,13 +5,15 @@
 <title>Електроника · Съдържание</title>
 <link rel="stylesheet" href="card.css">
 <style>
-.toc{list-style:none;margin:0;padding:0;display:grid;gap:3.2mm}
-.toc a{display:flex;align-items:stretch;border:var(--line);box-shadow:var(--shadow);color:inherit;text-decoration:none}
-.toc .badge{font-size:22pt;width:25mm;padding:2.2mm 0;justify-content:center}
-.toc b{font:1000 18pt/1.1 var(--head);align-self:center;padding:0 5mm}
-.toc .sub{margin:0 5mm 0 auto;align-self:center;font-size:12pt}
-.toc a:hover,.toc a:focus-visible{transform:translate(1.3mm,1.3mm);box-shadow:none}
-.strand{font:1000 18pt/1 var(--head);text-transform:uppercase;margin:6mm 0 4mm}
+nav{columns:2;column-gap:6mm}
+nav section{break-inside:avoid;padding:0 1.5mm 4mm 0}
+.toc{list-style:none;margin:0;padding:0;display:grid;gap:1mm}
+.toc a{display:grid;grid-template-columns:15mm 1fr;border:1.2pt solid #000;color:inherit;text-decoration:none}
+.toc .badge{grid-row:1/3;font-size:13pt;padding:0;justify-content:center}
+.toc b{font:1000 11.5pt/1 var(--head);padding:.9mm 2.5mm 0}
+.toc .sub{margin:0;padding:0 2.5mm .7mm;font-size:8.5pt;line-height:1.1}
+.toc a:hover,.toc a:focus-visible{outline:2pt solid #000}
+.strand{font:1000 13pt/1 var(--head);text-transform:uppercase;margin:0 0 1.6mm}
 footer{margin-top:auto}
 </style>
 </head>
@@ -28,6 +30,7 @@ footer{margin-top:auto}
   </header>
 
   <nav>
+  <section>
     <div class="strand">EL · Електричество</div>
     <ol class="toc">
       <li><a href="EL/EL1/card-EL1.html"><span class="badge">EL1</span><b>Първа светлина</b><span class="sub">батерия + крушка</span></a></li>
@@ -38,13 +41,35 @@ footer{margin-top:auto}
       <li><a href="EL/EL6/card-EL6.html"><span class="badge">EL6</span><b>Какво провежда?</b><span class="sub">уред за изпитване</span></a></li>
       <li><a href="EL/EL7/card-EL7.html"><span class="badge">EL7</span><b>Затъмнителят</b><span class="sub">потенциометър (копчето)</span></a></li>
     </ol>
-
+  </section>
+  <section>
     <div class="strand">MO · Движение и магнетизъм</div>
     <ol class="toc">
       <li><a href="MO/MO1/card-MO1.html"><span class="badge">MO1</span><b>Въртележката</b><span class="sub">мотор + перка</span></a></li>
       <li><a href="MO/MO2/card-MO2.html"><span class="badge">MO2</span><b>Напред и назад</b><span class="sub">мотор, който сменя посоката си</span></a></li>
+      <li><a href="MO/MO3/card-MO3.html"><span class="badge">MO3</span><b>Електромагнитът</b><span class="sub">магнит, който се изключва</span></a></li>
+      <li><a href="MO/MO4/card-MO4.html"><span class="badge">MO4</span><b>Зумерът</b><span class="sub">пластинка, която сама се прекъсва</span></a></li>
       <li><a href="MO/MO5/card-MO5.html"><span class="badge">MO5</span><b>Магнитното ключе</b><span class="sub">ключе без допиране</span></a></li>
     </ol>
+  </section>
+  <section>
+    <div class="strand">TI · Време и заряд</div>
+    <ol class="toc">
+      <li><a href="TI/TI1/card-TI1.html"><span class="badge">TI1</span><b>Резервоарът</b><span class="sub">кондензатор</span></a></li>
+      <li><a href="TI/TI2/card-TI2.html"><span class="badge">TI2</span><b>Бавното сбогуване</b><span class="sub">по-голям резервоар, по-тясна тръба</span></a></li>
+      <li><a href="TI/TI3/card-TI3.html"><span class="badge">TI3</span><b>Сърцето</b><span class="sub">мигач с чип 555</span></a></li>
+      <li><a href="TI/TI4/card-TI4.html"><span class="badge">TI4</span><b>Бързо и бавно</b><span class="sub">мигач с копче</span></a></li>
+    </ol>
+  </section>
+  <section>
+    <div class="strand">SO · Звук</div>
+    <ol class="toc">
+      <li><a href="SO/SO1/card-SO1.html"><span class="badge">SO1</span><b>Щрак и тон</b><span class="sub">високоговорител</span></a></li>
+      <li><a href="SO/SO2/card-SO2.html"><span class="badge">SO2</span><b>Сирената</b><span class="sub">мигач, който се чува</span></a></li>
+      <li><a href="SO/SO3/card-SO3.html"><span class="badge">SO3</span><b>Копчето за тона</b><span class="sub">сирена с копче</span></a></li>
+      <li><a href="SO/SO4/card-SO4.html"><span class="badge">SO4</span><b>Двугласната сирена</b><span class="sub">бавен чип управлява бърз</span></a></li>
+    </ol>
+  </section>
   </nav>
 
   <footer>

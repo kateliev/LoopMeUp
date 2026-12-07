@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>TI2 · Бавното сбогуване</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">TI2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>TI · Време и заряд</b>&nbsp;/&nbsp;<b>TI2</b></div>
+      <h1>Бавното сбогуване</h1>
+      <div class="sub">по-голям резервоар, по-тясна тръба</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram">
+<pre>  ┌{resistor}─{led_right}┐
+┌{switch_open}┤   ├─┐
+│ ├─{electrolytic_plus_left}─┤ │
+│ └─{electrolytic_plus_left}─┘ │
+└───{battery_plus_left}───┘</pre>
+<span style="--r:1;--c:4">РЕЗИСТОР<br>1&nbsp;kΩ</span>
+<span style="--r:1;--c:6">СВЕТОДИОД</span>
+<span style="--r:2;--c:2">КЛЮЧЕ</span>
+<span class="in" style="--r:3.36;--c:6.25">1000&nbsp;µF</span>
+<span class="in" style="--r:4.36;--c:6.25">1000&nbsp;µF</span>
+<span style="--r:5;--c:5">БАТЕРИЯ 4.5&nbsp;V</span>
+</div>
+    <div class="netlist">A → R(1k) → LED → B;&ensp;A → C1 → B;&ensp;A → C2 → B;&ensp;BAT.+ → SW → A;&ensp;B → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Два резервоара един до друг са като един двойно по-голям.</p>
+      <p>По-голям резервоар се изпразва по-бавно. По-тясна тръба (по-голям резистор) също го бави.</p>
+      <p>Така правим време: с резервоар и тръба.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Успоредни кондензатори се събират:</p>
+      <span class="eq">C = 1000 + 1000 = 2000 µF</span>
+      <span class="eq">τ = 1000 Ω × 0.002 F = 2 s</span>
+      <p>С резистор 2&nbsp;kΩ вместо 1&nbsp;kΩ:</p>
+      <span class="eq">τ = 2000 × 0.002 = 4 s</span>
+      <p>По-бавно, но и по-слабо: токът е наполовина.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>2 × кондензатор 1000&nbsp;µF</li>
+        <li>Светодиод (червен)</li>
+        <li>2 × резистор 1&nbsp;kΩ</li>
+        <li>Ключе</li>
+        <li>9 × кабелче с крокодилче</li>
+        <li>Часовник със секунди</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">TI2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>TI · Време и заряд</b>&nbsp;/&nbsp;<b>TI2</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Започни с един кондензатор, както в TI1. Измери за колко секунди угасва.</li>
+      <li>Предположи: колко ще е с два? Добави втория успоредно и измери.</li>
+      <li>Сложи втория резистор в редица с първия. Измери пак.</li>
+      <li>Запиши трите времена:<span class="fill"><span>1 кондензатор</span><span>2 кондензатора</span><span>+ резистор</span></span></li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Кондензаторът има посока. Дългото краче е „+“. Обърнат, той може да се повреди и да се пръсне.</li>
+      <li>И двата кондензатора гледат в една посока: „+“ при „+“.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Какво става, ако сложиш двата кондензатора в редица вместо един до друг? По-дълго ли е, или по-кратко?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>TI1</b> Резервоарът<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>TI3</b> Сърцето
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>τ (тау)</b> — времето R × C<br>
+      <b>успоредно</b> — един до друг; резервоарите се събират
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление TI · карта TI2</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

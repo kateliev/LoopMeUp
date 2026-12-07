@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>MO4 · Зумерът</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">MO4</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>MO4</b></div>
+      <h1>Зумерът</h1>
+      <div class="sub">пластинка, която сама се прекъсва</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram">
+<pre>┌{switch_open}─{lamp}─{coil}─{switch_closed}┐
+│       │
+│       │
+└───{battery_plus_left}───┘</pre>
+<span style="--r:1;--c:2">КЛЮЧЕ</span>
+<span style="--r:1;--c:4">КРУШКА</span>
+<span style="--r:1;--c:6">НАМОТКА</span>
+<span style="--r:1;--c:8">ПЛАСТИНКА</span>
+<span style="--r:4;--c:5">БАТЕРИЯ 4.5&nbsp;V</span>
+</div>
+    <div class="netlist">BAT.+ → SW → LAMP → COIL → STRIP … CONTACT → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Магнитът дърпа пластинката, а тя е мостът в същата примка.</p>
+      <p>Мостът се вдига и водата спира. Магнитът пуска, мостът пада и водата пак тръгва.</p>
+      <p>И така много пъти в секунда. Веригата сама се прекъсва.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Ако пластинката трепти 50 пъти в секунда, честотата е:</p>
+      <span class="eq">f = 50 Hz</span>
+      <p>Едно трептене трае:</p>
+      <span class="eq">T = 1 / 50 = 0.02 s</span>
+      <p>Ако половината от това време веригата е отворена, крушката получава ток само през другата половина.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Намотката с пирона и крушката от MO3</li>
+        <li>Ключе</li>
+        <li>Пружинираща стоманена пластинка (от машинка за папка)</li>
+        <li>Винт за контакт и дъсчица</li>
+        <li>5 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">MO4</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>MO4</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li><span>Направи го <b>с възрастен</b>. Провери с магнит дали пластинката се привлича.</span></li>
+      <li>Закрепи единия ѝ край за дъсчицата. Другият да стои на 1–2&nbsp;mm над главата на пирона.</li>
+      <li>Нагласи винта над пластинката, така че тя леко да опира в него отдолу.</li>
+      <li>Свържи и затвори ключето. Ако не бръмчи, мести винта по малко. Нагласява се бавно.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Не пипай пластинката и винта, докато бръмчи. Може леко да те щипне.</li>
+      <li>На контакта има малки искрички. Дръж хартията настрана.</li>
+      <li>Ръбовете на пластинката може да са остри.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Направи свободния край на пластинката по-къс или по-дълъг. Как се променя звукът?</li>
+      <li>Гледай крушката. По-слаба ли е, отколкото в MO3? Защо?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>MO3</b> Електромагнитът<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; „верига, която сама се включва и изключва“ се връща в <b>TI3</b>
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>зумер</b> — уред, който бръмчи<br>
+      <b>контакт</b> — място, където два метала се допират<br>
+      <b>честота</b> — брой трептения в секунда (f, в херци)
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление MO · карта MO4</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

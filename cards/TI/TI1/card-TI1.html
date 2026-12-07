@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>TI1 · Резервоарът</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">TI1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>TI · Време и заряд</b>&nbsp;/&nbsp;<b>TI1</b></div>
+      <h1>Резервоарът</h1>
+      <div class="sub">кондензатор</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram">
+<pre>  ┌{resistor}─{led_right}┐
+┌{switch_open}┤   ├─┐
+│ └─{electrolytic_plus_left}─┘ │
+└───{battery_plus_left}───┘</pre>
+<span style="--r:1;--c:4">РЕЗИСТОР<br>1&nbsp;kΩ</span>
+<span style="--r:1;--c:6">СВЕТОДИОД</span>
+<span style="--r:2;--c:2">КЛЮЧЕ</span>
+<span class="in" style="--r:3.36;--c:6.25">1000&nbsp;µF</span>
+<span style="--r:4;--c:5">БАТЕРИЯ 4.5&nbsp;V</span>
+</div>
+    <div class="netlist">BAT.+ → SW → A;&ensp;A → R(1k) → LED → B;&ensp;A → C.+ → C.− → B;&ensp;B → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Кондензаторът е малък резервоар. Докато ключето е затворено, той се пълни.</p>
+      <p>Отвориш ли ключето, батерията вече не помага. Но резервоарът се изпразва през светодиода.</p>
+      <p>Затова светодиодът не угасва изведнъж, а бавно.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Времето зависи от съпротивлението и от капацитета:</p>
+      <span class="eq">τ = R × C</span>
+      <span class="eq">τ = 1000 × 0.001 = 1 s</span>
+      <p>След 1&nbsp;s токът пада до около 37&nbsp;% от началния:</p>
+      <span class="eq">I₀ = (4.5 − 2) / 1000 = 2.5 mA</span>
+      <span class="eq">I₁ ≈ 0.37 × 2.5 ≈ 0.9 mA</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Кондензатор 1000&nbsp;µF, 10&nbsp;V или повече</li>
+        <li>Светодиод (червен)</li>
+        <li>Резистор 1&nbsp;kΩ</li>
+        <li>Ключе</li>
+        <li>7 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">TI1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>TI · Време и заряд</b>&nbsp;/&nbsp;<b>TI1</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Намери „−“ на кондензатора: ивицата отстрани и късото краче.</li>
+      <li>Свържи както е на схемата. Провери посоката и затвори ключето за 2 секунди.</li>
+      <li>Предположи: какво ще стане, като отвориш ключето?</li>
+      <li>Отвори го и брой на глас. До колко стигаш, докато угасне съвсем?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Кондензаторът има посока. Дългото краче е „+“. Обърнат, той може да се повреди и да се пръсне.</li>
+      <li>Не свързвай двете крачета на пълен кондензатор накъсо.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Махни кондензатора и пробвай пак. Каква е разликата?</li>
+      <li>Затвори и отвори ключето съвсем бързо. Успява ли резервоарът да се напълни?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL5</b> Две едно до друго<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>TI2</b> Бавното сбогуване&nbsp;· <b>TI3</b> Сърцето
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>кондензатор</b> — резервоар за заряд<br>
+      <b>капацитет</b> — колко голям е резервоарът (C, във фаради)<br>
+      <b>µF</b> — микрофарад, една милионна от фарада
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление TI · карта TI1</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

@@ -13,8 +13,8 @@
   /* one tile = 1em x 1em; the grid makes any drift visible */
   .grid{background-image:linear-gradient(#cfe0ea 1px,transparent 1px),linear-gradient(90deg,#cfe0ea 1px,transparent 1px);
         background-size:1em 1em;width:max-content}
-  #tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:24px}
-  #tiles .c{font-size:150px}
+  #tiles{display:grid;grid-template-columns:repeat(8,1fr);gap:20px 12px;font-size:11px}
+  #tiles .c{font-size:120px}
   #wires{display:flex;gap:26px}
   #wires .c{font-size:60px}
   .pair{display:grid;grid-template-columns:520px 1fr;gap:20px;align-items:center;margin-bottom:26px}
@@ -32,20 +32,68 @@
 <script>
 const add = (to, cls, text, tag = 'pre') => { const e = document.createElement(tag); e.className = cls; e.textContent = text; to.append(e); return e; };
 const at = id => document.getElementById(id);
-for (const [word, name] of [['{lamp}', 'lamp.h'],
+for (const [word, name] of [
+    ['{lamp}', 'lamp.h'],
     ['{resistor}', 'res.h'],
-    ['{potentiometer}', 'pot.h'],
     ['{switch_open}', 'sw.ho'],
     ['{switch_closed}', 'sw.hc'],
     ['{clips}', 'gap.h'],
-    ['{motor}', 'motor.h'],
-    ['{reed_open}', 'reed.h'],
+    ['{potentiometer}', 'pot.h'],
     ['{led_right}', 'led.r'],
     ['{led_left}', 'led.l'],
     ['{cell_plus_left}', 'batt.hp'],
     ['{cell_plus_right}', 'batt.hm'],
     ['{battery_plus_left}', 'pack3.hp'],
-    ['{battery_plus_right}', 'pack3.hm']]) {
+    ['{battery_plus_right}', 'pack3.hm'],
+    ['{motor}', 'motor.h'],
+    ['{reed_open}', 'reed.h'],
+    ['{lamp_v}', ''],
+    ['{motor_v}', ''],
+    ['{resistor_v}', ''],
+    ['{potentiometer_v}', ''],
+    ['{switch_open_v}', ''],
+    ['{clips_v}', ''],
+    ['{led_down}', ''],
+    ['{battery_plus_up}', ''],
+    ['{coil}', ''],
+    ['{coil_v}', ''],
+    ['{button}', ''],
+    ['{button_v}', ''],
+    ['{capacitor}', ''],
+    ['{capacitor_v}', ''],
+    ['{electrolytic_plus_left}', ''],
+    ['{electrolytic_plus_up}', ''],
+    ['{diode_right}', ''],
+    ['{diode_up}', ''],
+    ['{speaker}', ''],
+    ['{speaker_v}', ''],
+    ['{piezo}', ''],
+    ['{piezo_v}', ''],
+    ['{light_sensor}', ''],
+    ['{light_sensor_v}', ''],
+    ['{heat_sensor}', ''],
+    ['{heat_sensor_v}', ''],
+    ['{npn}', ''],
+    ['{npn_left}', ''],
+    ['{inputs}', ''],
+    ['{gate_and}', ''],
+    ['{gate_nand}', ''],
+    ['{gate_or}', ''],
+    ['{gate_nor}', ''],
+    ['{gate_xor}', ''],
+    ['{gate_not}', ''],
+    ['{hop}', ''],
+    ['{chip_tl}', ''],
+    ['{chip_tr}', ''],
+    ['{chip_bl}', ''],
+    ['{chip_br}', ''],
+    ['{chip_h}', ''],
+    ['{chip_v}', ''],
+    ['{pin_left}', ''],
+    ['{pin_right}', ''],
+    ['{pin_top}', ''],
+    ['{pin_bottom}', ''],
+  ]) {
   const d = add(at('tiles'), '', '', 'div'); add(d, 'c grid', word); add(d, '', word + ' ' + name, 'div');
 }
 for (const t of ['┌┬┐\n├┼┤\n└┴┘', 'rT7\nE+3\nL^J']) { add(at('wires'), '', t); add(at('wires'), 'c grid', t); }

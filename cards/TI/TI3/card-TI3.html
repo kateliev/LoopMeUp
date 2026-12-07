@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>TI3 · Сърцето</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">TI3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>TI · Време и заряд</b>&nbsp;/&nbsp;<b>TI3</b></div>
+      <h1>Сърцето</h1>
+      <div class="sub">мигач с чип 555</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:35pt">
+<pre>┌─┬──┬─┐
+│ {resistor_v}  │ │
+│ │ {chip_tl}{pin_top}{chip_h}{pin_top}{chip_tr}
+│ ├─{pin_left}   {chip_v}
+{battery_plus_up} {resistor_v} {chip_v}   {pin_right}─┐
+│ ├─{pin_left}   {chip_v} {resistor_v}
+│ ├─{pin_left}   {chip_v} {led_down}
+│ {electrolytic_plus_up} {chip_bl}{chip_h}{pin_bottom}{chip_h}{chip_br} │
+└─┴───┴───┘</pre>
+<span class="e" style="--r:2;--c:3">10&nbsp;kΩ</span>
+<span class="w" style="--r:5;--c:3">47&nbsp;kΩ</span>
+<span class="chip" style="--r:5.5;--c:7">555</span>
+<span class="w" style="--r:8;--c:2.86">10&nbsp;µF</span>
+<span class="e" style="--r:6;--c:11">470&nbsp;Ω</span>
+<span class="e" style="--r:7;--c:11.3">СВЕТО-<br>ДИОД</span>
+<span class="pin" style="--r:3.42;--c:6">8</span>
+<span class="pin" style="--r:3.42;--c:8">4</span>
+<span class="pin" style="--r:4;--c:5.42">7</span>
+<span class="pin" style="--r:5;--c:8.58">3</span>
+<span class="pin" style="--r:6;--c:5.42">6</span>
+<span class="pin" style="--r:7;--c:5.42">2</span>
+<span class="pin" style="--r:7.58;--c:7">1</span>
+</div>
+    <div class="netlist">8,4 → +;&ensp;1 → −;&ensp;+ → 10k → 7 → 47k → 6,2 → C(10µF) → −;&ensp;3 → 470Ω → LED → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Чипът 555 гледа резервоара. Напълни ли се, чипът го изпразва. Изпразни ли се, пак го пълни.</p>
+      <p>Докато резервоарът се пълни, светодиодът свети. Докато се изпразва, е тъмно.</p>
+      <p>Никой не натиска нищо. Веригата мига сама.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Едно мигане трае:</p>
+      <span class="eq">T ≈ 0.7 × (R₁ + 2×R₂) × C</span>
+      <span class="eq">0.7 × 104 000 × 0.00001</span>
+      <span class="eq">T ≈ 0.73 s</span>
+      <p>Удари в минута:</p>
+      <span class="eq">60 / 0.73 ≈ 82</span>
+      <p>Почти като сърце.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>555 (CMOS: TLC555 или ICM7555)</li>
+        <li>Резистори 10&nbsp;kΩ, 47&nbsp;kΩ, 470&nbsp;Ω</li>
+        <li>Кондензатор 10&nbsp;µF</li>
+        <li>Светодиод</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">TI3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>TI · Време и заряд</b>&nbsp;/&nbsp;<b>TI3</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Сложи чипа през средата на платката. Намери краче 1.</li>
+      <li>Свържи крачета 8 и 4 с „+“, а краче 1 с „−“.</li>
+      <li>Свържи двата резистора и кондензатора: крачета 7, 6 и 2. Крачета 6 и 2 са заедно.</li>
+      <li>Свържи резистора 470&nbsp;Ω и светодиода на краче 3. Провери всичко още веднъж и включи батерията.</li>
+      <li>Преброй миганията за една минута. Сравни ги с твоя пулс.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Вдлъбнатината на чипа показва началото. Краче 1 е вляво от нея, после се брои обратно на часовника.</li>
+      <li>Първо свържи всичко, после батерията. Обърнат чип се нагрява — изключи веднага.</li>
+      <li>Кондензаторът е с „+“ към крачета 6 и 2.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Смени 10&nbsp;µF с 1&nbsp;µF. Какво виждаш?</li>
+      <li>Докосни горната част на чипа с пръст. Хладен ли е? Така трябва.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>TI1</b> Резервоарът&nbsp;· <b>MO4</b> Зумерът<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>TI4</b> Бързо и бавно&nbsp;· <b>SO2</b> Сирената
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>чип</b> — много малки части в една кутийка<br>
+      <b>555</b> — чип, който мери време<br>
+      <b>макетна платка</b> — дупките в един къс ред са свързани
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление TI · карта TI3</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>
