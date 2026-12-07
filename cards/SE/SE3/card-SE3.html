@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>SE3 · Докосване и влага</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">SE3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>SE3</b></div>
+      <h1>Докосване и влага</h1>
+      <div class="sub">два транзистора един след друг</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:40pt">
+<pre>┌───┬────┐
+│   {clips_v}    {resistor_v}
+│   {resistor_v}    {led_down}
+│   │ ┌──┤
+{battery_plus_up}   └─{npn}  │
+│     └──{npn}
+└────────┘</pre>
+<span class="e" style="--r:2;--c:5">ЩИПКИ</span>
+<span class="e" style="--r:3;--c:5">10&nbsp;kΩ</span>
+<span class="e" style="--r:2;--c:10">220&nbsp;Ω</span>
+<span class="e" style="--r:3;--c:10.3">СВЕТО-<br>ДИОД</span>
+<span class="e" style="--r:5;--c:7.1">1</span>
+<span class="e" style="--r:6;--c:10.1">2</span>
+</div>
+    <div class="netlist">+ → PROBE1 … PROBE2 → 10k → Q1.B;&ensp;Q1.E → Q2.B;&ensp;Q2.E → −;&ensp;+ → 220Ω → LED → Q1.C, Q2.C</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>В EL6 пръстът ти беше „тъмно“. Токът през него е твърде малък за светодиод.</p>
+      <p>Първият транзистор го усилва. Вторият усилва усиленото.</p>
+      <p>Сега дори струйката през пръста ти пали светодиода.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Пръстът е например 500&nbsp;kΩ. Двата прехода взимат около 1.4&nbsp;V:</p>
+      <span class="eq">I = 3.1 / 510 000 ≈ 6 µA</span>
+      <p>Всеки транзистор усилва около 100 пъти:</p>
+      <span class="eq">100 × 100 = 10 000 пъти</span>
+      <p>Това е повече от достатъчно. Резисторът 220&nbsp;Ω спира тока до около 7&nbsp;mA.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>2 × Транзистор BC547 (NPN)</li>
+        <li>Резистори 10&nbsp;kΩ и 220&nbsp;Ω</li>
+        <li>Светодиод</li>
+        <li>2 × кабелче с крокодилче</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">SE3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>SE3</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Свържи двата транзистора: емитерът на първия отива в базата на втория.</li>
+      <li>Свържи двата колектора заедно, към светодиода и резистора 220&nbsp;Ω.</li>
+      <li>Закачи двете щипки: едната на „+“, другата през 10&nbsp;kΩ на базата на първия.</li>
+      <li>Докосни двете щипки с един пръст. После с мокър пръст. Каква е разликата?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Само с малката батерия. Никога не пипай така контакт или уред, включен в контакт!</li>
+      <li>Не махай резистора 10&nbsp;kΩ. Той пази транзисторите, ако щипките се допрат.</li>
+      <li>Провери крачетата на транзистора в листа му (E, B, C). При различните видове са подредени различно.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Забий двете щипки в саксия. Суха ли е пръстта, или мокра?</li>
+      <li>Хванете се за ръце с още един човек и затворете примката заедно.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL6</b> Какво провежда?&nbsp;· <b>TR1</b> Малко бутва много
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>усилвам</b> — правя малкия ток голям<br>
+      <b>µA</b> — микроампер, една милионна от ампера
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление SE · карта SE3</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

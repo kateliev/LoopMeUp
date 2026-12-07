@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>SE1 · Нощната лампа</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">SE1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>SE1</b></div>
+      <h1>Нощната лампа</h1>
+      <div class="sub">фоторезистор + транзистор</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:40pt">
+<pre>┌────┬────┐
+│    {resistor_v}    {resistor_v}
+│    │    {led_down}
+{battery_plus_up}    ├────{npn}
+│    {light_sensor_v}    │
+└────┴────┘</pre>
+<span class="w" style="--r:2;--c:6">47&nbsp;kΩ</span>
+<span class="w" style="--r:5;--c:6">ФОТО-<br>РЕЗИСТОР</span>
+<span class="w" style="--r:2;--c:11">220&nbsp;Ω</span>
+<span class="w" style="--r:3;--c:10.8">СВЕТОДИОД</span>
+<span class="e" style="--r:4;--c:11.1">BC547</span>
+</div>
+    <div class="netlist">+ → 47k → A;&ensp;A → LDR → −;&ensp;A → Q.B;&ensp;+ → 220Ω → LED → Q.C;&ensp;Q.E → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Фоторезисторът е тръба, която светлината отваря. На светло водата минава през него и не стига до транзистора.</p>
+      <p>На тъмно тръбата се стеснява. Водата тръгва към базата и кранът се отваря.</p>
+      <p>Така лампата светва сама, когато се стъмни.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Двата резистора си делят 4.5&nbsp;V. На светло фоторезисторът е например 3&nbsp;kΩ:</p>
+      <span class="eq">U = 4.5 × 3 / (47 + 3)</span>
+      <span class="eq">U ≈ 0.27 V → тъмно</span>
+      <p>На тъмно е над 100&nbsp;kΩ. Базата стига 0.7&nbsp;V и транзисторът се отваря.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Транзистор BC547 (NPN)</li>
+        <li>Фоторезистор (например GL5528)</li>
+        <li>Резистори 47&nbsp;kΩ и 220&nbsp;Ω</li>
+        <li>Светодиод</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">SE1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>SE1</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Свържи светодиода с резистора 220&nbsp;Ω към колектора, а емитера към „−“.</li>
+      <li>Свържи резистора 47&nbsp;kΩ от „+“ към базата.</li>
+      <li>Свържи фоторезистора от базата към „−“. Включи.</li>
+      <li>Закрий фоторезистора с ръка. Какво става? Сега го освети с фенерче.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Провери крачетата на транзистора в листа му (E, B, C). При различните видове са подредени различно.</li>
+      <li>Първо свържи всичко, после батерията. Ако нещо се нагрява, изключи веднага.</li>
+      <li>Не насочвай собствения светодиод към фоторезистора. Защо?</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Смени 47&nbsp;kΩ с копче 100&nbsp;kΩ и резистор 10&nbsp;kΩ в редица. Нагласи кога да светва.</li>
+      <li>Размени местата на фоторезистора и резистора 47&nbsp;kΩ. Какво прави лампата сега?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>TR1</b> Малко бутва много<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>SE2</b> Теремин с ръка&nbsp;· <b>SE4</b> Усещане за топло
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>фоторезистор</b> — съпротивлението му пада на светло<br>
+      <b>датчик</b> — част, която усеща света<br>
+      <b>делител</b> — два резистора, които си поделят напрежението
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление SE · карта SE1</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

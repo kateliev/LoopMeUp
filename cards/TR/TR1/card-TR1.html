@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>TR1 · Малко бутва много</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">TR1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>TR · Транзистор</b>&nbsp;/&nbsp;<b>TR1</b></div>
+      <h1>Малко бутва много</h1>
+      <div class="sub">транзистор + мотор</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:38pt">
+<pre>┌───┬────┬─┐
+│   {button_v}    {motor_v} {diode_up}
+│   {resistor_v}    ├─┘
+{battery_plus_up}   └────{npn}
+└────────┘</pre>
+<span class="w" style="--r:2;--c:5">БУТОН</span>
+<span class="w" style="--r:3;--c:5">1&nbsp;kΩ</span>
+<span class="w" style="--r:2;--c:9.85">МОТОР</span>
+<span class="e" style="--r:2;--c:12.35">ДИОД</span>
+<span class="e" style="--r:4;--c:10.3">TIP120</span>
+<span class="pin" style="--r:3.72;--c:9.2">B</span>
+<span class="pin" style="--r:3.4;--c:10.35">C</span>
+<span class="pin" style="--r:4.6;--c:10.35">E</span>
+</div>
+    <div class="netlist">+ → BTN → 1k → Q.B;&ensp;+ → MOTOR → Q.C;&ensp;Q.E → −;&ensp;DIODE.anode → Q.C, DIODE.cathode → +</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Транзисторът е кран. Тънка струйка в базата (B) отваря голямата тръба от колектора (C) към емитера (E).</p>
+      <p>Бутонът пуска само тънката струйка. Моторът получава голямата.</p>
+      <p>Диодът е страничен изход: когато спреш мотора, намотката му бута още малко и токът има къде да мине.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>TIP120 има два прехода в базата, около 1.4&nbsp;V общо:</p>
+      <span class="eq">I_B = (4.5 − 1.4) / 1000 ≈ 3 mA</span>
+      <p>Моторът взима например 300&nbsp;mA:</p>
+      <span class="eq">300 / 3 = 100 пъти</span>
+      <p>Малкият ток управлява 100 пъти по-голям.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Транзистор TIP120</li>
+        <li>Мотор с мека перка</li>
+        <li>Диод 1N4001</li>
+        <li>Резистор 1&nbsp;kΩ</li>
+        <li>Бутон</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">TR1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>TR · Транзистор</b>&nbsp;/&nbsp;<b>TR1</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Сложи транзистора на платката. Намери B, C и E.</li>
+      <li>Свържи мотора между „+“ и C, а E с „−“.</li>
+      <li>Сложи диода успоредно на мотора. Ивицата му гледа към „+“.</li>
+      <li>Свържи бутона и резистора към B. Дръж перката свободна и натисни.</li>
+      <li>Предположи: какво ще стане, ако махнеш резистора от B и го закачиш на „−“?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Диодът е с ивицата към „+“. Обърнат, той прави късо съединение при натискане.</li>
+      <li>Пръстите, косата и очите — далече от перката. Не я спирай насила.</li>
+      <li>Провери крачетата на транзистора в листа му (E, B, C). При различните видове са подредени различно.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Смени бутона с две жички и ги допри с мокър пръст. Помръдва ли моторът?</li>
+      <li>Сложи крушка вместо мотора. Свети ли като в EL2?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>MO1</b> Въртележката&nbsp;· <b>MO3</b> Електромагнитът<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>TR2</b> Веригата, която помни&nbsp;· <b>SE1</b> Нощната лампа<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; <b>MB3</b>
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>транзистор</b> — кран за ток<br>
+      <b>база (B)</b> — малкото краче, което управлява<br>
+      <b>колектор и емитер</b> — входът и изходът на голямата тръба
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление TR · карта TR1</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

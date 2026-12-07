@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>SE2 · Теремин с ръка</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">SE2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>SE2</b></div>
+      <h1>Теремин с ръка</h1>
+      <div class="sub">сирена, която слуша сянката</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:35pt">
+<pre>┌─┬──┬─┐
+│ {resistor_v}  │ │
+│ │ {chip_tl}{pin_top}{chip_h}{pin_top}{chip_tr}
+│ ├─{pin_left}   {chip_v}
+{battery_plus_up} {light_sensor_v} {chip_v}   {pin_right}─┐
+│ ├─{pin_left}   {chip_v} {resistor_v}
+│ ├─{pin_left}   {chip_v} {piezo_v}
+│ {capacitor_v} {chip_bl}{chip_h}{pin_bottom}{chip_h}{chip_br} │
+└─┴───┴───┘</pre>
+<span class="e" style="--r:2;--c:3">10&nbsp;kΩ</span>
+<span class="w" style="--r:5;--c:3">ФОТО</span>
+<span class="chip" style="--r:5.5;--c:7">555</span>
+<span class="w" style="--r:8;--c:2.86">47&nbsp;nF</span>
+<span class="e" style="--r:6;--c:11">470&nbsp;Ω</span>
+<span class="e" style="--r:7;--c:11.1">ПИЕЗО</span>
+<span class="pin" style="--r:3.42;--c:6">8</span>
+<span class="pin" style="--r:3.42;--c:8">4</span>
+<span class="pin" style="--r:4;--c:5.42">7</span>
+<span class="pin" style="--r:5;--c:8.58">3</span>
+<span class="pin" style="--r:6;--c:5.42">6</span>
+<span class="pin" style="--r:7;--c:5.42">2</span>
+<span class="pin" style="--r:7.58;--c:7">1</span>
+</div>
+    <div class="netlist">+ → 10k → 7 → LDR → 6,2 → C(47nF) → −;&ensp;3 → 470Ω → PIEZO → −;&ensp;8,4 → +;&ensp;1 → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>В SO3 въртеше копче. Тук копчето е сянката на ръката ти.</p>
+      <p>Повече светлина значи по-широка тръба, по-бързо пълнене и по-висок тон.</p>
+      <p>Свириш, без да докосваш нищо.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>В светла стая фоторезисторът е например 8&nbsp;kΩ:</p>
+      <span class="eq">f ≈ 1.44 / (26 000 × 47 nF)</span>
+      <span class="eq">f ≈ 1200 Hz</span>
+      <p>Под сянка е например 50&nbsp;kΩ:</p>
+      <span class="eq">f ≈ 1.44 / (110 000 × 47 nF)</span>
+      <span class="eq">f ≈ 280 Hz</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Сирената от SO2</li>
+        <li>Фоторезистор</li>
+        <li>Кондензатор 47&nbsp;nF (надпис 473)</li>
+        <li>Жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">SE2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>SE2</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Събери сирената от SO2. Провери, че пищи, и изключи батерията.</li>
+      <li>Смени резистора 47&nbsp;kΩ с фоторезистора, а 10&nbsp;nF с 47&nbsp;nF.</li>
+      <li>Сложи веригата под лампа и включи.</li>
+      <li>Движи ръката си нагоре и надолу над фоторезистора. Намери три различни тона.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Не гледай право в силна лампа.</li>
+      <li>Не дръж пиезото до ухото си.</li>
+      <li>Първо свържи всичко, после батерията. Ако нещо се нагрява, изключи веднага.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Навий черна хартия като тръбичка около фоторезистора. По-лесно ли се свири?</li>
+      <li>Насочи го към екран или лампа. Чуваш ли бръмчене? Някои лампи трептят.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>SO3</b> Копчето за тона&nbsp;· <b>SE1</b> Нощната лампа<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; фоторезисторът се връща в <b>MB3</b>
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>теремин</b> — инструмент, на който се свири без докосване
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление SE · карта SE2</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

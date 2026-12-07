@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>TR2 · Веригата, която помни</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">TR2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>TR · Транзистор</b>&nbsp;/&nbsp;<b>TR2</b></div>
+      <h1>Веригата, която помни</h1>
+      <div class="sub">два транзистора се държат един друг</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:38pt">
+<pre>┌─┬─────┐
+│ {resistor_v}     {resistor_v}
+│ {led_down}     {led_down}
+│ ├─{resistor}─┐ │
+{battery_plus_up} │ ┌{resistor}{hop}─┤
+│ {npn_left}─┤ ├─{npn}
+│ │ {button_v} {button_v} │
+└─┴─┴─┴─┘</pre>
+<span class="e" style="--r:2;--c:3">220&nbsp;Ω</span>
+<span class="w" style="--r:2;--c:9">220&nbsp;Ω</span>
+<span class="w" style="--r:3;--c:2.95">1</span>
+<span class="w" style="--r:3;--c:8.95">2</span>
+<span class="in" style="--r:3.62;--c:5">10&nbsp;kΩ</span>
+<span class="in" style="--r:5.4;--c:6">10&nbsp;kΩ</span>
+<span class="w" style="--r:7;--c:5">1</span>
+<span class="e" style="--r:7;--c:7.3">2</span>
+</div>
+    <div class="netlist">LED1 → Q1.C;&ensp;LED2 → Q2.C;&ensp;Q1.C → 10k → Q2.B;&ensp;Q2.C → 10k → Q1.B;&ensp;BTN1: Q1.B → −;&ensp;BTN2: Q2.B → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Двата транзистора се гледат. Когато единият е отворен, той държи другия затворен.</p>
+      <p>Натиснеш ли бутон, те си сменят местата. Пуснеш ли го, остават така.</p>
+      <p>Веригата помни кой бутон си натиснал последен.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Отвореният транзистор сваля колектора си почти до 0&nbsp;V. За да се отвори другият, му трябват около 0.7&nbsp;V:</p>
+      <span class="eq">0.1 V &lt; 0.7 V → затворен</span>
+      <p>Две състояния са една частица памет:</p>
+      <span class="eq">1 бит = 0 или 1</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>2 × Транзистор BC547 (NPN)</li>
+        <li>2 × светодиод</li>
+        <li>2 × резистор 220&nbsp;Ω</li>
+        <li>2 × резистор 10&nbsp;kΩ</li>
+        <li>2 × бутон</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">TR2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>TR · Транзистор</b>&nbsp;/&nbsp;<b>TR2</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Направи лявата половина: резистор, светодиод 1 и транзистор.</li>
+      <li>Направи дясната половина по същия начин.</li>
+      <li>Свържи двата резистора 10&nbsp;kΩ на кръст: от колектора на единия към базата на другия.</li>
+      <li>Сложи бутоните между всяка база и „−“. Включи.</li>
+      <li>Натисни бутон 1 и го пусни. После бутон 2. Кой светодиод свети?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Дъгичката на схемата значи: жичките се пресичат, но не се допират.</li>
+      <li>Провери крачетата на транзистора в листа му (E, B, C). При различните видове са подредени различно.</li>
+      <li>Първо свържи всичко, после батерията. Ако нещо се нагрява, изключи веднага.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Изключи батерията и я включи пак. Помни ли веригата?</li>
+      <li>Натисни двата бутона заедно и ги пусни. Кой печели? Винаги ли същият?</li>
+      <li>Гасящият светодиод може да мъждука съвсем слабо. Откъде минава този ток?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>TR1</b> Малко бутва много<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; същата памет, но с чип: <b>LO7</b>
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>памет</b> — верига, която остава такава, каквато си я оставил<br>
+      <b>бит</b> — най-малката памет: 0 или 1
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление TR · карта TR2</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>
