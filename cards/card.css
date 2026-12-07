@@ -79,6 +79,9 @@ h1{font:1000 29pt/1 var(--head);letter-spacing:-.015em;margin:1mm 0 0}
 .task li{display:grid;grid-template-columns:7mm 1fr;gap:3mm;align-items:start;counter-increment:n;font-size:13pt}
 .task li::before{content:counter(n);background:#000;color:#fff;font:1000 13pt/6.6mm var(--head);height:7mm;text-align:center}
 .task li{padding-top:.2mm}
+/* boxes to fill in, inside a step (MO2) */
+.fill{grid-column:2;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:3mm;margin:1.5mm 0 1mm}
+.fill span{border:var(--thin);height:15mm;padding:.5mm 2mm;font-weight:800;font-size:11pt}
 .care{border-top:0}
 .care::before{content:"";display:block;height:4.5mm;margin:0 -4mm;background:var(--hazard);border:solid #000;border-width:2pt 0}
 .care .bar{border-bottom:0;padding-top:2.2mm;margin-bottom:.4mm}

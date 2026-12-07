@@ -21,6 +21,8 @@ The feature is `rlig`, so it also works where normal ligatures are off.
 | `{clips}` | `gap.h` | E116 | open clips: a gap to fill |
 | `{led_right}` | `led.r` | E108 | LED, current to the right |
 | `{led_left}` | `led.l` | E109 | LED, current to the left |
+| `{motor}` | `motor.h` | E118 | motor |
+| `{reed_open}` | `reed.h` | E11A | reed switch, normally open |
 | `{cell_plus_left}` | `batt.hp` | E10C | one cell, plus on the left |
 | `{cell_plus_right}` | `batt.hm` | E10D | one cell, plus on the right |
 | `{battery_plus_left}` | `pack3.hp` | E110 | 3xAA pack, plus on the left |

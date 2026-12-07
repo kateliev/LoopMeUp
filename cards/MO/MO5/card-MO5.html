@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>MO5 · Магнитното ключе</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">MO5</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>MO5</b></div>
+      <h1>Магнитното ключе</h1>
+      <div class="sub">ключе без допиране</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram">
+<pre>┌{reed_open}──{resistor}──{led_right}┐
+│       │
+│       │
+└───{battery_plus_left}───┘</pre>
+<span style="--r:1;--c:2">МАГНИТНО<br>КЛЮЧЕ</span>
+<span style="--r:1;--c:5">РЕЗИСТОР<br>220&nbsp;Ω</span>
+<span style="--r:1;--c:8">СВЕТОДИОД</span>
+<span style="--r:4;--c:5">БАТЕРИЯ 4.5&nbsp;V</span>
+</div>
+    <div class="netlist">BAT.+ → REED → R(220Ω) → LED.anode → LED.cathode → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>В стъклената тръбичка има две тънки железни езичета, които почти се допират.</p>
+      <p>Магнитът ги кара да се залепят едно за друго и мостът се спуска.</p>
+      <p>Махнеш ли магнита, те сами се разделят.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Токът е същият като в EL3:</p>
+      <span class="eq">I = (4.5 − 2) / 220 ≈ 11 mA</span>
+      <p>Малките ключета издържат например до 500&nbsp;mA. Запасът е голям:</p>
+      <span class="eq">500 / 11 ≈ 45 пъти</span>
+      <p>Но спрян мотор (MO1) пие около 2300&nbsp;mA. Това е над 4 пъти повече от позволеното.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Магнитно ключе (рийд, нормално отворено)</li>
+        <li>Светодиод 5&nbsp;mm</li>
+        <li>Резистор 220&nbsp;Ω</li>
+        <li>Един голям магнит</li>
+        <li>4 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">MO5</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>MO5</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Разгледай ключето отблизо. Виждаш ли двете езичета и дупката между тях?</li>
+      <li>Свържи както е на схемата. Светодиодът е тъмен.</li>
+      <li>Доближавай магнита бавно. На колко сантиметра светва? Отдалечавай го. На колко угасва?</li>
+      <li>Предположи: ще работи ли през хартия? През дърво? През капачка от буркан? Пробвай.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li><b>Не слагай магнити в устата!</b> Глътнати магнити са много опасни — веднага на 112. Пази ги от малки деца.</li>
+      <li>Ключето е стъклено. Не огъвай крачетата до самото стъкло.</li>
+      <li>Само за светодиод с резистор. Мотор или крушка може да залепят езичетата завинаги.</li>
+      <li>Дръж магнита далече от банкови карти, сърдечни стимулатори и слухови апарати.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Направи аларма за кутия: ключето е в кутията, магнитът е на капака. Кога свети — при отворен или при затворен капак?</li>
+      <li>Може ли електромагнитът от MO3 да включи ключето? Ако успееш, едната верига управлява другата, без да се допират. Това е реле.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>MO3</b> Електромагнитът<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; „ключе без допиране“ подготвя датчиците в <b>SE</b>
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>магнитно ключе (рийд)</b> — затваря се от магнит<br>
+      <b>нормално отворено</b> — без магнит мостът е вдигнат<br>
+      <b>реле</b> — ключе, което се управлява от друга верига
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление MO · карта MO5</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

@@ -21,5 +21,5 @@ Tile standard and words: `encoding.md`. See it: open `proof.html`.
 `python font/draw.py --redraw res.h` draws a glyph again and **discards hand edits** to it.
 
 ## Scope
-The set has every part of strand EL (EL1-EL7).
+The set has every part of strand EL and of MO1, MO2, MO5. Next: `{coil}` for MO3 and MO4.
 Plans: `wght` axis, then COLR colour with a mono fallback, `SCHM` and `LIT`.

@@ -179,6 +179,15 @@ for name, uni, tile, word in (('batt', 0xE10C, battery(1, 0, 140, 'plate', 250),
     glyph(name + '.hp', uni, *tile, word=word + '_plus_left')
     glyph(name + '.hm', uni + 1, *flip(tile), word=word + '_plus_right')
 
+glyph('motor.h', 0xE118, ('wire', [h(WW, MID - r), h(MID + r, E)]),
+      ('body', [ring(MID, AXIS, r), path((MID - 155, AXIS - 165), (MID - 155, AXIS + 165), (MID, AXIS - 40),
+                                         (MID + 155, AXIS + 165), (MID + 155, AXIS - 165))]), word='motor')
+
+# Reed switch: two springy blades that nearly touch, in a glass tube.
+glyph('reed.h', 0xE11A, ('wire', [h(WW, 250), h(750, E)]),
+      ('body', [path((250, AXIS), (330, AXIS + 88), (570, AXIS + 88)), path((750, AXIS), (670, AXIS - 88), (430, AXIS - 88))]),
+      ('fine', [loop(110, AXIS - 220, 890, AXIS + 220, 219)]), word='reed_open')
+
 # The characters of the words. They show only while a word is unfinished or misspelled: a row
 # of small boxes between braces. (r is the exception: it is also a wire corner.) Labels are not
 # set in this font: they are a layer of normal text over the diagram (encoding.md).

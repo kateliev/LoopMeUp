@@ -1,14 +1,14 @@
 # Exercises — Strand MO · Motion & Magnetism
 
-> **DRAFT for Vassil's review.** Nothing here has been built or tested yet.
+> **DRAFT.** Nothing here has been tested on the table yet. Cards MO1, MO2 and MO5 are built from it.
 > - Language and netlist rules: `/CONVENTIONS.md`. Diagrams use the words of the circuit font
 >   (`font/encoding.md`): each `{word}` is one tile.
-> - New words, not in the font yet: `{motor}` `{coil}` `{reed_open}`.
+> - New words: `{motor}` `{reed_open}`. Not in the font yet: `{coil}`.
 > - New netlist tokens: `MOTOR` `COIL` `REED` `STRIP` `CONTACT`.
 > - Unlike the EL file, this one includes the `14+` text and the glossary, so all card text is
 >   reviewed here.
 >
-> **Build these on the table before making the cards:**
+> **Try these on the table. MO3 and MO4 wait for it:**
 > 1. **MO3:** does the nail lift paper clips with the lamp in the loop (about 0.3 A)? If it is
 >    too weak, add turns. Do not remove the lamp: a bare coil is almost a short circuit.
 > 2. **MO4:** does it buzz with the lamp in the loop? This is the least certain of the five.

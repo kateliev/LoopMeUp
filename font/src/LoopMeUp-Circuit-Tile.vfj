@@ -1,7 +1,7 @@
 {
  "version": 8,
  "font": {
-  "glyphsCount": 65,
+  "glyphsCount": 67,
   "upm": 1000,
   "glyphs": [
    {
@@ -2872,6 +2872,210 @@
       ]
      }
     ]
+   },
+   {
+    "name": "motor.h",
+    "unicode": "e118",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-5 280",
+            "130 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "870 280",
+            "1005 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 36
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "130 280 s",
+            "130 75.7  295.7 -90  500 -90 s",
+            "704.3 -90  870 75.7  870 280 s",
+            "870 484.3  704.3 650  500 650 s",
+            "295.7 650  130 484.3 c"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "345 115",
+            "345 445",
+            "500 240",
+            "655 445",
+            "655 115"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 46
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 46
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "reed.h",
+    "unicode": "e11a",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "wire",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "-5 280",
+            "250 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "750 280",
+            "1005 280"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 0,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "butt",
+         "cap1": "butt",
+         "join": "round",
+         "thickness": 36
+        }
+       },
+       {
+        "name": "body",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "250 280",
+            "330 368",
+            "570 368"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "750 280",
+            "670 192",
+            "430 192"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 46
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 46
+        }
+       },
+       {
+        "name": "fine",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "110 279 s",
+            "110 158  208 60  329 60 s",
+            "671 60 s",
+            "792 60  890 158  890 279 s",
+            "890 281 s",
+            "890 402  792 500  671 500 s",
+            "329 500 s",
+            "208 500  110 402  110 281 s"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 36
+        }
+       }
+      ]
+     }
+    ]
    }
   ],
   "defaultMaster": "Regular",
@@ -2921,7 +3125,7 @@
   },
   "openTypeFeatures": [
    {
-    "feature": "languagesystem DFLT dflt;\nlanguagesystem latn dflt;\n\nfeature rlig { # words, written by draw.py\n    sub braceleft l a m p braceright by lamp.h;\n    sub braceleft r e s i s t o r braceright by res.h;\n    sub braceleft s w i t c h underscore o p e n braceright by sw.ho;\n    sub braceleft s w i t c h underscore c l o s e d braceright by sw.hc;\n    sub braceleft c l i p s braceright by gap.h;\n    sub braceleft p o t e n t i o m e t e r braceright by pot.h;\n    sub braceleft l e d underscore r i g h t braceright by led.r;\n    sub braceleft l e d underscore l e f t braceright by led.l;\n    sub braceleft c e l l underscore p l u s underscore l e f t braceright by batt.hp;\n    sub braceleft c e l l underscore p l u s underscore r i g h t braceright by batt.hm;\n    sub braceleft b a t t e r y underscore p l u s underscore l e f t braceright by pack3.hp;\n    sub braceleft b a t t e r y underscore p l u s underscore r i g h t braceright by pack3.hm;\n} rlig;\n"
+    "feature": "languagesystem DFLT dflt;\nlanguagesystem latn dflt;\n\nfeature rlig { # words, written by draw.py\n    sub braceleft l a m p braceright by lamp.h;\n    sub braceleft r e s i s t o r braceright by res.h;\n    sub braceleft s w i t c h underscore o p e n braceright by sw.ho;\n    sub braceleft s w i t c h underscore c l o s e d braceright by sw.hc;\n    sub braceleft c l i p s braceright by gap.h;\n    sub braceleft p o t e n t i o m e t e r braceright by pot.h;\n    sub braceleft l e d underscore r i g h t braceright by led.r;\n    sub braceleft l e d underscore l e f t braceright by led.l;\n    sub braceleft c e l l underscore p l u s underscore l e f t braceright by batt.hp;\n    sub braceleft c e l l underscore p l u s underscore r i g h t braceright by batt.hm;\n    sub braceleft b a t t e r y underscore p l u s underscore l e f t braceright by pack3.hp;\n    sub braceleft b a t t e r y underscore p l u s underscore r i g h t braceright by pack3.hm;\n    sub braceleft m o t o r braceright by motor.h;\n    sub braceleft r e e d underscore o p e n braceright by reed.h;\n} rlig;\n"
    }
   ]
  }

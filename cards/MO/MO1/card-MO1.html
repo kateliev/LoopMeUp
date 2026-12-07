@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>MO1 · Въртележката</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">MO1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>MO1</b></div>
+      <h1>Въртележката</h1>
+      <div class="sub">мотор + перка</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram">
+<pre>┌─{switch_open}─{motor}─┐
+│     │
+│     │
+└──{battery_plus_left}──┘</pre>
+<span style="--r:1;--c:3">КЛЮЧЕ</span>
+<span style="--r:1;--c:5">МОТОР</span>
+<span style="--r:4;--c:4">БАТЕРИЯ 4.5&nbsp;V</span>
+</div>
+    <div class="netlist">BAT.+ → SW → MOTOR → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Досега токът правеше светлина. Сега ще направи движение.</p>
+      <p>Моторът е като воденично колело: водата минава през него и го завърта.</p>
+      <p>Колкото по-силно тече водата, толкова по-бързо се върти колелото.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Моторът пие повече ток, когато му е по-трудно. Например, ако се върти свободно с 0.2&nbsp;A:</p>
+      <span class="eq">P = U × I = 4.5 × 0.2 = 0.9 W</span>
+      <p>Батерии с 2000&nbsp;mAh стигат за:</p>
+      <span class="eq">2000 / 200 = 10 часа</span>
+      <p>Спреният мотор е просто дълга жица. Ако тя е 2&nbsp;Ω:</p>
+      <span class="eq">I = 4.5 / 2 ≈ 2.3 A</span>
+      <p>Това е над 10 пъти повече. Затова загрява.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Малък мотор (3–&#8288;6&nbsp;V)</li>
+        <li>Мека пластмасова перка</li>
+        <li>Ключе</li>
+        <li>3 × кабелче с крокодилче</li>
+        <li>Тиксо</li>
+        <li>За опита: крушка и още 1 кабелче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">MO1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>MO1</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Закрепи мотора за масата с тиксо, така че перката да се върти свободно.</li>
+      <li>Свържи както е на схемата. Дръж ръцете си настрана и затвори ключето.</li>
+      <li>Усети вятъра с длан отпред и отзад, но не до самата перка. От коя страна духа?</li>
+      <li>Отвори ключето. Перката спира ли веднага? Защо продължава още малко?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Пръстите, косата и очите — далече от перката.</li>
+      <li>Не спирай перката насила. Спреният мотор пие много ток и се нагрява.</li>
+      <li>Не слагай копчето от EL7 да управлява мотора. То е за малък ток и може да изгори.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Сложи крушката в редица с мотора. По-бавно ли се върти? Свети ли крушката?</li>
+      <li>После махни перката. Какво се промени?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL2</b> Ключе и светлина<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>MO2</b> Напред и назад&nbsp;· <b>MO3</b> Електромагнитът<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; моторът се връща в <b>TR1</b> и <b>MB3</b>
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>мотор</b> — превръща тока в движение<br>
+      <b>перка</b> — върти се и бута въздуха<br>
+      <b>мощност</b> — колко работа върши токът за секунда (P, във ватове)
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление MO · карта MO1</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

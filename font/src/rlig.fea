@@ -11,4 +11,6 @@ feature rlig { # words, written by draw.py
     sub braceleft c e l l underscore p l u s underscore r i g h t braceright by batt.hm;
     sub braceleft b a t t e r y underscore p l u s underscore l e f t braceright by pack3.hp;
     sub braceleft b a t t e r y underscore p l u s underscore r i g h t braceright by pack3.hm;
+    sub braceleft m o t o r braceright by motor.h;
+    sub braceleft r e e d underscore o p e n braceright by reed.h;
 } rlig;
