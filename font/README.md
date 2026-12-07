@@ -6,7 +6,6 @@ Tile standard and tokens: `encoding.md`. See it: open `proof.html`.
 ## Files
 - `src/LoopMeUp-Circuit-Tile.vfj`: the source, for FontLab. All strokes are live, one element per
   pen (`wire`, `body`, `plate`, `pack`, `fine`).
-- `src/LoopMeUp-Circuit.vfj`: the first version (500 x 1000 cell), kept only to compare.
 - `draw.py`: draws new glyphs into the VFJ. It leaves existing glyphs alone.
 - `export_fontlab.py`: runs inside FontLab, exports the OTF to `build/` (not in git).
 - `finish.py`: checks the grid and writes `../cards/circuit-font.css`, with the font inside.

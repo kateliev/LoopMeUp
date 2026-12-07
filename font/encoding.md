@@ -1,6 +1,6 @@
 # Encoding & Tile Standard
 
-Alternative version, on branch `font-tile`, to compare with the 500 x 1000 cell on `main`.
+Chosen by Vassil on 2026-12-07, over the first version with a 500 x 1000 cell (last in commit 38d9a9c).
 
 ## Tile
 - UPM 1000. Every glyph is one square tile, **1000 x 1000**, line height 1. Nothing hangs out.
