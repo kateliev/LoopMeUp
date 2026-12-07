@@ -10,10 +10,11 @@
 Strand prefix + number. Strands: EL MO TI SO SE TR LO BI MB. Example: EL3.
 
 ## Card format (A4 HTML, B&W laser)
-- Ink, greys, light tints only; toner-light (hairlines, outlined badges).
-- Header: folder-style breadcrumb + ID badge + title + page x/y (only if > 1 sheet).
+- Neubrutalism in pure black and white: thick outlines, hard shadows, heavy type. No greys.
+- Fonts from Google Fonts: Sofia Sans (Bulgarian letterforms, needs `lang="bg"`), JetBrains Mono.
+- Header: ID block + breadcrumb + title + subtitle.
 - Body: ~half-page circuit; then 3 columns — `8–14 · с думи`, `14+ · с математика`, `Части`.
-- Back: Задача / Внимавай / Опитай още / В дървото / Речник.
+- Back: Задача / Внимавай / Опитай още / В дървото / Речник / Бележки.
 - Canonical example: cards/EL/EL3/card-EL3.html.
 
 ## Schematics
