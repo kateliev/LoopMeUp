@@ -56,7 +56,7 @@ Format: **ID · Name**: what it does. *Idea:* the one new concept (water-words).
 - **SO2 · The Siren** — the 555 blink, sped up until you can *hear* it. *Idea:* the blinker and the siren are the **same circuit** at different speeds. *Adds:* —
 - **SO3 · Tune Knob** `(opt)` — a knob slides the pitch. *Idea:* control the tone. *Adds:* —
 - **SO4 · Two-Tone Warble** — a slow 555 steering a fast one. *Idea:* one circuit controlling another. *Adds:* 2nd 555.
-- **SO5 · Cup Speaker** — coil, magnet, plastic cup. *Idea:* every speaker is a coil and a magnet. *Adds:* 0.2 mm magnet wire, small amplifier (PAM8403).
+- **SO5 · Cup Speaker** — coil, magnet, plastic cup. *Idea:* every speaker is a coil and a magnet. *Adds:* small amplifier (PAM8403).
 
 ## SE · Sensing
 - **SE1 · Night Light** — an LDR + transistor switches an LED on in the dark. *Idea:* a sensor changes its resistance; the transistor acts on it. *Adds:* LDR.
