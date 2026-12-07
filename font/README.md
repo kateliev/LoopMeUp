@@ -1,7 +1,7 @@
 # Circuit Font
 
-**LoopMeUp Circuit Tile**: a font of square tiles that draws circuits. Type `──(*)──` and get a lamp.
-Tile standard and tokens: `encoding.md`. See it: open `proof.html`.
+**LoopMeUp Circuit Tile**: a font of square tiles that draws circuits. Type `──{lamp}──` and get a lamp.
+Tile standard and words: `encoding.md`. See it: open `proof.html`.
 
 ## Files
 - `src/LoopMeUp-Circuit-Tile.vfj`: the source, for FontLab. All strokes are live, one element per

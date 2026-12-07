@@ -1,0 +1,14 @@
+feature rlig { # words, written by draw.py
+    sub braceleft l a m p braceright by lamp.h;
+    sub braceleft r e s i s t o r braceright by res.h;
+    sub braceleft s w i t c h underscore o p e n braceright by sw.ho;
+    sub braceleft s w i t c h underscore c l o s e d braceright by sw.hc;
+    sub braceleft c l i p s braceright by gap.h;
+    sub braceleft p o t e n t i o m e t e r braceright by pot.h;
+    sub braceleft l e d underscore r i g h t braceright by led.r;
+    sub braceleft l e d underscore l e f t braceright by led.l;
+    sub braceleft c e l l underscore p l u s underscore l e f t braceright by batt.hp;
+    sub braceleft c e l l underscore p l u s underscore r i g h t braceright by batt.hm;
+    sub braceleft b a t t e r y underscore p l u s underscore l e f t braceright by pack3.hp;
+    sub braceleft b a t t e r y underscore p l u s underscore r i g h t braceright by pack3.hm;
+} rlig;

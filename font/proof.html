@@ -17,13 +17,13 @@
   #tiles .c{font-size:150px}
   #wires{display:flex;gap:26px}
   #wires .c{font-size:60px}
-  .pair{display:grid;grid-template-columns:430px 1fr;gap:20px;align-items:center;margin-bottom:26px}
+  .pair{display:grid;grid-template-columns:520px 1fr;gap:20px;align-items:center;margin-bottom:26px}
   .pair pre{margin:0}
-  .pair .c{font-size:70px}
+  .pair .c{font-size:64px}
 </style>
 </head>
 <body>
-<h2>Parts: type the token, get one tile</h2>
+<h2>Parts: type the word in braces, get one tile</h2>
 <div id="tiles"></div>
 <h2>Wires: box-drawing characters, or their keyboard lookalikes</h2>
 <div id="wires"></div>
@@ -32,15 +32,25 @@
 <script>
 const add = (to, cls, text, tag = 'pre') => { const e = document.createElement(tag); e.className = cls; e.textContent = text; to.append(e); return e; };
 const at = id => document.getElementById(id);
-for (const [token, name] of [['(*)', 'lamp.h'], ['[=]', 'res.h'], ['[/]', 'pot.h'], ['*>|', 'led.r'], ['|<*', 'led.l'], ['./.', 'sw.ho'],
-                             ['.-.', 'sw.hc'], ['...', 'gap.h'], ['+|-', 'batt.hp'], ['-|+', 'batt.hm'], ['+|||-', 'pack3.hp'], ['-|||+', 'pack3.hm']]) {
-  const d = add(at('tiles'), '', '', 'div'); add(d, 'c grid', token); add(d, '', token + '  ' + name, 'div');
+for (const [word, name] of [['{lamp}', 'lamp.h'],
+    ['{resistor}', 'res.h'],
+    ['{potentiometer}', 'pot.h'],
+    ['{switch_open}', 'sw.ho'],
+    ['{switch_closed}', 'sw.hc'],
+    ['{clips}', 'gap.h'],
+    ['{led_right}', 'led.r'],
+    ['{led_left}', 'led.l'],
+    ['{cell_plus_left}', 'batt.hp'],
+    ['{cell_plus_right}', 'batt.hm'],
+    ['{battery_plus_left}', 'pack3.hp'],
+    ['{battery_plus_right}', 'pack3.hm']]) {
+  const d = add(at('tiles'), '', '', 'div'); add(d, 'c grid', word); add(d, '', word + ' ' + name, 'div');
 }
 for (const t of ['┌┬┐\n├┼┤\n└┴┘', 'rT7\nE+3\nL^J']) { add(at('wires'), '', t); add(at('wires'), 'c grid', t); }
-add(at('wires'), '', '⊗ ▭'); add(at('wires'), 'c grid', '⊗▭');
-for (const t of ['┌./.─[=]─*>|┐\n│     │\n└──+|||-──┘',
-                 'r./.-[=]-*>|7\n|     |\nL--+|||---J',
-                 '  ┌[=]─*>|┐\n┌./.┤   ├─┐\n│ └[=]─*>|┘ │\n└───+|||-───┘']) {
+add(at('wires'), '', 'misspelled:\n{lmp}'); add(at('wires'), 'c grid', '{lmp}');
+for (const t of ['┌{switch_open}─{resistor}─{led_right}┐\n│     │\n└──{battery_plus_left}──┘',
+                 'r{switch_open}-{resistor}-{led_right}7\n|     |\nL--{battery_plus_left}--J',
+                 '  ┌{resistor}─{led_right}┐\n┌{switch_open}┤   ├─┐\n│ └{resistor}─{led_right}┘ │\n└───{battery_plus_left}───┘']) {
   const p = add(at('pairs'), 'pair', '', 'div'); add(p, '', t); add(p, 'c', t);
 }
 </script>

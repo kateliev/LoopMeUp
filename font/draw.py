@@ -6,8 +6,8 @@
     python font/draw.py --redraw all        redraw everything, font info included
 
 The VFJ is the source: edit it in FontLab freely. This script never touches a glyph
-that already exists unless it is named in --redraw. The liga feature is always rewritten
-(in the VFJ, with a readable copy in src/liga.fea). Close the VFJ in FontLab first.
+that already exists unless it is named in --redraw. The rlig feature is always rewritten
+(in the VFJ, with a readable copy in src/rlig.fea). Close the VFJ in FontLab first.
 
 Every shape is a centreline: a polyline whose corners are bent with a radius, like a
 pipe. The pens are in PENS. One FontLab element per pen, named after the pen.
@@ -21,7 +21,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 VFJ = HERE / 'src' / 'LoopMeUp-Circuit-Tile.vfj'
-FEA = HERE / 'src' / 'liga.fea'
+FEA = HERE / 'src' / 'rlig.fea'
 FAMILY, MASTER = 'LoopMeUp Circuit Tile', 'Regular'
 
 # - Tile ----------------------------------------------------------------------
@@ -38,7 +38,7 @@ PENS = {'wire': (36, False),    # wires and component leads
         'body': (46, True),     # component bodies
         'plate': (84, False),   # short (minus) battery plate
         'pack': (66, False),    # the same in the 3xAA pack, where it is tighter
-        'fine': (36, True)}     # light rays, polarity signs, half-typed tokens
+        'fine': (36, True)}     # light rays, polarity signs, unfinished words
 
 # - Centreline primitives -----------------------------------------------------
 def num(v):
@@ -87,12 +87,12 @@ def v(y0, y1, x=MID):
 
 # - Glyphs --------------------------------------------------------------------
 GLYPHS = []                 # (name, unicode or None, [(pen, [contours])] or component name)
-LIGA = []                   # (ASCII token, glyph)
+WORDS = []                   # (word, glyph): {word} becomes the glyph
 
-def glyph(name, uni, *parts, token=None):
+def glyph(name, uni, *parts, word=None):
     GLYPHS.append((name, uni, parts))
-    if token:
-        LIGA.append((token, name))
+    if word:
+        WORDS.append((word, name))
 
 def same(name, uni, source):
     """A second way to type a tile."""
@@ -127,18 +127,16 @@ for name, char, source in (('hyphen', '-', 'wire.h'), ('bar', '|', 'wire.v'), ('
                            ('T', 'T', 'tee.t'), ('asciicircum', '^', 'tee.b'), ('plus', '+', 'cross')):
     same(name, char, source)
 
-# Components: one tile each, leads to the left and right edge. Token = the drawing in ASCII.
+# Components: one tile each, leads to the left and right edge. Type {word} to get one.
 r, d = 370, 370 * math.sqrt(.5)
 glyph('lamp.h', 0xE100, ('wire', [h(WW, MID - r), h(MID + r, E)]),
       ('body', [ring(MID, AXIS, r), path((MID - d, AXIS - d), (MID + d, AXIS + d)),
-                path((MID - d, AXIS + d), (MID + d, AXIS - d))]), token='(*)')
-same('circletimes', '⊗', 'lamp.h')
+                path((MID - d, AXIS + d), (MID + d, AXIS - d))]), word='lamp')
 
 RX, RY = 130, 160                       # resistor: side margin, half height
 res = (('wire', [h(WW, RX), h(W - RX, E)]),
        ('body', [path((RX, AXIS - RY), (W - RX, AXIS - RY), (W - RX, AXIS + RY), (RX, AXIS + RY), closed=True)]))
-glyph('res.h', 0xE102, *res, token='[=]')
-same('uni25AD', '▭', 'res.h')
+glyph('res.h', 0xE102, *res, word='resistor')
 
 SWL, SWR, SWK = 190, W - 190, 56        # contacts and their radius
 def switch(arm):
@@ -146,9 +144,9 @@ def switch(arm):
             ('body', [ring(SWL, AXIS, SWK), ring(SWR, AXIS, SWK)] + ([arm] if arm else [])))
 a = math.radians(28)
 glyph('sw.ho', 0xE104, *switch(path((SWL + SWK * math.cos(a), AXIS + SWK * math.sin(a)),
-                                    (SWL + 650 * math.cos(a), AXIS + 650 * math.sin(a)))), token='./.')
-glyph('sw.hc', 0xE105, *switch(h(SWL + SWK, SWR - SWK)), token='.-.')
-glyph('gap.h', 0xE116, *switch(None), token='...')     # open clips: a switch with no arm
+                                    (SWL + 650 * math.cos(a), AXIS + 650 * math.sin(a)))), word='switch_open')
+glyph('sw.hc', 0xE105, *switch(h(SWL + SWK, SWR - SWK)), word='switch_closed')
+glyph('gap.h', 0xE116, *switch(None), word='clips')     # open clips: a switch with no arm
 
 def ray(x, y, length=210, angle=50, head=100):
     '''Arrow from (x, y): light, or the knob of the potentiometer.'''
@@ -157,14 +155,14 @@ def ray(x, y, length=210, angle=50, head=100):
     back = lambda k: (tip[0] - head * math.cos(g + k), tip[1] - head * math.sin(g + k))
     return [path((x, y), tip), path(back(.7), tip, back(-.7))]
 
-glyph('pot.h', 0xE114, *res, ('fine', ray(MID - 236, AXIS - 256, 792, 50, 125)), token='[/]')
+glyph('pot.h', 0xE114, *res, ('fine', ray(MID - 236, AXIS - 256, 792, 50, 125)), word='potentiometer')
 
 LA, LK, LH = 264, 736, 276              # anode side, cathode bar, half height
 led = (('wire', [h(WW, LA), h(LK, E)]),
        ('body', [path((LA, AXIS - LH), (LK, AXIS), (LA, AXIS + LH), closed=True), v(AXIS - LH, AXIS + LH, LK)]),
        ('fine', ray(384, AXIS + 296) + ray(568, AXIS + 296)))
-glyph('led.r', 0xE108, *led, token='*>|')
-glyph('led.l', 0xE109, *flip(led), token='|<*')
+glyph('led.r', 0xE108, *led, word='led_right')
+glyph('led.l', 0xE109, *flip(led), word='led_left')
 
 def battery(cells, pitch, gap, plate, sx):
     '''One long (+) and one short (-) plate per cell, plus on the left; the signs stand at sx.'''
@@ -176,25 +174,21 @@ def battery(cells, pitch, gap, plate, sx):
             ('body', [v(AXIS - 320, AXIS + 320, x) for x in plates]),
             (plate, [v(AXIS - 160, AXIS + 160, x + gap) for x in plates]),
             ('fine', [h(sx - k, sx + k, sy), v(sy - k, sy + k, sx), h(W - sx - k, W - sx + k, sy)]))
-for name, uni, tile, token in (('batt', 0xE10C, battery(1, 0, 140, 'plate', 250), '+|-'),
-                               ('pack3', 0xE110, battery(3, 238, 100, 'pack', 100), '+|||-')):
-    glyph(name + '.hp', uni, *tile, token=token)
-    glyph(name + '.hm', uni + 1, *flip(tile), token=token[::-1])
+for name, uni, tile, word in (('batt', 0xE10C, battery(1, 0, 140, 'plate', 250), 'cell'),
+                               ('pack3', 0xE110, battery(3, 238, 100, 'pack', 100), 'battery')):
+    glyph(name + '.hp', uni, *tile, word=word + '_plus_left')
+    glyph(name + '.hm', uni + 1, *flip(tile), word=word + '_plus_right')
 
-# The other characters of the tokens. They show only while a token is half typed. Labels are
-# not set in this font: they are a layer of normal text over the diagram (encoding.md).
-def sign(name, char, *contours):
-    glyph(name, ord(char), ('fine', contours))
-sign('period', '.', h(MID - 1, MID + 1, AXIS))
-sign('equal', '=', h(380, 620, AXIS + 60), h(380, 620, AXIS - 60))
-sign('slash', '/', path((400, AXIS - 200), (600, AXIS + 200)))
-sign('less', '<', path((590, AXIS + 130), (410, AXIS), (590, AXIS - 130)))
-sign('greater', '>', path((410, AXIS + 130), (590, AXIS), (410, AXIS - 130)))
-sign('asterisk', '*', v(AXIS - 120, AXIS + 120), path((396, AXIS - 60), (604, AXIS + 60)), path((396, AXIS + 60), (604, AXIS - 60)))
-sign('parenleft', '(', path((560, AXIS + 200), (440, AXIS, 350), (560, AXIS - 200)))
-sign('parenright', ')', path((440, AXIS + 200), (560, AXIS, 350), (440, AXIS - 200)))
-sign('bracketleft', '[', path((560, AXIS + 200), (450, AXIS + 200), (450, AXIS - 200), (560, AXIS - 200)))
-sign('bracketright', ']', path((440, AXIS + 200), (550, AXIS + 200), (550, AXIS - 200), (440, AXIS - 200)))
+# The characters of the words. They show only while a word is unfinished or misspelled: a row
+# of small boxes between braces. (r is the exception: it is also a wire corner.) Labels are not
+# set in this font: they are a layer of normal text over the diagram (encoding.md).
+glyph('braceleft', ord('{'), ('fine', [path((590, AXIS + 220), (500, AXIS + 220, 60), (500, AXIS, 60), (430, AXIS)),
+                                       path((430, AXIS), (500, AXIS, 60), (500, AXIS - 220, 60), (590, AXIS - 220))]))
+glyph('braceright', ord('}'), ('fine', [path((410, AXIS + 220), (500, AXIS + 220, 60), (500, AXIS, 60), (570, AXIS)),
+                                        path((570, AXIS), (500, AXIS, 60), (500, AXIS - 220, 60), (410, AXIS - 220))]))
+glyph('underscore', ord('_'), ('fine', [path((400, AXIS - 100), (600, AXIS - 100), (600, AXIS + 100), (400, AXIS + 100), closed=True)]))
+for char in 'abcdefghijklmnopqstuvwxyz':
+    same(char, char, 'underscore')
 glyph('space', 0x20)
 glyph('uni00A0', 0xA0)
 glyph('.notdef', None, ('fine', [path((200, AXIS - 300), (800, AXIS - 300), (800, AXIS + 300), (200, AXIS + 300), closed=True)]))
@@ -234,16 +228,16 @@ def new_font():
                                    'info': {'tfn': FAMILY, 'sgn': FAMILY, 'versionMajor': 0, 'versionMinor': 100,
                                             'version': 'Version 0.100', 'embedding': '0000'}}}
 
-def write_liga(font):
+def write_rlig(font):
     names = {chr(u): n for n, u, _ in GLYPHS if u}
-    rules = ['    sub {} by {};'.format(' '.join(names[c] for c in token), name) for token, name in LIGA]
-    liga = '\n'.join(['feature liga { # tokens, written by draw.py'] + rules + ['} liga;'])
+    rules = ['    sub {} by {};'.format(' '.join(names[c] for c in '{' + word + '}'), name) for word, name in WORDS]
+    rlig = '\n'.join(['feature rlig { # words, written by draw.py'] + rules + ['} rlig;'])
     old = '\n'.join(f['feature'] for f in font.get('openTypeFeatures', []) if 'feature' in f)
     if not old:
         old = 'languagesystem DFLT dflt;\nlanguagesystem latn dflt;\n'
-    new, hits = re.subn(r'feature liga \{.*?\} liga;', lambda m: liga, old, flags=re.S)
-    font['openTypeFeatures'] = [{'feature': new if hits else old + '\n' + liga + '\n'}]
-    FEA.write_text(liga + '\n', 'utf-8', newline='\n')
+    new, hits = re.subn(r'feature rlig \{.*?\} rlig;', lambda m: rlig, old, flags=re.S)
+    font['openTypeFeatures'] = [{'feature': new if hits else old + '\n' + rlig + '\n'}]
+    FEA.write_text(rlig + '\n', 'utf-8', newline='\n')
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
@@ -270,7 +264,7 @@ def main():
             continue
         done.append(name)
     doc['font']['glyphsCount'] = len(glyphs)
-    write_liga(doc['font'])
+    write_rlig(doc['font'])
     VFJ.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + '\n', 'utf-8', newline='\n')
     print('{} glyphs in {}, drawn now: {}'.format(len(glyphs), VFJ.name, ' '.join(done) or 'none'))
 

@@ -46,7 +46,7 @@ def check(font):
         x0, y0, x1, y1 = pen.bounds
         reach = {'W': x0 <= 0, 'E': x1 >= font['hmtx'][cmap[code]][0], 'S': y0 <= hhea.descent, 'N': y1 >= hhea.ascent}
         assert all(reach[s] for s in sides), 'U+{:04X}: wire stops before the edge'.format(code)
-    assert 'GSUB' in font, 'the token ligatures are missing'
+    assert 'rlig' in {f.FeatureTag for f in font['GSUB'].table.FeatureList.FeatureRecord}, 'the words are missing'
 
 
 def main():

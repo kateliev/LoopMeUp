@@ -1,7 +1,7 @@
 {
  "version": 8,
  "font": {
-  "glyphsCount": 49,
+  "glyphsCount": 65,
   "upm": 1000,
   "glyphs": [
    {
@@ -846,23 +846,6 @@
     ]
    },
    {
-    "name": "circletimes",
-    "unicode": "2297",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "lamp.h"
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
     "name": "res.h",
     "unicode": "e102",
     "layers": [
@@ -932,23 +915,6 @@
          "cap1": "round",
          "join": "round",
          "thickness": 46
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "uni25AD",
-    "unicode": "25ad",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "component": {
-         "glyphName": "res.h"
         }
        }
       ]
@@ -2270,437 +2236,6 @@
     ]
    },
    {
-    "name": "period",
-    "unicode": "002e",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "name": "fine",
-        "elementData": {
-         "contours": [
-          {
-           "open": true,
-           "nodes": [
-            "499 280",
-            "501 280"
-           ]
-          }
-         ]
-        },
-        "pen": {
-         "penCapStyle": 32,
-         "penJoinStyle": 128,
-         "penWidth": 36
-        },
-        "brush": {
-         "style": 0
-        },
-        "stroke": {
-         "cap0": "round",
-         "cap1": "round",
-         "join": "round",
-         "thickness": 36
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "equal",
-    "unicode": "003d",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "name": "fine",
-        "elementData": {
-         "contours": [
-          {
-           "open": true,
-           "nodes": [
-            "380 340",
-            "620 340"
-           ]
-          },
-          {
-           "open": true,
-           "nodes": [
-            "380 220",
-            "620 220"
-           ]
-          }
-         ]
-        },
-        "pen": {
-         "penCapStyle": 32,
-         "penJoinStyle": 128,
-         "penWidth": 36
-        },
-        "brush": {
-         "style": 0
-        },
-        "stroke": {
-         "cap0": "round",
-         "cap1": "round",
-         "join": "round",
-         "thickness": 36
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "slash",
-    "unicode": "002f",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "name": "fine",
-        "elementData": {
-         "contours": [
-          {
-           "open": true,
-           "nodes": [
-            "400 80",
-            "600 480"
-           ]
-          }
-         ]
-        },
-        "pen": {
-         "penCapStyle": 32,
-         "penJoinStyle": 128,
-         "penWidth": 36
-        },
-        "brush": {
-         "style": 0
-        },
-        "stroke": {
-         "cap0": "round",
-         "cap1": "round",
-         "join": "round",
-         "thickness": 36
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "less",
-    "unicode": "003c",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "name": "fine",
-        "elementData": {
-         "contours": [
-          {
-           "open": true,
-           "nodes": [
-            "590 410",
-            "410 280",
-            "590 150"
-           ]
-          }
-         ]
-        },
-        "pen": {
-         "penCapStyle": 32,
-         "penJoinStyle": 128,
-         "penWidth": 36
-        },
-        "brush": {
-         "style": 0
-        },
-        "stroke": {
-         "cap0": "round",
-         "cap1": "round",
-         "join": "round",
-         "thickness": 36
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "greater",
-    "unicode": "003e",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "name": "fine",
-        "elementData": {
-         "contours": [
-          {
-           "open": true,
-           "nodes": [
-            "410 410",
-            "590 280",
-            "410 150"
-           ]
-          }
-         ]
-        },
-        "pen": {
-         "penCapStyle": 32,
-         "penJoinStyle": 128,
-         "penWidth": 36
-        },
-        "brush": {
-         "style": 0
-        },
-        "stroke": {
-         "cap0": "round",
-         "cap1": "round",
-         "join": "round",
-         "thickness": 36
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "asterisk",
-    "unicode": "002a",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "name": "fine",
-        "elementData": {
-         "contours": [
-          {
-           "open": true,
-           "nodes": [
-            "500 160",
-            "500 400"
-           ]
-          },
-          {
-           "open": true,
-           "nodes": [
-            "396 220",
-            "604 340"
-           ]
-          },
-          {
-           "open": true,
-           "nodes": [
-            "396 340",
-            "604 220"
-           ]
-          }
-         ]
-        },
-        "pen": {
-         "penCapStyle": 32,
-         "penJoinStyle": 128,
-         "penWidth": 36
-        },
-        "brush": {
-         "style": 0
-        },
-        "stroke": {
-         "cap0": "round",
-         "cap1": "round",
-         "join": "round",
-         "thickness": 36
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "parenleft",
-    "unicode": "0028",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "name": "fine",
-        "elementData": {
-         "contours": [
-          {
-           "open": true,
-           "nodes": [
-            "560 480",
-            "548 460.1 s",
-            "481.5 349.2  481.5 210.8  548 99.9 s",
-            "560 80"
-           ]
-          }
-         ]
-        },
-        "pen": {
-         "penCapStyle": 32,
-         "penJoinStyle": 128,
-         "penWidth": 36
-        },
-        "brush": {
-         "style": 0
-        },
-        "stroke": {
-         "cap0": "round",
-         "cap1": "round",
-         "join": "round",
-         "thickness": 36
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "parenright",
-    "unicode": "0029",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "name": "fine",
-        "elementData": {
-         "contours": [
-          {
-           "open": true,
-           "nodes": [
-            "440 480",
-            "452 460.1 s",
-            "518.5 349.2  518.5 210.8  452 99.9 s",
-            "440 80"
-           ]
-          }
-         ]
-        },
-        "pen": {
-         "penCapStyle": 32,
-         "penJoinStyle": 128,
-         "penWidth": 36
-        },
-        "brush": {
-         "style": 0
-        },
-        "stroke": {
-         "cap0": "round",
-         "cap1": "round",
-         "join": "round",
-         "thickness": 36
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "bracketleft",
-    "unicode": "005b",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "name": "fine",
-        "elementData": {
-         "contours": [
-          {
-           "open": true,
-           "nodes": [
-            "560 480",
-            "450 480",
-            "450 80",
-            "560 80"
-           ]
-          }
-         ]
-        },
-        "pen": {
-         "penCapStyle": 32,
-         "penJoinStyle": 128,
-         "penWidth": 36
-        },
-        "brush": {
-         "style": 0
-        },
-        "stroke": {
-         "cap0": "round",
-         "cap1": "round",
-         "join": "round",
-         "thickness": 36
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "bracketright",
-    "unicode": "005d",
-    "layers": [
-     {
-      "name": "Regular",
-      "advanceWidth": 1000,
-      "elements": [
-       {
-        "name": "fine",
-        "elementData": {
-         "contours": [
-          {
-           "open": true,
-           "nodes": [
-            "440 480",
-            "550 480",
-            "550 80",
-            "440 80"
-           ]
-          }
-         ]
-        },
-        "pen": {
-         "penCapStyle": 32,
-         "penJoinStyle": 128,
-         "penWidth": 36
-        },
-        "brush": {
-         "style": 0
-        },
-        "stroke": {
-         "cap0": "round",
-         "cap1": "round",
-         "join": "round",
-         "thickness": 36
-        }
-       }
-      ]
-     }
-    ]
-   },
-   {
     "name": "space",
     "unicode": "0020",
     "layers": [
@@ -2761,6 +2296,582 @@
       ]
      }
     ]
+   },
+   {
+    "name": "braceleft",
+    "unicode": "007b",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "fine",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "590 500",
+            "560 500 s",
+            "526.9 500  500 473.1  500 440 s",
+            "500 340 s",
+            "500 306.9  473.1 280  440 280 s",
+            "430 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "430 280",
+            "440 280 s",
+            "473.1 280  500 253.1  500 220 s",
+            "500 120 s",
+            "500 86.9  526.9 60  560 60 s",
+            "590 60"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 36
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "braceright",
+    "unicode": "007d",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "fine",
+        "elementData": {
+         "contours": [
+          {
+           "open": true,
+           "nodes": [
+            "410 500",
+            "440 500 s",
+            "473.1 500  500 473.1  500 440 s",
+            "500 340 s",
+            "500 306.9  526.9 280  560 280 s",
+            "570 280"
+           ]
+          },
+          {
+           "open": true,
+           "nodes": [
+            "570 280",
+            "560 280 s",
+            "526.9 280  500 253.1  500 220 s",
+            "500 120 s",
+            "500 86.9  473.1 60  440 60 s",
+            "410 60"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 36
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "underscore",
+    "unicode": "005f",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "name": "fine",
+        "elementData": {
+         "contours": [
+          {
+           "nodes": [
+            "400 180",
+            "600 180",
+            "600 380",
+            "400 380"
+           ]
+          }
+         ]
+        },
+        "pen": {
+         "penCapStyle": 32,
+         "penJoinStyle": 128,
+         "penWidth": 36
+        },
+        "brush": {
+         "style": 0
+        },
+        "stroke": {
+         "cap0": "round",
+         "cap1": "round",
+         "join": "round",
+         "thickness": 36
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "a",
+    "unicode": "0061",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "b",
+    "unicode": "0062",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "c",
+    "unicode": "0063",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "d",
+    "unicode": "0064",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "e",
+    "unicode": "0065",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "f",
+    "unicode": "0066",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "g",
+    "unicode": "0067",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "h",
+    "unicode": "0068",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "i",
+    "unicode": "0069",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "j",
+    "unicode": "006a",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "k",
+    "unicode": "006b",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "l",
+    "unicode": "006c",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "m",
+    "unicode": "006d",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "n",
+    "unicode": "006e",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "o",
+    "unicode": "006f",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "p",
+    "unicode": "0070",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "q",
+    "unicode": "0071",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "s",
+    "unicode": "0073",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "t",
+    "unicode": "0074",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "u",
+    "unicode": "0075",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "v",
+    "unicode": "0076",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "w",
+    "unicode": "0077",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "x",
+    "unicode": "0078",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "y",
+    "unicode": "0079",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "z",
+    "unicode": "007a",
+    "layers": [
+     {
+      "name": "Regular",
+      "advanceWidth": 1000,
+      "elements": [
+       {
+        "component": {
+         "glyphName": "underscore"
+        }
+       }
+      ]
+     }
+    ]
    }
   ],
   "defaultMaster": "Regular",
@@ -2810,7 +2921,7 @@
   },
   "openTypeFeatures": [
    {
-    "feature": "languagesystem DFLT dflt;\nlanguagesystem latn dflt;\n\nfeature liga { # tokens, written by draw.py\n    sub parenleft asterisk parenright by lamp.h;\n    sub bracketleft equal bracketright by res.h;\n    sub period slash period by sw.ho;\n    sub period hyphen period by sw.hc;\n    sub period period period by gap.h;\n    sub bracketleft slash bracketright by pot.h;\n    sub asterisk greater bar by led.r;\n    sub bar less asterisk by led.l;\n    sub plus bar hyphen by batt.hp;\n    sub hyphen bar plus by batt.hm;\n    sub plus bar bar bar hyphen by pack3.hp;\n    sub hyphen bar bar bar plus by pack3.hm;\n} liga;\n"
+    "feature": "languagesystem DFLT dflt;\nlanguagesystem latn dflt;\n\nfeature rlig { # words, written by draw.py\n    sub braceleft l a m p braceright by lamp.h;\n    sub braceleft r e s i s t o r braceright by res.h;\n    sub braceleft s w i t c h underscore o p e n braceright by sw.ho;\n    sub braceleft s w i t c h underscore c l o s e d braceright by sw.hc;\n    sub braceleft c l i p s braceright by gap.h;\n    sub braceleft p o t e n t i o m e t e r braceright by pot.h;\n    sub braceleft l e d underscore r i g h t braceright by led.r;\n    sub braceleft l e d underscore l e f t braceright by led.l;\n    sub braceleft c e l l underscore p l u s underscore l e f t braceright by batt.hp;\n    sub braceleft c e l l underscore p l u s underscore r i g h t braceright by batt.hm;\n    sub braceleft b a t t e r y underscore p l u s underscore l e f t braceright by pack3.hp;\n    sub braceleft b a t t e r y underscore p l u s underscore r i g h t braceright by pack3.hm;\n} rlig;\n"
    }
   ]
  }
