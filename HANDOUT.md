@@ -7,6 +7,8 @@ Electronics cards in Bulgarian for a child (8+), printed on A4 with a home black
 69 cards in 11 strands: ST EL MO TI SO TR RA SE LO BI MB. Open `cards/index.html`.
 The circuits are typed in our own font (`{lamp}`, `{resistor}`, wires as `─ │ ┌ ┐ └ ┘`).
 
+Look at `git status` before each commit: he may have saved the font while you worked.
+
 Vassil owns the project, is a type designer and knows FontLab well. He writes in Bulgarian or
 English: answer in the language of his last message. He likes simple circuits with few parts
 (he sent back a 15-transistor calculator; the 5-transistor one was right).
@@ -63,6 +65,7 @@ Ask the child to guess before trying. `Внимавай` holds the real dangers,
    so the codes of the old glyphs stay the same. Run `python font/draw.py`.
 3. Open the VFJ, make it the active font, run `font/export_fontlab.py` in it. A timeout message is
    normal. Right after opening it may do nothing: run it again.
+   Vassil has edited `npn`, `npn_left` and `compass` by hand: never `--redraw` them, nor `all`.
 4. `python font/finish.py` checks the grid and writes `cards/circuit-font.css`. It stops if the
    export is old.
 5. Add the word to `SHORT` in `tool/cards.py`, to `font/encoding.md` and `font/proof.html`. If its

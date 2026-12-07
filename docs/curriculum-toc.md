@@ -1,11 +1,12 @@
-# Electronics — Lessons Index
+# Electronics: Lessons Index
 
-Each entry is one card. **ID** matches the tech tree. The tree shows the *order* (strands interleave — you don't do all of one colour before the next); this index groups by *theme* so it's easy to find things and see each strand whole.
+All 69 cards, grouped by strand. The cards themselves are in Bulgarian (`cards/index.html`).
 
-Format: **ID · Name** — what it does. *Idea:* the one new concept (water-words). *Adds:* new parts beyond what's already in the kit.
+Format: **ID · Name**: what it does. *Idea:* the one new concept (water-words). *Adds:* new parts beyond the earlier cards.
 
-> The demo card "L2 — Switch & Light" becomes **EL2** under this scheme.
-> `(opt)` = optional side-lesson, not on the tree; do it if he's curious or wants more reps.
+- The number is not always the order: MO8 comes before MO3, and EL12 before EL7. Each card names the cards before and after it.
+- `(opt)` = a side-lesson, for a curious child or more practice.
+- `tech-tree.svg` shows the first plan, with 34 cards. The newer cards are not on it.
 
 ---
 
@@ -48,7 +49,7 @@ Format: **ID · Name** — what it does. *Idea:* the one new concept (water-word
 - **TI2 · The Slow Goodbye** `(opt)` — bigger tank / narrower pipe = slower fade. *Idea:* timing = tank size × pipe width (RC). *Adds:* —
 - **TI3 · The Heartbeat (Blinker)** — a 555 makes an LED blink forever. *Idea:* a circuit that switches *itself* on and off. **Breadboard enters here.** *Adds:* 555 timers, breadboard, jumpers.
 - **TI4 · Fast & Slow** `(opt)` — a knob changes the blink rate. *Idea:* same circuit, tune the speed. *Adds:* —
-- *`(opt)` TI3b · Two-Transistor Blinker — the same blink built from raw transistors, to see the guts. Adds: transistors.*
+- *Not built: TI3b · Two-Transistor Blinker — the same blink built from raw transistors, to see the guts. Adds: transistors.*
 
 ## SO · Sound
 - **SO1 · Click & Tone** `(opt)` — a piezo clicks, then sings. *Idea:* electricity moving air = sound. *Adds:* piezo, small speaker.
@@ -103,7 +104,5 @@ Format: **ID · Name** — what it does. *Idea:* the one new concept (water-word
 
 ---
 
-### Kit growth, at a glance
-- **Tier 1 (EL–TI1, MO):** battery packs + AAs, clip leads, bulbs + E10 holders, LEDs, resistor pack, switches, motor + prop, magnet wire + nails, magnets, reed switch, potentiometer, multimeter.
-- **Tier 2 (TI3 onward):** breadboard + jumpers, 555s, transistors + diodes, piezo + speaker, LDR, caps, 4000-series gates (4001/4011/4070/4081), 4017 counter, 4026/4511 + 7-seg.
-- **Tier 3 (MB):** micro:bit (owned) + alligator-to-male jumper leads.
+### Parts
+The shopping list for all cards, in three levels, is `kit/parts.html`.

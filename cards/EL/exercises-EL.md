@@ -1,5 +1,7 @@
 # Exercises — Strand EL · Electricity Foundations
 
+> EL1-EL7 use the old signs below. The cards, and EL8-EL14 here, use the circuit font (`font/encoding.md`).
+
 > **Pinned conventions** (English — for agents & tooling)
 > - Card content — descriptions, assignments, all family-facing text — is in **Bulgarian**.
 > - Agent guidance, specs, this note, and netlist identifiers stay in **English**.

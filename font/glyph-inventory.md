@@ -1,6 +1,7 @@
 # Circuit Font — Glyph Inventory & Spec
 
-> The plan for the full set. What is built, and where it differs from this plan (tile size,
+> **The first plan, kept for reference.** The font is built and has every part that the cards use.
+> What is built, and where it differs from this plan (tile size,
 > words for the parts, labels outside the font), is in `encoding.md`.
 
 A monospace base typeface **+ a circuit-tile layer**. Wires reuse Unicode box-drawing

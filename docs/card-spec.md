@@ -9,12 +9,15 @@ A "card" is an A4 print handout (front, optionally back). See the canonical buil
 3. **Three columns** — `8–14 · с думи` (water model), `14+ · с математика` (terms + Ohm's law),
    `Части` (parts checklist).
 
+A card without a useful schematic has a drawing in that place, tagged `КАРТИНКА` (ST4, EL14, MO9).
+MB cards have code (`14+ · с код`) in the second column.
+
 ## Back (additional info)
 `Задача` · `Внимавай` · `Опитай още` · `В дървото` (prev/next links) · `Речник` · `Бележки` (lines to write on; fills the rest of the page).
 
 ## Rules
-Bulgarian content; English tooling. Shared style: `cards/card.css`. For a new card, copy EL1
-and change the content.
+Bulgarian content; English tooling. Shared style: `cards/card.css`. New cards come from
+`tool/cards.py` (see `/HANDOUT.md`).
 
 ## Print style (home B&W laser)
 - Pure black and white. A laser turns grey into coarse dots, so tone comes from hatching,

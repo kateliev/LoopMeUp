@@ -1,6 +1,6 @@
 # Exercises — Strand MO · Motion & Magnetism
 
-> **DRAFT.** Nothing here has been tested on the table yet. All five cards are built from it.
+> **DRAFT.** Nothing here has been tested on the table yet. MO1-MO5 were built from this file.
 > - Language and netlist rules: `/CONVENTIONS.md`. Diagrams use the words of the circuit font
 >   (`font/encoding.md`): each `{word}` is one tile.
 > - New words: `{motor}` `{reed_open}` `{coil}`.

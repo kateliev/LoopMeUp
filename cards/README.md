@@ -1,12 +1,13 @@
 # Cards
 
-Per strand: a source file `exercises-<STRAND>.md` (the written content) and one folder per
-built card `<ID>/` containing the A4 `card-<ID>.html`.
+69 cards in 11 strands. Open `index.html`: it links to every card.
 
-`index.html` is the contents page, with a link to every built card. `finish()` in `tool/cards.py` rebuilds its rows.
+- `<STRAND>/<ID>/card-<ID>.html`: the card. **This is the source.** Correct it by hand.
+- `<STRAND>/exercises-<STRAND>.md`: the text as first written. It does not update the cards, and the cards do not update it.
+- `card.css`: the style of all cards. `circuit-font.css`: the circuit font, written by `font/finish.py`.
 
-Strands & order follow `docs/tech-tree.svg` and `docs/curriculum-toc.md`.
-Authored so far: **EL** (source) + **EL1–EL7** (built). All 69 cards of the curriculum are built.
-**Everything except EL1–EL7 is untested**: build each circuit on the table before giving the card to a child.
+New cards come from `tool/cards.py`. Its `finish()` also rebuilds the rows of `index.html`.
 
-Format & language rules: see `/CONVENTIONS.md` and `docs/card-spec.md`.
+**No circuit has been tested on the table yet.** Build each one before you give the card to a child.
+
+Lessons: `docs/curriculum-toc.md`. Format and language: `/CONVENTIONS.md` and `docs/card-spec.md`.
