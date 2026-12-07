@@ -19,7 +19,7 @@ a custom grid-locked circuit font (v0.1 in `font/`).
 - `tool/` — rendering helpers (later). `kit/` — BOM & buying lists (later).
 
 ## Read first (any agent)
-`CONVENTIONS.md` → `ROADMAP.md` → `docs/card-spec.md` → `font/glyph-inventory.md`.
+`HANDOUT.md` → `CONVENTIONS.md` → `ROADMAP.md` → `docs/card-spec.md` → `font/glyph-inventory.md`.
 
 ## Status
 | Strand | State |
