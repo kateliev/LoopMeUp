@@ -2399,6 +2399,7 @@
             "advanceWidth": 1000,
             "elements": [
               {
+                "active": true,
                 "brush": {
                   "style": 0
                 },
@@ -3385,6 +3386,7 @@
             "advanceWidth": 1000,
             "elements": [
               {
+                "active": true,
                 "brush": {
                   "style": 0
                 },
@@ -10455,13 +10457,12 @@
         "unicode": "e15d"
       },
       {
-        "lastModified": "2026-12-07 15:22:54",
+        "lastModified": "2026-12-07 15:35:24",
         "layers": [
           {
             "advanceWidth": 1000,
             "elements": [
               {
-                "active": true,
                 "brush": {
                   "style": 0
                 },
@@ -10470,13 +10471,6 @@
                     {
                       "nodes": [
                         "-5 280",
-                        "130.234 280"
-                      ],
-                      "open": true
-                    },
-                    {
-                      "nodes": [
-                        "869.91 280",
                         "1005.14 280"
                       ],
                       "open": true
@@ -10496,6 +10490,7 @@
                 }
               },
               {
+                "active": true,
                 "brush": {
                   "style": 0
                 },

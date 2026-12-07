@@ -1,7 +1,7 @@
 # encoding: utf-8
 """Prints cards to PDF with headless Edge and checks them: 2 pages each (the contents too), all ink inside the margins.
 
-    python tool/print_check.py EL1 TI3        or no names = all cards and the contents page
+    python tool/print_check.py EL1 TI3        or no names = all cards, the contents and the parts list
 
 PDFs and PNGs (front and back side by side) go to tool/out/ (not in git). Look at the PNGs:
 the check does not see a label that sits on a wire. Needs pypdfium2 and Pillow, and internet for the fonts.
@@ -18,10 +18,10 @@ CARDS, OUT = HERE.parent / 'cards', HERE / 'out'
 EDGE = r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'
 
 OUT.mkdir(exist_ok=True)
-names = sys.argv[1:] or [p.parent.name for p in sorted(CARDS.glob('*/*/card-*.html'))] + ['index']
+names = sys.argv[1:] or [p.parent.name for p in sorted(CARDS.glob('*/*/card-*.html'))] + ['index', 'parts']
 bad = 0
 for name in names:
-    page = CARDS / 'index.html' if name == 'index' else CARDS / name[:2] / name / f'card-{name}.html'
+    page = CARDS / 'index.html' if name == 'index' else HERE.parent / 'kit/parts.html' if name == 'parts' else CARDS / name[:2] / name / f'card-{name}.html'
     pdf = OUT / f'{name}.pdf'
     pdf.unlink(missing_ok=True)
     for attempt in range(3):            # Edge sometimes exits without writing the file

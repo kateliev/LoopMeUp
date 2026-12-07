@@ -22,7 +22,7 @@ Not built on the table yet. Choices to know about:
 
 Do not make cards with mains voltage, electrolysis of salt water (chlorine) or burning steel wool.
 
-Next: Vassil said "not yet" to a shopping list for all cards, in the three kit tiers. Ask again.
+The shopping list for all cards is `kit/parts.html`. Shops and prices are not in it.
 
 ## How to make a card
 ```python

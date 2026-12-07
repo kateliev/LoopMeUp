@@ -16,7 +16,7 @@ a custom grid-locked circuit font (v0.1 in `font/`).
 - `cards/` — per-strand source content (`exercises-<S>.md`) and built cards (`<ID>/`).
   Open `cards/index.html` in a browser for the contents page.
 - `font/` — the grid-locked circuit font: glyph inventory, specimen, encoding, sources.
-- `tool/` — rendering helpers (later). `kit/` — BOM & buying lists (later).
+- `tool/` — rendering helpers (later). `kit/parts.html` — shopping list for all cards.
 
 ## Read first (any agent)
 `HANDOUT.md` → `CONVENTIONS.md` → `ROADMAP.md` → `docs/card-spec.md` → `font/glyph-inventory.md`.
