@@ -44,7 +44,8 @@ The circuits are typed as text, in a font made for this project.
 - [`tool/`](tool/README.md): Python scripts that write and check the cards.
 - [`docs/`](docs/curriculum-toc.md): the list of lessons, the card format and the first plans.
 - [`CONVENTIONS.md`](CONVENTIONS.md): language, IDs, card format.
-- [`HANDOUT.md`](HANDOUT.md): how to make a card. AI agents read this first.
+- [`HANDOUT.md`](HANDOUT.md): how to make a card.
+- [`AGENTS.md`](AGENTS.md): AI agents read this first.
 
 ## License
 Copyright 2026 Vassil Kateliev. Free for noncommercial use:
