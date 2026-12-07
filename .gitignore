@@ -28,3 +28,6 @@ font/build/
 # Transient drop folder for hand-off artifacts
 _incoming/
 tool/out/
+
+# FontLab backups
+*.backup/
