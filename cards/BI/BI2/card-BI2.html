@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>BI2 · Броячът</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">BI2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>BI2</b></div>
+      <h1>Броячът</h1>
+      <div class="sub">чип 4017 брои натискания</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:28pt">
+<pre>┌──┬───┐
+│  {button_v}   │
+│  │ {chip_tl}{chip_h}{pin_top}{chip_h}{chip_tr}
+│  ├─{pin_left}   {pin_right}{led_right}┐
+│ ┌┤ {chip_v}   {pin_right}{led_right}┤
+{battery_plus_up} {capacitor_v}{resistor_v} {chip_v}   {pin_right}{led_right}┤
+│ ││ {chip_v}   {pin_right}{led_right}┤
+│ ││ {chip_v}   {pin_right}┐│
+│ ││ {chip_bl}{pin_bottom}{chip_h}{pin_bottom}{chip_br}││
+│ ││  │ └─┘{resistor_v}
+└─┴┴──┴────┘</pre>
+<span class="e" style="--r:2;--c:4.3">БУТОН</span>
+<span class="w" style="--r:6;--c:2.75">1µF</span>
+<span class="e" style="--r:6;--c:4.05">10k</span>
+<span class="chip" style="--r:6;--c:8">4017</span>
+<span class="e" style="--r:10;--c:12">1&nbsp;kΩ</span>
+<span class="e" style="--r:4;--c:12.6">1</span>
+<span class="e" style="--r:5;--c:12.6">2</span>
+<span class="e" style="--r:6;--c:12.6">3</span>
+<span class="e" style="--r:7;--c:12.6">4</span>
+<span class="pin" style="--r:3.42;--c:8">16</span>
+<span class="pin" style="--r:4;--c:6.42">14</span>
+<span class="pin" style="--r:4;--c:9.58">3</span>
+<span class="pin" style="--r:5;--c:9.58">2</span>
+<span class="pin" style="--r:6;--c:9.58">4</span>
+<span class="pin" style="--r:7;--c:9.58">7</span>
+<span class="pin" style="--r:8;--c:9.58">10</span>
+<span class="pin" style="--r:8.58;--c:7">8,13</span>
+<span class="pin" style="--r:8.58;--c:9">15</span>
+</div>
+    <div class="netlist">4017: 16 → +;&ensp;8,13 → −;&ensp;+ → BTN → 14;&ensp;14 → 10k → −;&ensp;14 → 1µF → −;&ensp;3,2,4,7 → LED1..4 → 1k → −;&ensp;10 → 15</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Чипът има редица врати и отваря само една. При всяко натискане отваря следващата.</p>
+      <p>След четвъртата светлина той сам се връща в началото.</p>
+      <p>Бутонът подскача, когато го натискаш. Малкият кондензатор изглажда подскачането, за да се брои само веднъж.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Изглаждането трае около:</p>
+      <span class="eq">R × C = 10 000 × 0.000001</span>
+      <span class="eq">0.01 s = 10 ms</span>
+      <p>Краче 10 е петият изход. То натиска „нулиране“ (15) и броячът има:</p>
+      <span class="eq">4 състояния: 0, 1, 2, 3</span>
+      <p>За 10 състояния свържи 15 с „−“.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Чип 4017 (CD4017BE)</li>
+        <li>4 × ярък светодиод</li>
+        <li>Резистори 10&nbsp;kΩ и 1&nbsp;kΩ</li>
+        <li>Кондензатор 1&nbsp;µF (керамичен)</li>
+        <li>Бутон</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">BI2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>BI2</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Свържи 16 на „+“, а 8 и 13 на „−“. Свържи 10 с 15.</li>
+      <li>Свържи бутона от „+“ към 14. Резисторът 10&nbsp;kΩ и кондензаторът са от 14 към „−“.</li>
+      <li>Свържи четирите светодиода на крачета 3, 2, 4 и 7 в този ред. Късите им крачета са заедно, през 1&nbsp;kΩ към „−“.</li>
+      <li>Включи и натискай. Познай кой ще светне при десетото натискане.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Крачетата не са подредени по ред. Следвай числата на схемата.</li>
+      <li>Докосни нещо метално, преди да пипнеш чипа. Искрата от пуловера може да го повреди.</li>
+      <li>Първо свържи всичко, после батерията. Ако чипът се нагрява, изключи веднага.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Махни кондензатора. Прескача ли броячът понякога?</li>
+      <li>Направи светофар: три светодиода и краче 7 към 15. Кои крачета ползваш?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>BI1</b> Броене със светлини&nbsp;· <b>LO7</b> Клетка памет<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>BI3</b> Часовник и брояч
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>брояч</b> — чип, който помни колко пъти си натиснал<br>
+      <b>нулиране</b> — връщане в началото<br>
+      <b>подскачане</b> — контактът се допира няколко пъти вместо веднъж
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление BI · карта BI2</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

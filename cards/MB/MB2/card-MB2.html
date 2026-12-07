@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>MB2 · То усеща</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">MB2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>MB2</b></div>
+      <h1>То усеща</h1>
+      <div class="sub">датчиците вътре в micro:bit</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:40pt">
+<pre>{chip_tl}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_tr}
+{chip_v}       {chip_v}
+{chip_v}       {chip_v}
+{chip_v}       {chip_v}
+{chip_bl}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_br}</pre>
+<span class="chip" style="--r:2.4;--c:5">micro:bit</span>
+<span class="in" style="--r:3.6;--c:5">наклон · светлина · температура</span>
+</div>
+    <div class="netlist">Без жички: всички датчици са вътре</div>
+  </section>
+
+  <section class="cols code-wide">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>micro:bit вече има сетива: за наклон, светлина и топлина. Правил си ги сам в направление SE.</p>
+      <p>Датчикът дава число. Кодът пита: „Голямо ли е?“ и решава какво да покаже.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с код</small></div>
+      <p>Нощна лампа с код:</p>
+      <pre class="code">завинаги
+  ако ниво на светлината &lt; 50
+    покажи икона ♥
+  иначе
+    изчисти екрана</pre>
+      <p>Светлината е число от 0 до 255. Защо 255?</p>
+      <span class="eq">2⁸ − 1 = 255</span>
+      <p>Това е най-голямото число в един байт (LO7).</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>micro:bit, кабел USB или батерии</li>
+        <li>Компютър с MakeCode</li>
+      </ul>
+      <div class="tier1">Ниво 3 — micro:bit и кабелчета.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">MB2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>MB2</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Покажи на екранчето числото от „ниво на светлината“. Закрий го с ръка и гледай.</li>
+      <li>Направи нощната лампа. Намери свое число вместо 50.</li>
+      <li>Добави: ако го разклатиш, да покаже случайно число от 1 до 6. Имаш зар.</li>
+      <li>Покажи температурата. Сравни я с термометър.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Термометърът мери самия чип. Затова показва малко повече от стаята.</li>
+      <li>Разклащай без кабела USB, за да не го скъсаш.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Направи либела: точка, която се търкаля според наклона.</li>
+      <li>Направи аларма за чекмедже: какво се променя, когато го отвориш?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>MB1</b> Здравей, micro:bit&nbsp;· <b>SE1</b> Нощната лампа<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>MB3</b> Старите неща, нов шеф
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>датчик</b> — превръща света в число<br>
+      <b>условие</b> — „ако… иначе…“ в кода
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление MB · карта MB2</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

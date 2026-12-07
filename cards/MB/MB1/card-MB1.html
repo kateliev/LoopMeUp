@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>MB1 · Здравей, micro:bit</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">MB1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>MB1</b></div>
+      <h1>Здравей, micro:bit</h1>
+      <div class="sub">бутон и светодиод с код</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:40pt">
+<pre>{chip_tl}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_tr}
+{chip_v}       {chip_v}
+{chip_v}       {chip_v}
+{chip_bl}{pin_bottom}{chip_h}{pin_bottom}{chip_h}{chip_h}{chip_h}{pin_bottom}{chip_br}
+ {resistor_v} │   │
+ {led_down} {button_v}   │
+ └─┴───┘</pre>
+<span class="chip" style="--r:2.5;--c:5">micro:bit</span>
+<span class="w" style="--r:5;--c:2">470&nbsp;Ω</span>
+<span class="w" style="--r:6;--c:1.8">LED</span>
+<span class="e" style="--r:6;--c:4.25">БУТОН</span>
+<span class="pin" style="--r:3.58;--c:2">0</span>
+<span class="pin" style="--r:3.58;--c:4">1</span>
+<span class="pin" style="--r:3.58;--c:8">GND</span>
+</div>
+    <div class="netlist">P0 → 470Ω → LED.anode → LED.cathode → GND;&ensp;P1 → BTN → GND</div>
+  </section>
+
+  <section class="cols code-wide">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>micro:bit е малък компютър. Досега жичките решаваха какво да стане. Сега решаваш ти, с код.</p>
+      <p>Краче 0 е кран, който кодът отваря и затваря. Краче 1 е ухо, което слуша бутона.</p>
+      <p>Щипките са същите като в EL1.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с код</small></div>
+      <p>Код с блокове (MakeCode):</p>
+      <pre class="code">при стартиране
+  покажи икона ♥
+
+завинаги
+  ако краче P1 е натиснато
+    запиши цифрово P0 ← 1
+  иначе
+    запиши цифрово P0 ← 0</pre>
+      <p>Токът през светодиода:</p>
+      <span class="eq">(3.3 − 2) / 470 ≈ 3 mA</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>micro:bit, кабел USB или батерии</li>
+        <li>Светодиод (червен)</li>
+        <li>Резистор 470&nbsp;Ω</li>
+        <li>Бутон</li>
+        <li>5 × кабелче с крокодилче</li>
+        <li>Компютър с MakeCode</li>
+      </ul>
+      <div class="tier1">Ниво 3 — micro:bit и кабелчета.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">MB1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>MB1</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Отвори makecode.microbit.org и направи нов проект. Покажи сърце на екранчето и го прати на micro:bit.</li>
+      <li>Закачи резистора и светодиода между 0 и GND. Закачи бутона между 1 и GND.</li>
+      <li>Сглоби кода и го прати. Натисни бутона.</li>
+      <li>Обърни го: да свети, когато НЕ натискаш. Трябва ли да пипаш жичките?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>На крачетата на micro:bit — само 3&nbsp;V. Никога не закачай кутийката 4.5&nbsp;V на краче 0, 1, 2 или 3V.</li>
+      <li>Не свързвай 3V право с GND — това е късо съединение.</li>
+      <li>Закачай щипките, докато micro:bit е изключен.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Накарай светодиода да мига като в TI3. Колко блока ти трябват?</li>
+      <li>Нека бутонът сменя: едно натискане — свети, второ — гасне. Това е паметта от LO7.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL3</b> Светлина в една посока&nbsp;· <b>LO3</b> НЕ<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>MB2</b> То усеща&nbsp;· <b>MB3</b> Старите неща, нов шеф
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>програма (код)</b> — списък с команди за компютъра<br>
+      <b>GND</b> — краче „−“ на micro:bit<br>
+      <b>завинаги</b> — повтаряй без край
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление MB · карта MB1</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

@@ -28,6 +28,17 @@ The feature is `rlig`, so it also works where normal ligatures are off.
 | `{battery_plus_left}` | `pack3.hp` | E110 | 3xAA pack, plus on the left |
 | `{battery_plus_right}` | `pack3.hm` | E111 | 3xAA pack, plus on the right |
 
+The second set has glyph names equal to the words, codes from E120:
+
+`{lamp_v}` `{motor_v}` `{resistor_v}` `{potentiometer_v}` `{switch_open_v}` `{clips_v}` `{led_down}` `{battery_plus_up}` `{coil}` `{coil_v}` `{button}` `{button_v}` `{capacitor}` `{capacitor_v}` `{electrolytic_plus_left}` `{electrolytic_plus_up}` `{diode_right}` `{diode_up}` `{speaker}` `{speaker_v}` `{piezo}` `{piezo_v}` `{light_sensor}` `{light_sensor_v}` `{heat_sensor}` `{heat_sensor_v}` `{npn}` `{npn_left}` `{inputs}` `{gate_and}` `{gate_nand}` `{gate_or}` `{gate_nor}` `{gate_xor}` `{gate_not}` `{hop}` `{chip_tl}` `{chip_tr}` `{chip_bl}` `{chip_br}` `{chip_h}` `{chip_v}` `{pin_left}` `{pin_right}` `{pin_top}` `{pin_bottom}`
+
+- `_v` is the standing version of a part. `{led_down}`, `{diode_up}` say where the current goes.
+- `{npn}` has its base on the left, collector on top, emitter below. `{npn_left}` is mirrored.
+- Gates take their inputs from an `{inputs}` tile on their left, which joins the wires from above and below.
+- `{hop}` is a crossing without a joint.
+- Chips are built from tiles: corners `{chip_tl}`..., edges `{chip_h}` `{chip_v}`, and edges with a pin `{pin_left}`...
+- `python tool/check_diagrams.py TI3` checks that all wires meet and lists the connections.
+
 - Names: lowercase English words joined with `_`: the part first, then its state or direction.
 - Braces, not `<lamp>`: a browser reads that as an HTML tag and drops it.
 - A misspelled word shows as a row of small boxes between braces.
@@ -60,5 +71,4 @@ Labels are normal text (`.diagram span` in `cards/card.css`), not part of the fo
     <span style="--r:1;--c:5">РЕЗИСТОР<br>220&nbsp;Ω</span>
 
 ## Later
-- Vertical parts: the same tiles, turned.
-- Things that stretch (chips, long coils): left + middle + right tiles.
+- A vertical reed switch and single cell, when a card needs them.

@@ -6,12 +6,12 @@
 <link rel="stylesheet" href="card.css">
 <style>
 nav{columns:2;column-gap:6mm}
-nav section{break-inside:avoid;padding:0 1.5mm 4mm 0}
-.toc{list-style:none;margin:0;padding:0;display:grid;gap:1mm}
-.toc a{display:grid;grid-template-columns:15mm 1fr;border:1.2pt solid #000;color:inherit;text-decoration:none}
-.toc .badge{grid-row:1/3;font-size:13pt;padding:0;justify-content:center}
-.toc b{font:1000 11.5pt/1 var(--head);padding:.9mm 2.5mm 0}
-.toc .sub{margin:0;padding:0 2.5mm .7mm;font-size:8.5pt;line-height:1.1}
+nav section{break-inside:avoid;padding:0 1mm 3.4mm 0}
+.toc{list-style:none;margin:0;padding:0;display:grid;gap:.7mm}
+.toc a{display:grid;grid-template-columns:13mm auto 1fr;align-items:center;min-height:6.6mm;border:1.2pt solid #000;color:inherit;text-decoration:none}
+.toc .badge{font-size:12pt;padding:0;align-self:stretch;justify-content:center}
+.toc b{font:1000 11.5pt/1 var(--head);padding:0 2mm;white-space:nowrap}
+.toc .sub{margin:0;padding:0 1.6mm 0 0;font-size:8.5pt;line-height:1;text-align:right}
 .toc a:hover,.toc a:focus-visible{outline:2pt solid #000}
 .strand{font:1000 13pt/1 var(--head);text-transform:uppercase;margin:0 0 1.6mm}
 footer{margin-top:auto}
@@ -84,6 +84,38 @@ footer{margin-top:auto}
       <li><a href="SE/SE2/card-SE2.html"><span class="badge">SE2</span><b>Теремин с ръка</b><span class="sub">сирена, която слуша сянката</span></a></li>
       <li><a href="SE/SE3/card-SE3.html"><span class="badge">SE3</span><b>Докосване и влага</b><span class="sub">два транзистора един след друг</span></a></li>
       <li><a href="SE/SE4/card-SE4.html"><span class="badge">SE4</span><b>Усещане за топло</b><span class="sub">термистор + транзистор</span></a></li>
+    </ol>
+  </section>
+  <section>
+    <div class="strand">LO · Логика</div>
+    <ol class="toc">
+      <li><a href="LO/LO1/card-LO1.html"><span class="badge">LO1</span><b>И</b><span class="sub">свети само с двете ключета</span></a></li>
+      <li><a href="LO/LO2/card-LO2.html"><span class="badge">LO2</span><b>ИЛИ</b><span class="sub">свети с което и да е ключе</span></a></li>
+      <li><a href="LO/LO3/card-LO3.html"><span class="badge">LO3</span><b>НЕ</b><span class="sub">бутон, който гаси</span></a></li>
+      <li><a href="LO/LO4/card-LO4.html"><span class="badge">LO4</span><b>Чипът го прави</b><span class="sub">чип 4081, четири пъти „И“</span></a></li>
+      <li><a href="LO/LO5/card-LO5.html"><span class="badge">LO5</span><b>Царят НЕ-И</b><span class="sub">от един вид елемент — всички</span></a></li>
+      <li><a href="LO/LO6/card-LO6.html"><span class="badge">LO6</span><b>Различни</b><span class="sub">чип 4070, изключващо ИЛИ</span></a></li>
+      <li><a href="LO/LO7/card-LO7.html"><span class="badge">LO7</span><b>Клетка памет</b><span class="sub">два елемента НЕ-И помнят един бит</span></a></li>
+    </ol>
+  </section>
+  <section>
+    <div class="strand">BI · Двоично броене</div>
+    <ol class="toc">
+      <li><a href="BI/BI1/card-BI1.html"><span class="badge">BI1</span><b>Броене със светлини</b><span class="sub">числата на компютъра</span></a></li>
+      <li><a href="BI/BI2/card-BI2.html"><span class="badge">BI2</span><b>Броячът</b><span class="sub">чип 4017 брои натискания</span></a></li>
+      <li><a href="BI/BI3/card-BI3.html"><span class="badge">BI3</span><b>Часовник и брояч</b><span class="sub">светлините тичат сами</span></a></li>
+      <li><a href="BI/BI4/card-BI4.html"><span class="badge">BI4</span><b>Покажи цифрата</b><span class="sub">чип 4026 + седемсегментен дисплей</span></a></li>
+      <li><a href="BI/BI5/card-BI5.html"><span class="badge">BI5</span><b>Игра на рефлекси</b><span class="sub">спри цифрата навреме</span></a></li>
+    </ol>
+  </section>
+  <section>
+    <div class="strand">MB · micro:bit</div>
+    <ol class="toc">
+      <li><a href="MB/MB1/card-MB1.html"><span class="badge">MB1</span><b>Здравей, micro:bit</b><span class="sub">бутон и светодиод с код</span></a></li>
+      <li><a href="MB/MB2/card-MB2.html"><span class="badge">MB2</span><b>То усеща</b><span class="sub">датчиците вътре в micro:bit</span></a></li>
+      <li><a href="MB/MB3/card-MB3.html"><span class="badge">MB3</span><b>Старите неща, нов шеф</b><span class="sub">мотор, светлина и звук под команда</span></a></li>
+      <li><a href="MB/MB4/card-MB4.html"><span class="badge">MB4</span><b>От блокове към Python</b><span class="sub">същото, но с истински текст</span></a></li>
+      <li><a href="MB/MB5/card-MB5.html"><span class="badge">MB5</span><b>Твоят проект</b><span class="sub">сега ти си инженерът</span></a></li>
     </ol>
   </section>
   </nav>

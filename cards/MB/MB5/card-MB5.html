@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>MB5 · Твоят проект</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">MB5</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>MB5</b></div>
+      <h1>Твоят проект</h1>
+      <div class="sub">сега ти си инженерът</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:40pt">
+<pre>{chip_tl}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_tr}
+{chip_v}         {chip_v}
+{chip_v}         {chip_v}
+{chip_v}         {chip_v}
+{chip_v}         {chip_v}
+{chip_v}         {chip_v}
+{chip_bl}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_br}</pre>
+<span class="in" style="--r:3.5;--c:6">НАРИСУВАЙ ТУК</span>
+<span class="in" style="--r:4.2;--c:6">твоята схема</span>
+</div>
+    <div class="netlist">Напиши тук твоето свързване: ______________________________</div>
+  </section>
+
+  <section class="cols code-wide">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Няма готова схема. Има само твоята идея.</p>
+      <p>Вземи части, които познаваш: датчик, който усеща. Код, който решава. Нещо, което свети, свири или се върти.</p>
+      <p>Започни с най-малкото, което работи. После добавяй по едно.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с код</small></div>
+      <p>Пример: играта от BI5, но с код.</p>
+      <pre class="code">from microbit import *
+import random
+
+while True:
+    display.clear()
+    sleep(random.randint(2000, 5000))
+    display.show(Image.HEART)
+    t = running_time()
+    while not button_a.is_pressed():
+        pass
+    display.scroll(running_time() - t)</pre>
+      <p>Числото е времето ти в милисекунди.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Твоят списък:</li>
+        <li>…</li>
+        <li>…</li>
+        <li>…</li>
+        <li>…</li>
+      </ul>
+      <div class="tier1">Всичко, което имаш.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">MB5</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>MB5</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Измисли: какво усеща, какво решава и какво прави?<span class="fill"><span>усеща</span><span>решава</span><span>прави</span></span></li>
+      <li>Нарисувай схемата отпред. Кои карти ще ти помогнат?</li>
+      <li>Направи първо най-малката част, която работи. Провери я.</li>
+      <li>Добави следващата. Пак провери. Не работи? Върни се една крачка.</li>
+      <li>Покажи го на някого и го остави да опита сам.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Нищо не се свързва с контакт. Само батерии и USB.</li>
+      <li>На крачетата на micro:bit — само 3&nbsp;V. Никога не закачай кутийката 4.5&nbsp;V на краче 0, 1, 2 или 3V.</li>
+      <li>Мотор, крушка и говорител — винаги през транзистор.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Идеи: аларма за стая, поливане по датчик, музикална ръкавица, светофар, броячка на стъпки.</li>
+      <li>Направи карта за своя проект, като тези. Дай ѝ номер MB6.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; всички карти<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; каквото измислиш
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>прототип</b> — първият опит, който работи някак<br>
+      <b>инженер</b> — човек, който измисля, пробва и поправя
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление MB · карта MB5</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

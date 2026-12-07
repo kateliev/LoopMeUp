@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>LO3 · НЕ</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">LO3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>LO3</b></div>
+      <h1>НЕ</h1>
+      <div class="sub">бутон, който гаси</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram">
+<pre>   ┌{led_right}┐
+┌─{resistor}┤ ├──┐
+│  └{button}┘  │
+│       │
+└───{battery_plus_left}───┘</pre>
+<span class="in" style="--r:0.95;--c:7">СВЕТОДИОД</span>
+<span style="--r:2;--c:2.7">220&nbsp;Ω</span>
+<span style="--r:3;--c:5">БУТОН</span>
+<span style="--r:5;--c:5">БАТЕРИЯ 4.5&nbsp;V</span>
+</div>
+    <div class="netlist">BAT.+ → R(220Ω) → A;&ensp;A → LED → B;&ensp;A → BTN → B;&ensp;B → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Бутонът е лесен път покрай светодиода.</p>
+      <p>Не натискаш — водата минава през светодиода и той свети. Натискаш — водата тръгва по лесния път и става тъмно.</p>
+      <p>Свети, когато <b>НЕ</b> натискаш.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>„НЕ“ обръща:</p>
+      <span class="eq">Y = НЕ A</span>
+      <span class="eq">НЕ 0 = 1</span>
+      <span class="eq">НЕ 1 = 0</span>
+      <p>При натиснат бутон целият ток минава през него:</p>
+      <span class="eq">I = 4.5 / 220 ≈ 20 mA</span>
+      <p>Затова батерията работи и когато е тъмно.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Бутон</li>
+        <li>Светодиод</li>
+        <li>Резистор 220&nbsp;Ω</li>
+        <li>6 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">LO3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>LO3</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Свържи резистора и светодиода. Свети.</li>
+      <li>Предположи: какво ще стане, ако сложиш бутон успоредно на светодиода?</li>
+      <li>Сложи го и натисни.</li>
+      <li>Запиши:<span class="fill"><span>не натискам</span><span>натискам</span></span></li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li><b>Резисторът е задължителен.</b> Без него натиснатият бутон прави късо съединение.</li>
+      <li>Не дръж бутона натиснат дълго. Изразходваш батерията.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Сложи две ключета в редица вместо бутона. Получи се „НЕ-И“. Кога е тъмно?</li>
+      <li>Къде вкъщи нещо светва, когато НЕ натискаш? Виж хладилника.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>LO2</b> ИЛИ<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>LO4</b> Чипът го прави
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>НЕ (NOT)</b> — прави 0 на 1 и 1 на 0<br>
+      <b>НЕ-И (NAND)</b> — „И“, после „НЕ“
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление LO · карта LO3</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

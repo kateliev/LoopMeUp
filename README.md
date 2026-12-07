@@ -25,8 +25,8 @@ a custom grid-locked circuit font (v0.1 in `font/`).
 | Strand | State |
 | --- | --- |
 | EL Electricity | source drafted; cards EL1–EL7 built |
-| MO Motion & magnetism | source draft; cards MO1, MO2, MO5 built; MO3, MO4 wait for a table test |
-| TI SO SE TR LO BI MB | pending |
+| MO Motion & magnetism | cards MO1–MO5 built, not tested on the table |
+| TI SO SE TR LO BI MB | all cards built, not tested on the table |
 
 ## License
 TBD. (Note: any reuse of third-party educational material carries its own licence.)

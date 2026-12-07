@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>MB3 · Старите неща, нов шеф</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">MB3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>MB3</b></div>
+      <h1>Старите неща, нов шеф</h1>
+      <div class="sub">мотор, светлина и звук под команда</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:32pt">
+<pre>     {chip_tl}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_tr}
+     {chip_v}         {chip_v}
+     {chip_bl}{pin_bottom}{chip_h}{pin_bottom}{chip_h}{pin_bottom}{chip_h}{pin_bottom}{chip_h}{pin_bottom}{chip_br}
+┌─┬┐  │ │ │ {light_sensor_v} │
+│ {motor_v}{diode_up}  │ │ │ │ │
+{battery_plus_up} ├┘  {resistor_v} │ └─┤ │
+│ {npn_left}───┘ {piezo_v}   {resistor_v} │
+└─┴─────┴───┴─┘</pre>
+<span class="chip" style="--r:1.9;--c:11">micro:bit</span>
+<span class="e" style="--r:6;--c:7">1k</span>
+<span class="e" style="--r:7;--c:9.1">ПИЕЗО</span>
+<span class="e" style="--r:4;--c:13.35">ФОТО</span>
+<span class="e" style="--r:7;--c:13">10k</span>
+<span class="in" style="--r:7.45;--c:4.1">TIP120</span>
+<span class="in" style="--r:3.4;--c:2.2">МОТОР</span>
+<span class="pin" style="--r:2.58;--c:7">0</span>
+<span class="pin" style="--r:2.58;--c:9">1</span>
+<span class="pin" style="--r:2.58;--c:11">2</span>
+<span class="pin" style="--r:2.58;--c:13">3V</span>
+<span class="pin" style="--r:2.58;--c:15">GND</span>
+</div>
+    <div class="netlist">P0 → 1k → Q.B;&ensp;BAT.+ → MOTOR → Q.C;&ensp;Q.E → BAT.−, GND;&ensp;P1 → PIEZO → GND;&ensp;3V → LDR → P2 → 10k → GND</div>
+  </section>
+
+  <section class="cols code-wide">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>micro:bit е умен, но слаб. Моторът иска много ток, затова кодът бута само транзистора от TR1.</p>
+      <p>Моторът си има своя батерия. Двата „−“ са свързани заедно, за да се разбират.</p>
+      <p>Фоторезисторът казва на кода колко е светло. Пиезото говори.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с код</small></div>
+      <p>Вентилатор, който спира на тъмно:</p>
+      <pre class="code">завинаги
+  св ← прочети аналогово P2
+  ако св &gt; 500
+    запиши цифрово P0 ← 1
+  иначе
+    запиши цифрово P0 ← 0
+    пусни тон 440 Hz на P1</pre>
+      <p>Краче 2 дава число от 0 до 1023:</p>
+      <span class="eq">1023 = 2¹⁰ − 1</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>micro:bit, кабел USB или батерии</li>
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Веригата от TR1: TIP120, мотор, диод 1N4001, 1&nbsp;kΩ</li>
+        <li>Фоторезистор и резистор 10&nbsp;kΩ</li>
+        <li>Пасивно пиезо</li>
+        <li>Платка, жички и кабелчета щипка–жичка</li>
+      </ul>
+      <div class="tier1">Ниво 3 — micro:bit и кабелчета.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">MB3</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>MB3</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Вземи веригата от TR1. Махни бутона и закачи резистора 1&nbsp;kΩ на краче 0.</li>
+      <li>Свържи „−“ на кутийката с GND. „+“ на кутийката отива само към мотора и диода.</li>
+      <li>Закачи фоторезистора между 3V и краче 2, а 10&nbsp;kΩ между краче 2 и GND. Пиезото е между краче 1 и GND.</li>
+      <li>Провери всичко още веднъж. Първо прати кода, после включи кутийката.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>На крачетата на micro:bit — само 3&nbsp;V. Никога не закачай кутийката 4.5&nbsp;V на краче 0, 1, 2 или 3V.</li>
+      <li>Не махай диода. Той пази транзистора и micro:bit.</li>
+      <li>Пръстите и косата — далече от перката.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Нека моторът се върти по-бързо, когато е по-светло. Потърси „запиши аналогово“.</li>
+      <li>Пусни мелодия от MakeCode вместо един тон. На v2 изключи вградения говорител.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>TR1</b> Малко бутва много&nbsp;· <b>SE1</b>&nbsp;· <b>SO2</b><br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>MB4</b> От блокове към Python
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>обща маса</b> — двата „−“ са свързани заедно<br>
+      <b>аналогово</b> — число по средата, не само 0 или 1
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление MB · карта MB3</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

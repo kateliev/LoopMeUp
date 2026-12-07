@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>LO6 · Различни</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">LO6</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>LO6</b></div>
+      <h1>Различни</h1>
+      <div class="sub">чип 4070, изключващо ИЛИ</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:40pt">
+<pre>┌─┬─┐
+│ {switch_open_v} {switch_open_v}
+│ ├─{hop}─┐
+{battery_plus_up} │ │ {inputs}{gate_xor}─{resistor}{led_right}┐
+│ │ ├─┘    │
+│ {resistor_v} {resistor_v}      │
+└─┴─┴──────┘</pre>
+<span class="w" style="--r:2;--c:2.95">А</span>
+<span class="e" style="--r:2;--c:5.3">Б</span>
+<span class="e" style="--r:6;--c:3">10&nbsp;kΩ</span>
+<span class="e" style="--r:6;--c:5">10&nbsp;kΩ</span>
+<span class="in" style="--r:3.35;--c:8.1">4070</span>
+<span class="in" style="--r:4.42;--c:10">1&nbsp;kΩ</span>
+<span class="pin" style="--r:2.68;--c:6.55">1</span>
+<span class="pin" style="--r:5.42;--c:6.55">2</span>
+<span class="pin" style="--r:3.7;--c:9">3</span>
+</div>
+    <div class="netlist">4070: 14 → +, 7 → −;&ensp;+ → SW_A → 1;&ensp;+ → SW_B → 2;&ensp;1 → 10k → −;&ensp;2 → 10k → −;&ensp;3 → 1k → LED → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Този елемент пита: „Различни ли сте?“</p>
+      <p>Ако А и Б са еднакви, е тъмно. Ако са различни, свети.</p>
+      <p>Така работи лампа с две ключета в коридор: щракнеш ли което и да е, тя се сменя.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Изключващо „ИЛИ“:</p>
+      <span class="eq">0 ⊕ 0 = 0</span>
+      <span class="eq">1 ⊕ 0 = 1</span>
+      <span class="eq">1 ⊕ 1 = 0</span>
+      <p>Точно така се събират две двоични цифри. Преносът е „И“:</p>
+      <span class="eq">1 + 1 = 10₂</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Чип 4070 (CD4070BE)</li>
+        <li>2 × ключе</li>
+        <li>2 × резистор 10&nbsp;kΩ</li>
+        <li>Резистор 1&nbsp;kΩ</li>
+        <li>Ярък светодиод (червен)</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">LO6</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>LO6</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Вземи веригата от LO4. Изключи батерията и смени чипа с 4070. Крачетата са същите.</li>
+      <li>Предположи четирите отговора. После провери и попълни:<span class="fill"><span>А=0 Б=0</span><span>А=1 Б=0</span><span>А=0 Б=1</span><span>А=1 Б=1</span></span></li>
+      <li>Остави А затворено и щракай само Б. Какво прави чипът с Б сега?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Свържи всички свободни входове на чипа (5, 6, 8, 9, 12, 13) с „−“. Иначе той се държи странно.</li>
+      <li>Докосни нещо метално, преди да пипнеш чипа. Искрата от пуловера може да го повреди.</li>
+      <li>Първо свържи всичко, после батерията. Ако чипът се нагрява, изключи веднага.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Направи код: приятел избира тайно А, ти избираш Б. Познай неговото А само по светодиода.</li>
+      <li>Сложи и 4081 до него със същите А и Б. Имаш машина, която събира 1 + 1.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>LO4</b> Чипът го прави<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; двоичните числа идват в <b>BI1</b>
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>изключващо ИЛИ (XOR)</b> — 1, ако двете са различни<br>
+      <b>пренос</b> — цифрата, която минава в следващата колона
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление LO · карта LO6</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

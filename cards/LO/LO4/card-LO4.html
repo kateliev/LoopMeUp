@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>LO4 · Чипът го прави</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">LO4</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>LO4</b></div>
+      <h1>Чипът го прави</h1>
+      <div class="sub">чип 4081, четири пъти „И“</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:40pt">
+<pre>┌─┬─┐
+│ {switch_open_v} {switch_open_v}
+│ ├─{hop}─┐
+{battery_plus_up} │ │ {inputs}{gate_and}─{resistor}{led_right}┐
+│ │ ├─┘    │
+│ {resistor_v} {resistor_v}      │
+└─┴─┴──────┘</pre>
+<span class="w" style="--r:2;--c:2.95">А</span>
+<span class="e" style="--r:2;--c:5.3">Б</span>
+<span class="e" style="--r:6;--c:3">10&nbsp;kΩ</span>
+<span class="e" style="--r:6;--c:5">10&nbsp;kΩ</span>
+<span class="in" style="--r:3.35;--c:8.1">4081</span>
+<span class="in" style="--r:4.42;--c:10">1&nbsp;kΩ</span>
+<span class="pin" style="--r:2.68;--c:6.55">1</span>
+<span class="pin" style="--r:5.42;--c:6.55">2</span>
+<span class="pin" style="--r:3.7;--c:9">3</span>
+</div>
+    <div class="netlist">4081: 14 → +, 7 → −;&ensp;+ → SW_A → 1;&ensp;+ → SW_B → 2;&ensp;1 → 10k → −;&ensp;2 → 10k → −;&ensp;3 → 1k → LED → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>В чипа няма ключета за пръсти. Има транзистори, които се натискат един друг.</p>
+      <p>Той прави същото като LO1: 1 само ако А и Б са 1. Но може да го направи милиони пъти в секунда.</p>
+      <p>Резисторите 10&nbsp;kΩ казват на чипа „0“, докато ключето е отворено.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>За чипа напрежението е дума:</p>
+      <span class="eq">4.5 V = 1</span>
+      <span class="eq">0 V = 0</span>
+      <p>Затворено ключе хаби съвсем малко ток през 10&nbsp;kΩ:</p>
+      <span class="eq">I = 4.5 / 10 000 ≈ 0.5 mA</span>
+      <p>Изходът на чипа е слаб. Затова светодиодът е с 1&nbsp;kΩ и свети по-слабо.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Чип 4081 (CD4081BE)</li>
+        <li>2 × ключе</li>
+        <li>2 × резистор 10&nbsp;kΩ</li>
+        <li>Резистор 1&nbsp;kΩ</li>
+        <li>Ярък светодиод (червен)</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">LO4</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>LO4</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Сложи чипа през средата на платката. Краче 14 отива на „+“, краче 7 на „−“.</li>
+      <li>Свържи свободните входове с „−“: 5, 6, 8, 9, 12 и 13.</li>
+      <li>Свържи двете ключета към крачета 1 и 2, всяко със свой резистор 10&nbsp;kΩ към „−“.</li>
+      <li>Свържи резистора 1&nbsp;kΩ и светодиода на краче 3. Включи и попълни:<span class="fill"><span>А=0 Б=0</span><span>А=1 Б=0</span><span>А=0 Б=1</span><span>А=1 Б=1</span></span></li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Свържи всички свободни входове на чипа (5, 6, 8, 9, 12, 13) с „−“. Иначе той се държи странно.</li>
+      <li>Докосни нещо метално, преди да пипнеш чипа. Искрата от пуловера може да го повреди.</li>
+      <li>Първо свържи всичко, после батерията. Ако чипът се нагрява, изключи веднага.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Сложи светодиод с 1&nbsp;kΩ и на всеки вход. Сега виждаш и въпроса, и отговора.</li>
+      <li>Извади чипа и сложи 4071 („ИЛИ“). Крачетата 1, 2 и 3 са същите.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>LO1</b> И&nbsp;· <b>TR1</b> Малко бутва много<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>LO5</b> Царят НЕ-И&nbsp;· <b>LO6</b> Различни
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>логически елемент</b> — прави едно просто „И“, „ИЛИ“ или „НЕ“<br>
+      <b>вход и изход</b> — въпросът и отговорът на чипа
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление LO · карта LO4</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

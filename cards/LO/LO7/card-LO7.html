@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>LO7 · Клетка памет</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">LO7</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>LO7</b></div>
+      <h1>Клетка памет</h1>
+      <div class="sub">два елемента НЕ-И помнят един бит</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:29pt">
+<pre>┌─┬─┐
+│ {resistor_v} {resistor_v}
+│ ├─{hop}─┐
+│ │ │ {inputs}{gate_nand}┬─{resistor}{led_right}┐
+{battery_plus_up} │ │ └─{hop}┐  │
+│ │ │ ┌─┘│  │
+│ │ │ {inputs}{gate_nand}─┴{resistor}{led_right}┤
+│ │ ├─┘     │
+│ {button_v} {button_v}       │
+└─┴─┴───────┘</pre>
+<span class="e" style="--r:2;--c:3">10k</span>
+<span class="e" style="--r:2;--c:5">10k</span>
+<span class="w" style="--r:9;--c:2.95">1</span>
+<span class="e" style="--r:9;--c:5.2">0</span>
+<span class="in" style="--r:3.4;--c:11">1&nbsp;kΩ</span>
+<span class="in" style="--r:7.5;--c:11">1&nbsp;kΩ</span>
+<span class="in" style="--r:3.2;--c:12.2">Q</span>
+<span class="in" style="--r:7.6;--c:12.4">НЕ Q</span>
+<span class="pin" style="--r:3.5;--c:6.55">1</span>
+<span class="pin" style="--r:4.5;--c:6.6">2</span>
+<span class="pin" style="--r:3.65;--c:8.8">3</span>
+<span class="pin" style="--r:6.55;--c:6.6">5</span>
+<span class="pin" style="--r:7.5;--c:6.55">6</span>
+<span class="pin" style="--r:6.65;--c:8.8">4</span>
+</div>
+    <div class="netlist">4011: 14 → +, 7 → −;&ensp;+ → 10k → 1,6;&ensp;BTN1: 1 → −;&ensp;BTN0: 6 → −;&ensp;3 → 5;&ensp;4 → 2;&ensp;3,4 → 1k → LED</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Изходът на всеки елемент е вход на другия. Те се държат един друг, точно като транзисторите в TR2.</p>
+      <p>Бутон „1“ записва единица. Бутон „0“ записва нула. Пуснеш ли бутона, клетката помни.</p>
+      <p>Бързата памет в процесорите работи по същата идея.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Един бит е 0 или 1. Осем бита са един байт:</p>
+      <span class="eq">2⁸ = 256 възможности</span>
+      <p>За един байт трябват осем такива клетки. За 1 мегабайт:</p>
+      <span class="eq">1 000 000 × 8 = 8 милиона</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Чип 4011 (CD4011BE)</li>
+        <li>2 × бутон</li>
+        <li>2 × резистор 10&nbsp;kΩ</li>
+        <li>2 × резистор 1&nbsp;kΩ</li>
+        <li>2 × ярък светодиод</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">LO7</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>LO7</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Свържи 14 на „+“, 7 на „−“, а входовете 8, 9, 12 и 13 на „−“.</li>
+      <li>Сложи резисторите 10&nbsp;kΩ от „+“ към крачета 1 и 6. Бутоните са от тях към „−“.</li>
+      <li>Свържи на кръст: 3 с 5 и 4 с 2. Сложи светодиодите на 3 и 4.</li>
+      <li>Натисни „1“ и пусни. Натисни „0“ и пусни. Помни ли?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Дъгичката значи: жичките се пресичат, но не се допират.</li>
+      <li>Тук резисторите са към „+“, не към „−“ като в LO4.</li>
+      <li>Докосни нещо метално, преди да пипнеш чипа. Искрата от пуловера може да го повреди.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Натисни двата бутона заедно. Защо светят и двата светодиода?</li>
+      <li>Намери в TR2 същите части: кое на кое отговаря?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>TR2</b> Веригата, която помни&nbsp;· <b>LO5</b> Царят НЕ-И<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>BI2</b> Броячът
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>бит</b> — 0 или 1<br>
+      <b>байт</b> — осем бита<br>
+      <b>Q</b> — името на изхода, който помни
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление LO · карта LO7</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

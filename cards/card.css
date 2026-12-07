@@ -70,7 +70,7 @@ h1{font:1000 29pt/1 var(--head);letter-spacing:-.015em;margin:1mm 0 0}
 
 /* ---------- front: three columns ---------- */
 .cols{display:grid;grid-template-columns:1fr 1.22fr .84fr;gap:var(--gap)}
-.age{font-size:14pt}
+.code-wide{grid-template-columns:1fr 1.6fr .85fr}     /* MB: room for code */
 .bar small{font:800 10.5pt/1 var(--body);text-transform:none;margin-left:auto}
 .eq{display:block;border:var(--thin);font:800 9.4pt/1.25 var(--mono);white-space:nowrap;margin:0 0 2mm;padding:1mm 1.6mm}
 .box .parts li{display:grid;grid-template-columns:3.6mm 1fr;gap:2.4mm;font-weight:800;line-height:1.2;margin:0 0 2.4mm}

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>LO2 · ИЛИ</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">LO2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>LO2</b></div>
+      <h1>ИЛИ</h1>
+      <div class="sub">свети с което и да е ключе</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram">
+<pre> ┌{switch_open}┐
+┌┤ ├─{resistor}─{led_right}┐
+│└{switch_open}┘    │
+│       │
+└───{battery_plus_left}───┘</pre>
+<span style="--r:1;--c:3">А</span>
+<span style="--r:3;--c:3">Б</span>
+<span style="--r:2;--c:6">220&nbsp;Ω</span>
+<span style="--r:2;--c:8">СВЕТОДИОД</span>
+<span style="--r:5;--c:5">БАТЕРИЯ 4.5&nbsp;V</span>
+</div>
+    <div class="netlist">BAT.+ → A;&ensp;A → SW_A → B;&ensp;A → SW_B → B;&ensp;B → R(220Ω) → LED → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Два моста един до друг. Стига един да е спуснат и водата минава.</p>
+      <p>Свети, ако А <b>ИЛИ</b> Б е затворено. И двете заедно също може.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>„ИЛИ“ се пише с плюс:</p>
+      <span class="eq">Y = A + B</span>
+      <span class="eq">0 + 0 = 0</span>
+      <span class="eq">1 + 0 = 1</span>
+      <span class="eq">1 + 1 = 1</span>
+      <p>Последното не е обикновено събиране. По-голямо от „свети“ няма.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>2 × ключе</li>
+        <li>Светодиод</li>
+        <li>Резистор 220&nbsp;Ω</li>
+        <li>7 × кабелче с крокодилче</li>
+      </ul>
+      <div class="tier1">Ниво 1 — само с кабелчета, без макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">LO2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>LO2</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Свържи двете ключета успоредно.</li>
+      <li>Пробвай четирите възможности. Първо предположи.</li>
+      <li>Запиши:<span class="fill"><span>А=0 Б=0</span><span>А=1 Б=0</span><span>А=0 Б=1</span><span>А=1 Б=1</span></span></li>
+      <li>Сравни с таблицата от LO1. Къде е разликата?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Остави резистора в редицата.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Направи: (А ИЛИ Б) И В. Колко ключета ти трябват?</li>
+      <li>Звънецът на входа и този на вратата звънят в едно жилище. „И“ ли е това, или „ИЛИ“?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>LO1</b> И&nbsp;· <b>EL5</b> Две едно до друго<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>LO3</b> НЕ
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>ИЛИ (OR)</b> — 1, ако поне едно е 1
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление LO · карта LO2</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>LO5 · Царят НЕ-И</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">LO5</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>LO5</b></div>
+      <h1>Царят НЕ-И</h1>
+      <div class="sub">от един вид елемент — всички</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:36pt">
+<pre>┌─┬─┐
+│ {switch_open_v} {switch_open_v}
+│ ├─{hop}─┐ ┌┐
+{battery_plus_up} │ │ {inputs}{gate_nand}┤{inputs}{gate_nand}{resistor}{led_right}┐
+│ │ ├─┘ └┘   │
+│ {resistor_v} {resistor_v}        │
+└─┴─┴────────┘</pre>
+<span class="w" style="--r:2;--c:2.95">А</span>
+<span class="e" style="--r:2;--c:5.3">Б</span>
+<span class="e" style="--r:6;--c:3">10&nbsp;kΩ</span>
+<span class="e" style="--r:6;--c:5">10&nbsp;kΩ</span>
+<span class="in" style="--r:4.45;--c:12">1&nbsp;kΩ</span>
+<span class="pin" style="--r:2.68;--c:6.55">1</span>
+<span class="pin" style="--r:5.42;--c:6.55">2</span>
+<span class="pin" style="--r:4.55;--c:8.9">3</span>
+<span class="pin" style="--r:2.6;--c:9.5">5,6</span>
+<span class="pin" style="--r:4.55;--c:11.3">4</span>
+</div>
+    <div class="netlist">4011: 14 → +, 7 → −;&ensp;SW_A → 1;&ensp;SW_B → 2;&ensp;3 → 5,6;&ensp;4 → 1k → LED → −;&ensp;1,2 → 10k → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>„НЕ-И“ дава 0 само когато и двата входа са 1. На схемата е „И“ с точица. Точицата значи „НЕ“.</p>
+      <p>Съединиш ли двата му входа, става просто „НЕ“.</p>
+      <p>„НЕ-И“, а после „НЕ“ — и пак имаш „И“. От този един елемент може да се направи цял компютър.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Черта значи „НЕ“. Двете обръщания се махат:</p>
+      <span class="eq">НЕ (НЕ (A · B)) = A · B</span>
+      <p>„ИЛИ“ от три елемента:</p>
+      <span class="eq">A + B = НЕ (НЕ A · НЕ B)</span>
+      <p>Това е правило на Де Морган. Провери го с таблица.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Чип 4011 (CD4011BE)</li>
+        <li>2 × ключе</li>
+        <li>2 × резистор 10&nbsp;kΩ</li>
+        <li>Резистор 1&nbsp;kΩ</li>
+        <li>Ярък светодиод (червен)</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">LO5</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>LO5</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Свържи 14 на „+“, 7 на „−“, а входовете 8, 9, 12 и 13 на „−“.</li>
+      <li>Направи само първия елемент: ключетата на 1 и 2, светодиодът с 1&nbsp;kΩ на 3. Кога е тъмно?</li>
+      <li>Премести светодиода на краче 4. Свържи 3 с 5 и 6. Какво се получи?</li>
+      <li>Направи „ИЛИ“: ключе А към 1 и 2 заедно, ключе Б към 5 и 6 заедно. После махни 8 и 9 от „−“ и свържи 3 с 8, 4 с 9. Светодиодът е на 10.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Свободните входове (8, 9, 12, 13) винаги отиват на „−“.</li>
+      <li>Изключвай батерията, преди да местиш жички.</li>
+      <li>Докосни нещо метално, преди да пипнеш чипа. Искрата от пуловера може да го повреди.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Колко елемента „НЕ-И“ трябват за „НЕ-ИЛИ“?</li>
+      <li>Чипът има четири елемента. Можеш ли с тях да направиш „различни“ (LO6)? Нарисувай го първо.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>LO4</b> Чипът го прави&nbsp;· <b>LO3</b> НЕ<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>LO7</b> Клетка памет
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>НЕ-И (NAND)</b> — 0 само ако всички входове са 1<br>
+      <b>универсален</b> — от него се правят всички други
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление LO · карта LO5</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>BI4 · Покажи цифрата</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">BI4</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>BI4</b></div>
+      <h1>Покажи цифрата</h1>
+      <div class="sub">чип 4026 + седемсегментен дисплей</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:28pt">
+<pre>┌──┬───┐
+│  {button_v} {chip_tl}{chip_h}{pin_top}{chip_h}{chip_tr}{chip_tl}{chip_h}{chip_h}{chip_tr}
+│  ├─{pin_left}   {pin_right}{pin_left}  {chip_v}
+│ ┌┤ {chip_v}   {pin_right}{pin_left}  {chip_v}
+│ {capacitor_v}{resistor_v} {chip_v}   {pin_right}{pin_left}  {chip_v}
+{battery_plus_up} ││ {chip_v}   {pin_right}{pin_left}  {chip_v}
+│ ││ {chip_v}   {pin_right}{pin_left}  {chip_v}
+│ ││ {chip_v}   {pin_right}{pin_left}  {chip_v}
+│ ││ {chip_v}   {pin_right}{pin_left}  {chip_v}
+│ ││ {chip_bl}{chip_h}{pin_bottom}{chip_h}{chip_br}{chip_bl}{pin_bottom}{chip_h}{chip_br}
+└─┴┴───┴───┘</pre>
+<span class="e" style="--r:2;--c:4.3">БУТОН</span>
+<span class="w" style="--r:5;--c:2.75">1µF</span>
+<span class="e" style="--r:5;--c:4.05">10k</span>
+<span class="chip" style="--r:6;--c:7.9">4026</span>
+<span class="in" style="--r:6;--c:12.8"><span style="position:static;transform:none;font-size:44pt;font-weight:1000">8</span></span>
+<span class="pin" style="--r:2.42;--c:8">16,3</span>
+<span class="pin" style="--r:3;--c:6.42">1</span>
+<span class="pin" style="--r:3;--c:9.58">10</span>
+<span class="pin" style="--r:3;--c:11.42">a</span>
+<span class="pin" style="--r:4;--c:9.58">12</span>
+<span class="pin" style="--r:4;--c:11.42">b</span>
+<span class="pin" style="--r:5;--c:9.58">13</span>
+<span class="pin" style="--r:5;--c:11.42">c</span>
+<span class="pin" style="--r:6;--c:9.58">9</span>
+<span class="pin" style="--r:6;--c:11.42">d</span>
+<span class="pin" style="--r:7;--c:9.58">11</span>
+<span class="pin" style="--r:7;--c:11.42">e</span>
+<span class="pin" style="--r:8;--c:9.58">6</span>
+<span class="pin" style="--r:8;--c:11.42">f</span>
+<span class="pin" style="--r:9;--c:9.58">7</span>
+<span class="pin" style="--r:9;--c:11.42">g</span>
+<span class="pin" style="--r:9.58;--c:8">8,2,15</span>
+<span class="pin" style="--r:9.58;--c:12">K</span>
+</div>
+    <div class="netlist">16,3 → +;&ensp;8,2,15 → −;&ensp;+ → BTN → 1;&ensp;1 → 10k, 1µF → −;&ensp;10,12,13,9,11,6,7 → a,b,c,d,e,f,g;&ensp;K → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Дисплеят е седем светодиода, подредени като осмица. Наричат се сегменти.</p>
+      <p>Чипът брои натисканията и знае кои сегменти да светне за всяка цифра.</p>
+      <p>Натискаш и виждаш истинско число: 0, 1, 2… 9 и пак 0.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>За 1 светят само b и c. За 8 светят всичките седем. Със седем светлини има:</p>
+      <span class="eq">2⁷ = 128 рисунки</span>
+      <p>Чипът ползва само 10 от тях.</p>
+      <p>При 9 → 0 краче 5 дава сигнал за следващия чип. Така се правят десетици.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Чип 4026 (CD4026BE)</li>
+        <li>Дисплей с общ катод (например 5611AS)</li>
+        <li>Резистор 10&nbsp;kΩ</li>
+        <li>Кондензатор 1&nbsp;µF (керамичен)</li>
+        <li>Бутон</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">BI4</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>BI4</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Намери крачетата на дисплея в листа му. При 5611AS: a=7, b=6, c=4, d=2, e=1, f=9, g=10, K=3 и 8.</li>
+      <li>Свържи чипа: 16 и 3 на „+“, а 8, 2 и 15 на „−“.</li>
+      <li>Свържи седемте жички от чипа към сегментите. Зачертавай всяка на схемата.</li>
+      <li>Свържи бутона към краче 1, както в BI2. Включи и брой.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Дисплеят трябва да е с общ катод. С общ анод няма да свети.</li>
+      <li>Само с 4.5&nbsp;V. При по-голямо напрежение всеки сегмент иска свой резистор.</li>
+      <li>Докосни нещо метално, преди да пипнеш чипа. Искрата от пуловера може да го повреди.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Коя цифра ползва най-малко сегменти? А най-много?</li>
+      <li>Кои букви можеш да напишеш със седем сегмента?</li>
+      <li>Имаш ли втори чип и дисплей? Свържи краче 5 на първия с краче 1 на втория.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>BI2</b> Броячът<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>BI5</b> Игра на рефлекси
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>сегмент</b> — една чертичка от цифрата<br>
+      <b>общ катод (K)</b> — всички „−“ крачета са заедно
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление BI · карта BI4</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

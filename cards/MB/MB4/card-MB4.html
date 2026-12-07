@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>MB4 · От блокове към Python</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">MB4</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>MB4</b></div>
+      <h1>От блокове към Python</h1>
+      <div class="sub">същото, но с истински текст</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:38pt">
+<pre>{chip_tl}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_tr}
+{chip_v}       {chip_v}
+{chip_v}       {chip_v}
+{chip_bl}{pin_bottom}{chip_h}{pin_bottom}{chip_h}{chip_h}{chip_h}{pin_bottom}{chip_br}
+ {resistor_v} │   │
+ {led_down} {button_v}   │
+ └─┴───┘</pre>
+<span class="chip" style="--r:2.5;--c:5">micro:bit</span>
+<span class="w" style="--r:5;--c:2">470&nbsp;Ω</span>
+<span class="w" style="--r:6;--c:1.8">LED</span>
+<span class="e" style="--r:6;--c:4.25">БУТОН</span>
+<span class="pin" style="--r:3.58;--c:2">0</span>
+<span class="pin" style="--r:3.58;--c:4">1</span>
+<span class="pin" style="--r:3.58;--c:8">GND</span>
+</div>
+    <div class="netlist">P0 → 470Ω → LED.anode → LED.cathode → GND;&ensp;P1 → BTN → GND</div>
+  </section>
+
+  <section class="cols code-wide">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Жичките са същите като в MB1. Сменяме само езика.</p>
+      <p>В Python няма блокове, а думи. Отстъпът отляво казва кое в кое е.</p>
+      <p>Това е езикът, с който работят и възрастните програмисти.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с код</small></div>
+      <pre class="code">from microbit import *
+
+display.show(Image.HEART)
+
+while True:
+    if pin1.is_touched():
+        pin0.write_digital(1)
+    else:
+        pin0.write_digital(0)
+    sleep(20)</pre>
+      <p>while True  е „завинаги“,  if  е „ако“,  else  е „иначе“.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>micro:bit, кабел USB или батерии</li>
+        <li>Веригата от MB1</li>
+        <li>Компютър с интернет</li>
+      </ul>
+      <div class="tier1">Ниво 3 — micro:bit и кабелчета.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">MB4</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>MB4</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Закачи веригата от MB1.</li>
+      <li>Отвори python.microbit.org и препиши програмата. Внимавай с отстъпите и двоеточията.</li>
+      <li>Прати я и натисни бутона. Ако се появи грешка, прочети кой ред показва.</li>
+      <li>Смени сърцето с Image.DUCK. После накарай светодиода да мига със sleep(500).</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Главните и малките букви имат значение: True, не true.</li>
+      <li>Отстъпът е четири интервала.</li>
+      <li>На крачетата на micro:bit — само 3&nbsp;V. Никога не закачай кутийката 4.5&nbsp;V на краче 0, 1, 2 или 3V.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Преработи зара от MB2. Търси: import random и random.randint(1, 6).</li>
+      <li>Напиши програма, която брои двоично на четири светодиода, като BI1. Стигат ли крачетата?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>MB1</b> Здравей, micro:bit<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>MB5</b> Твоят проект
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>Python</b> — език за програмиране с думи<br>
+      <b>отстъп</b> — празното място в началото на реда<br>
+      <b>грешка (bug)</b> — място, където кодът не прави каквото искаш
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление MB · карта MB4</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

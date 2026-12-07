@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>BI1 · Броене със светлини</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">BI1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>BI1</b></div>
+      <h1>Броене със светлини</h1>
+      <div class="sub">числата на компютъра</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:38pt">
+<pre>┌──┬──┬──┬──┐
+│  {switch_open_v}  {switch_open_v}  {switch_open_v}  {switch_open_v}
+{battery_plus_up}  {resistor_v}  {resistor_v}  {resistor_v}  {resistor_v}
+│  {led_down}  {led_down}  {led_down}  {led_down}
+└──┴──┴──┴──┘</pre>
+<span class="w" style="--r:3;--c:3.95">220&nbsp;Ω</span>
+<span style="--r:5;--c:4"><b style="font-size:22pt;font-weight:1000">8</b></span>
+<span style="--r:5;--c:7"><b style="font-size:22pt;font-weight:1000">4</b></span>
+<span style="--r:5;--c:10"><b style="font-size:22pt;font-weight:1000">2</b></span>
+<span style="--r:5;--c:13"><b style="font-size:22pt;font-weight:1000">1</b></span>
+</div>
+    <div class="netlist">+ → SW8 → 220Ω → LED8 → −;&ensp;същото за 4, 2 и 1</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Всяка лампичка струва различно: 8, 4, 2 или 1.</p>
+      <p>Събери само тези, които светят. Светят 4 и 1? Това е 5.</p>
+      <p>С четири лампички можеш да покажеш всяко число от 0 до 15.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Всяко място е два пъти по-голямо от съседното отдясно:</p>
+      <span class="eq">2³=8  2²=4  2¹=2  2⁰=1</span>
+      <span class="eq">0101₂ = 4 + 1 = 5</span>
+      <span class="eq">1111₂ = 8+4+2+1 = 15</span>
+      <p>С n лампички има:</p>
+      <span class="eq">2ⁿ възможности</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>4 × светодиод</li>
+        <li>4 × резистор 220&nbsp;Ω</li>
+        <li>4 × ключе</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">BI1</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>BI1</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Направи четири еднакви клона: ключе, резистор, светодиод.</li>
+      <li>Залепи под тях листчета: 8, 4, 2, 1.</li>
+      <li>Покажи 3, после 6, после 10.</li>
+      <li>Брой от 0 до 15, без да пропускаш. Кое ключе щрака най-често?</li>
+      <li>Покажи годините си. Стигат ли лампичките?</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>Всеки светодиод си иска собствен резистор.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Един показва число, другият го познава. После си сменете местата.</li>
+      <li>Добави пета лампичка. Колко струва тя? Докъде броиш сега?</li>
+      <li>Брой на пръсти по този начин. Докъде стигаш с една ръка?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>EL5</b> Две едно до друго&nbsp;· <b>LO6</b> Различни<br>
+      <span class="k">следва&nbsp;▸</span>&nbsp; <b>BI2</b> Броячът
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>двоично число</b> — записано само с 0 и 1<br>
+      <b>разряд</b> — мястото на цифрата; то казва колко струва
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление BI · карта BI1</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>BI5 · Игра на рефлекси</title>
+<link rel="stylesheet" href="../../circuit-font.css">
+<link rel="stylesheet" href="../../card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">BI5</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>BI5</b></div>
+      <h1>Игра на рефлекси</h1>
+      <div class="sub">спри цифрата навреме</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:28pt">
+<pre>┌──┬──┬────┐
+│ {chip_tl}{pin_top}{chip_tr} │  {chip_tl}{chip_h}{pin_top}{chip_h}{chip_tr}{chip_tl}{chip_h}{chip_h}{chip_tr}
+│ {chip_v} {chip_v} │  {chip_v}   {pin_right}{pin_left}  {chip_v}
+│ {chip_v} {pin_right}─{hop}──{pin_left}   {pin_right}{pin_left}  {chip_v}
+│ {chip_v} {chip_v} {button_v}  {chip_v}   {pin_right}{pin_left}  {chip_v}
+{battery_plus_up} {chip_bl}{pin_bottom}{chip_br} ├──{pin_left}   {pin_right}{pin_left}  {chip_v}
+│  │  {resistor_v}  {chip_v}   {pin_right}{pin_left}  {chip_v}
+│  │  │  {chip_v}   {pin_right}{pin_left}  {chip_v}
+│  │  │  {chip_v}   {pin_right}{pin_left}  {chip_v}
+│  │  │  {chip_bl}{chip_h}{pin_bottom}{chip_h}{chip_br}{chip_bl}{pin_bottom}{chip_h}{chip_br}
+└──┴──┴────┴───┘</pre>
+<span class="in" style="--r:3.3;--c:3.75">555</span>
+<span class="e" style="--r:5;--c:7.25">СТОП</span>
+<span class="e" style="--r:7;--c:7.05">10k</span>
+<span class="chip" style="--r:6.6;--c:11.9">4026</span>
+<span class="in" style="--r:6;--c:16.8"><span style="position:static;transform:none;font-size:40pt;font-weight:1000">7</span></span>
+<span class="pin" style="--r:2.42;--c:4">8,4</span>
+<span class="pin" style="--r:2.42;--c:12">16,3</span>
+<span class="pin" style="--r:3;--c:13.58">10</span>
+<span class="pin" style="--r:3;--c:15.42">a</span>
+<span class="pin" style="--r:4;--c:4.58">3</span>
+<span class="pin" style="--r:4;--c:10.42">1</span>
+<span class="pin" style="--r:4;--c:13.58">12</span>
+<span class="pin" style="--r:4;--c:15.42">b</span>
+<span class="pin" style="--r:5;--c:13.58">13</span>
+<span class="pin" style="--r:5;--c:15.42">c</span>
+<span class="pin" style="--r:5.58;--c:4">1</span>
+<span class="pin" style="--r:6;--c:10.42">2</span>
+<span class="pin" style="--r:6;--c:13.58">9</span>
+<span class="pin" style="--r:6;--c:15.42">d</span>
+<span class="pin" style="--r:7;--c:13.58">11</span>
+<span class="pin" style="--r:7;--c:15.42">e</span>
+<span class="pin" style="--r:8;--c:13.58">6</span>
+<span class="pin" style="--r:8;--c:15.42">f</span>
+<span class="pin" style="--r:9;--c:13.58">7</span>
+<span class="pin" style="--r:9;--c:15.42">g</span>
+<span class="pin" style="--r:9.58;--c:12">8,15</span>
+<span class="pin" style="--r:9.58;--c:16">K</span>
+</div>
+    <div class="netlist">555.3 → 4026.1;&ensp;+ → BTN → 4026.2;&ensp;2 → 10k → −;&ensp;16,3 → +;&ensp;8,15 → −;&ensp;555: както в TI3, но R2 = 68k и C = 1µF</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>с думи</small></div>
+      <p>Часовникът тиктака 10 пъти в секунда. Цифрите летят от 0 до 9.</p>
+      <p>Докато държиш „СТОП“, броячът не слуша часовника и цифрата замръзва.</p>
+      <p>Приятел казва число. Можеш ли да спреш точно на него?</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>с математика</small></div>
+      <p>Новият период на часовника:</p>
+      <span class="eq">0.7 × (10 + 2×68) kΩ × 1 µF</span>
+      <span class="eq">T ≈ 0.1 s</span>
+      <p>Всяка цифра стои само една десета от секундата. Човек реагира за около 0.25&nbsp;s:</p>
+      <span class="eq">0.25 / 0.1 ≈ 2–3 цифри</span>
+      <p>Трябва да натиснеш по-рано!</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Части</span></div>
+      <ul class="parts">
+        <li>Кутийка 3×AA (4.5&nbsp;V) + батерии</li>
+        <li>Мигачът от TI3 (с 555)</li>
+        <li>Дисплеят от BI4</li>
+        <li>Резистори 68&nbsp;kΩ и 10&nbsp;kΩ</li>
+        <li>Кондензатор 1&nbsp;µF</li>
+        <li>Бутон</li>
+        <li>Макетна платка и жички</li>
+      </ul>
+      <div class="tier1">Ниво 2 — на макетна платка.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">BI5</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>BI5</b>&nbsp;/&nbsp;още</div>
+      <h1>Още по темата</h1>
+      <div class="sub">задача · внимание · опити</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Задача</div>
+    <ol>
+      <li>Вземи BI4. Махни бутона, резистора и кондензатора от краче 1.</li>
+      <li>Събери 555 както в TI3, но с 68&nbsp;kΩ вместо 47&nbsp;kΩ и 1&nbsp;µF вместо 10&nbsp;µF. Свържи краче 3 с краче 1 на 4026.</li>
+      <li>Махни краче 2 на 4026 от „−“. Свържи го с бутона към „+“ и с резистора 10&nbsp;kΩ към „−“.</li>
+      <li>Играйте по 10 опита. Запишете точките:<span class="fill"><span>играч 1</span><span>играч 2</span></span></li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Внимавай</div>
+    <ul>
+      <li>На схемата липсват резисторите и кондензаторът на 555.</li>
+      <li>Дъгичката значи: жичките не се допират.</li>
+      <li>Първо свържи всичко, после батерията. Ако чипът се нагрява, изключи веднага.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Опитай още</span></div>
+    <ul>
+      <li>Сложи копчето от TI4. Намери скорост, при която печелиш половината пъти.</li>
+      <li>Затвори очи и спирай само по усет. По-трудно ли е?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">В дървото</div>
+    <div class="treelinks">
+      <span class="k">преди&nbsp;◂</span>&nbsp; <b>BI3</b> Часовник и брояч&nbsp;· <b>BI4</b> Покажи цифрата<br>
+      <span class="k">по-късно&nbsp;▸</span>&nbsp; същата игра, но с код: <b>MB5</b>
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Речник</div>
+    <div>
+      <b>рефлекс</b> — колко бързо отговаряш<br>
+      <b>разрешаване</b> — вход, който казва „брой“ или „чакай“
+    </div>
+  </div>
+
+  <div class="notes">Бележки</div>
+
+  <footer>
+    <span>Електроника · направление BI · карта BI5</span>
+    <span>v0.1 · CC&nbsp;BY-NC-SA</span>
+  </footer>
+</article>
+
+</body>
+</html>
