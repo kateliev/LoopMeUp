@@ -7,7 +7,7 @@ a battery and a lamp. They end with a calculator made of five transistors and a 
 
 ![The front of cards EL3, ST4 and BI6](docs/img/cards.png)
 
-Each card is one A4 sheet. The front has the circuit, an explanation in simple words for ages 8-14,
+Each card is one A4 sheet, and one more page tells the history behind it. The front has the circuit, an explanation in simple words for ages 8-14,
 the mathematics for 14+, and the parts. The back has the steps, the dangers, more experiments and a glossary.
 The circuits are typed as text, in a font made for this project.
 

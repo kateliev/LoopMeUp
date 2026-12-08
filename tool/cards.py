@@ -13,6 +13,7 @@ R = REPO / 'cards'
 sys.path.insert(0, str(REPO / 'tool'))
 import check_diagrams
 BASE = (R / 'EL/EL1/card-EL1.html').read_bytes().decode('utf-8').replace('\r\n', '\n')
+BASE = re.sub(r'<!-- (STORY|GUIDE) -->.*?<!-- /\1 -->\n\n', '', BASE, flags=re.S)      # a new card starts without a history page
 STRANDS = {'ST': 'Първи стъпки', 'EL': 'Електричество', 'MO': 'Движение и магнетизъм', 'TI': 'Време и заряд', 'SO': 'Звук', 'SE': 'Сетива', 'TR': 'Транзистор', 'RA': 'Радио', 'LO': 'Логика', 'BI': 'Двоично броене',
            'MB': 'micro:bit'}
 PAGES = [['ST', 'EL', 'MO', 'TI', 'SO'], ['TR', 'RA', 'SE', 'LO', 'BI', 'MB']]      # the two contents pages

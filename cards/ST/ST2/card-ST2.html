@@ -134,5 +134,124 @@
   </footer>
 </article>
 
+<!-- GUIDE -->
+<article class="sheet guide">
+  <header>
+    <div class="badge">ST2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>ST2</b>&nbsp;/&nbsp;гид</div>
+      <h1>Как се мери ток</h1>
+      <div class="sub">амперметърът, стъпка по стъпка</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">СХЕМА</span>
+<div class="diagram" style="--tile:32pt">
+<pre>┌──{resistor}─{led_right}──┐
+│       │
+└─{battery_plus_left}───{ammeter}─┘</pre>
+<span style="--r:1;--c:4">220&nbsp;Ω</span>
+<span style="--r:1;--c:6">СВЕТОДИОД</span>
+<span style="--r:3;--c:3">БАТЕРИЯ 4.5&nbsp;V</span>
+<span style="--r:3;--c:7">АМПЕРМЕТЪР</span>
+</div>
+  </section>
+
+  <div class="box task">
+    <div class="bar black">Преди да мериш</div>
+    <ol>
+      <li><span><b>Свържи веригата без уреда.</b> Батерия, резистор 220&nbsp;Ω, светодиод. Свети ли? Чак тогава мери.</span></li>
+      <li><span><b>Откачи батерията.</b> Уредът ще влезе във веригата, а части се местят само без ток.</span></li>
+      <li><span><b>Сондите.</b> Черната е в COM. Червената е в дупката, до която пише mA. Не в дупката 10A.</span></li>
+      <li><span><b>Копчето.</b> Постоянен ток (A⎓), обхват 200m. Винаги започвай от големия обхват.</span></li>
+    </ol>
+  </div>
+
+  <div class="box task">
+    <div class="bar black">Измерване</div>
+    <ol>
+      <li><span><b>Прекъсни веригата на едно място:</b> откачи кабелчето между светодиода и „−“ на батерията.</span></li>
+      <li><span><b>Запълни дупката с уреда.</b> Червената сонда е към светодиода, черната е към „−“. Токът вече минава през уреда.</span></li>
+      <li><span><b>Закачи батерията и прочети.</b> Трябва да видиш около 11&nbsp;mA. От 9 до 15 е наред: зависи от батериите и светодиода.</span></li>
+      <li><span><b>Откачи батерията, извади сондите, върни червената в дупката V.</b> Завърти копчето на V или OFF. Забравиш ли, следващото мерене на батерия ще изгори бушона.</span></li>
+    </ol>
+  </div>
+
+  <div class="pair">
+    <div class="box care">
+      <div class="bar">Внимавай</div>
+      <ul>
+      <li>Никога не допирай уреда на mA право до двата края на батерията.</li>
+      <li>Мотори и крушки не мери на 200m. Те могат да вземат повече ток и да изгорят бушона.</li>
+      <li>Никога в контакта на стената.</li>
+      </ul>
+    </div>
+    <div class="box more">
+      <div class="bar rules"><span>Ако…</span></div>
+      <ul>
+      <li>има минус пред числото, то сондите са разменени. Нищо не е повредено.</li>
+      <li>пише само 1 или OL, то токът е над обхвата. Откачи веднага.</li>
+      <li>пише 0.0, а преди уреда е светело, то сондата е в грешна дупка или бушонът е изгорял.</li>
+      </ul>
+    </div>
+  </div>
+
+
+  <footer>
+    <span>Електроника · карта ST2 · гид</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+<!-- /GUIDE -->
+
+<!-- STORY -->
+<article class="sheet story" style="--s:12.5pt">
+  <header>
+    <div class="badge">ST2</div>
+    <div class="title">
+      <div class="crumb">Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>ST2</b>&nbsp;/&nbsp;история</div>
+      <h1>Три уреда в една кутия</h1>
+      <div class="sub">от стрелката на компаса до мултиметъра</div>
+    </div>
+  </header>
+
+  <section class="tale">
+    <div class="side">
+      <div class="box">
+        <div class="bar black">Кога и къде</div>
+        <dl>
+          <dt>1820<small>Хале</small></dt><dd>Швайгер навива жица около компас.</dd>
+          <dt>1882<small>Париж</small></dt><dd>Д’Арсонвал и Депре завъртат намотката вместо магнита.</dd>
+          <dt>1888<small>Нюарк, САЩ</small></dt><dd>Уестън започва да прави точни преносими уреди.</dd>
+          <dt>1923<small>Лондон</small></dt><dd>Продава се първият мултиметър, AVO.</dd>
+        </dl>
+      </div>
+      <div class="box aside">
+        <div class="bar rules"><span>Чие име е А?</span></div>
+        <p>Амперът носи името на Андре-Мари Ампер от Париж. През 1820 г., само за няколко седмици, той показа, че две жици с ток се привличат и отблъскват.</p>
+      </div>
+      <div class="box read">
+        <div class="bar">Прочети още</div>
+        <a href="https://bg.wikipedia.org/?curid=64628"><svg class="qr" viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="QR код"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM11 0h1v1h-1zM16 0h1v1h-1zM17 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM17 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM13 2h1v1h-1zM14 2h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM18 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM16 3h1v1h-1zM17 3h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM11 8h1v1h-1zM13 8h1v1h-1zM15 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM4 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM12 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM1 10h1v1h-1zM3 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM19 10h1v1h-1zM21 10h1v1h-1zM25 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM18 11h1v1h-1zM21 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM0 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM22 12h1v1h-1zM28 12h1v1h-1zM3 13h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM18 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM22 13h1v1h-1zM23 13h1v1h-1zM27 13h1v1h-1zM28 13h1v1h-1zM0 14h1v1h-1zM1 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM11 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM19 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM28 14h1v1h-1zM2 15h1v1h-1zM4 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM12 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM18 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM0 16h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM9 16h1v1h-1zM12 16h1v1h-1zM13 16h1v1h-1zM15 16h1v1h-1zM20 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM28 16h1v1h-1zM1 17h1v1h-1zM3 17h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM15 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM22 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM8 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM25 18h1v1h-1zM28 18h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM8 19h1v1h-1zM11 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM18 19h1v1h-1zM20 19h1v1h-1zM21 19h1v1h-1zM23 19h1v1h-1zM0 20h1v1h-1zM1 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM7 20h1v1h-1zM8 20h1v1h-1zM11 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM27 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM28 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h1v1h-1zM11 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM27 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM15 24h1v1h-1zM16 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM12 25h1v1h-1zM15 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM28 25h1v1h-1zM0 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM14 26h1v1h-1zM15 26h1v1h-1zM18 26h1v1h-1zM20 26h1v1h-1zM24 26h1v1h-1zM27 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM11 27h1v1h-1zM14 27h1v1h-1zM20 27h1v1h-1zM24 27h1v1h-1zM25 27h1v1h-1zM0 28h1v1h-1zM1 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM16 28h1v1h-1zM20 28h1v1h-1zM21 28h1v1h-1zM22 28h1v1h-1zM23 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM28 28h1v1h-1z"/></svg><b>Мултиметър</b>Уикипедия<span class="url">bg.wikipedia.org/<wbr>?curid=64628</span></a>
+      </div>
+    </div>
+    <div class="box text">
+      <div class="bar hatch"><span>Историята</span></div>
+      <p class="lead">Доналд Макади поддържаше телефонни линии и му беше омръзнало да носи куп уреди. Затова ги събра в един.</p>
+      <p>Токът не се вижда, не се чува и не мирише. Първият начин да бъде измерен дойде през есента на 1820 г. Само няколко месеца по-рано датчанинът Оерстед беше открил, че жица с ток мести стрелката на компас (MO8). В Хале Йохан Швайгер се сети да навие жицата много пъти около компаса. Всяка навивка добави своето бутане и стрелката започна да усеща и съвсем слаб ток. Така се появи галванометърът.</p>
+      <p>Уредът обаче беше капризен. Объркваха го земният магнетизъм и всяко парче желязо наоколо. През 1882 г. французите Жак-Арсен д’Арсонвал и Марсел Депре обърнаха идеята: магнитът стои неподвижен, а се върти леката намотка. Едуард Уестън в Нюарк, САЩ, направи от това здрав преносим уред. Повечето уреди със стрелка работят точно така.</p>
+      <p>В началото на XX век техникът носеше отделен уред за ток, отделен за напрежение и отделен за съпротивление. Макади беше инженер в Британската поща, която тогава държеше и телефоните. Вътре и в трите уреда има едно и също: чувствителна намотка със стрелка. Различава се само това, което е свързано около нея. Затова една намотка, няколко резистора, батерия и превключвател могат да свършат цялата работа.</p>
+      <p>През 1923 г. уредът излезе на пазара с името AVO: ампер, волт, ом. Производството му под различни модели продължи над 80 години. Днес вместо стрелка има цифри, а вместо намотка чип. Но въртящото се копче в средата прави същото: избира през кой резистор да мине токът.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>Електроника · карта ST2 · история</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+<!-- /STORY -->
+
 </body>
 </html>

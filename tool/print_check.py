@@ -1,9 +1,9 @@
 # encoding: utf-8
-"""Prints cards to PDF with headless Edge and checks them: 2 pages each (the contents too), all ink inside the margins.
+"""Prints cards to PDF with headless Edge and checks them: one page for each sheet, all ink inside the margins.
 
     python tool/print_check.py EL1 TI3        or no names = all cards, the contents and the parts list
 
-PDFs and PNGs (front and back side by side) go to tool/out/ (not in git). Look at the PNGs:
+PDFs and PNGs (all pages side by side) go to tool/out/ (not in git). Look at the PNGs:
 the check does not see a label that sits on a wire. Needs pypdfium2 and Pillow, and internet for the fonts.
 """
 import subprocess
@@ -30,7 +30,8 @@ for name in names:
         if pdf.exists():
             break
     doc = pypdfium2.PdfDocument(pdf)
-    notes = [] if len(doc) == 2 else [f'{len(doc)} pages']
+    sheets = page.read_text('utf-8').count('<article class="sheet')
+    notes = [] if len(doc) == sheets else [f'{len(doc)} pages, not {sheets}']
     images = []
     for k, sheet in enumerate(doc, 1):
         image = sheet.render(scale=1.5).to_pil().convert('RGB')
@@ -38,8 +39,8 @@ for name in names:
         box = ImageOps.invert(image.convert('L')).getbbox()
         if box:
             left, top, right, bottom = (round(v / 1.5 * .3528) for v in box)
-            if left < 9 or right > 201 or bottom > 288:
-                notes.append(f'side {k}: ink from {left} to {right} mm across, down to {bottom} mm')
+            if left < 9 or top < 8 or right > 201 or bottom > 288:      # ink at the top = the page before is too long
+                notes.append(f'side {k}: ink from {left} to {right} mm across, {top} to {bottom} mm down')
     both = Image.new('RGB', (sum(i.width + 12 for i in images), images[0].height), '#888')
     x = 0
     for image in images:

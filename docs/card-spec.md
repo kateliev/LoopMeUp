@@ -15,6 +15,10 @@ MB cards have code (`14+ · с код`) in the second column.
 ## Back (additional info)
 `Задача` · `Внимавай` · `Опитай още` · `В дървото` (prev/next links) · `Речник` · `Бележки` (lines to write on; fills the rest of the page).
 
+## History page, and guide (ST2, ST3)
+After the back, in the same HTML file. `Кога и къде` (dates) · `Историята` · a small box if useful ·
+`Прочети още` (Wikipedia link as text and QR code). Written by `tool/stories.py`.
+
 ## Rules
 Bulgarian content; English tooling. Shared style: `cards/card.css`. New cards come from
 `tool/cards.py` (see `/HANDOUT.md`).

@@ -54,7 +54,18 @@ finish()
 - **The HTML is the source after it is written.** Do not run `card()` again for a card that may have
   been corrected by hand. `cards/*/exercises-*.md` does not update the cards.
 
+## History pages and guides
+Every card file also has a history page after the back, between `<!-- STORY -->` and `<!-- /STORY -->`.
+ST2 and ST3 have a guide to fault finding with the ammeter (`<!-- GUIDE -->`, one and two pages).
+Vassil has not decided yet if they print with the cards or become a separate book, linked by the card IDs.
+- `tool/stories.py` writes them. After that the HTML is the source, as with the cards.
+- At most one extra sheet (two sides) of story for a card. HTML only, no PDF files to deliver.
+- Style: serious and lively, for a small adult. No baby talk. Years, names and places. No illustrations.
+  Legends are marked as such ("според разказите").
+- Dates and names were compared with Wikipedia in part; the rest is from general knowledge.
+
 ## Text style
+(For the card pages. The history pages have their own style, above.)
 Short sentences, "ти", the water model (battery = push, resistor = narrow pipe, switch = bridge).
 Ask the child to guess before trying. `Внимавай` holds the real dangers, the worst one first.
 
