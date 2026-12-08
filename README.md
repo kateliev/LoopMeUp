@@ -14,6 +14,7 @@ The circuits are typed as text, in a font made for this project.
 ## Use the cards
 1. Download the repository and open [`cards/index.html`](cards/index.html) in a browser.
 2. Print at 100 % scale, on both sides, with an internet connection (the text fonts come from Google).
+   To print many cards at once, run `python tool/preflight.py` and choose them in the page that opens.
 3. Buy the parts: [`kit/parts.html`](kit/parts.html) lists them for all cards, in three levels.
 
 **An adult must build each circuit first.** The cards are calculated, not yet tested on the table.

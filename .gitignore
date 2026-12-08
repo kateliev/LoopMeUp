@@ -31,3 +31,6 @@ tool/out/
 
 # FontLab backups
 *.backup/
+
+# The document that tool/preflight.py writes
+/print.html

@@ -64,6 +64,10 @@ Vassil has not decided yet if they print with the cards or become a separate boo
   Legends are marked as such ("според разказите").
 - Dates and names were compared with Wikipedia in part; the rest is from general knowledge.
 
+## Print everything
+`python tool/preflight.py` reads the folders and writes `print.html` (not in git). Any HTML file with
+`<article class="sheet">` pages is found by itself. `--no-open` only lists the problems: run it before a commit.
+
 ## Text style
 (For the card pages. The history pages have their own style, above.)
 Short sentences, "ти", the water model (battery = push, resistor = narrow pipe, switch = bridge).

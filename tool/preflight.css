@@ -1,0 +1,23 @@
+/* The panel of print.html (tool/preflight.py). It is never printed. */
+#panel{max-width:210mm;margin:8mm auto;background:#fff;border:var(--line);box-shadow:var(--shadow);padding:5mm;display:grid;gap:4.5mm}
+#panel h1{margin:0}
+#panel h2{font:1000 13pt/1 var(--head);text-transform:uppercase;margin:0 0 2mm}
+#panel p{margin:0}
+#panel .row{display:flex;flex-wrap:wrap;gap:1.6mm}
+#panel .strand{display:grid;grid-template-columns:62mm 1fr;gap:2mm;align-items:start;margin:0 0 1.6mm;font:inherit;text-transform:none}
+#panel label,#panel button{border:1.2pt solid #000;background:#fff;color:#000;font:800 11pt/1.1 var(--body);padding:1.2mm 2.4mm;cursor:pointer;position:relative}
+#panel label:has(:checked){background:#000;color:#fff}
+#panel label:has(:focus-visible),#panel button:focus-visible{outline:2pt solid #000;outline-offset:1.5pt}
+#panel input{position:absolute;opacity:0;pointer-events:none}
+#panel .strand>label{text-align:left}
+#panel .go{display:flex;flex-wrap:wrap;gap:5mm;align-items:center;border-top:var(--line);padding-top:4.5mm}
+#panel .go button{font:1000 20pt/1 var(--head);padding:3mm 7mm 3.6mm;border:var(--line);box-shadow:var(--shadow)}
+#panel .go button:disabled{box-shadow:none;border-style:dashed;cursor:default}
+#count{font-weight:800;font-size:14pt}
+#report{margin:0;padding:0;list-style:none;display:grid;gap:1mm}
+#report li{border:var(--thin);padding:1mm 2mm}
+#report a{color:inherit;font-weight:800}
+.blank{display:grid;place-items:center}
+.blank::before{content:"празна страница: следващата започва на нов лист";font-weight:800}
+@media (max-width:215mm){#panel{margin:0}#panel .strand{grid-template-columns:1fr}}
+@media print{#panel,.blank::before{display:none}}
