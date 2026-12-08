@@ -13,11 +13,35 @@ The circuits are typed as text, in a font made for this project.
 
 ## Use the cards
 1. Download the repository and open [`cards/index.html`](cards/index.html) in a browser.
-2. Print at 100 % scale, on both sides, with an internet connection (the text fonts come from Google).
-   To print many cards at once, run `python tool/preflight.py` and choose them in the page that opens.
+2. Print one card from its own page, or many at once with the [print tool](#print-the-cards).
 3. Buy the parts: [`kit/parts.html`](kit/parts.html) lists them for all cards, in three levels.
 
 **An adult must build each circuit first.** The cards are calculated, not yet tested on the table.
+
+## Print the cards
+`tool/preflight.py` collects all pages from the folders into one document, checks them and opens it in
+the browser. You need [Python 3](https://www.python.org/downloads/), with no extra packages, and an
+internet connection (the text fonts come from Google).
+
+1. Run `python tool/preflight.py` in the main folder, or double-click the file.
+2. Choose in the panel at the top of the page:
+   - **Какво** (what): contents, parts list, cards, guides, stories.
+   - **Кои карти** (which cards): a whole strand, or single cards.
+   - **Подредба** (order): each story after its card, or all stories at the end as a book.
+   - **Хартия** (paper): two-sided or one-sided. For two-sided paper the tool adds blank pages, so that each card starts on a new sheet.
+3. Read **Проверка** (check). It must say "Всичко е наред" (all is well). If not, it names the card and the problem:
+   a page that is too long, a font that did not load, a broken circuit, a missing page.
+4. Press **Печат** (print). In the print window set A4, scale 100 %, margins "Default" or "None".
+   For two-sided paper, flip on the long edge.
+5. Print one card first. If it looks right, print the rest.
+
+The document is `print.html` in the main folder. Run the tool again after you change a card.
+You can send `print.html` to someone as one file: they need only a browser and internet.
+
+**На български:** пусни `python tool/preflight.py` (или двоен клик върху файла). В страницата, която се отваря,
+избери картите, подредбата и хартията. Виж дали „Проверка“ казва „Всичко е наред“ и натисни „Печат“.
+Настройки: A4, мащаб 100 %, полета „По подразбиране“ или „Без“, при двустранен печат обръщане по дългата страна.
+Отпечатай първо една карта за проба.
 
 ## Status (December 2026)
 | Strand | Cards | Subject |
@@ -42,7 +66,7 @@ The circuits are typed as text, in a font made for this project.
 - [`cards/`](cards/README.md): the cards, one folder per strand.
 - [`kit/`](kit/README.md): the shopping list.
 - [`font/`](font/README.md): LoopMeUp Circuit Tile, the circuit font. Type `──{lamp}──` and get a lamp.
-- [`tool/`](tool/README.md): Python scripts that write and check the cards.
+- [`tool/`](tool/README.md): Python scripts that write, check and print the cards.
 - [`docs/`](docs/curriculum-toc.md): the list of lessons, the card format and the first plans.
 - [`CONVENTIONS.md`](CONVENTIONS.md): language, IDs, card format.
 - [`HANDOUT.md`](HANDOUT.md): how to make a card.
