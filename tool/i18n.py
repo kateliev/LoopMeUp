@@ -375,7 +375,16 @@ def update(lang):
              'unused': 'translations whose Bulgarian text is gone (kept for reference)'}
     for stem, entries in files.items():
         write_po(I18N / lang / f'{stem}.po', entries, lang, about.get(stem, f'strand {stem}'))
-    todo = sum(1 for es in files.values() for e in es if not e.msgstr or e.fuzzy)
+    own = {(e.ctxt, e.msgid) for es in files.values() for e in es if e.ctxt not in (None, 'tool') and e.msgstr}
+
+    def open_(e):                                # still to do: no translation, or fuzzy
+        if e.msgstr and not e.fuzzy:
+            return False
+        if e.msgid.startswith('http') and f'{SOURCE}.wikipedia' not in e.msgid:
+            return False                         # a link that is already in another language
+        pages_of = {w.split(':')[0] for w in e.where}
+        return not pages_of or not all((i, e.msgid) in own for i in pages_of)    # every page has its own translation
+    todo = sum(1 for es in files.values() for e in es if open_(e))
     print(f'{lang}: {sum(map(len, files.values()))} texts in {len(files)} files, {todo} to translate or check')
 
 
