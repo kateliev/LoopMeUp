@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/ST/ST1/card-ST1.html (sha1 3fcfabcf3052). Correct the text in the catalog, not here. -->
+<meta charset="utf-8">
+<title>ST1 · Lemon battery</title>
+<link rel="stylesheet" href="../../../../../cards/circuit-font.css">
+<link rel="stylesheet" href="../../../../../cards/card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">ST1</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>ST · First steps</b>&nbsp;/&nbsp;<b>ST1</b></div>
+      <h1>Lemon battery</h1>
+      <div class="sub">current from lemons, no battery</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">CIRCUIT</span>
+<div class="diagram" style="--tile:44pt">
+<pre>┌────{led_right}────┐
+│         │
+│         │
+└─{cell_plus_left}─{cell_plus_left}─{cell_plus_left}─{cell_plus_left}─┘</pre>
+<span style="--r:1;--c:6">RED LED</span>
+<span style="--r:4;--c:6">4 LEMONS IN A ROW</span>
+<span class="in" style="--r:3.2;--c:6">“+” = COPPER&nbsp;&nbsp;&nbsp;“−” = NAIL</span>
+</div>
+    <div class="netlist">LEMON1.Cu(+) → LED.anode → LED.cathode → LEMON4.Zn(−); LEMON1.Zn → LEMON2.Cu and so on</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>in words</small></div>
+      <p>A battery is not a magic box. It needs two different metals with sour juice between them.</p>
+      <p>The nail is coated with zinc. The zinc slowly dissolves in the juice, and that makes a push. The current leaves the copper, goes through the LED and comes back to the nail.</p>
+      <p>One lemon pushes weakly. Put them one after the other and their pushes add up.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>with maths</small></div>
+      <p>One lemon gives about 0.9&nbsp;V. In a row the voltages add up:</p>
+      <span class="eq">U = 4 × 0.9 = 3.6 V</span>
+      <p>But the juice is a very narrow pipe. As soon as the LED comes on, the voltage drops to about 1.7&nbsp;V, and the current is, for example:</p>
+      <span class="eq">I ≈ 0.1 mA</span>
+      <p>In EL3 the current is 11&nbsp;mA:</p>
+      <span class="eq">11 / 0.1 = 110 times more</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Parts</span></div>
+      <ul class="parts">
+        <li>4 lemons</li>
+        <li>4 galvanised nails</li>
+        <li>4 pieces of thick copper wire, or copper coins (1, 2 or 5 cent)</li>
+        <li>Bright red LED</li>
+        <li>5 × crocodile clip lead</li>
+        <li>Multimeter (if you have one)</li>
+      </ul>
+      <div class="tier1">Level 1 — leads only, no breadboard.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">ST1</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>ST · First steps</b>&nbsp;/&nbsp;<b>ST1</b>&nbsp;/&nbsp;more</div>
+      <h1>More on this</h1>
+      <div class="sub">task · care · experiments</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Task</div>
+    <ol>
+      <li>Press and roll the lemons on the table so that the juice runs inside.</li>
+      <li>Push a nail and a copper wire into each lemon, 2&nbsp;cm apart. They must not touch inside.</li>
+      <li>Connect the nail of each lemon to the copper of the next. At the end, one copper and one nail are left free.</li>
+      <li>Guess: how many lemons does it take to light it? Clip the long leg of the LED to the copper and the short leg to the nail.</li>
+      <li>Turn off the light in the room and look at the LED closely.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Be careful</div>
+    <ul>
+      <li>Do not eat the lemons after the experiment! There is dissolved metal in the juice. Throw them away.</li>
+      <li>There is no resistor here because the lemons are weak. With a real battery an LED always has a resistor.</li>
+      <li>The nails and the wire are sharp. Push them towards the table, not towards your hand. Wash your hands at the end.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Try more</span></div>
+    <ul>
+      <li>Take one lemon away. Does it still light? And with two?</li>
+      <li>Try a potato, an apple or a cup of vinegar.</li>
+      <li>Push two identical nails into one lemon. Is there a voltage? Why?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">In the tree</div>
+    <div class="treelinks">
+      <span class="k">next&nbsp;▸</span>&nbsp; <b>EL1</b> First light<br>
+      <span class="k">later&nbsp;▸</span>&nbsp; <b>ST2</b> The multimeter&nbsp;· <b>EL4</b> Two in a row
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Words</div>
+    <div>
+      <b>electrode</b> — the metal that goes into the juice<br>
+      <b>electrolyte</b> — a liquid that conducts current<br>
+      <b>galvanised</b> — coated with zinc
+    </div>
+  </div>
+
+  <div class="notes">Notes</div>
+
+  <footer>
+    <span>Electronics · strand ST · card ST1</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+
+<!-- STORY -->
+<article class="sheet story" style="--s:12.6pt">
+  <header>
+    <div class="badge">ST1</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>ST · First steps</b>&nbsp;/&nbsp;<b>ST1</b>&nbsp;/&nbsp;history</div>
+      <h1>The frog and the pile</h1>
+      <div class="sub">how an argument gave birth to the battery</div>
+    </div>
+  </header>
+
+  <section class="tale">
+    <div class="side">
+      <div class="box">
+        <div class="bar black">When and where</div>
+        <dl>
+          <dt>1780<small>Bologna</small></dt><dd>Galvani sees a frog’s leg twitch.</dd>
+          <dt>1791<small>Bologna</small></dt><dd>His work on animal electricity comes out.</dd>
+          <dt>1800<small>Pavia → London</small></dt><dd>Volta describes his pile.</dd>
+          <dt>1801<small>Paris</small></dt><dd>Volta shows the pile to Napoleon.</dd>
+        </dl>
+      </div>
+      <div class="box aside">
+        <div class="bar rules"><span>Your lemon</span></div>
+        <p>The copper and the zinc in ST1 do the job of Volta’s metals. The lemon juice takes the place of the salt water. The four lemons in a row are his pile.</p>
+      </div>
+      <div class="box read">
+        <div class="bar">Read more</div>
+        <a href="https://en.wikipedia.org/wiki/Voltaic_pile"><svg class="qr" viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="QR code"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM17 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM13 1h1v1h-1zM16 1h1v1h-1zM17 1h1v1h-1zM18 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM14 2h1v1h-1zM15 2h1v1h-1zM18 2h1v1h-1zM19 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM17 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM10 4h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM19 4h1v1h-1zM20 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM8 7h1v1h-1zM12 7h1v1h-1zM14 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM0 8h1v1h-1zM6 8h1v1h-1zM8 8h1v1h-1zM11 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM25 8h1v1h-1zM26 8h1v1h-1zM27 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM26 9h1v1h-1zM27 9h1v1h-1zM0 10h1v1h-1zM3 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM12 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM23 10h1v1h-1zM3 11h1v1h-1zM8 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM16 11h1v1h-1zM21 11h1v1h-1zM23 11h1v1h-1zM24 11h1v1h-1zM25 11h1v1h-1zM0 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM12 12h1v1h-1zM15 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM22 12h1v1h-1zM28 12h1v1h-1zM0 13h1v1h-1zM1 13h1v1h-1zM3 13h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM22 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM27 13h1v1h-1zM28 13h1v1h-1zM1 14h1v1h-1zM2 14h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM7 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM15 14h1v1h-1zM17 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM3 15h1v1h-1zM4 15h1v1h-1zM7 15h1v1h-1zM9 15h1v1h-1zM12 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM23 15h1v1h-1zM26 15h1v1h-1zM28 15h1v1h-1zM0 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM7 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM17 16h1v1h-1zM19 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM0 17h1v1h-1zM2 17h1v1h-1zM3 17h1v1h-1zM4 17h1v1h-1zM5 17h1v1h-1zM8 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM13 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM22 17h1v1h-1zM24 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM3 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM23 18h1v1h-1zM25 18h1v1h-1zM28 18h1v1h-1zM0 19h1v1h-1zM2 19h1v1h-1zM7 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM20 19h1v1h-1zM21 19h1v1h-1zM23 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM6 20h1v1h-1zM7 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM17 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM28 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM14 23h1v1h-1zM15 23h1v1h-1zM16 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM14 24h1v1h-1zM15 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM27 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM9 25h1v1h-1zM16 25h1v1h-1zM17 25h1v1h-1zM18 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM28 25h1v1h-1zM0 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM13 26h1v1h-1zM14 26h1v1h-1zM15 26h1v1h-1zM16 26h1v1h-1zM18 26h1v1h-1zM19 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM27 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM22 27h1v1h-1zM23 27h1v1h-1zM24 27h1v1h-1zM25 27h1v1h-1zM26 27h1v1h-1zM28 27h1v1h-1zM0 28h1v1h-1zM1 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM14 28h1v1h-1zM17 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM21 28h1v1h-1zM23 28h1v1h-1zM24 28h1v1h-1zM26 28h1v1h-1z"/></svg><b>Voltaic pile</b>Wikipedia<span class="url">en.wikipedia.org/<wbr>wiki/<wbr>Voltaic_pile</span></a>
+      </div>
+    </div>
+    <div class="box text">
+      <div class="bar hatch"><span>The story</span></div>
+      <p class="lead">The battery was born from an argument between two Italians. One was a doctor, the other a physicist. Between them lay a frog’s leg.</p>
+      <p>Luigi Galvani taught anatomy in Bologna. Around 1780 he noticed that the leg of a dead frog twitched when an electric spark jumped nearby. Later he found something even stranger: the leg twitched without a spark too, as long as two different metals, joined to each other, touched it. Galvani decided that the electricity came from the animal itself. In 1791 he published a work on “animal electricity”, and all of Europe began to repeat his experiments.</p>
+      <p>Alessandro Volta, a professor in Pavia, repeated them too. At first he agreed. Then he began to doubt: what if the frog only <i>shows</i> the current, and the cause is the two metals? To prove it, he took the frog away. He stacked discs of zinc and silver, with card soaked in salt water between them. The taller the pile grew, the stronger the shock his wet fingers felt.</p>
+      <p>On 20 March 1800 Volta described the pile in a letter to the Royal Society in London. Until then people knew only the spark, which is over in an instant. Now, for the first time, they had a current that flowed without stopping.</p>
+      <p>Who won the argument? Both of them, and neither. Volta was right that the frog was not needed. But he was wrong that the touch of the metals was enough: the current comes from a chemical reaction that slowly eats the zinc. And Galvani was right about something else: nerves and muscles really do work with electricity. That is why doctors today can record your heart with a few wires on your skin.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>Electronics · card ST1 · history</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+<!-- /STORY -->
+
+</body>
+</html>

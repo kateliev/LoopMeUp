@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/ST/ST3/card-ST3.html (sha1 b96219e82abd). Correct the text in the catalog, not here. -->
+<meta charset="utf-8">
+<title>ST3 · It does not work! Now what?</title>
+<link rel="stylesheet" href="../../../../../cards/circuit-font.css">
+<link rel="stylesheet" href="../../../../../cards/card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">ST3</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>ST · First steps</b>&nbsp;/&nbsp;<b>ST3</b></div>
+      <h1>It does not work! Now what?</h1>
+      <div class="sub">five checks for any circuit</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">CIRCUIT</span>
+<div class="diagram" style="--tile:48pt">
+<pre>┌{switch_open}──{resistor}──{led_right}┐
+│       │
+│       │
+└───{battery_plus_left}───┘</pre>
+<span class="no" style="--r:2.5;--c:9">1</span>
+<span class="no" style="--r:4.65;--c:5">2</span>
+<span class="no" style="--r:0.75;--c:9.1">3</span>
+<span class="no" style="--r:2.5;--c:1">4</span>
+<span class="no" style="--r:0.75;--c:4">5</span>
+<span style="--r:1;--c:2">SWITCH</span>
+<span style="--r:1;--c:5">RESISTOR</span>
+<span style="--r:1;--c:8">LED</span>
+<span class="in" style="--r:2.75;--c:5">1 SHORT&nbsp;· 2 BATTERY&nbsp;· 3 DIRECTION<br>4 CONTACT&nbsp;· 5 RESISTOR</span>
+</div>
+    <div class="netlist">BAT.+ → SW → R(220Ω) → LED.anode → LED.cathode → BAT.−</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>in words</small></div>
+      <p>It does not work? Great! Now you are a detective. Every engineer’s first try often fails.</p>
+      <p>The water must go round the whole loop. Start with your finger at “+” and follow the path to “−”. Where is it broken?</p>
+      <p>Check only one thing at a time. If not, you will not know what helped.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>with maths</small></div>
+      <p>With a multimeter (ST2): close the switch, measure against “−” and go along the loop:</p>
+      <span class="eq">after the battery:  4.5 V</span>
+      <span class="eq">after the switch:   4.5 V</span>
+      <span class="eq">after the resistor: about 2 V</span>
+      <span class="eq">after the LED:      0 V</span>
+      <p>4.5&nbsp;V everywhere up to the LED? Then the path is broken after that point, or the LED is the wrong way round.</p>
+      <p>Look where the number is wrong for the first time.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Parts</span></div>
+      <ul class="parts">
+        <li>The circuit that does not work</li>
+        <li>Multimeter</li>
+        <li>Fresh batteries</li>
+        <li>One lead that surely works</li>
+        <li>Spare LED</li>
+        <li>Patience</li>
+      </ul>
+      <div class="tier1">Level 1 — leads only, no breadboard.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">ST3</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>ST · First steps</b>&nbsp;/&nbsp;<b>ST3</b>&nbsp;/&nbsp;more</div>
+      <h1>More on this</h1>
+      <div class="sub">task · care · experiments</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Task</div>
+    <ol>
+      <li><span><b>Short or hot?</b> Does something smell or get warm? Disconnect the battery at once. Look for bare metal parts that touch.</span></li>
+      <li><span><b>Battery.</b> Are they all the right way round? Does the box give more than 4&nbsp;V? Try it with the bulb from EL1.</span></li>
+      <li><span><b>Direction.</b> Turn the LED round. The long leg goes to “+”. Check the diodes, the chips and the capacitors with “+” too.</span></li>
+      <li><span><b>Contact.</b> Wiggle the leads one by one. Swap a doubtful one for a good one. On the breadboard: is the leg in the right row?</span></li>
+      <li><span><b>Resistor.</b> Is it the right one? 220&nbsp;Ω and 220&nbsp;kΩ look alike, but with 220&nbsp;kΩ it stays dark. See ST4.</span></li>
+      <li><span><b>Still nothing?</b> Take it all apart and start from EL1. Add one part at a time and check.</span></li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Be careful</div>
+    <ul>
+      <li>Does something burn or smell? Do not touch it. Disconnect the battery and call an adult.</li>
+      <li>Disconnect the battery before you move parts.</li>
+      <li>Do not take out the resistor “just to try”. You will burn out the good LED too.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Try more</span></div>
+    <ul>
+      <li>A game for two: one secretly breaks the circuit in one place, the other repairs it. Then swap.</li>
+      <li>Write every fault you find in “Notes”. Which one happens most often?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">In the tree</div>
+    <div class="treelinks">
+      <span class="k">before&nbsp;◂</span>&nbsp; <b>EL3</b> Light one way only&nbsp;· <b>ST2</b> The multimeter<br>
+      <span class="k">later&nbsp;▸</span>&nbsp; for every card that does not start
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Words</div>
+    <div>
+      <b>short circuit</b> — a path from “+” to “−” with nothing to stop the current<br>
+      <b>bad contact</b> — the metals almost touch, but not quite
+    </div>
+  </div>
+
+  <div class="notes">Notes</div>
+
+  <footer>
+    <span>Electronics · strand ST · card ST3</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+
+<!-- GUIDE -->
+<article class="sheet guide">
+  <header>
+    <div class="badge">ST3</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>ST · First steps</b>&nbsp;/&nbsp;<b>ST3</b>&nbsp;/&nbsp;guide</div>
+      <h1>Where is the fault?</h1>
+      <div class="sub">a guide with the ammeter: if… then…</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">CIRCUIT</span>
+<div class="diagram" style="--tile:46pt">
+<pre>┌─{ammeter}─┐    
+├─{switch_open}─┴{resistor}─{led_right}┐
+│       │
+└───{battery_plus_left}───┘</pre>
+<span class="e" style="--r:1.05;--c:5.9">THE METER IS A BRIDGE OVER THE SWITCH</span>
+<span style="--r:2;--c:3">OPEN SWITCH</span>
+<span style="--r:2;--c:6">220&nbsp;Ω</span>
+<span style="--r:2;--c:8">LED</span>
+<span style="--r:4;--c:5">BATTERY 4.5&nbsp;V</span>
+</div>
+  </section>
+
+  <div class="box task">
+    <div class="bar black">Step by step</div>
+    <ol>
+      <li><span><b>The battery.</b> Meter on V⎓, 20. Measure the box. If it is under 4&nbsp;V, change the batteries and try again.</span></li>
+      <li><span><b>Is there a short?</b> Disconnect the battery and close the switch. Meter on the sound sign, probes on the two ends where the box was. If it beeps, there is a short. Find it before you go on.</span></li>
+      <li><span><b>Set the meter for current:</b> the red probe in mA, the knob on A⎓, 200m (see the guide to ST2).</span></li>
+      <li><span><b>Open the switch and connect the battery.</b> Touch the probes to the two legs of the switch. The current goes through the meter, and nothing has to come apart.  Read the number and turn the page.</span></li>
+    </ol>
+  </div>
+
+    <div class="box care">
+      <div class="bar">Be careful</div>
+      <ul>
+      <li>Never bridge the resistor or the battery.</li>
+      <li>The numbers are for 4.5&nbsp;V, 220&nbsp;Ω and a red LED. Do not measure motors and bulbs like this.</li>
+      <li>At the end, put the red probe back in the V socket.</li>
+      </ul>
+    </div>
+
+
+  <footer>
+    <span>Electronics · card ST3 · guide</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+<article class="sheet guide">
+  <header>
+    <div class="badge">ST3</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>ST · First steps</b>&nbsp;/&nbsp;<b>ST3</b>&nbsp;/&nbsp;guide</div>
+      <h1>Where is the fault?</h1>
+      <div class="sub">a guide with the ammeter: if… then…</div>
+    </div>
+  </header>
+
+  <div class="box">
+    <div class="bar rules"><span>If… then…</span></div>
+    <table class="ifs">
+      <tr><th>If it shows</th><th>then the fault is</th><th>Do this</th></tr>
+      <tr><td>9–15&nbsp;mA, lit</td><td>in the switch: without it everything works</td><td>Change the switch or its leads.</td></tr>
+      <tr><td>0.0&nbsp;mA, dark</td><td>a broken path, an LED the wrong way round or a huge resistor (220&nbsp;kΩ)</td><td>Turn the LED round. Check the colours (ST4). Then search with a bridge.</td></tr>
+      <tr><td>0.1–5&nbsp;mA, dim</td><td>a resistor that is too big: 2.2&nbsp;kΩ gives about 1&nbsp;mA</td><td>Read the colours (ST4).</td></tr>
+      <tr><td>about 20&nbsp;mA, dark</td><td>the current goes round the LED, or the LED is broken through</td><td>Move the legs apart. Change the LED.</td></tr>
+      <tr><td>over 30&nbsp;mA, 1 or OL</td><td>a resistor that is too small, or a path round it</td><td>Disconnect at once! Check the resistor.</td></tr>
+      <tr><td>jumps about</td><td>bad contact</td><td>Wiggle the leads one by one. At the guilty one the number jumps.</td></tr>
+    </table>
+  </div>
+
+  <div class="box more">
+    <div class="bar">Searching with a bridge when it shows 0.0</div>
+    <ul>
+      <li>The meter stays on the switch. With a good lead, bridge <b>one</b> lead of the circuit at a time. If a number appears, the lead you bridged is broken.</li>
+      <li>Bridge the LED too. If you see about 20&nbsp;mA, the LED is to blame.</li>
+      <li>Still 0.0? Check the fuse of the meter with a working circuit (the guide to ST2). If it is fine, change the resistor.</li>
+    </ul>
+  </div>
+
+  <div class="notes">What I found</div>
+
+
+  <footer>
+    <span>Electronics · card ST3 · guide</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+<!-- /GUIDE -->
+
+<!-- STORY -->
+<article class="sheet story" style="--s:12.6pt">
+  <header>
+    <div class="badge">ST3</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>ST · First steps</b>&nbsp;/&nbsp;<b>ST3</b>&nbsp;/&nbsp;history</div>
+      <h1>The moth in the machine</h1>
+      <div class="sub">why a fault is called a “bug”</div>
+    </div>
+  </header>
+
+  <section class="tale">
+    <div class="side">
+      <div class="box">
+        <div class="bar black">When and where</div>
+        <dl>
+          <dt>1878<small>Menlo Park, USA</small></dt><dd>Edison writes about “bugs” in his inventions.</dd>
+          <dt>1947<small>Harvard, USA</small></dt><dd>A moth stops a relay in the Mark II.</dd>
+          <dt>1952<small>Philadelphia</small></dt><dd>Grace Hopper writes her first compiler.</dd>
+        </dl>
+      </div>
+      <div class="box aside">
+        <div class="bar rules"><span>The word</span></div>
+        <p>From <i>bug</i> comes <i>debugging</i>: literally, taking the insects out. Every programmer in the world uses the word.</p>
+      </div>
+      <div class="box read">
+        <div class="bar">Read more</div>
+        <a href="https://en.wikipedia.org/wiki/Grace_Hopper"><svg class="qr" viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="QR code"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM8 0h1v1h-1zM10 0h1v1h-1zM12 0h1v1h-1zM13 0h1v1h-1zM15 0h1v1h-1zM16 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM14 1h1v1h-1zM16 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM13 2h1v1h-1zM15 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM16 3h1v1h-1zM17 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM19 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM12 5h1v1h-1zM14 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM8 7h1v1h-1zM11 7h1v1h-1zM16 7h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM9 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h1v1h-1zM28 8h1v1h-1zM0 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM7 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM14 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM28 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM8 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM28 11h1v1h-1zM0 12h1v1h-1zM6 12h1v1h-1zM9 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM17 12h1v1h-1zM23 12h1v1h-1zM25 12h1v1h-1zM26 12h1v1h-1zM1 13h1v1h-1zM2 13h1v1h-1zM3 13h1v1h-1zM4 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM12 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM17 13h1v1h-1zM18 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM28 13h1v1h-1zM0 14h1v1h-1zM1 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM11 14h1v1h-1zM13 14h1v1h-1zM17 14h1v1h-1zM18 14h1v1h-1zM19 14h1v1h-1zM20 14h1v1h-1zM24 14h1v1h-1zM26 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM2 15h1v1h-1zM3 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM15 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM27 15h1v1h-1zM0 16h1v1h-1zM1 16h1v1h-1zM2 16h1v1h-1zM3 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM11 16h1v1h-1zM13 16h1v1h-1zM18 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM23 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM2 17h1v1h-1zM3 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM13 17h1v1h-1zM15 17h1v1h-1zM17 17h1v1h-1zM20 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM0 18h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM18 18h1v1h-1zM21 18h1v1h-1zM22 18h1v1h-1zM26 18h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM15 19h1v1h-1zM17 19h1v1h-1zM18 19h1v1h-1zM21 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM7 20h1v1h-1zM9 20h1v1h-1zM14 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM26 20h1v1h-1zM8 21h1v1h-1zM9 21h1v1h-1zM11 21h1v1h-1zM14 21h1v1h-1zM16 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM16 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM9 23h1v1h-1zM10 23h1v1h-1zM11 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM15 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM9 24h1v1h-1zM12 24h1v1h-1zM15 24h1v1h-1zM17 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM8 25h1v1h-1zM9 25h1v1h-1zM10 25h1v1h-1zM14 25h1v1h-1zM16 25h1v1h-1zM19 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM28 25h1v1h-1zM0 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM11 26h1v1h-1zM21 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM16 27h1v1h-1zM20 27h1v1h-1zM21 27h1v1h-1zM23 27h1v1h-1zM24 27h1v1h-1zM25 27h1v1h-1zM27 27h1v1h-1zM0 28h1v1h-1zM1 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM13 28h1v1h-1zM15 28h1v1h-1zM19 28h1v1h-1zM20 28h1v1h-1zM27 28h1v1h-1z"/></svg><b>Grace Hopper</b>Wikipedia<span class="url">en.wikipedia.org/<wbr>wiki/<wbr>Grace_Hopper</span></a>
+      </div>
+    </div>
+    <div class="box text">
+      <div class="bar hatch"><span>The story</span></div>
+      <p class="lead">On 9 September 1947 a huge computer at Harvard made a mistake. The operators went looking for the fault and found a moth.</p>
+      <p>The computer was called the Mark II. It was made for the US Navy, and instead of chips it had thousands of relays: switches that an electromagnet opens and closes (MO10). Relay number 70 in panel F did not work. A moth was stuck in it.</p>
+      <p>The operators took it out, taped it into the machine’s logbook and wrote: “First actual case of bug being found.” The page, moth and all, is kept today at the Smithsonian museum in Washington.</p>
+      <p>The joke is funny because the word already existed. A <i>bug</i> is an insect, but engineers also used the word for small faults. Thomas Edison used it in a letter as early as 1878: the idea comes all at once, he wrote, and then the “bugs” show up, and it takes months of work to get rid of them.</p>
+      <p>The person who told the moth story most often was Grace Hopper, a mathematician and Navy officer who worked with the machine. She did not find the moth, but thanks to her every programmer knows it. Hopper did something far more important: in 1952 she made a program that puts machine code together by itself from short commands. That idea leads to the languages we program in today, Python too (MB4).</p>
+      <p>Notice how a fault like this is found. Nobody replaces the whole machine. The search gets narrower: which panel, which relay, which contact. It is the same with your circuit. The only difference is the number of parts.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>Electronics · card ST3 · history</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+<!-- /STORY -->
+
+</body>
+</html>

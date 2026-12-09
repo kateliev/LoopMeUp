@@ -8,1115 +8,1115 @@ msgstr ""
 
 #: ST1:/title[1]
 msgid "{ID} · Лимонова батерия"
-msgstr ""
+msgstr "{ID} · Lemon battery"
 
 #: ST1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
 msgid "ЧЕРВЕН СВЕТОДИОД"
-msgstr ""
+msgstr "RED LED"
 
 #: ST1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
 msgid "4 ЛИМОНА В РЕДИЦА"
-msgstr ""
+msgstr "4 LEMONS IN A ROW"
 
 #: ST1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[3]
 msgid "„+“ = МЕД&nbsp;&nbsp;&nbsp;„−“ = ПИРОН"
-msgstr ""
+msgstr "“+” = COPPER&nbsp;&nbsp;&nbsp;“−” = NAIL"
 
 #: ST1:/article.sheet[1]/section.circuit[1]/div.netlist[2]
 msgid "LEMON1.Cu(+) → LED.anode → LED.cathode → LEMON4.Zn(−); LEMON1.Zn → LEMON2.Cu и така нататък"
-msgstr ""
+msgstr "LEMON1.Cu(+) → LED.anode → LED.cathode → LEMON4.Zn(−); LEMON1.Zn → LEMON2.Cu and so on"
 
 #: ST1:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Батерията не е вълшебна кутия. Трябват два различни метала и кисел сок между тях."
-msgstr ""
+msgstr "A battery is not a magic box. It needs two different metals with sour juice between them."
 
 #: ST1:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Пиронът е покрит с цинк. Той бавно се разтваря в сока и така се появява напор. Токът тръгва от медта, минава през светодиода и се връща в пирона."
-msgstr ""
+msgstr "The nail is coated with zinc. The zinc slowly dissolves in the juice, and that makes a push. The current leaves the copper, goes through the LED and comes back to the nail."
 
 #: ST1:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Един лимон бута слабо. Наредиш ли ги един след друг, напорът им се събира."
-msgstr ""
+msgstr "One lemon pushes weakly. Put them one after the other and their pushes add up."
 
 #: ST1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Един лимон дава около 0.9&nbsp;V. В редица напреженията се събират:"
-msgstr ""
+msgstr "One lemon gives about 0.9&nbsp;V. In a row the voltages add up:"
 
 #: ST1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Но сокът е много тясна тръба. Щом светодиодът се включи, напрежението пада до около 1.7&nbsp;V, а токът е например:"
-msgstr ""
+msgstr "But the juice is a very narrow pipe. As soon as the LED comes on, the voltage drops to about 1.7&nbsp;V, and the current is, for example:"
 
 #: ST1:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "В EL3 токът е 11&nbsp;mA:"
-msgstr ""
+msgstr "In EL3 the current is 11&nbsp;mA:"
 
 #: ST1:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
 msgid "11 / 0.1 = 110 пъти повече"
-msgstr ""
+msgstr "11 / 0.1 = 110 times more"
 
 #: ST1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
 msgid "4 лимона"
-msgstr ""
+msgstr "4 lemons"
 
 #: ST1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "4 поцинковани пирона"
-msgstr ""
+msgstr "4 galvanised nails"
 
 #: ST1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "4 парчета дебела медна жица или монети от 5 цента"
-msgstr ""
+msgstr "4 pieces of thick copper wire, or copper coins (1, 2 or 5 cent)"
 
 #: ST1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "Мултиметър (ако имаш)"
-msgstr ""
+msgstr "Multimeter (if you have one)"
 
 #: ST1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Натискай и търкаляй лимоните по масата, за да пуснат сок вътре."
-msgstr ""
+msgstr "Press and roll the lemons on the table so that the juice runs inside."
 
 #: ST1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Във всеки лимон забий пирон и медна жица на 2&nbsp;cm един от друг. Вътре не бива да се допират."
-msgstr ""
+msgstr "Push a nail and a copper wire into each lemon, 2&nbsp;cm apart. They must not touch inside."
 
 #: ST1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Свържи пирона на всеки лимон с медта на следващия. Накрая остават една свободна мед и един свободен пирон."
-msgstr ""
+msgstr "Connect the nail of each lemon to the copper of the next. At the end, one copper and one nail are left free."
 
 #: ST1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Предположи: колко лимона трябват, за да светне? Закачи дългото краче на светодиода към медта, а късото към пирона."
-msgstr ""
+msgstr "Guess: how many lemons does it take to light it? Clip the long leg of the LED to the copper and the short leg to the nail."
 
 #: ST1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
 msgid "Загаси лампата в стаята и гледай светодиода отблизо."
-msgstr ""
+msgstr "Turn off the light in the room and look at the LED closely."
 
 #: ST1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Не яж лимоните след опита! В сока има разтворен метал. Изхвърли ги."
-msgstr ""
+msgstr "Do not eat the lemons after the experiment! There is dissolved metal in the juice. Throw them away."
 
 #: ST1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Тук няма резистор, защото лимоните са слаби. С истинска батерия светодиодът винаги е с резистор."
-msgstr ""
+msgstr "There is no resistor here because the lemons are weak. With a real battery an LED always has a resistor."
 
 #: ST1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Пироните и жицата са остри. Забивай ги към масата, не към ръката си. Накрая измий ръцете си."
-msgstr ""
+msgstr "The nails and the wire are sharp. Push them towards the table, not towards your hand. Wash your hands at the end."
 
 #: ST1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Махни един лимон. Още ли свети? А с два?"
-msgstr ""
+msgstr "Take one lemon away. Does it still light? And with two?"
 
 #: ST1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Пробвай картоф, ябълка или чашка с оцет."
-msgstr ""
+msgstr "Try a potato, an apple or a cup of vinegar."
 
 #: ST1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
 msgid "Забий два еднакви пирона в един лимон. Има ли напрежение? Защо?"
-msgstr ""
+msgstr "Push two identical nails into one lemon. Is there a voltage? Why?"
 
 #: ST1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>ST2</b> Мултиметърът&nbsp;· <b>EL4</b> Две поред"
-msgstr ""
+msgstr "&nbsp; <b>ST2</b> The multimeter&nbsp;· <b>EL4</b> Two in a row"
 
 #: ST1:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>електрод</b> — металът, който влиза в сока<br>\n      <b>електролит</b> — течност, която провежда ток<br>\n      <b>поцинкован</b> — покрит с цинк"
-msgstr ""
+msgstr "<b>electrode</b> — the metal that goes into the juice<br>\n      <b>electrolyte</b> — a liquid that conducts current<br>\n      <b>galvanised</b> — coated with zinc"
 
 #: ST1:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Жабата и колоната"
-msgstr ""
+msgstr "The frog and the pile"
 
 #: ST1:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "как един спор роди батерията"
-msgstr ""
+msgstr "how an argument gave birth to the battery"
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1780<small>Болоня</small>"
-msgstr ""
+msgstr "1780<small>Bologna</small>"
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Галвани вижда как трепва жабешкият крак."
-msgstr ""
+msgstr "Galvani sees a frog’s leg twitch."
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1791<small>Болоня</small>"
-msgstr ""
+msgstr "1791<small>Bologna</small>"
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Излиза трудът му за животинското електричество."
-msgstr ""
+msgstr "His work on animal electricity comes out."
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1800<small>Павия → Лондон</small>"
-msgstr ""
+msgstr "1800<small>Pavia → London</small>"
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Волта описва своята колона."
-msgstr ""
+msgstr "Volta describes his pile."
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
 msgid "1801<small>Париж</small>"
-msgstr ""
+msgstr "1801<small>Paris</small>"
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
 msgid "Волта показва колоната на Наполеон."
-msgstr ""
+msgstr "Volta shows the pile to Napoleon."
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 msgid "Твоят лимон"
-msgstr ""
+msgstr "Your lemon"
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "Медта и цинкът в {ID} вършат работата на Волтовите метали. Лимоновият сок замества солената вода. Четирите лимона в редица са неговата колона."
-msgstr ""
+msgstr "The copper and the zinc in {ID} do the job of Volta’s metals. The lemon juice takes the place of the salt water. The four lemons in a row are his pile."
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=803515"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Voltaic_pile"
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Волтов стълб</b>Уикипедия"
-msgstr ""
+msgstr "<b>Voltaic pile</b>Wikipedia"
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "Батерията е родена от спор между двама италианци. Единият беше лекар, другият физик. Между тях стоеше жабешко бутче."
-msgstr ""
+msgstr "The battery was born from an argument between two Italians. One was a doctor, the other a physicist. Between them lay a frog’s leg."
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Луиджи Галвани преподаваше анатомия в Болоня. Около 1780 г. той забеляза, че кракът на мъртва жаба трепва, когато наблизо прескочи електрическа искра. По-късно откри нещо още по-странно: кракът трепваше и без искра, стига да го докоснат два различни метала, свързани помежду си. Галвани реши, че електричеството идва от самото животно. През 1791 г. публикува труд за „животинското електричество“ и цяла Европа започна да повтаря опитите му."
-msgstr ""
+msgstr "Luigi Galvani taught anatomy in Bologna. Around 1780 he noticed that the leg of a dead frog twitched when an electric spark jumped nearby. Later he found something even stranger: the leg twitched without a spark too, as long as two different metals, joined to each other, touched it. Galvani decided that the electricity came from the animal itself. In 1791 he published a work on “animal electricity”, and all of Europe began to repeat his experiments."
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Алесандро Волта, професор в Павия, също ги повтори. Отначало се съгласи. После се усъмни: ами ако жабата само <i>показва</i> тока, а причината са двата метала? За да го докаже, махна жабата. Нареди кръгчета от цинк и сребро, а между тях сложи картон, напоен със солена вода. Колкото по-висока ставаше колоната, толкова по-силен удар усещаха мокрите му пръсти."
-msgstr ""
+msgstr "Alessandro Volta, a professor in Pavia, repeated them too. At first he agreed. Then he began to doubt: what if the frog only <i>shows</i> the current, and the cause is the two metals? To prove it, he took the frog away. He stacked discs of zinc and silver, with card soaked in salt water between them. The taller the pile grew, the stronger the shock his wet fingers felt."
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "На 20 март 1800 г. Волта описа колоната в писмо до Кралското дружество в Лондон. Дотогава хората познаваха само искрата, която свършва за миг. Сега за пръв път имаха ток, който тече без прекъсване."
-msgstr ""
+msgstr "On 20 March 1800 Volta described the pile in a letter to the Royal Society in London. Until then people knew only the spark, which is over in an instant. Now, for the first time, they had a current that flowed without stopping."
 
 #: ST1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Кой спечели спора? И двамата, и никой. Волта беше прав, че жабата не е нужна. Но грешеше, че стига допирът на металите: токът идва от химичната реакция, която бавно изяжда цинка. А Галвани беше прав за друго: нервите и мускулите наистина работят с електричество. Затова днес лекарите могат да запишат сърцето ти с няколко жици върху кожата."
-msgstr ""
+msgstr "Who won the argument? Both of them, and neither. Volta was right that the frog was not needed. But he was wrong that the touch of the metals was enough: the current comes from a chemical reaction that slowly eats the zinc. And Galvani was right about something else: nerves and muscles really do work with electricity. That is why doctors today can record your heart with a few wires on your skin."
 
 #: ST2:/title[1]
 msgid "{ID} · Мултиметърът"
-msgstr ""
+msgstr "{ID} · The multimeter"
 
 #: ST2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[1]
 msgid "НАПРЕЖЕНИЕ"
-msgstr ""
+msgstr "VOLTAGE"
 
 #: ST2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[2]
 msgid "СЪПРО-<br>ТИВЛЕНИЕ"
-msgstr ""
+msgstr "RESIS-<br>TANCE"
 
 #: ST2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[3]
 msgid "ТОК"
-msgstr ""
+msgstr "CURRENT"
 
 #: ST2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
 msgid "до батерията"
-msgstr ""
+msgstr "beside the battery"
 
 #: ST2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[5]
 msgid "без батерия"
-msgstr ""
+msgstr "no battery"
 
 #: ST2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[6]
 msgid "в примката"
-msgstr ""
+msgstr "in the loop"
 
 #: ST2:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Водата в жиците не се вижда. Мултиметърът я мери вместо теб."
-msgstr ""
+msgstr "You cannot see the water in the wires. The multimeter measures it for you."
 
 #: ST2:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "<b>V</b> мери напора. Допираш го отстрани."
-msgstr ""
+msgstr "<b>V</b> measures the push. You touch it on from the side."
 
 #: ST2:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "<b>Ω</b> мери колко тясна е тръбата. Батерията е откачена."
-msgstr ""
+msgstr "<b>Ω</b> measures how narrow the pipe is. The battery is disconnected."
 
 #: ST2:/article.sheet[1]/section.cols[2]/div.box[1]/p[4]
 msgid "<b>mA</b> мери колко вода тече. Затова тя трябва да мине през самия уред."
-msgstr ""
+msgstr "<b>mA</b> measures how much water flows. So the water must go through the meter itself."
 
 #: ST2:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Волтметърът е огромно съпротивление и почти не пуска ток:"
-msgstr ""
+msgstr "The voltmeter is a huge resistance and lets almost no current through:"
 
 #: ST2:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Амперметърът е почти гола жица. Например при 1&nbsp;Ω, допрян право до батерията:"
-msgstr ""
+msgstr "The ammeter is almost a bare wire. For example, with 1&nbsp;Ω touched straight onto the battery:"
 
 #: ST2:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Това е късо съединение. Бушонът в уреда изгаря. Затова mA се мери само в примка с резистор."
-msgstr ""
+msgstr "That is a short circuit. The fuse in the meter blows. So mA is measured only in a loop with a resistor."
 
 #: ST2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
 msgid "Мултиметър с две сонди"
-msgstr ""
+msgstr "Multimeter with two probes"
 
 #: ST2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "Стари батерии за проверка"
-msgstr ""
+msgstr "Old batteries to test"
 
 #: ST2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Черната сонда е в COM, червената е в дупката с V и Ω. Завърти на постоянно напрежение: V⎓, 20."
-msgstr ""
+msgstr "The black probe is in COM, the red one in the socket with V and Ω. Turn to DC voltage: V⎓, 20."
 
 #: ST2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Червената сонда на „+“, черната на „−“ на кутийката. Колко волта са? После мери всяка стара батерия отделно."
-msgstr ""
+msgstr "Red probe on “+”, black on “−” of the battery box. How many volts? Then measure each old battery on its own."
 
 #: ST2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Завърти на знака за звук. Допри сондите — пиука. Провери кабелчетата. Кое не пиука?"
-msgstr ""
+msgstr "Turn to the sound sign. Touch the probes together: it beeps. Test the leads. Which one does not beep?"
 
 #: ST2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Завърти на Ω, 2000 (или 2k). Измери резистора, без да е свързан с нищо. Точно 220 ли е?"
-msgstr ""
+msgstr "Turn to Ω, 2000 (or 2k). Measure the resistor while it is not connected to anything. Is it exactly 220?"
 
 #: ST2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
 msgid "С възрастен: премести червената сонда в дупката mA, ако е отделна. Избери 200&nbsp;mA и включи уреда в примката. После веднага върни сондата и избери V."
-msgstr ""
+msgstr "With an adult: move the red probe to the mA socket, if it is separate. Choose 200&nbsp;mA and put the meter into the loop. Then at once move the probe back and choose V."
 
 #: ST2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Никога в контакт на стената! Този уред е само за нашите батерии."
-msgstr ""
+msgstr "Never in a wall socket! This meter is only for our batteries."
 
 #: ST2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Никога mA или A право между „+“ и „−“ на батерия. Това е късо съединение."
-msgstr ""
+msgstr "Never put mA or A straight between “+” and “−” of a battery. That is a short circuit."
 
 #: ST2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Съпротивление и звук се мерят само при откачена батерия."
-msgstr ""
+msgstr "Measure resistance and sound only with the battery disconnected."
 
 #: ST2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Размени сондите върху батерията. Какъв знак се появи?"
-msgstr ""
+msgstr "Swap the probes on the battery. What sign appears?"
 
 #: ST2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Измери пръста си: дръж сондите в двете ръце на Ω, 2M. После намокри пръстите."
-msgstr ""
+msgstr "Measure your finger: hold the probes in your two hands, on Ω, 2M. Then wet your fingers."
 
 #: ST2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>ST3</b> Не работи! Какво сега?&nbsp;· <b>ST4</b> Цветовете на резистора"
-msgstr ""
+msgstr "&nbsp; <b>ST3</b> It does not work! Now what?&nbsp;· <b>ST4</b> Resistor colours"
 
 #: ST2:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>сонда</b> — жицата с острия връх<br>\n      <b>COM</b> — общата дупка, винаги за черната сонда<br>\n      <b>V⎓</b> — постоянно напрежение, като от батерия<br>\n      <b>mA</b> — милиампер, една хилядна от ампера"
-msgstr ""
+msgstr "<b>probe</b> — the wire with the sharp tip<br>\n      <b>COM</b> — the common socket, always for the black probe<br>\n      <b>V⎓</b> — direct voltage, as from a battery<br>\n      <b>mA</b> — milliampere, one thousandth of an ampere"
 
 #: ST2:/article.sheet.guide[3]/header[1]/div.title[2]/h1[1]
 msgid "Как се мери ток"
-msgstr ""
+msgstr "How to measure current"
 
 #: ST2:/article.sheet.guide[3]/header[1]/div.title[2]/div.sub[2]
 msgid "амперметърът, стъпка по стъпка"
-msgstr ""
+msgstr "the ammeter, step by step"
 
 #: ST2:/article.sheet.guide[3]/section.circuit[1]/div.diagram[1]/span[4]
 msgid "АМПЕРМЕТЪР"
-msgstr ""
+msgstr "AMMETER"
 
 #: ST2:/article.sheet.guide[3]/div.box.task[1]/div.bar.black[1]
 msgid "Преди да мериш"
-msgstr ""
+msgstr "Before you measure"
 
 #: ST2:/article.sheet.guide[3]/div.box.task[1]/ol[1]/li[1]
 msgid "<b>Свържи веригата без уреда.</b> Батерия, резистор 220&nbsp;Ω, светодиод. Свети ли? Чак тогава мери."
-msgstr ""
+msgstr "<b>Connect the circuit without the meter.</b> Battery, 220&nbsp;Ω resistor, LED. Does it light? Only then measure."
 
 #: ST2:/article.sheet.guide[3]/div.box.task[1]/ol[1]/li[2]
 msgid "<b>Откачи батерията.</b> Уредът ще влезе във веригата, а части се местят само без ток."
-msgstr ""
+msgstr "<b>Disconnect the battery.</b> The meter will go into the circuit, and parts are moved only with no current."
 
 #: ST2:/article.sheet.guide[3]/div.box.task[1]/ol[1]/li[3]
 msgid "<b>Сондите.</b> Черната е в COM. Червената е в дупката, до която пише mA. Не в дупката 10A."
-msgstr ""
+msgstr "<b>The probes.</b> The black one is in COM. The red one is in the socket marked mA. Not in the 10A socket."
 
 #: ST2:/article.sheet.guide[3]/div.box.task[1]/ol[1]/li[4]
 msgid "<b>Копчето.</b> Постоянен ток (A⎓), обхват 200m. Винаги започвай от големия обхват."
-msgstr ""
+msgstr "<b>The knob.</b> Direct current (A⎓), range 200m. Always start from the big range."
 
 #: ST2:/article.sheet.guide[3]/div.box.task[2]/div.bar.black[1]
 msgid "Измерване"
-msgstr ""
+msgstr "Measuring"
 
 #: ST2:/article.sheet.guide[3]/div.box.task[2]/ol[1]/li[1]
 msgid "<b>Прекъсни веригата на едно място:</b> откачи кабелчето между светодиода и „−“ на батерията."
-msgstr ""
+msgstr "<b>Break the circuit in one place:</b> unclip the lead between the LED and “−” of the battery."
 
 #: ST2:/article.sheet.guide[3]/div.box.task[2]/ol[1]/li[2]
 msgid "<b>Запълни дупката с уреда.</b> Червената сонда е към светодиода, черната е към „−“. Токът вече минава през уреда."
-msgstr ""
+msgstr "<b>Fill the gap with the meter.</b> The red probe goes to the LED, the black one to “−”. Now the current goes through the meter."
 
 #: ST2:/article.sheet.guide[3]/div.box.task[2]/ol[1]/li[3]
 msgid "<b>Закачи батерията и прочети.</b> Трябва да видиш около 11&nbsp;mA. От 9 до 15 е наред: зависи от батериите и светодиода."
-msgstr ""
+msgstr "<b>Connect the battery and read.</b> You should see about 11&nbsp;mA. Anything from 9 to 15 is fine: it depends on the batteries and the LED."
 
 #: ST2:/article.sheet.guide[3]/div.box.task[2]/ol[1]/li[4]
 msgid "<b>Откачи батерията, извади сондите, върни червената в дупката V.</b> Завърти копчето на V или OFF. Забравиш ли, следващото мерене на батерия ще изгори бушона."
-msgstr ""
+msgstr "<b>Disconnect the battery, take out the probes, put the red one back in the V socket.</b> Turn the knob to V or OFF. If you forget, the next battery you measure will blow the fuse."
 
 #: ST2:/article.sheet.guide[3]/div.pair[3]/div.box.care[1]/ul[1]/li[1]
 msgid "Никога не допирай уреда на mA право до двата края на батерията."
-msgstr ""
+msgstr "Never touch the meter on mA straight onto the two ends of a battery."
 
 #: ST2:/article.sheet.guide[3]/div.pair[3]/div.box.care[1]/ul[1]/li[2]
 msgid "Мотори и крушки не мери на 200m. Те могат да вземат повече ток и да изгорят бушона."
-msgstr ""
+msgstr "Do not measure motors and bulbs on 200m. They can take more current and blow the fuse."
 
 #: ST2:/article.sheet.guide[3]/div.pair[3]/div.box.care[1]/ul[1]/li[3]
 msgid "Никога в контакта на стената."
-msgstr ""
+msgstr "Never in the wall socket."
 
 #: ST2:/article.sheet.guide[3]/div.pair[3]/div.box.more[2]/div.bar.rules[1]
 msgid "Ако…"
-msgstr ""
+msgstr "If…"
 
 #: ST2:/article.sheet.guide[3]/div.pair[3]/div.box.more[2]/ul[1]/li[1]
 msgid "има минус пред числото, то сондите са разменени. Нищо не е повредено."
-msgstr ""
+msgstr "there is a minus in front of the number, the probes are swapped. Nothing is damaged."
 
 #: ST2:/article.sheet.guide[3]/div.pair[3]/div.box.more[2]/ul[1]/li[2]
 msgid "пише само 1 или OL, то токът е над обхвата. Откачи веднага."
-msgstr ""
+msgstr "it shows only 1 or OL, the current is over the range. Disconnect at once."
 
 #: ST2:/article.sheet.guide[3]/div.pair[3]/div.box.more[2]/ul[1]/li[3]
 msgid "пише 0.0, а преди уреда е светело, то сондата е в грешна дупка или бушонът е изгорял."
-msgstr ""
+msgstr "it shows 0.0, but it lit before the meter, the probe is in the wrong socket or the fuse has blown."
 
 #: ST2:/article.sheet.story[4]/header[1]/div.title[2]/h1[1]
 msgid "Три уреда в една кутия"
-msgstr ""
+msgstr "Three meters in one box"
 
 #: ST2:/article.sheet.story[4]/header[1]/div.title[2]/div.sub[2]
 msgid "от стрелката на компаса до мултиметъра"
-msgstr ""
+msgstr "from the compass needle to the multimeter"
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1820<small>Хале</small>"
-msgstr ""
+msgstr "1820<small>Halle</small>"
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Швайгер навива жица около компас."
-msgstr ""
+msgstr "Schweigger winds wire round a compass."
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1882<small>Париж</small>"
-msgstr ""
+msgstr "1882<small>Paris</small>"
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Д’Арсонвал и Депре завъртат намотката вместо магнита."
-msgstr ""
+msgstr "d’Arsonval and Deprez turn the coil instead of the magnet."
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1888<small>Нюарк, САЩ</small>"
-msgstr ""
+msgstr "1888<small>Newark, USA</small>"
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Уестън започва да прави точни преносими уреди."
-msgstr ""
+msgstr "Weston starts making accurate portable meters."
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
 msgid "1923<small>Лондон</small>"
-msgstr ""
+msgstr "1923<small>London</small>"
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
 msgid "Продава се първият мултиметър, AVO."
-msgstr ""
+msgstr "The first multimeter, the AVO, goes on sale."
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 msgid "Чие име е А?"
-msgstr ""
+msgstr "Whose name is A?"
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "Амперът носи името на Андре-Мари Ампер от Париж. През 1820 г., само за няколко седмици, той показа, че две жици с ток се привличат и отблъскват."
-msgstr ""
+msgstr "The ampere is named after André-Marie Ampère of Paris. In 1820, in only a few weeks, he showed that two wires carrying current attract and repel each other."
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=64628"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Multimeter"
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Мултиметър</b>Уикипедия"
-msgstr ""
+msgstr "<b>Multimeter</b>Wikipedia"
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "Доналд Макади поддържаше телефонни линии и му беше омръзнало да носи куп уреди. Затова ги събра в един."
-msgstr ""
+msgstr "Donald Macadie looked after telephone lines and was tired of carrying a pile of meters. So he put them together in one."
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Токът не се вижда, не се чува и не мирише. Първият начин да бъде измерен дойде през есента на 1820 г. Само няколко месеца по-рано датчанинът Оерстед беше открил, че жица с ток мести стрелката на компас (MO8). В Хале Йохан Швайгер се сети да навие жицата много пъти около компаса. Всяка навивка добави своето бутане и стрелката започна да усеща и съвсем слаб ток. Така се появи галванометърът."
-msgstr ""
+msgstr "You cannot see, hear or smell a current. The first way to measure it came in the autumn of 1820. Only a few months earlier the Dane Ørsted had found that a wire carrying current moves a compass needle (MO8). In Halle, Johann Schweigger had the idea of winding the wire many times round the compass. Each turn added its own push, and the needle began to feel even a very weak current. That was the birth of the galvanometer."
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Уредът обаче беше капризен. Объркваха го земният магнетизъм и всяко парче желязо наоколо. През 1882 г. французите Жак-Арсен д’Арсонвал и Марсел Депре обърнаха идеята: магнитът стои неподвижен, а се върти леката намотка. Едуард Уестън в Нюарк, САЩ, направи от това здрав преносим уред. Повечето уреди със стрелка работят точно така."
-msgstr ""
+msgstr "But the instrument was fussy. The Earth’s magnetism and every piece of iron nearby confused it. In 1882 the Frenchmen Jacques-Arsène d’Arsonval and Marcel Deprez turned the idea round: the magnet stays still, and the light coil turns. Edward Weston in Newark, USA, made a sturdy portable meter from this. Most meters with a needle work exactly like that."
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.box.text[2]/p[4]
 msgid "В началото на XX век техникът носеше отделен уред за ток, отделен за напрежение и отделен за съпротивление. Макади беше инженер в Британската поща, която тогава държеше и телефоните. Вътре и в трите уреда има едно и също: чувствителна намотка със стрелка. Различава се само това, което е свързано около нея. Затова една намотка, няколко резистора, батерия и превключвател могат да свършат цялата работа."
-msgstr ""
+msgstr "At the start of the 20th century a technician carried one meter for current, another for voltage and another for resistance. Macadie was an engineer at the British Post Office, which then also ran the telephones. Inside all three meters there is the same thing: a sensitive coil with a needle. Only what is connected around it is different. So one coil, a few resistors, a battery and a switch can do the whole job."
 
 #: ST2:/article.sheet.story[4]/section.tale[1]/div.box.text[2]/p[5]
 msgid "През 1923 г. уредът излезе на пазара с името AVO: ампер, волт, ом. Производството му под различни модели продължи над 80 години. Днес вместо стрелка има цифри, а вместо намотка чип. Но въртящото се копче в средата прави същото: избира през кой резистор да мине токът."
-msgstr ""
+msgstr "In 1923 the meter went on sale under the name AVO: ampere, volt, ohm. It was made, in different models, for more than 80 years. Today there are digits instead of a needle, and a chip instead of a coil. But the turning knob in the middle does the same thing: it chooses which resistor the current goes through."
 
 #: ST3:/title[1]
 msgid "{ID} · Не работи! Какво сега?"
-msgstr ""
+msgstr "{ID} · It does not work! Now what?"
 
 #: ST3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[7]
 msgid "РЕЗИСТОР"
-msgstr ""
+msgstr "RESISTOR"
 
 #: ST3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[9]
 msgid "1 КЪСО&nbsp;· 2 БАТЕРИЯ&nbsp;· 3 ПОСОКА<br>4 КОНТАКТ&nbsp;· 5 РЕЗИСТОР"
-msgstr ""
+msgstr "1 SHORT&nbsp;· 2 BATTERY&nbsp;· 3 DIRECTION<br>4 CONTACT&nbsp;· 5 RESISTOR"
 
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Не работи? Чудесно! Сега си детектив. При всеки инженер първият опит често не става."
-msgstr ""
+msgstr "It does not work? Great! Now you are a detective. Every engineer’s first try often fails."
 
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Водата трябва да обиколи цялата примка. Тръгни с пръст от „+“ и следвай пътя до „−“. Къде прекъсва?"
-msgstr ""
+msgstr "The water must go round the whole loop. Start with your finger at “+” and follow the path to “−”. Where is it broken?"
 
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Проверявай само едно нещо наведнъж. Иначе няма да разбереш кое е помогнало."
-msgstr ""
+msgstr "Check only one thing at a time. If not, you will not know what helped."
 
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "С мултиметър (ST2) затвори ключето, мери спрямо „−“ и върви по примката:"
-msgstr ""
+msgstr "With a multimeter (ST2): close the switch, measure against “−” and go along the loop:"
 
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
 msgid "след батерията:  4.5 V"
-msgstr ""
+msgstr "after the battery:  4.5 V"
 
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
 msgid "след ключето:    4.5 V"
-msgstr ""
+msgstr "after the switch:   4.5 V"
 
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
 msgid "след резистора:  около 2 V"
-msgstr ""
+msgstr "after the resistor: about 2 V"
 
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[4]
 msgid "след светодиода: 0 V"
-msgstr ""
+msgstr "after the LED:      0 V"
 
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Навсякъде 4.5&nbsp;V до светодиода? Значи след това място пътят е прекъснат или светодиодът е обърнат."
-msgstr ""
+msgstr "4.5&nbsp;V everywhere up to the LED? Then the path is broken after that point, or the LED is the wrong way round."
 
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Търси там, където числото е грешно за пръв път."
-msgstr ""
+msgstr "Look where the number is wrong for the first time."
 
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
 msgid "Веригата, която не работи"
-msgstr ""
+msgstr "The circuit that does not work"
 
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Свежи батерии"
-msgstr ""
+msgstr "Fresh batteries"
 
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Едно кабелче, което със сигурност работи"
-msgstr ""
+msgstr "One lead that surely works"
 
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Резервен светодиод"
-msgstr ""
+msgstr "Spare LED"
 
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "Търпение"
-msgstr ""
+msgstr "Patience"
 
 #: ST3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "<b>Късо или топло?</b> Мирише ли, топли ли се нещо? Веднага откачи батерията. Търси голи метали, които се допират."
-msgstr ""
+msgstr "<b>Short or hot?</b> Does something smell or get warm? Disconnect the battery at once. Look for bare metal parts that touch."
 
 #: ST3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "<b>Батерия.</b> Всички ли са в правилната посока? Кутийката дава ли над 4&nbsp;V? Пробвай я с крушката от EL1."
-msgstr ""
+msgstr "<b>Battery.</b> Are they all the right way round? Does the box give more than 4&nbsp;V? Try it with the bulb from EL1."
 
 #: ST3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "<b>Посока.</b> Обърни светодиода. Дългото краче е към „+“. Провери и диодите, чиповете и кондензаторите с „+“."
-msgstr ""
+msgstr "<b>Direction.</b> Turn the LED round. The long leg goes to “+”. Check the diodes, the chips and the capacitors with “+” too."
 
 #: ST3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "<b>Контакт.</b> Мърдай кабелчетата едно по едно. Смени съмнителното с доброто. На платката: в правилния ред ли е крачето?"
-msgstr ""
+msgstr "<b>Contact.</b> Wiggle the leads one by one. Swap a doubtful one for a good one. On the breadboard: is the leg in the right row?"
 
 #: ST3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
 msgid "<b>Резистор.</b> Правилният ли е? 220&nbsp;Ω и 220&nbsp;kΩ си приличат, но с 220&nbsp;kΩ е тъмно. Виж ST4."
-msgstr ""
+msgstr "<b>Resistor.</b> Is it the right one? 220&nbsp;Ω and 220&nbsp;kΩ look alike, but with 220&nbsp;kΩ it stays dark. See ST4."
 
 #: ST3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[6]
 msgid "<b>Още нищо?</b> Разглоби всичко и започни от EL1. Добавяй по една част и проверявай."
-msgstr ""
+msgstr "<b>Still nothing?</b> Take it all apart and start from EL1. Add one part at a time and check."
 
 #: ST3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Нещо пари или мирише? Не го пипай. Откачи батерията и извикай възрастен."
-msgstr ""
+msgstr "Does something burn or smell? Do not touch it. Disconnect the battery and call an adult."
 
 #: ST3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Откачай батерията, преди да местиш части."
-msgstr ""
+msgstr "Disconnect the battery before you move parts."
 
 #: ST3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Не махай резистора „само за проба“. Ще изгориш и здравия светодиод."
-msgstr ""
+msgstr "Do not take out the resistor “just to try”. You will burn out the good LED too."
 
 #: ST3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Игра за двама: единият тайно разваля веригата на едно място, другият я поправя. После се сменете."
-msgstr ""
+msgstr "A game for two: one secretly breaks the circuit in one place, the other repairs it. Then swap."
 
 #: ST3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Запиши в „Бележки“ всяка повреда, която намериш. Коя се случва най-често?"
-msgstr ""
+msgstr "Write every fault you find in “Notes”. Which one happens most often?"
 
 #: ST3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>EL3</b> Светлина в една посока&nbsp;· <b>ST2</b> Мултиметърът<br>"
-msgstr ""
+msgstr "&nbsp; <b>EL3</b> Light one way only&nbsp;· <b>ST2</b> The multimeter<br>"
 
 #: ST3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; за всяка карта, която не тръгва"
-msgstr ""
+msgstr "&nbsp; for every card that does not start"
 
 #: ST3:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>късо съединение</b> — път от „+“ до „−“, в който няма какво да спре тока<br>\n      <b>лош контакт</b> — металите почти се допират, но не съвсем"
-msgstr ""
+msgstr "<b>short circuit</b> — a path from “+” to “−” with nothing to stop the current<br>\n      <b>bad contact</b> — the metals almost touch, but not quite"
 
 #: ST3:/article.sheet.guide[3]/header[1]/div.title[2]/h1[1]
 #: ST3:/article.sheet.guide[4]/header[1]/div.title[2]/h1[1]
 msgid "Къде е повредата?"
-msgstr ""
+msgstr "Where is the fault?"
 
 #: ST3:/article.sheet.guide[3]/header[1]/div.title[2]/div.sub[2]
 #: ST3:/article.sheet.guide[4]/header[1]/div.title[2]/div.sub[2]
 msgid "гид с амперметър: ако… то…"
-msgstr ""
+msgstr "a guide with the ammeter: if… then…"
 
 #: ST3:/article.sheet.guide[3]/section.circuit[1]/div.diagram[1]/span.e[1]
 msgid "УРЕДЪТ Е МОСТ НАД КЛЮЧЕТО"
-msgstr ""
+msgstr "THE METER IS A BRIDGE OVER THE SWITCH"
 
 #: ST3:/article.sheet.guide[3]/section.circuit[1]/div.diagram[1]/span[2]
 msgid "ОТВОРЕНО КЛЮЧЕ"
-msgstr ""
+msgstr "OPEN SWITCH"
 
 #: ST3:/article.sheet.guide[3]/div.box.task[1]/div.bar.black[1]
 msgid "Стъпка по стъпка"
-msgstr ""
+msgstr "Step by step"
 
 #: ST3:/article.sheet.guide[3]/div.box.task[1]/ol[1]/li[1]
 msgid "<b>Батерията.</b> Уред на V⎓, 20. Мери кутийката. Ако е под 4&nbsp;V, смени батериите и пробвай пак."
-msgstr ""
+msgstr "<b>The battery.</b> Meter on V⎓, 20. Measure the box. If it is under 4&nbsp;V, change the batteries and try again."
 
 #: ST3:/article.sheet.guide[3]/div.box.task[1]/ol[1]/li[2]
 msgid "<b>Късо ли е?</b> Откачи батерията и затвори ключето. Уред на знака за звук, сондите на двата края, където беше кутийката. Ако пиука, има късо. Намери го, преди да продължиш."
-msgstr ""
+msgstr "<b>Is there a short?</b> Disconnect the battery and close the switch. Meter on the sound sign, probes on the two ends where the box was. If it beeps, there is a short. Find it before you go on."
 
 #: ST3:/article.sheet.guide[3]/div.box.task[1]/ol[1]/li[3]
 msgid "<b>Нагласи уреда за ток:</b> червената сонда в mA, копчето на A⎓, 200m (виж гида към ST2)."
-msgstr ""
+msgstr "<b>Set the meter for current:</b> the red probe in mA, the knob on A⎓, 200m (see the guide to ST2)."
 
 #: ST3:/article.sheet.guide[3]/div.box.task[1]/ol[1]/li[4]
 msgid "<b>Отвори ключето и закачи батерията.</b> Допри сондите до двете крачета на ключето. Токът минава през уреда и нищо не се разглобява.  Прочети числото и обърни листа."
-msgstr ""
+msgstr "<b>Open the switch and connect the battery.</b> Touch the probes to the two legs of the switch. The current goes through the meter, and nothing has to come apart.  Read the number and turn the page."
 
 #: ST3:/article.sheet.guide[3]/div.box.care[2]/ul[1]/li[1]
 msgid "Никога не прескачай резистора или батерията."
-msgstr ""
+msgstr "Never bridge the resistor or the battery."
 
 #: ST3:/article.sheet.guide[3]/div.box.care[2]/ul[1]/li[2]
 msgid "Числата са за 4.5&nbsp;V, 220&nbsp;Ω и червен светодиод. Мотори и крушки не мери така."
-msgstr ""
+msgstr "The numbers are for 4.5&nbsp;V, 220&nbsp;Ω and a red LED. Do not measure motors and bulbs like this."
 
 #: ST3:/article.sheet.guide[3]/div.box.care[2]/ul[1]/li[3]
 msgid "Накрая върни червената сонда в дупката V."
-msgstr ""
+msgstr "At the end, put the red probe back in the V socket."
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/div.bar.rules[1]
 msgid "Ако… то…"
-msgstr ""
+msgstr "If… then…"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[1]/th[1]
 msgid "Ако показва"
-msgstr ""
+msgstr "If it shows"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[1]/th[2]
 msgid "то повредата е"
-msgstr ""
+msgstr "then the fault is"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[1]/th[3]
 msgid "Направи това"
-msgstr ""
+msgstr "Do this"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[2]/td[1]
 msgid "9–15&nbsp;mA, свети"
-msgstr ""
+msgstr "9–15&nbsp;mA, lit"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[2]/td[2]
 msgid "в ключето: без него всичко работи"
-msgstr ""
+msgstr "in the switch: without it everything works"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[2]/td[3]
 msgid "Смени ключето или кабелчетата му."
-msgstr ""
+msgstr "Change the switch or its leads."
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[3]/td[1]
 msgid "0.0&nbsp;mA, тъмно"
-msgstr ""
+msgstr "0.0&nbsp;mA, dark"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[3]/td[2]
 msgid "прекъснат път, обърнат светодиод или огромен резистор (220&nbsp;kΩ)"
-msgstr ""
+msgstr "a broken path, an LED the wrong way round or a huge resistor (220&nbsp;kΩ)"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[3]/td[3]
 msgid "Обърни светодиода. Провери цветовете (ST4). После търси с мост."
-msgstr ""
+msgstr "Turn the LED round. Check the colours (ST4). Then search with a bridge."
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[4]/td[1]
 msgid "0.1–5&nbsp;mA, слабо"
-msgstr ""
+msgstr "0.1–5&nbsp;mA, dim"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[4]/td[2]
 msgid "твърде голям резистор: 2.2&nbsp;kΩ дава около 1&nbsp;mA"
-msgstr ""
+msgstr "a resistor that is too big: 2.2&nbsp;kΩ gives about 1&nbsp;mA"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[4]/td[3]
 msgid "Прочети цветовете (ST4)."
-msgstr ""
+msgstr "Read the colours (ST4)."
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[5]/td[1]
 msgid "около 20&nbsp;mA, тъмно"
-msgstr ""
+msgstr "about 20&nbsp;mA, dark"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[5]/td[2]
 msgid "токът заобикаля светодиода или той е пробит"
-msgstr ""
+msgstr "the current goes round the LED, or the LED is broken through"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[5]/td[3]
 msgid "Раздалечи крачетата. Смени светодиода."
-msgstr ""
+msgstr "Move the legs apart. Change the LED."
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[6]/td[1]
 msgid "над 30&nbsp;mA, 1 или OL"
-msgstr ""
+msgstr "over 30&nbsp;mA, 1 or OL"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[6]/td[2]
 msgid "твърде малък резистор или път покрай него"
-msgstr ""
+msgstr "a resistor that is too small, or a path round it"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[6]/td[3]
 msgid "Откачи веднага! Провери резистора."
-msgstr ""
+msgstr "Disconnect at once! Check the resistor."
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[7]/td[1]
 msgid "подскача"
-msgstr ""
+msgstr "jumps about"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[7]/td[2]
 msgid "лош контакт"
-msgstr ""
+msgstr "bad contact"
 
 #: ST3:/article.sheet.guide[4]/div.box[1]/table.ifs[1]/tr[7]/td[3]
 msgid "Мърдай кабелчетата едно по едно. При виновното числото скача."
-msgstr ""
+msgstr "Wiggle the leads one by one. At the guilty one the number jumps."
 
 #: ST3:/article.sheet.guide[4]/div.box.more[2]/div.bar[1]
 msgid "Търсене с мост, когато е 0.0"
-msgstr ""
+msgstr "Searching with a bridge when it shows 0.0"
 
 #: ST3:/article.sheet.guide[4]/div.box.more[2]/ul[1]/li[1]
 msgid "Уредът стои на ключето. С добро кабелче прескачай по <b>едно</b> кабелче от веригата. Ако се появи число, то прескоченото е скъсано."
-msgstr ""
+msgstr "The meter stays on the switch. With a good lead, bridge <b>one</b> lead of the circuit at a time. If a number appears, the lead you bridged is broken."
 
 #: ST3:/article.sheet.guide[4]/div.box.more[2]/ul[1]/li[2]
 msgid "Прескочи и светодиода. Ако видиш около 20&nbsp;mA, то виновен е той."
-msgstr ""
+msgstr "Bridge the LED too. If you see about 20&nbsp;mA, the LED is to blame."
 
 #: ST3:/article.sheet.guide[4]/div.box.more[2]/ul[1]/li[3]
 msgid "Още 0.0? Провери бушона на уреда с работеща верига (гидът към ST2). Здрав ли е, смени резистора."
-msgstr ""
+msgstr "Still 0.0? Check the fuse of the meter with a working circuit (the guide to ST2). If it is fine, change the resistor."
 
 #: ST3:/article.sheet.guide[4]/div.notes[3]
 msgid "Какво намерих"
-msgstr ""
+msgstr "What I found"
 
 #: ST3:/article.sheet.story[5]/header[1]/div.title[2]/h1[1]
 msgid "Молецът в машината"
-msgstr ""
+msgstr "The moth in the machine"
 
 #: ST3:/article.sheet.story[5]/header[1]/div.title[2]/div.sub[2]
 msgid "защо грешката се нарича „бъг“"
-msgstr ""
+msgstr "why a fault is called a “bug”"
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1878<small>Менло Парк, САЩ</small>"
-msgstr ""
+msgstr "1878<small>Menlo Park, USA</small>"
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Едисън пише за „бъгове“ в изобретенията си."
-msgstr ""
+msgstr "Edison writes about “bugs” in his inventions."
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1947<small>Харвард, САЩ</small>"
-msgstr ""
+msgstr "1947<small>Harvard, USA</small>"
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Молец спира реле в „Марк II“."
-msgstr ""
+msgstr "A moth stops a relay in the Mark II."
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1952<small>Филаделфия</small>"
-msgstr ""
+msgstr "1952<small>Philadelphia</small>"
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Грейс Хопър пише първия си компилатор."
-msgstr ""
+msgstr "Grace Hopper writes her first compiler."
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 msgid "Думата"
-msgstr ""
+msgstr "The word"
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "От <i>bug</i> идва <i>debugging</i>, буквално „махане на буболечки“. На български програмистите казват „дебъгване“."
-msgstr ""
+msgstr "From <i>bug</i> comes <i>debugging</i>: literally, taking the insects out. Every programmer in the world uses the word."
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=275465"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Grace_Hopper"
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Грейс Хопър</b>Уикипедия"
-msgstr ""
+msgstr "<b>Grace Hopper</b>Wikipedia"
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "На 9 септември 1947 г. огромен компютър в Харвард сгреши. Операторите тръгнаха да търсят повредата и намериха молец."
-msgstr ""
+msgstr "On 9 September 1947 a huge computer at Harvard made a mistake. The operators went looking for the fault and found a moth."
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Компютърът се казваше „Марк II“. Беше направен за американския флот и вместо чипове имаше хиляди релета: ключета, които електромагнит отваря и затваря (MO10). Реле номер 70 в панел F не работеше. В него беше заклещена нощна пеперуда."
-msgstr ""
+msgstr "The computer was called the Mark II. It was made for the US Navy, and instead of chips it had thousands of relays: switches that an electromagnet opens and closes (MO10). Relay number 70 in panel F did not work. A moth was stuck in it."
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Операторите я извадиха, залепиха я в дневника на машината и написаха: „Първи истински случай на намерена буболечка.“ Страницата, заедно с молеца, днес се пази в музея „Смитсониън“ във Вашингтон."
-msgstr ""
+msgstr "The operators took it out, taped it into the machine’s logbook and wrote: “First actual case of bug being found.” The page, moth and all, is kept today at the Smithsonian museum in Washington."
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Шегата е смешна, защото думата вече съществуваше. На английски <i>bug</i> значи буболечка, но инженерите наричаха така и дребните повреди. Томас Едисън я използва в писмо още през 1878 г.: идеята идва изведнъж, пише той, а после се появяват „бъговете“ и трябват месеци труд, докато ги изчистиш."
-msgstr ""
+msgstr "The joke is funny because the word already existed. A <i>bug</i> is an insect, but engineers also used the word for small faults. Thomas Edison used it in a letter as early as 1878: the idea comes all at once, he wrote, and then the “bugs” show up, and it takes months of work to get rid of them."
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Историята за молеца разказваше най-често Грейс Хопър, математичка и офицер от флота, която работеше с машината. Не тя намери пеперудата, но благодарение на нея я знаят всички програмисти. Хопър направи нещо много по-важно: през 1952 г. създаде програма, която сама сглобява машинен код от кратки команди. Тази идея води до езиците, на които програмираме днес, и до Python (MB4)."
-msgstr ""
+msgstr "The person who told the moth story most often was Grace Hopper, a mathematician and Navy officer who worked with the machine. She did not find the moth, but thanks to her every programmer knows it. Hopper did something far more important: in 1952 she made a program that puts machine code together by itself from short commands. That idea leads to the languages we program in today, Python too (MB4)."
 
 #: ST3:/article.sheet.story[5]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Забележи как се намира такава повреда. Никой не сменя цялата машина. Търсенето се стеснява: кой панел, кое реле, кой контакт. С твоята верига е същото. Разликата е само в броя на частите."
-msgstr ""
+msgstr "Notice how a fault like this is found. Nobody replaces the whole machine. The search gets narrower: which panel, which relay, which contact. It is the same with your circuit. The only difference is the number of parts."
 
 #: ST4:/title[1]
 msgid "{ID} · Цветовете на резистора"
-msgstr ""
+msgstr "{ID} · Resistor colours"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[1]
 msgid "1-ва"
-msgstr ""
+msgstr "1st"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[2]
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[4]
 msgid "цифра"
-msgstr ""
+msgstr "digit"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[3]
 msgid "2-ра"
-msgstr ""
+msgstr "2nd"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[5]
 msgid "колко"
-msgstr ""
+msgstr "how many"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[6]
 msgid "нули"
-msgstr ""
+msgstr "zeros"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[7]
 msgid "златно"
-msgstr ""
+msgstr "gold"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/div.tab[1]/~0/span[1]
 msgid "<u></u><b>0</b>черно"
-msgstr ""
+msgstr "<u></u><b>0</b>black"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/div.tab[1]/~0/span[2]
 msgid "<u></u><b>1</b>кафяво"
-msgstr ""
+msgstr "<u></u><b>1</b>brown"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/div.tab[1]/~0/span[3]
 msgid "<u></u><b>2</b>червено"
-msgstr ""
+msgstr "<u></u><b>2</b>red"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/div.tab[1]/~0/span[4]
 msgid "<u></u><b>3</b>оранжево"
-msgstr ""
+msgstr "<u></u><b>3</b>orange"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/div.tab[1]/~0/span[5]
 msgid "<u></u><b>4</b>жълто"
-msgstr ""
+msgstr "<u></u><b>4</b>yellow"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/div.tab[1]/~0/span[6]
 msgid "<u></u><b>5</b>зелено"
-msgstr ""
+msgstr "<u></u><b>5</b>green"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/div.tab[1]/~0/span[7]
 msgid "<u></u><b>6</b>синьо"
-msgstr ""
+msgstr "<u></u><b>6</b>blue"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/div.tab[1]/~0/span[8]
 msgid "<u></u><b>7</b>виолетово"
-msgstr ""
+msgstr "<u></u><b>7</b>violet"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/div.tab[1]/~0/span[9]
 msgid "<u></u><b>8</b>сиво"
-msgstr ""
+msgstr "<u></u><b>8</b>grey"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.art[1]/div.tab[1]/~0/span[10]
 msgid "<u></u><b>9</b>бяло"
-msgstr ""
+msgstr "<u></u><b>9</b>white"
 
 #: ST4:/article.sheet[1]/section.circuit[1]/div.netlist[2]
 msgid "червено · червено · кафяво · златно → 2, 2 и една нула → 220 Ω"
-msgstr ""
+msgstr "red · red · brown · gold → 2, 2 and one zero → 220 Ω"
 
 #: ST4:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Резисторът е твърде малък за цифри. Затова числото му е написано с цветове."
-msgstr ""
+msgstr "A resistor is too small for digits. So its number is written in colours."
 
 #: ST4:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Завърти го така, че златната ивица да е отдясно. Чети отляво надясно."
-msgstr ""
+msgstr "Turn it so that the gold band is on the right. Read from left to right."
 
 #: ST4:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Първите две ивици са цифри. Третата казва колко нули да допишеш."
-msgstr ""
+msgstr "The first two bands are digits. The third tells you how many zeros to add."
 
 #: ST4:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Жълто, виолетово, червено:"
-msgstr ""
+msgstr "Yellow, violet, red:"
 
 #: ST4:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Златното значи, че истинската стойност е до 5&nbsp;% встрани. За 220&nbsp;Ω:"
-msgstr ""
+msgstr "Gold means that the real value can be up to 5&nbsp;% off. For 220&nbsp;Ω:"
 
 #: ST4:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
 msgid "от 209 до 231 Ω"
-msgstr ""
+msgstr "from 209 to 231 Ω"
 
 #: ST4:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Сините резистори често имат 5 ивици: три цифри, после нулите, после точността. 220&nbsp;Ω е:"
-msgstr ""
+msgstr "Blue resistors often have 5 bands: three digits, then the zeros, then the accuracy. 220&nbsp;Ω is:"
 
 #: ST4:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[4]
 msgid "червено червено черно черно"
-msgstr ""
+msgstr "red red black black"
 
 #: ST4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
 msgid "Резистори от кутията"
-msgstr ""
+msgstr "Resistors from the box"
 
 #: ST4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Цветни моливи"
-msgstr ""
+msgstr "Coloured pencils"
 
 #: ST4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Лупа"
-msgstr ""
+msgstr "Magnifying glass"
 
 #: ST4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Мултиметър (ST2)"
-msgstr ""
+msgstr "Multimeter (ST2)"
 
 #: ST4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Лист и тиксо"
-msgstr ""
+msgstr "Paper and sticky tape"
 
 #: ST4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Оцвети квадратчетата на лицевата страна с правилния цвят."
-msgstr ""
+msgstr "Colour the squares on the front with the right colour."
 
 #: ST4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Вземи един резистор. Прочети го, запиши числото и провери с мултиметъра."
-msgstr ""
+msgstr "Take one resistor. Read it, write down the number and check it with the multimeter."
 
 #: ST4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Подреди резисторите от най-малкия до най-големия. Залепи ги на лист с надписи."
-msgstr ""
+msgstr "Put the resistors in order from the smallest to the largest. Tape them to a sheet with labels."
 
 #: ST4:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[1]
 msgid "<b>100&nbsp;Ω</b><br>кафяво, черно, кафяво"
-msgstr ""
+msgstr "<b>100&nbsp;Ω</b><br>brown, black, brown"
 
 #: ST4:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[2]
 msgid "<b>220&nbsp;Ω</b><br>червено, червено, кафяво"
-msgstr ""
+msgstr "<b>220&nbsp;Ω</b><br>red, red, brown"
 
 #: ST4:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[3]
 msgid "<b>470&nbsp;Ω</b><br>жълто, виолетово, кафяво"
-msgstr ""
+msgstr "<b>470&nbsp;Ω</b><br>yellow, violet, brown"
 
 #: ST4:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[4]
 msgid "<b>1&nbsp;kΩ</b><br>кафяво, черно, червено"
-msgstr ""
+msgstr "<b>1&nbsp;kΩ</b><br>brown, black, red"
 
 #: ST4:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[5]
 msgid "<b>1.5&nbsp;kΩ</b><br>кафяво, зелено, червено"
-msgstr ""
+msgstr "<b>1.5&nbsp;kΩ</b><br>brown, green, red"
 
 #: ST4:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[6]
 msgid "<b>4.7&nbsp;kΩ</b><br>жълто, виолетово, червено"
-msgstr ""
+msgstr "<b>4.7&nbsp;kΩ</b><br>yellow, violet, red"
 
 #: ST4:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[7]
 msgid "<b>10&nbsp;kΩ</b><br>кафяво, черно, оранжево"
-msgstr ""
+msgstr "<b>10&nbsp;kΩ</b><br>brown, black, orange"
 
 #: ST4:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[8]
 msgid "<b>22&nbsp;kΩ</b><br>червено, червено, оранжево"
-msgstr ""
+msgstr "<b>22&nbsp;kΩ</b><br>red, red, orange"
 
 #: ST4:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[9]
 msgid "<b>47&nbsp;kΩ</b><br>жълто, виолетово, оранжево"
-msgstr ""
+msgstr "<b>47&nbsp;kΩ</b><br>yellow, violet, orange"
 
 #: ST4:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[10]
 msgid "<b>68&nbsp;kΩ</b><br>синьо, сиво, оранжево"
-msgstr ""
+msgstr "<b>68&nbsp;kΩ</b><br>blue, grey, orange"
 
 #: ST4:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[11]
 msgid "<b>100&nbsp;kΩ</b><br>кафяво, черно, жълто"
-msgstr ""
+msgstr "<b>100&nbsp;kΩ</b><br>brown, black, yellow"
 
 #: ST4:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[12]
 msgid "<b>1&nbsp;MΩ</b><br>кафяво, черно, зелено"
-msgstr ""
+msgstr "<b>1&nbsp;MΩ</b><br>brown, black, green"
 
 #: ST4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Кафяво, червено и оранжево си приличат. Гледай на дневна светлина. Ако се съмняваш, измери."
-msgstr ""
+msgstr "Brown, red and orange look alike. Look in daylight. If you are not sure, measure."
 
 #: ST4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Мери резистора, когато не е свързан в схема."
-msgstr ""
+msgstr "Measure the resistor when it is not connected in a circuit."
 
 #: ST4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Една ивица разлика е много: 220&nbsp;Ω и 22&nbsp;kΩ се различават 100 пъти."
-msgstr ""
+msgstr "One band of difference is a lot: 220&nbsp;Ω and 22&nbsp;kΩ differ 100 times."
 
 #: ST4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Какъв е резисторът с цветовете на твоите любими числа?"
-msgstr ""
+msgstr "What is the resistor with the colours of your favourite numbers?"
 
 #: ST4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Игра: един казва цветовете, другият казва числото. Кой е по-бърз?"
-msgstr ""
+msgstr "A game: one says the colours, the other says the number. Who is faster?"
 
 #: ST4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>EL3</b> Светлина в една посока&nbsp;· <b>ST2</b><br>"
-msgstr ""
+msgstr "&nbsp; <b>EL3</b> Light one way only&nbsp;· <b>ST2</b><br>"
 
 #: ST4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>EL7</b> Затъмнителят"
-msgstr ""
+msgstr "&nbsp; <b>EL7</b> The dimmer"
 
 #: ST4:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>kΩ</b> — килоом, 1000 Ω<br>\n      <b>MΩ</b> — мегаом, 1 000 000 Ω<br>\n      <b>точност (±5 %)</b> — колко може да се различава"
-msgstr ""
+msgstr "<b>kΩ</b> — kilohm, 1000 Ω<br>\n      <b>MΩ</b> — megohm, 1 000 000 Ω<br>\n      <b>tolerance (±5 %)</b> — how far it may be off"
 
 #: ST4:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Учителят Ом"
-msgstr ""
+msgstr "Ohm the teacher"
 
 #: ST4:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "законът, който малцина искаха да чуят"
-msgstr ""
+msgstr "the law that few people wanted to hear"
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1827<small>Берлин</small>"
-msgstr ""
+msgstr "1827<small>Berlin</small>"
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Излиза книгата на Ом за електрическата верига."
-msgstr ""
+msgstr "Ohm’s book on the electric circuit comes out."
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1841<small>Лондон</small>"
-msgstr ""
+msgstr "1841<small>London</small>"
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Ом получава медала „Копли“."
-msgstr ""
+msgstr "Ohm receives the Copley Medal."
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1881<small>Париж</small>"
-msgstr ""
+msgstr "1881<small>Paris</small>"
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Омът става международна единица."
-msgstr ""
+msgstr "The ohm becomes an international unit."
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
 msgid "1930<small>САЩ</small>"
-msgstr ""
+msgstr "1930<small>USA</small>"
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
 msgid "Първите радиа с цветни резистори."
-msgstr ""
+msgstr "The first radios with colour-coded resistors."
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[5]
 msgid "1952<small>Женева</small>"
-msgstr ""
+msgstr "1952<small>Geneva</small>"
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[5]
 msgid "Цветният код става международен стандарт."
-msgstr ""
+msgstr "The colour code becomes an international standard."
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=70004"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Georg_Ohm"
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Георг Ом</b>Уикипедия"
-msgstr ""
+msgstr "<b>Georg Ohm</b>Wikipedia"
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "Най-полезната формула в електротехниката е открита от гимназиален учител. Вместо слава той получи години без добра работа."
-msgstr ""
+msgstr "The most useful formula in electrical engineering was found by a schoolteacher. Instead of fame, he got years without a good job."
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Георг Ом беше син на шлосер от Ерланген. Баща му нямаше училищно образование, но сам се беше научил и преподаваше математика на синовете си. През 1817 г. Ом стана учител в йезуитската гимназия в Кьолн. Там имаше добър физичен кабинет и той започна да прави опити."
-msgstr ""
+msgstr "Georg Ohm was the son of a locksmith from Erlangen. His father had no schooling, but he had taught himself and taught mathematics to his sons. In 1817 Ohm became a teacher at the Jesuit grammar school in Cologne. It had a good physics room, and he began to do experiments."
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Искаше да разбере колко ток минава през различни жици. Пречеше му батерията: волтовата колона отслабваше, докато мери. Затова я смени с термодвойка: два съединени метала, единият край в кипяща вода, другият в лед. Тя даваше слаб, но постоянен напор. Магнитна стрелка, окачена на нишка, показваше тока."
-msgstr ""
+msgstr "He wanted to find out how much current goes through different wires. The battery was in his way: the voltaic pile grew weaker while he measured. So he replaced it with a thermocouple: two metals joined together, one end in boiling water, the other in ice. It gave a weak but steady push. A magnetic needle hung on a thread showed the current."
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Резултатът беше прост. Двойно по-дълга жица пречи на тока двойно повече. Двойно по-голям напор дава двойно повече ток. През 1827 г. Ом го публикува в Берлин. Много немски учени посрещнаха книгата хладно. Ом напусна училището в Кьолн и чак през 1833 г. получи добро място в Нюрнберг."
-msgstr ""
+msgstr "The result was simple. A wire twice as long gets in the way of the current twice as much. A push twice as big gives twice as much current. In 1827 Ohm published it in Berlin. Many German scientists received the book coldly. Ohm left the school in Cologne, and only in 1833 did he get a good post in Nuremberg."
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Признанието дойде отвън. През 1841 г. Кралското дружество в Лондон му даде медала „Копли“. Професор по физика в Мюнхен стана през 1852 г., две години преди да умре. Днес името му стои върху всеки резистор: 220&nbsp;Ω."
-msgstr ""
+msgstr "Recognition came from abroad. In 1841 the Royal Society in London gave him the Copley Medal. He became professor of physics in Munich in 1852, two years before he died. Today his name is on every resistor: 220&nbsp;Ω."
 
 #: ST4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Цветните ивици са по-нови. През 20-те години на XX век американските производители на радиоапарати се нуждаеха от знак, който се чете от всички страни и не се изтрива лесно като дребните цифри. Разбраха се за общ цветен код. През 1930 г. излязоха първите радиа с него, а през 1952 г. той стана международен."
-msgstr ""
+msgstr "The colour bands are newer. In the 1920s American radio makers needed a mark that could be read from every side and did not rub off as easily as tiny digits. They agreed on a common colour code. In 1930 the first radios with it came out, and in 1952 it became international."

@@ -1660,7 +1660,7 @@ msgstr ""
 #: TR2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
 #: TR3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[3]
 msgid "по-късно&nbsp;▸"
-msgstr ""
+msgstr "later&nbsp;▸"
 
 #: BI6:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[6]/a[1]/~1
@@ -2061,7 +2061,7 @@ msgstr "RESISTOR<br>220&nbsp;Ω"
 #: SE6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: ST1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Ярък червен светодиод"
-msgstr ""
+msgstr "Bright red LED"
 
 #: EL12:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: EL3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
@@ -2103,7 +2103,7 @@ msgstr "Switch"
 #: MO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 #: ST1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "5 × кабелче с крокодилче"
-msgstr ""
+msgstr "5 × crocodile clip lead"
 
 #: EL13:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[13]/a[1]/~1
@@ -2119,7 +2119,7 @@ msgstr "a motor with no battery"
 #: ST3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[6]/~0/span[3]
 msgid "Мултиметър"
-msgstr ""
+msgstr "Multimeter"
 
 #: EL13:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: MO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
@@ -2140,7 +2140,7 @@ msgstr "charge that stays in one place"
 #: MO9:/article.sheet[1]/section.circuit[1]/span.tag[1]
 #: ST4:/article.sheet[1]/section.circuit[1]/span.tag[1]
 msgid "КАРТИНКА"
-msgstr ""
+msgstr "PICTURE"
 
 #: EL14:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: EL2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
@@ -2212,7 +2212,7 @@ msgstr ""
 #: EL4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: ST2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>EL3</b> Светлина в една посока<br>"
-msgstr ""
+msgstr "&nbsp; <b>EL3</b> Light one way only<br>"
 
 #: EL4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 #: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
@@ -3379,40 +3379,40 @@ msgstr ""
 #: ST3:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: ST4:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>{ID}</b>"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>ST · First steps</b>&nbsp;/&nbsp;<b>{ID}</b>"
 
 #: ST1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: ST2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: ST3:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: ST4:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>ST · First steps</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;more"
 
 #: ST1:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: ST2:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: ST3:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: ST4:/article.sheet.back[2]/footer[1]/~0/span[1]
 msgid "Електроника · направление ST · карта {ID}"
-msgstr ""
+msgstr "Electronics · strand ST · card {ID}"
 
 #: ST1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: ST2:/article.sheet.story[4]/header[1]/div.title[2]/div.crumb[1]
 #: ST3:/article.sheet.story[5]/header[1]/div.title[2]/div.crumb[1]
 #: ST4:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>ST · First steps</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;history"
 
 #: ST2:/article.sheet.guide[3]/header[1]/div.title[2]/div.crumb[1]
 #: ST3:/article.sheet.guide[3]/header[1]/div.title[2]/div.crumb[1]
 #: ST3:/article.sheet.guide[4]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;гид"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>ST · First steps</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;guide"
 
 #: ST2:/article.sheet.guide[3]/footer[1]/~0/span[1]
 #: ST3:/article.sheet.guide[3]/footer[1]/~0/span[1]
 #: ST3:/article.sheet.guide[4]/footer[1]/~0/span[1]
 msgid "Електроника · карта {ID} · гид"
-msgstr ""
+msgstr "Electronics · card {ID} · guide"
 
 #: TI1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: TI2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]

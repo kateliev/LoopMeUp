@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/ST/ST4/card-ST4.html (sha1 2b0476aa618b). Correct the text in the catalog, not here. -->
+<meta charset="utf-8">
+<title>ST4 · Resistor colours</title>
+<link rel="stylesheet" href="../../../../../cards/circuit-font.css">
+<link rel="stylesheet" href="../../../../../cards/card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">ST4</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>ST · First steps</b>&nbsp;/&nbsp;<b>ST4</b></div>
+      <h1>Resistor colours</h1>
+      <div class="sub">a secret code of four bands</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">PICTURE</span>
+<div class="art">
+<svg width="620" height="125" viewBox="0 0 620 125">
+<path d="M20 50H130M490 50H600" stroke-width="5"/><rect x="130" y="15" width="360" height="70" rx="22" stroke-width="4" fill="#fff"/>
+<path d="M185 17V83M245 17V83M305 17V83M435 17V83" stroke-width="24" stroke-linecap="butt"/><path d="M185 19V81M245 19V81M305 19V81M435 19V81" stroke="#fff" stroke-width="19" stroke-linecap="butt"/>
+<text x="185" y="104">1st</text><text x="185" y="119">digit</text><text x="245" y="104">2nd</text><text x="245" y="119">digit</text><text x="305" y="104">how many</text><text x="305" y="119">zeros</text><text x="435" y="104">gold</text><text x="435" y="119">(±5 %)</text></svg><div class="tab" style="grid-template-columns:repeat(5,1fr);margin-top:4mm">
+<span><u></u><b>0</b>black</span>
+<span><u></u><b>1</b>brown</span>
+<span><u></u><b>2</b>red</span>
+<span><u></u><b>3</b>orange</span>
+<span><u></u><b>4</b>yellow</span>
+<span><u></u><b>5</b>green</span>
+<span><u></u><b>6</b>blue</span>
+<span><u></u><b>7</b>violet</span>
+<span><u></u><b>8</b>grey</span>
+<span><u></u><b>9</b>white</span>
+</div>
+</div>
+    <div class="netlist">red · red · brown · gold → 2, 2 and one zero → 220 Ω</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>in words</small></div>
+      <p>A resistor is too small for digits. So its number is written in colours.</p>
+      <p>Turn it so that the gold band is on the right. Read from left to right.</p>
+      <p>The first two bands are digits. The third tells you how many zeros to add.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>with maths</small></div>
+      <p>Yellow, violet, red:</p>
+      <span class="eq">47 × 10² = 4700 Ω = 4.7 kΩ</span>
+      <p>Gold means that the real value can be up to 5&nbsp;% off. For 220&nbsp;Ω:</p>
+      <span class="eq">220 × 0.05 = 11 Ω</span>
+      <span class="eq">from 209 to 231 Ω</span>
+      <p>Blue resistors often have 5 bands: three digits, then the zeros, then the accuracy. 220&nbsp;Ω is:</p>
+      <span class="eq">red red black black</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Parts</span></div>
+      <ul class="parts">
+        <li>Resistors from the box</li>
+        <li>Coloured pencils</li>
+        <li>Magnifying glass</li>
+        <li>Multimeter (ST2)</li>
+        <li>Paper and sticky tape</li>
+      </ul>
+      <div class="tier1">Level 1 — leads only, no breadboard.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">ST4</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>ST · First steps</b>&nbsp;/&nbsp;<b>ST4</b>&nbsp;/&nbsp;more</div>
+      <h1>More on this</h1>
+      <div class="sub">task · care · experiments</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Task</div>
+    <ol>
+      <li>Colour the squares on the front with the right colour.</li>
+      <li>Take one resistor. Read it, write down the number and check it with the multimeter.</li>
+      <li>Put the resistors in order from the smallest to the largest. Tape them to a sheet with labels.</li>
+    </ol>
+<div class="tab" style="grid-template-columns:repeat(3,1fr);margin:2mm 0 1mm;font-size:10pt">
+<span><span><b>100&nbsp;Ω</b><br>brown, black, brown</span></span>
+<span><span><b>220&nbsp;Ω</b><br>red, red, brown</span></span>
+<span><span><b>470&nbsp;Ω</b><br>yellow, violet, brown</span></span>
+<span><span><b>1&nbsp;kΩ</b><br>brown, black, red</span></span>
+<span><span><b>1.5&nbsp;kΩ</b><br>brown, green, red</span></span>
+<span><span><b>4.7&nbsp;kΩ</b><br>yellow, violet, red</span></span>
+<span><span><b>10&nbsp;kΩ</b><br>brown, black, orange</span></span>
+<span><span><b>22&nbsp;kΩ</b><br>red, red, orange</span></span>
+<span><span><b>47&nbsp;kΩ</b><br>yellow, violet, orange</span></span>
+<span><span><b>68&nbsp;kΩ</b><br>blue, grey, orange</span></span>
+<span><span><b>100&nbsp;kΩ</b><br>brown, black, yellow</span></span>
+<span><span><b>1&nbsp;MΩ</b><br>brown, black, green</span></span>
+</div>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Be careful</div>
+    <ul>
+      <li>Brown, red and orange look alike. Look in daylight. If you are not sure, measure.</li>
+      <li>Measure the resistor when it is not connected in a circuit.</li>
+      <li>One band of difference is a lot: 220&nbsp;Ω and 22&nbsp;kΩ differ 100 times.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Try more</span></div>
+    <ul>
+      <li>What is the resistor with the colours of your favourite numbers?</li>
+      <li>A game: one says the colours, the other says the number. Who is faster?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">In the tree</div>
+    <div class="treelinks">
+      <span class="k">before&nbsp;◂</span>&nbsp; <b>EL3</b> Light one way only&nbsp;· <b>ST2</b><br>
+      <span class="k">next&nbsp;▸</span>&nbsp; <b>EL7</b> The dimmer
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Words</div>
+    <div>
+      <b>kΩ</b> — kilohm, 1000 Ω<br>
+      <b>MΩ</b> — megohm, 1 000 000 Ω<br>
+      <b>tolerance (±5 %)</b> — how far it may be off
+    </div>
+  </div>
+
+  <div class="notes">Notes</div>
+
+  <footer>
+    <span>Electronics · strand ST · card ST4</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+
+<!-- STORY -->
+<article class="sheet story" style="--s:12.2pt">
+  <header>
+    <div class="badge">ST4</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>ST · First steps</b>&nbsp;/&nbsp;<b>ST4</b>&nbsp;/&nbsp;history</div>
+      <h1>Ohm the teacher</h1>
+      <div class="sub">the law that few people wanted to hear</div>
+    </div>
+  </header>
+
+  <section class="tale">
+    <div class="side">
+      <div class="box">
+        <div class="bar black">When and where</div>
+        <dl>
+          <dt>1827<small>Berlin</small></dt><dd>Ohm’s book on the electric circuit comes out.</dd>
+          <dt>1841<small>London</small></dt><dd>Ohm receives the Copley Medal.</dd>
+          <dt>1881<small>Paris</small></dt><dd>The ohm becomes an international unit.</dd>
+          <dt>1930<small>USA</small></dt><dd>The first radios with colour-coded resistors.</dd>
+          <dt>1952<small>Geneva</small></dt><dd>The colour code becomes an international standard.</dd>
+        </dl>
+      </div>
+      <div class="box read">
+        <div class="bar">Read more</div>
+        <a href="https://en.wikipedia.org/wiki/Georg_Ohm"><svg class="qr" viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="QR code"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM9 0h1v1h-1zM10 0h1v1h-1zM12 0h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM19 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM13 1h1v1h-1zM14 1h1v1h-1zM15 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM14 2h1v1h-1zM15 2h1v1h-1zM17 2h1v1h-1zM18 2h1v1h-1zM19 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM14 3h1v1h-1zM16 3h1v1h-1zM18 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM0 8h1v1h-1zM3 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM8 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM21 8h1v1h-1zM23 8h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM16 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM25 9h1v1h-1zM28 9h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM17 10h1v1h-1zM19 10h1v1h-1zM22 10h1v1h-1zM23 10h1v1h-1zM25 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM1 11h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM8 11h1v1h-1zM13 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM20 11h1v1h-1zM23 11h1v1h-1zM26 11h1v1h-1zM27 11h1v1h-1zM0 12h1v1h-1zM3 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM14 12h1v1h-1zM17 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM25 12h1v1h-1zM27 12h1v1h-1zM28 12h1v1h-1zM1 13h1v1h-1zM2 13h1v1h-1zM4 13h1v1h-1zM7 13h1v1h-1zM10 13h1v1h-1zM13 13h1v1h-1zM17 13h1v1h-1zM18 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM0 14h1v1h-1zM1 14h1v1h-1zM2 14h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM20 14h1v1h-1zM23 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM1 15h1v1h-1zM2 15h1v1h-1zM3 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM10 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM22 15h1v1h-1zM24 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM0 16h1v1h-1zM1 16h1v1h-1zM2 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM13 16h1v1h-1zM15 16h1v1h-1zM17 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM27 16h1v1h-1zM2 17h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM11 17h1v1h-1zM13 17h1v1h-1zM14 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM25 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM2 18h1v1h-1zM4 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM10 18h1v1h-1zM14 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM2 19h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM17 19h1v1h-1zM18 19h1v1h-1zM20 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM27 19h1v1h-1zM28 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM12 20h1v1h-1zM16 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM26 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM14 21h1v1h-1zM16 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM10 23h1v1h-1zM11 23h1v1h-1zM12 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM26 23h1v1h-1zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM8 25h1v1h-1zM9 25h1v1h-1zM10 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM15 25h1v1h-1zM19 25h1v1h-1zM22 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM9 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM14 26h1v1h-1zM17 26h1v1h-1zM18 26h1v1h-1zM19 26h1v1h-1zM21 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM13 27h1v1h-1zM14 27h1v1h-1zM16 27h1v1h-1zM17 27h1v1h-1zM18 27h1v1h-1zM19 27h1v1h-1zM20 27h1v1h-1zM21 27h1v1h-1zM27 27h1v1h-1zM0 28h1v1h-1zM1 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM9 28h1v1h-1zM10 28h1v1h-1zM11 28h1v1h-1zM12 28h1v1h-1zM14 28h1v1h-1zM15 28h1v1h-1zM17 28h1v1h-1zM18 28h1v1h-1zM20 28h1v1h-1zM23 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM27 28h1v1h-1z"/></svg><b>Georg Ohm</b>Wikipedia<span class="url">en.wikipedia.org/<wbr>wiki/<wbr>Georg_Ohm</span></a>
+      </div>
+    </div>
+    <div class="box text">
+      <div class="bar hatch"><span>The story</span></div>
+      <p class="lead">The most useful formula in electrical engineering was found by a schoolteacher. Instead of fame, he got years without a good job.</p>
+      <p>Georg Ohm was the son of a locksmith from Erlangen. His father had no schooling, but he had taught himself and taught mathematics to his sons. In 1817 Ohm became a teacher at the Jesuit grammar school in Cologne. It had a good physics room, and he began to do experiments.</p>
+      <p>He wanted to find out how much current goes through different wires. The battery was in his way: the voltaic pile grew weaker while he measured. So he replaced it with a thermocouple: two metals joined together, one end in boiling water, the other in ice. It gave a weak but steady push. A magnetic needle hung on a thread showed the current.</p>
+      <p>The result was simple. A wire twice as long gets in the way of the current twice as much. A push twice as big gives twice as much current. In 1827 Ohm published it in Berlin. Many German scientists received the book coldly. Ohm left the school in Cologne, and only in 1833 did he get a good post in Nuremberg.</p>
+      <p>Recognition came from abroad. In 1841 the Royal Society in London gave him the Copley Medal. He became professor of physics in Munich in 1852, two years before he died. Today his name is on every resistor: 220&nbsp;Ω.</p>
+      <p>The colour bands are newer. In the 1920s American radio makers needed a mark that could be read from every side and did not rub off as easily as tiny digits. They agreed on a common colour code. In 1930 the first radios with it came out, and in 1952 it became international.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>Electronics · card ST4 · history</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+<!-- /STORY -->
+
+</body>
+</html>
