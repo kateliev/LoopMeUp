@@ -23,8 +23,8 @@ msgid "Диодът е страничен изход: когато спреш м
 msgstr "The diode is a side exit: when you stop the motor, its coil pushes a little more, and the current has somewhere to go."
 
 #: TR1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "TIP120 има два прехода в базата, около 1.4&nbsp;V общо:"
-msgstr "The TIP120 has two junctions at the base, about 1.4&nbsp;V in all:"
+msgid "TIP120 има два прехода база–емитер (Дарлингтън), общо около 1.4&nbsp;V:"
+msgstr "The TIP120 is a Darlington pair with two base–emitter junctions (about 1.4&nbsp;V in total):"
 
 #: TR1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Моторът взима например 300&nbsp;mA:"
@@ -60,7 +60,7 @@ msgstr "Guess: what will happen if you take the resistor off B and clip it to �
 
 #: TR1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Диодът е с ивицата към „+“. Обърнат, той прави късо съединение при натискане."
-msgstr "The diode has its stripe towards “+”. The wrong way round, it makes a short circuit when you press."
+msgstr "Fit the diode with its stripe towards “+”. Connected backwards, it creates a short circuit when you press the button."
 
 #: TR1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Пръстите, косата и очите — далече от перката. Не я спирай насила."
@@ -128,7 +128,7 @@ msgstr "The first transistor was ugly: a piece of germanium, a plastic triangle,
 
 #: TR1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Телефонната компания „Бел“ имаше проблем. За разговори през цяла Америка сигналът трябваше да се усилва, а усилвателите бяха с електронни лампи. Те горяха, топлеха и изяждаха много ток. След войната в лабораторията в Мъри Хил, Ню Джърси, група физици получи задача да търси замяна от полупроводник (EL3)."
-msgstr "The Bell telephone company had a problem. For calls across the whole of America the signal had to be amplified, and the amplifiers used vacuum tubes. They burnt out, got hot and ate a lot of current. After the war, at the laboratory in Murray Hill, New Jersey, a group of physicists was given the job of finding a replacement made from a semiconductor (EL3)."
+msgstr "The Bell Telephone Company had a problem. Long-distance calls across America needed amplifiers along the line, and those amplifiers relied on thermionic valves (vacuum tubes). They ran hot, gulped power, and burnt out. After the Second World War, a team of physicists at Bell Labs in Murray Hill, New Jersey, set out to find a solid-state replacement made from a semiconductor (EL3)."
 
 #: TR1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Ръководеше я Уилям Шокли. Неговата идея не проработи. Теоретикът Джон Бардийн разбра защо, а Уолтър Братейн, с най-сръчните ръце в групата, строеше опит след опит. Накрая той облепи ръба на пластмасов триъгълник със златно фолио и го сряза с бръснач точно на върха. Двата златни края останаха на косъм един от друг. Притисна ги към германия."
@@ -163,12 +163,12 @@ msgid "Веригата помни кой бутон си натиснал по�
 msgstr "The circuit remembers which button you pressed last."
 
 #: TR2:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "Отвореният транзистор сваля колектора си почти до 0&nbsp;V. За да се отвори другият, му трябват около 0.7&nbsp;V:"
-msgstr "The open transistor pulls its collector down almost to 0&nbsp;V. For the other one to open, it needs about 0.7&nbsp;V:"
+msgid "Отпушеният (отворен) транзистор сваля колектора си почти до 0&nbsp;V. За да се отпуши другият, му трябват около 0.7&nbsp;V:"
+msgstr "The conducting (“open”) transistor pulls its collector down to nearly 0&nbsp;V. The other one needs about 0.7&nbsp;V to turn on:"
 
 #: TR2:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
-msgid "0.1 V &lt; 0.7 V → затворен"
-msgstr "0.1 V &lt; 0.7 V → closed"
+msgid "0.1 V &lt; 0.7 V → запушен"
+msgstr "0.1 V &lt; 0.7 V → cut off"
 
 #: TR2:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Две състояния са една частица памет:"
@@ -180,7 +180,7 @@ msgstr "1 bit = 0 or 1"
 
 #: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "2 × светодиод"
-msgstr "2 × LED"
+msgstr "2 × LEDs"
 
 #: TR2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Направи лявата половина: резистор, светодиод 1 и транзистор."
@@ -215,8 +215,8 @@ msgid "Натисни двата бутона заедно и ги пусни. �
 msgstr "Press both buttons together and let go. Which one wins? Always the same one?"
 
 #: TR2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
-msgid "Гасящият светодиод може да мъждука съвсем слабо. Откъде минава този ток?"
-msgstr "The LED that is off may glimmer very faintly. Where does that current come from?"
+msgid "Угасналият светодиод може да мъждука съвсем слабо. Откъде минава този ток?"
+msgstr "The “off” LED may still glow very faintly. Which path is that tiny current taking?"
 
 #: TR2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; същата памет, но с чип: <b>LO7</b>"
@@ -268,15 +268,15 @@ msgstr "<b>Colossus computer</b>Wikipedia"
 
 #: TR2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "През 1944 г. в английско имение работеше машина с около 1600 лампи. Съществуването ѝ остана тайна трийсет години."
-msgstr "In 1944, at an English country house, a machine with about 1600 tubes was at work. Its existence remained a secret for thirty years."
+msgstr "In 1944, inside an English country house, a machine built from some 1600 thermionic valves was quietly breaking codes. Its very existence remained a state secret for thirty years."
 
 #: TR2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Всичко започна с две електронни лампи. През 1918 г. Уилям Екълс и Франк Джордан в Лондон ги свързаха така, че всяка да държи другата изключена. Веригата имаше две устойчиви положения и стоеше в едното, докато не я бутнеш в другото. Точно твоята карта, само че с лампи вместо с транзистори. Днес се нарича <b>тригер</b>."
-msgstr "It all began with two vacuum tubes. In 1918 William Eccles and Frank Jordan in London connected them so that each one held the other off. The circuit had two stable positions, and it stayed in one until you pushed it into the other. Exactly your card, only with tubes instead of transistors. Today it is called a <b>flip-flop</b>."
+msgstr "It all began with two valves. In 1918, William Eccles and Frank Jordan in London cross-coupled them so that whichever one conducted held the other off. The circuit had two stable states and stayed in one until nudged into the other — the exact circuit on your card, only built with valves instead of transistors. Today we call it a <b>flip-flop</b>."
 
 #: TR2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Двайсет и пет години по-късно Великобритания се опитваше да чете шифъра „Лоренц“, с който Хитлер говореше с генералите си. В имението Блечли парк математиците знаеха как, но сметките бяха твърде много за хора. Телефонният инженер Томи Флауърс предложи машина с над хиляда лампи. Началниците се усъмниха: лампите горят и такава машина никога няма да работи. Флауърс знаеше от телефонните централи, че лампите горят най-често при включване. Значи просто не бива да се изключва."
-msgstr "Twenty-five years later Britain was trying to read the Lorenz cipher, which Hitler used to talk to his generals. At the Bletchley Park estate the mathematicians knew how, but there were too many sums for people. The telephone engineer Tommy Flowers proposed a machine with more than a thousand tubes. His bosses had doubts: tubes burn out, and such a machine would never work. Flowers knew from telephone exchanges that tubes burn out most often when they are switched on. So it simply must not be switched off."
+msgstr "Twenty-five years later, Britain was struggling to read the Lorenz cipher that Hitler used to communicate with his generals. The mathematicians at Bletchley Park knew a method, but the calculations were far too slow by hand. Post Office telephone engineer Tommy Flowers proposed an electronic machine with well over a thousand valves. His superiors doubted it would ever stay running long enough — valves burn out. From telephone exchanges, however, Flowers knew that valves fail mostly when switched on and off. The answer was simple: never switch the machine off."
 
 #: TR2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Той започна да я строи, като плащаше част от нещата от джоба си. „Колос“ заработи в Блечли в началото на 1944 г. Четеше перфолента с 5000 знака в секунда и броеше съвпадения с помощта на тригери. Подобреният модел тръгна на 1 юни 1944 г., пет дни преди десанта в Нормандия."
@@ -300,27 +300,27 @@ msgstr "In TR1 the tap was either open or closed. Here we keep it half open."
 
 #: TR3:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Пиезото усеща почукване и леко помръдва крана. Голямата вода повтаря същото движение, но много по-силно."
-msgstr "The piezo feels a tap and moves the valve slightly. The big flow repeats the same movement, but much more strongly."
+msgstr "The piezo senses a knock and nudges the tap handle ever so slightly. The main flow copies that movement, only much more strongly."
 
 #: TR3:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Така работят усилвателите в радиото, слуховия апарат и китарата."
 msgstr "That is how the amplifiers in a radio, a hearing aid and a guitar work."
 
 #: TR3:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "Резисторът 1&nbsp;MΩ държи колектора около средата:"
-msgstr "The 1&nbsp;MΩ resistor holds the collector at about the middle:"
+msgid "Резисторът 1&nbsp;MΩ задава работната точка — държи колектора около средата:"
+msgstr "The 1&nbsp;MΩ bias resistor sets the operating point, holding the collector near half the supply:"
 
 #: TR3:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
-msgid "Усилването е около:"
-msgstr "The gain is about:"
+msgid "Усилването по напрежение е около:"
+msgstr "The voltage gain is roughly:"
 
 #: TR3:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Със свързана слушалка е по-малко, но пак десетки пъти."
 msgstr "With the earpiece connected it is less, but still dozens of times."
 
 #: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
-msgid "Пиезо плочка (за микрофон)"
-msgstr "Piezo disc (for a microphone)"
+msgid "Пиезоплочка (за микрофон)"
+msgstr "Piezo disc (used as a microphone)"
 
 #: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Кристална слушалка (високоомна)"
@@ -328,11 +328,11 @@ msgstr "Crystal earpiece (high impedance)"
 
 #: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Резистори 4.7&nbsp;kΩ и 1&nbsp;MΩ"
-msgstr "Resistors 4.7&nbsp;kΩ and 1&nbsp;MΩ"
+msgstr "4.7&nbsp;kΩ and 1&nbsp;MΩ resistors"
 
 #: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "2 × кондензатор 100&nbsp;nF (надпис 104)"
-msgstr "2 × capacitor 100&nbsp;nF (marked 104)"
+msgstr "2 × 100&nbsp;nF capacitors (marked 104)"
 
 #: TR3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Първо закачи пиезото право към слушалката. Драскай го с нокът. Чуваш ли нещо?"
@@ -356,7 +356,7 @@ msgstr "Put the earpiece to your ear only after you switch on. Do not hit the pi
 
 #: TR3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Обикновени слушалки за телефон не стават. Трябва кристална."
-msgstr "Ordinary phone earphones will not do. It has to be a crystal one."
+msgstr "Ordinary phone earphones will not work here — you need a high-impedance crystal earpiece."
 
 #: TR3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Залепи пиезото за масата. Чуваш ли как някой пише на другия край?"
@@ -384,7 +384,7 @@ msgstr "<b>gain</b> — how many times bigger it comes out<br>\n      <b>operati
 
 #: TR3:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Лампата с решетка"
-msgstr "The tube with a grid"
+msgstr "The valve with a grid"
 
 #: TR3:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "как шепотът прекоси Америка"
@@ -424,7 +424,7 @@ msgstr "<b>Vacuum tube</b>Wikipedia"
 
 #: TR3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "През 1906 г. Лий де Форест сложи в стъклена лампа една допълнителна жичка. Той самият не разбираше добре защо работи."
-msgstr "In 1906 Lee de Forest put one extra wire in a glass tube. He himself did not really understand why it worked."
+msgstr "In 1906 Lee de Forest added an extra wire inside a glass vacuum valve. Even he did not really understand why it worked."
 
 #: TR3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Дотогава нямаше усилватели. Телефонният сигнал отслабваше по жицата и след хиляда-две километра не се чуваше нищо. Радиото се долавяше едва-едва. Токът можеше да се пусне и да се спре, но слабото не можеше да стане силно."
@@ -460,15 +460,15 @@ msgstr "As soon as one of the switches is closed, the transistor gives an easy p
 
 #: TR4:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Свети само когато <b>нито</b> А, <b>нито</b> Б. Това е „НЕ-ИЛИ“. От такива части беше направен компютърът на „Аполо“."
-msgstr "It lights only when <b>neither</b> A <b>nor</b> B. That is “NOR”. The Apollo computer was made of parts like this."
+msgstr "It lights up only when <b>neither</b> A <b>nor</b> B is on. That is a “NOR” gate — the very building block used to build the Apollo guidance computer."
 
 #: TR4:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "Таблицата:"
-msgstr "The table:"
+msgid "Таблица на истинност:"
+msgstr "Truth table:"
 
 #: TR4:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
-msgid "Токът в базата при едно ключе:"
-msgstr "The current into the base with one switch:"
+msgid "Базовият ток при едно затворено ключе:"
+msgstr "Base current with one switch closed:"
 
 #: TR4:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Той управлява около 20&nbsp;mA през транзистора."

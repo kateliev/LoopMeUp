@@ -23,8 +23,8 @@ msgid "Чуваш кратко „дзън“. Люлката бързо спи�
 msgstr "You hear a short “ding”. The swing soon stops, because the wire slows it down."
 
 #: RA1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "Честотата на люлката:"
-msgstr "The frequency of the swing:"
+msgid "Резонансната честота на кръга:"
+msgstr "The resonant frequency of the circuit:"
 
 #: RA1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Пиезото също е малък кондензатор, затова чуваш малко по-ниско."
@@ -32,15 +32,15 @@ msgstr "The piezo is a small capacitor too, so you hear a little lower."
 
 #: RA1:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "4 пъти по-голям C значи 2 пъти по-ниска f."
-msgstr "4 times bigger C means 2 times lower f."
+msgstr "4 times the capacitance C gives half the frequency f."
 
 #: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Дросел (намотка) 100&nbsp;mH"
-msgstr "Choke (coil) 100&nbsp;mH"
+msgstr "100&nbsp;mH inductor (choke coil)"
 
 #: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Кондензатори 100&nbsp;nF и 1&nbsp;µF, без полярност, поне 50&nbsp;V"
-msgstr "Capacitors 100&nbsp;nF and 1&nbsp;µF, non-polarised, at least 50&nbsp;V"
+msgstr "100&nbsp;nF and 1&nbsp;µF non-polarised capacitors (rated at least 50&nbsp;V)"
 
 #: RA1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Свържи намотката, кондензатора и пиезото успоредно."
@@ -56,7 +56,7 @@ msgstr "Press and let go. When does it ring: when you press or when you let go?"
 
 #: RA1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Махни кондензатора. После сложи 1&nbsp;µF. Кое е най-високо и кое най-ниско?"
-msgstr "Take out the capacitor. Then put in 1&nbsp;µF. Which is highest and which is lowest?"
+msgstr "Try removing the capacitor, then try fitting the 1&nbsp;µF one. Which gives the highest pitch, and which the lowest?"
 
 #: RA1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Не пипай оголените крачета, докато пускаш бутона. Напрежението за миг е по-голямо от това на батерията."
@@ -87,8 +87,8 @@ msgid "&nbsp; <b>RA2</b> Радио без батерия"
 msgstr "&nbsp; <b>RA2</b> Radio with no battery"
 
 #: RA1:/article.sheet.back[2]/div.box.gloss[5]/div[2]
-msgid "<b>трептящ кръг</b> — намотка и кондензатор заедно<br>\n      <b>резонанс</b> — бутане точно навреме<br>\n      <b>mH</b> — милихенри; колко „тежка“ е намотката"
-msgstr "<b>tuned circuit</b> — a coil and a capacitor together<br>\n      <b>resonance</b> — pushing at just the right time<br>\n      <b>mH</b> — millihenry; how “heavy” the coil is"
+msgid "<b>трептящ кръг</b> — намотка и кондензатор заедно<br>\n      <b>резонанс</b> — бутане точно навреме<br>\n      <b>mH</b> — милихенри, единица за индуктивност (колко „тежка“ е намотката)"
+msgstr "<b>tuned circuit</b> — a coil and a capacitor working together<br>\n      <b>resonance</b> — pushing in time with a natural swing<br>\n      <b>mH</b> — millihenry, a unit of inductance (how “heavy” the coil feels to changes in current)"
 
 #: RA1:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "„Никаква полза“"
@@ -204,7 +204,7 @@ msgstr "Cardboard tube 4.5&nbsp;cm across"
 
 #: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "15&nbsp;m лакирана жица 0.3&nbsp;mm"
-msgstr "15&nbsp;m enamelled wire 0.3&nbsp;mm"
+msgstr "15&nbsp;m of 0.3&nbsp;mm enamelled copper wire"
 
 #: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Променлив кондензатор от радио (до около 270&nbsp;pF)"
@@ -212,11 +212,11 @@ msgstr "Variable capacitor from a radio (up to about 270&nbsp;pF)"
 
 #: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Германиев диод 1N34A, Д9 или Шотки BAT85"
-msgstr "Germanium diode 1N34A, D9 or Schottky BAT85"
+msgstr "1N34A or D9 germanium diode (or BAT85 Schottky diode)"
 
 #: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Резистор 47&nbsp;kΩ"
-msgstr "Resistor 47&nbsp;kΩ"
+msgstr "47&nbsp;kΩ resistor"
 
 #: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "Кристална слушалка"
@@ -228,7 +228,7 @@ msgstr "10–20&nbsp;m of wire for the aerial"
 
 #: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[8]
 msgid "Метален кол"
-msgstr "Metal stake"
+msgstr "Metal earth rod (stake)"
 
 #: RA2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Навий 80 навивки плътно една до друга. Изстържи краищата."
@@ -271,8 +271,8 @@ msgid "&nbsp; <b>RA3</b> Радио с усилвател"
 msgstr "&nbsp; <b>RA3</b> Radio with an amplifier"
 
 #: RA2:/article.sheet.back[2]/div.box.gloss[5]/div[2]
-msgid "<b>антена</b> — жица, която лови вълните<br>\n      <b>детектор</b> — диодът, който отделя гласа<br>\n      <b>настройка</b> — избираш на коя честота да се люлее кръгът"
-msgstr "<b>aerial</b> — a wire that catches the waves<br>\n      <b>detector</b> — the diode that separates the voice<br>\n      <b>tuning</b> — choosing the frequency the circuit swings at"
+msgid "<b>антена</b> — жица, която лови вълните<br>\n      <b>детектор</b> — диодът, който отделя звуковия сигнал от радиовълната<br>\n      <b>настройка</b> — избираш на коя честота да се люлее кръгът"
+msgstr "<b>aerial</b> — a wire that picks up radio waves<br>\n      <b>detector</b> — the diode that extracts the audio signal from the radio wave<br>\n      <b>tuning</b> — choosing the frequency at which the circuit resonates"
 
 #: RA2:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Кой изобрети радиото?"
@@ -343,8 +343,8 @@ msgid "Същото лято край Болоня двайсет и една г
 msgstr "That same summer, near Bologna, twenty-one-year-old Guglielmo Marconi was doing experiments on his father’s estate. He raised the aerial high, buried the other end in the ground, and the signal went beyond the hill. His brother stood there with a gun and fired into the air: it had been heard. Italy showed no interest, and Marconi went to London, where he filed a patent in 1896. On 12 December 1901 in Newfoundland he reported that he had heard three dots across the ocean, the letter S. Some historians have doubts, but soon the link really did work."
 
 #: RA2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
-msgid "Това беше радио само за морзова азбука. За глас трябваше друг приемник. Джагадиш Чандра Бос от Калкута откри, че някои кристали усещат вълните. Американецът Грийнлийф Пикард изпробва хиляди комбинации от минерали и жички и през 1906 г. патентова детектор със силиций. Той не искаше батерия. Милиони хора слушаха първите станции с камъче галенит и тънка жичка, която местиш, докато чуеш глас. Твоят диод е същото камъче, но вече настроено."
-msgstr "This was radio only for Morse code. Voice needed another receiver. Jagadish Chandra Bose of Calcutta found that some crystals sense the waves. The American Greenleaf Pickard tried thousands of combinations of minerals and fine wires, and in 1906 he patented a detector with silicon. It needed no battery. Millions of people listened to the first stations with a little stone of galena and a thin wire that you move until you hear a voice. Your diode is the same little stone, but already tuned."
+msgid "Това беше радио само за морзова азбука. За глас трябваше друг приемник. Джагадиш Чандра Бос от Калкута откри, че някои кристали усещат вълните. Американецът Грийнлийф Пикард изпробва хиляди комбинации от минерали и жички и през 1906 г. патентова детектор със силиций. Той не искаше батерия. Милиони хора слушаха първите станции с камъче галенит и тънка жичка, която местиш, докато чуеш глас. Твоят диод върши същата работа, но без търсене с жичка."
+msgstr "That early radio could only receive Morse code. Hearing speech and music took a different kind of detector. Jagadish Chandra Bose in Calcutta discovered that certain crystals respond to radio waves. In America, Greenleaf Pickard tested thousands of combinations of minerals and fine wires, patenting a silicon crystal detector in 1906. It needed no battery at all. Millions of people tuned in to the first broadcasts using a lump of galena and a thin “cat’s-whisker” wire, poking gently until a voice came through. Your diode does the exact same job — without having to hunt for a sweet spot."
 
 #: RA2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "През 1944 г. войници край Анцио, Италия, правеха такива радиа в окопите от бръснарско ножче, графит от молив и безопасна игла."
@@ -383,8 +383,8 @@ msgid "лови → избира → отделя → усилва"
 msgstr "catch → choose → separate → amplify"
 
 #: RA3:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
-msgid "Батерията дава съвсем малко:"
-msgstr "The battery gives very little:"
+msgid "Веригата черпи съвсем малък ток:"
+msgstr "The circuit draws a tiny current:"
 
 #: RA3:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
 msgid "2000 / 0.5 = 4000 часа"

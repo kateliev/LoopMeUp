@@ -23,8 +23,8 @@ msgid "Едно бутане е щрак. Много бутания едно с�
 msgstr "One push is a click. Many pushes one after the other are a tone."
 
 #: SO1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "Най-големият ток е:"
-msgstr "The biggest current is:"
+msgid "Максималният ток е:"
+msgstr "The maximum current is:"
 
 #: SO1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Ако пилата има 20 резки на сантиметър и я минаваш с 10&nbsp;cm за секунда:"
@@ -36,11 +36,11 @@ msgstr "The ear hears a tone from about 20&nbsp;Hz upwards."
 
 #: SO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Малък говорител 8&nbsp;Ω"
-msgstr "Small loudspeaker 8&nbsp;Ω"
+msgstr "Small 8&nbsp;Ω loudspeaker"
 
 #: SO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Свържи както е на схемата. Допри двете щипки и ги раздели. Чуваш ли щрак?"
-msgstr "Connect it as in the circuit. Touch the two clips together and pull them apart. Do you hear a click?"
+msgstr "Wire up the circuit as shown. Touch the two clips together, then pull them apart. Do you hear a click?"
 
 #: SO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Кога щрака — при допиране, при разделяне или и двата пъти?"
@@ -48,7 +48,7 @@ msgstr "When does it click: when they touch, when they part, or both times?"
 
 #: SO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Закачи едната щипка за дръжката на пилата (за метала)."
-msgstr "Clip one clip to the handle end of the file (to the metal)."
+msgstr "Clip one lead onto the bare metal at the handle end of the file."
 
 #: SO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Плъзгай другата щипка по резките — бавно, после бързо. Как се променя звукът?"
@@ -64,11 +64,11 @@ msgstr "Do not hold the loudspeaker to your ear."
 
 #: SO1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Сложи няколко оризови зърна в говорителя. Какво правят при щрак?"
-msgstr "Put a few grains of rice in the loudspeaker. What do they do at a click?"
+msgstr "Put a few grains of rice on the loudspeaker cone. What do they do when it clicks?"
 
 #: SO1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Смени говорителя с пиезо. По-силно ли е, или по-тихо?"
-msgstr "Change the loudspeaker for a piezo. Is it louder or quieter?"
+msgstr "Swap the loudspeaker for a piezo disc. Is it louder or quieter?"
 
 #: SO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MO3</b> Електромагнитът&nbsp;· <b>EL6</b> Какво провежда?<br>"
@@ -140,7 +140,7 @@ msgstr "Bell’s earpiece is a close relative of the loudspeaker on your card: a
 
 #: SO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Бел не държеше телефон в кабинета си. Пречел му да работи."
-msgstr "Bell did not keep a telephone in his study. It disturbed his work."
+msgstr "Bell refused to keep a telephone in his study — he said it got in the way of his work."
 
 #: SO2:/title[1]
 msgid "{ID} · Сирената"
@@ -172,11 +172,11 @@ msgstr "To compare: the note A is 440&nbsp;Hz."
 
 #: SO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Кондензатор 10&nbsp;nF (надпис 103)"
-msgstr "Capacitor 10&nbsp;nF (marked 103)"
+msgstr "10&nbsp;nF capacitor (marked 103)"
 
 #: SO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Пиезо без собствен генератор (пасивно)"
-msgstr "Piezo without its own oscillator (passive)"
+msgstr "Passive piezo buzzer (without a built-in oscillator)"
 
 #: SO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Събери мигача от TI3 и провери, че мига. После изключи батерията."
@@ -184,7 +184,7 @@ msgstr "Build the blinker from TI3 and check that it blinks. Then disconnect the
 
 #: SO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Смени светодиода с пиезото."
-msgstr "Change the LED for the piezo."
+msgstr "Replace the LED with the piezo."
 
 #: SO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Предположи: какво ще чуеш? Включи и слушай бавните щракания."
@@ -192,7 +192,7 @@ msgstr "Guess: what will you hear? Switch on and listen to the slow clicks."
 
 #: SO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Изключи. Смени кондензатора 10&nbsp;µF с 10&nbsp;nF. Включи пак."
-msgstr "Switch off. Change the 10&nbsp;µF capacitor for 10&nbsp;nF. Switch on again."
+msgstr "Disconnect the battery, replace the 10&nbsp;µF capacitor with the 10&nbsp;nF one, and reconnect."
 
 #: SO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Кондензаторът 10&nbsp;nF няма „+“ и „−“. Може и наобратно."
@@ -215,8 +215,8 @@ msgid "&nbsp; <b>SO3</b> Копчето за тона&nbsp;· <b>SO4</b> Дву�
 msgstr "&nbsp; <b>SO3</b> The pitch knob&nbsp;· <b>SO4</b> The two-tone siren"
 
 #: SO2:/article.sheet.back[2]/div.box.gloss[5]/div[2]
-msgid "<b>пиезо</b> — плочка, която се огъва от напрежение<br>\n      <b>nF</b> — нанофарад, 1000 пъти по-малко от µF<br>\n      <b>честота</b> — трептения в секунда (Hz)"
-msgstr "<b>piezo</b> — a plate that bends when it gets a voltage<br>\n      <b>nF</b> — nanofarad, 1000 times less than a µF<br>\n      <b>frequency</b> — vibrations per second (Hz)"
+msgid "<b>пиезо</b> — пиезоплочка, която се огъва при подадено напрежение<br>\n      <b>nF</b> — нанофарад, 1000 пъти по-малко от µF<br>\n      <b>честота</b> — трептения в секунда (Hz)"
+msgstr "<b>piezo</b> — a piezoelectric disc that bends when a voltage is applied<br>\n      <b>nF</b> — nanofarad, 1000 times smaller than a µF<br>\n      <b>frequency</b> — vibrations per second (Hz)"
 
 #: SO2:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Песента под водата"
@@ -308,7 +308,7 @@ msgstr "Double the frequency is one octave up."
 
 #: SO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Изключи батерията. Смени резистора 47&nbsp;kΩ с резистор 10&nbsp;kΩ и копчето в редица."
-msgstr "Disconnect the battery. Change the 47&nbsp;kΩ resistor for a 10&nbsp;kΩ resistor and the knob in a row."
+msgstr "Disconnect the battery. Replace the 47&nbsp;kΩ resistor with a 10&nbsp;kΩ resistor and the knob wired in series."
 
 #: SO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Включи и върти бавно. Намери най-ниския и най-високия тон."
@@ -328,7 +328,7 @@ msgstr "The highest tones are unpleasant. Do not play them for long."
 
 #: SO3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Остави резистора 10&nbsp;kΩ в редица с копчето."
-msgstr "Leave the 10&nbsp;kΩ resistor in a row with the knob."
+msgstr "Keep the 10&nbsp;kΩ resistor in series with the knob."
 
 #: SO3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Залепи хартиена скала около копчето и отбележи нотите."
@@ -416,7 +416,7 @@ msgstr "A tone is a number of vibrations per second. But exactly how many? For a
 
 #: SO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "През 1711 г. Джон Шор, тръбач и лютнист в кралския двор в Лондон, направи прост уред: стоманена вилица с две рамена. Удариш ли я, тя дава винаги един и същ тон. Това е <b>камертонът</b>. На шега Шор го наричаше <i>pitch-fork</i>, което на английски значи и „вила за сено“."
-msgstr "In 1711 John Shore, a trumpeter and lute player at the royal court in London, made a simple device: a steel fork with two prongs. Strike it and it always gives the same tone. That is the <b>tuning fork</b>. As a joke, Shore called it his <i>pitch-fork</i>, which is also the fork for hay."
+msgstr "In 1711 John Shore, a trumpeter and lutenist at the royal court in London, made a simple device: a two-pronged steel fork. Strike it and it always rings at the same pitch — the <b>tuning fork</b>. As a joke, Shore called it his <i>pitch-fork</i>, a pun on a farmer’s hay fork."
 
 #: SO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Вече имаше с какво да се сверяват, но не и съгласие. През XIX век оркестрите започнаха да се надпреварват. По-високият строй звучи по-бляскаво, затова всеки вдигаше по малко. Певците се оплакваха, че си късат гласовете. През 1859 г. Франция прие закон: „ла“ е 435. Джузепе Верди настояваше за 432."
@@ -459,16 +459,16 @@ msgid "Едната верига управлява другата."
 msgstr "One circuit controls the other."
 
 #: SO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "Краче 5 определя докъде се пълни резервоарът. Обикновено това са две трети:"
-msgstr "Pin 5 sets how full the tank gets. Usually that is two thirds:"
+msgid "Извод 5 задава прага, до който се зарежда кондензаторът (обикновено 2/3):"
+msgstr "Pin 5 sets the threshold to which the capacitor charges (usually 2/3):"
 
 #: SO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
-msgid "Бавният чип мести това ниво нагоре и надолу. По-високо ниво значи по-дълго пълнене:"
-msgstr "The slow chip moves this level up and down. A higher level means longer filling:"
+msgid "Бавният чип мести този праг нагоре и надолу. По-висок праг значи по-дълго зареждане:"
+msgstr "The slow chip shifts this threshold up and down. A higher threshold means a longer charge:"
 
 #: SO4:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
 msgid "по-голямо T → по-малка f"
-msgstr "bigger T → smaller f"
+msgstr "longer T → lower f"
 
 #: SO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "2 × 555 (CMOS: TLC555 или ICM7555)"
@@ -484,7 +484,7 @@ msgstr "Everything for SO2"
 
 #: SO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Резистор 100&nbsp;kΩ"
-msgstr "Resistor 100&nbsp;kΩ"
+msgstr "100&nbsp;kΩ resistor"
 
 #: SO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Събери мигача от TI3 в единия край на платката. Провери го със светодиод."
@@ -503,8 +503,8 @@ msgid "Двете вериги ползват една и съща батери�
 msgstr "The two circuits use the same battery. Switch on and listen."
 
 #: SO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
-msgid "На схемата липсват резисторите и кондензаторите на двата чипа. Те са както в TI3 и SO2."
-msgstr "The circuit does not show the resistors and capacitors of the two chips. They are as in TI3 and SO2."
+msgid "На схемата не са показани резисторите и кондензаторите към двата чипа. Те са както в TI3 и SO2."
+msgstr "The diagram omits the resistors and capacitors for the two chips — wire them as in TI3 and SO2."
 
 #: SO4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Смени 100&nbsp;kΩ с 47&nbsp;kΩ. По-голяма ли е разликата между двата тона?"
@@ -528,7 +528,7 @@ msgstr "<b>control</b> — one circuit tells the other what to do<br>\n      <b>
 
 #: SO4:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Верига командва верига"
-msgstr "A circuit commands a circuit"
+msgstr "One circuit controls another"
 
 #: SO4:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "Робърт Муг и синтезаторът"
@@ -619,8 +619,8 @@ msgid "С резистора токът е:"
 msgstr "With the resistor the current is:"
 
 #: SO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
-msgid "Силата при магнитно поле 0.1&nbsp;T:"
-msgstr "The force in a magnetic field of 0.1&nbsp;T:"
+msgid "Силата при магнитна индукция 0.1&nbsp;T:"
+msgstr "The force in a 0.1&nbsp;T magnetic field:"
 
 #: SO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
 msgid "Това е колкото тежат 6 грама."
@@ -632,7 +632,7 @@ msgstr "Thin plastic cup"
 
 #: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "15&nbsp;m лакирана жица 0.25&nbsp;mm"
-msgstr "15&nbsp;m enamelled wire 0.25&nbsp;mm"
+msgstr "15&nbsp;m of 0.25&nbsp;mm enamelled copper wire"
 
 #: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Силен плосък магнит"
@@ -648,7 +648,7 @@ msgstr "For music: a PAM8403 amplifier"
 
 #: SO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Навий 150 навивки около нещо кръгло, широко 3&nbsp;cm. Свали намотката, стегни я с тиксо и изстържи краищата."
-msgstr "Wind 150 turns round something round, 3&nbsp;cm across. Slide the coil off, bind it with tape and scrape the ends."
+msgstr "Wind 150 turns round a cylindrical object 3&nbsp;cm across. Slide the coil off, bind it with tape, and scrape the enamel off the ends."
 
 #: SO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Залепи я отвън на дъното на чашата. Сложи магнита на масата и дръж чашата над него, намотката на 1–2&nbsp;mm от магнита."
@@ -660,7 +660,7 @@ msgstr "Connect it as in the circuit. Touch the clips together. Do you hear a cl
 
 #: SO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Закачи едната щипка за пилата и плъзгай другата по резките, както в SO1."
-msgstr "Clip one clip to the file and slide the other along the grooves, as in SO1."
+msgstr "Clip one lead to the file and slide the other along the grooves, as in SO1."
 
 #: SO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
 msgid "С възрастен: махни батерията, резистора и щипките. Закачи намотката за единия изход на усилвателя, пусни тиха музика и бавно усилвай."
@@ -668,7 +668,7 @@ msgstr "With an adult: take away the battery, the resistor and the clips. Connec
 
 #: SO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Не закачай намотката право за телефон или за чип 555. Тя иска твърде много ток."
-msgstr "Do not connect the coil straight to a phone or a 555 chip. It wants too much current."
+msgstr "Do not connect the coil straight to a phone or a 555 chip — it draws too much current."
 
 #: SO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Двете жици отиват на „+“ и „−“ на един и същ изход на усилвателя, никога на „земя“."
@@ -687,8 +687,8 @@ msgid "Обърни магнита. Чува ли се разлика?"
 msgstr "Turn the magnet over. Can you hear a difference?"
 
 #: SO5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
-msgid "Закачи намотката за мултиметър с обхват mV~ и почукай по чашата. Прави ли ток? Това е микрофон."
-msgstr "Connect the coil to a multimeter on the mV~ range and tap the cup. Does it make a current? That is a microphone."
+msgid "Свържи намотката към мултиметър на обхват mV~ и почукай по чашата. Появява ли се напрежение? Това е микрофон."
+msgstr "Connect the coil to a multimeter set to mV~ and tap the cup. Does a voltage appear? You have made a microphone."
 
 #: SO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>SO1</b> Щрак и тон&nbsp;· <b>MO3</b><br>"
@@ -763,8 +763,8 @@ msgid "Затова първите радиа се слушаха със слу�
 msgstr "So the first radios were listened to with headphones, and louder sound came from a metal horn like a gramophone’s. It sounded as if through the nose. In California the Dane Peter Jensen and Edwin Pridham made a loudspeaker with a moving coil and a horn in 1915. They called it Magnavox, “great voice”. During the tests on the roof it could be heard more than a kilometre away."
 
 #: SO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
-msgid "Честър Райс и Едуард Келог от „Дженерал Електрик“ искаха друго: говорителят да не добавя нищо свое. Изпробваха всичко възможно и стигнаха до леко хартиено конче, окачено толкова свободно, че да не звънти само. Статията им излезе през 1925 г. На следващата година говорителят се продаваше заедно с усилвател."
-msgstr "Chester Rice and Edward Kellogg of General Electric wanted something else: a loudspeaker that adds nothing of its own. They tried everything possible and arrived at a light paper cone, hung so freely that it does not ring by itself. Their paper came out in 1925. The next year the loudspeaker was on sale together with an amplifier."
+msgid "Честър Райс и Едуард Келог от „Дженерал Електрик“ искаха друго: говорителят да не добавя нищо свое. Изпробваха всичко възможно и стигнаха до лек хартиен конус, окачен толкова свободно, че да не звънти сам. Статията им излезе през 1925 г. На следващата година говорителят се продаваше заедно с усилвател."
+msgstr "Chester Rice and Edward Kellogg at General Electric wanted something else: a loudspeaker that added nothing of its own. They tried everything they could think of and arrived at a light paper cone suspended so freely that it did not ring by itself. Their paper appeared in 1925, and the next year the loudspeaker went on sale complete with an amplifier."
 
 #: SO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Оттогава магнитите станаха по-силни, а хартията понякога е пластмаса. Принципът е същият. Намотката се бута в двете посоки, мембраната бута въздуха, въздухът бута тъпанчето ти. Чашката в {ID} е твоята хартиена фуния. Опитай различни чашки: всяка има свой глас, а Райс и Келог се бореха тъкмо с това."

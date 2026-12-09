@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/TR/TR2/card-TR2.html (sha1 74ba4fc12a20). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/TR/TR2/card-TR2.html (sha1 0c83c2ca00f6). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>TR2 · The circuit that remembers</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -53,8 +53,8 @@
 
     <div class="box">
       <div class="bar black">14+<small>with maths</small></div>
-      <p>The open transistor pulls its collector down almost to 0&nbsp;V. For the other one to open, it needs about 0.7&nbsp;V:</p>
-      <span class="eq">0.1 V &lt; 0.7 V → closed</span>
+      <p>The conducting (“open”) transistor pulls its collector down to nearly 0&nbsp;V. The other one needs about 0.7&nbsp;V to turn on:</p>
+      <span class="eq">0.1 V &lt; 0.7 V → cut off</span>
       <p>Two states are one little piece of memory:</p>
       <span class="eq">1 bit = 0 or 1</span>
     </div>
@@ -64,7 +64,7 @@
       <ul class="parts">
         <li>3×AA battery box (4.5&nbsp;V) + batteries</li>
         <li>2 × BC547 transistors (NPN)</li>
-        <li>2 × LED</li>
+        <li>2 × LEDs</li>
         <li>2 × 220&nbsp;Ω resistors</li>
         <li>2 × 10&nbsp;kΩ resistors</li>
         <li>2 × push buttons</li>
@@ -111,7 +111,7 @@
     <ul>
       <li>Disconnect the battery and connect it again. Does the circuit remember?</li>
       <li>Press both buttons together and let go. Which one wins? Always the same one?</li>
-      <li>The LED that is off may glimmer very faintly. Where does that current come from?</li>
+      <li>The “off” LED may still glow very faintly. Which path is that tiny current taking?</li>
     </ul>
   </div>
 
@@ -140,7 +140,7 @@
 </article>
 
 <!-- STORY -->
-<article class="sheet story" style="--s:12.3pt">
+<article class="sheet story" style="--s:12.0pt">
   <header>
     <div class="badge">TR2</div>
     <div class="title">
@@ -167,9 +167,9 @@
     </div>
     <div class="box text">
       <div class="bar hatch"><span>The story</span></div>
-      <p class="lead">In 1944, at an English country house, a machine with about 1600 tubes was at work. Its existence remained a secret for thirty years.</p>
-      <p>It all began with two vacuum tubes. In 1918 William Eccles and Frank Jordan in London connected them so that each one held the other off. The circuit had two stable positions, and it stayed in one until you pushed it into the other. Exactly your card, only with tubes instead of transistors. Today it is called a <b>flip-flop</b>.</p>
-      <p>Twenty-five years later Britain was trying to read the Lorenz cipher, which Hitler used to talk to his generals. At the Bletchley Park estate the mathematicians knew how, but there were too many sums for people. The telephone engineer Tommy Flowers proposed a machine with more than a thousand tubes. His bosses had doubts: tubes burn out, and such a machine would never work. Flowers knew from telephone exchanges that tubes burn out most often when they are switched on. So it simply must not be switched off.</p>
+      <p class="lead">In 1944, inside an English country house, a machine built from some 1600 thermionic valves was quietly breaking codes. Its very existence remained a state secret for thirty years.</p>
+      <p>It all began with two valves. In 1918, William Eccles and Frank Jordan in London cross-coupled them so that whichever one conducted held the other off. The circuit had two stable states and stayed in one until nudged into the other — the exact circuit on your card, only built with valves instead of transistors. Today we call it a <b>flip-flop</b>.</p>
+      <p>Twenty-five years later, Britain was struggling to read the Lorenz cipher that Hitler used to communicate with his generals. The mathematicians at Bletchley Park knew a method, but the calculations were far too slow by hand. Post Office telephone engineer Tommy Flowers proposed an electronic machine with well over a thousand valves. His superiors doubted it would ever stay running long enough — valves burn out. From telephone exchanges, however, Flowers knew that valves fail mostly when switched on and off. The answer was simple: never switch the machine off.</p>
       <p>He started to build it, paying for some of the parts out of his own pocket. Colossus began working at Bletchley at the start of 1944. It read punched tape at 5000 characters a second and counted matches with the help of flip-flops. The improved model started on 1 June 1944, five days before the landings in Normandy.</p>
       <p>After the war most of the machines were taken apart, and Flowers was ordered to burn the drawings. When he asked for a loan to build a similar computer, the bank refused: such a thing could not work. And he was not allowed to say that it already had.</p>
     </div>

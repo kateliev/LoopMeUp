@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/SE/SE6/card-SE6.html (sha1 9a769afc3f5b). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/SE/SE6/card-SE6.html (sha1 67d9c2ffad8b). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>SE6 · The remote control</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -49,12 +49,12 @@
 
     <div class="box">
       <div class="bar black">14+<small>with maths</small></div>
-      <p>The light blinks 38&nbsp;000 times a second. One blink lasts:</p>
+      <p>The carrier frequency is 38&nbsp;kHz (38&nbsp;000 pulses per second). One period lasts:</p>
       <span class="eq">T = 1 / 38000 ≈ 26 µs</span>
       <p>The receiver lets through only this rhythm. That is why the sun and lamps do not fool it easily.</p>
-      <p>When it sees a code, pin 1 drops almost to 0&nbsp;V:</p>
+      <p>When it detects a signal, pin 1 pulls down close to 0&nbsp;V:</p>
       <span class="eq">I = (4.5 − 2) / 1000 = 2.5 mA</span>
-      <p>The receiver can take up to 5&nbsp;mA. That is why the resistor is 1&nbsp;kΩ, not 220&nbsp;Ω.</p>
+      <p>The output can sink at most 5&nbsp;mA, so we use a 1&nbsp;kΩ resistor instead of 220&nbsp;Ω.</p>
     </div>
 
     <div class="box">
@@ -63,7 +63,7 @@
         <li>3×AA battery box (4.5&nbsp;V) + batteries</li>
         <li>Remote control</li>
         <li>Phone with a camera</li>
-        <li>Receiver TSOP38238 (or TSOP4838)</li>
+        <li>TSOP38238 (or TSOP4838) infrared receiver</li>
         <li>Bright red LED</li>
         <li>1&nbsp;kΩ resistor</li>
         <li>Breadboard and jumper wires</li>
@@ -89,7 +89,7 @@
     <ol>
       <li>Point the remote at the phone’s camera and press a button. Can you see a little light on the screen? If not, try the front camera.</li>
       <li>Look at the remote with your eyes only. Can you see anything?</li>
-      <li>Check the legs in the receiver’s data sheet. On the TSOP38238, facing you, from left to right they are: 1 output, 2 “−”, 3 “+”.</li>
+      <li>Check the pinout in the receiver’s datasheet. With the TSOP38238 lens facing you, from left to right the pins are: 1 output, 2 “−”, 3 “+”.</li>
       <li>Connect it as in the circuit and switch on. Point the remote at the receiver and press.</li>
       <li>Guess: will it work through paper? Through your hand? Reflected off the wall? Try it.</li>
     </ol>
@@ -107,7 +107,7 @@
   <div class="box more">
     <div class="bar rules"><span>Try more</span></div>
     <ul>
-      <li>From how many metres does it work? Measure it.</li>
+      <li>How many metres away does it still work? Measure the range.</li>
       <li>Does the LED blink the same for different buttons? And if you hold a button down?</li>
       <li>Is the remote at home not working? Now you know how to test it.</li>
     </ul>

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/TR/TR3/card-TR3.html (sha1 404085d7e5e6). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/TR/TR3/card-TR3.html (sha1 da041fc392b9). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>TR3 · The amplifier</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -44,16 +44,16 @@
     <div class="box">
       <div class="bar">8–14<small>in words</small></div>
       <p>In TR1 the tap was either open or closed. Here we keep it half open.</p>
-      <p>The piezo feels a tap and moves the valve slightly. The big flow repeats the same movement, but much more strongly.</p>
+      <p>The piezo senses a knock and nudges the tap handle ever so slightly. The main flow copies that movement, only much more strongly.</p>
       <p>That is how the amplifiers in a radio, a hearing aid and a guitar work.</p>
     </div>
 
     <div class="box">
       <div class="bar black">14+<small>with maths</small></div>
-      <p>The 1&nbsp;MΩ resistor holds the collector at about the middle:</p>
+      <p>The 1&nbsp;MΩ bias resistor sets the operating point, holding the collector near half the supply:</p>
       <span class="eq">U_C ≈ 2.3 V</span>
       <span class="eq">I ≈ (4.5 − 2.3) / 4700 ≈ 0.47 mA</span>
-      <p>The gain is about:</p>
+      <p>The voltage gain is roughly:</p>
       <span class="eq">I × R / 0.026 V</span>
       <span class="eq">0.00047 × 4700 / 0.026 ≈ 85</span>
       <p>With the earpiece connected it is less, but still dozens of times.</p>
@@ -64,10 +64,10 @@
       <ul class="parts">
         <li>3×AA battery box (4.5&nbsp;V) + batteries</li>
         <li>BC547B transistor (NPN)</li>
-        <li>Piezo disc (for a microphone)</li>
+        <li>Piezo disc (used as a microphone)</li>
         <li>Crystal earpiece (high impedance)</li>
-        <li>Resistors 4.7&nbsp;kΩ and 1&nbsp;MΩ</li>
-        <li>2 × capacitor 100&nbsp;nF (marked 104)</li>
+        <li>4.7&nbsp;kΩ and 1&nbsp;MΩ resistors</li>
+        <li>2 × 100&nbsp;nF capacitors (marked 104)</li>
         <li>Breadboard and jumper wires</li>
       </ul>
       <div class="tier1">Level 2 — on a breadboard.</div>
@@ -100,7 +100,7 @@
     <div class="bar">Be careful</div>
     <ul>
       <li>Put the earpiece to your ear only after you switch on. Do not hit the piezo hard.</li>
-      <li>Ordinary phone earphones will not do. It has to be a crystal one.</li>
+      <li>Ordinary phone earphones will not work here — you need a high-impedance crystal earpiece.</li>
       <li>Check the transistor’s pinout (E, B, C) in its datasheet — different models arrange the pins differently.</li>
     </ul>
   </div>
@@ -146,7 +146,7 @@
     <div class="badge">TR3</div>
     <div class="title">
       <div class="crumb">Electronics&nbsp;/&nbsp;<b>TR · The transistor</b>&nbsp;/&nbsp;<b>TR3</b>&nbsp;/&nbsp;history</div>
-      <h1>The tube with a grid</h1>
+      <h1>The valve with a grid</h1>
       <div class="sub">how a whisper crossed America</div>
     </div>
   </header>
@@ -168,7 +168,7 @@
     </div>
     <div class="box text">
       <div class="bar hatch"><span>The story</span></div>
-      <p class="lead">In 1906 Lee de Forest put one extra wire in a glass tube. He himself did not really understand why it worked.</p>
+      <p class="lead">In 1906 Lee de Forest added an extra wire inside a glass vacuum valve. Even he did not really understand why it worked.</p>
       <p>Until then there were no amplifiers. A telephone signal grew weaker along the wire, and after a thousand or two kilometres nothing could be heard. Radio could only just be picked up. Current could be switched on and off, but something weak could not be made strong.</p>
       <p>In 1904 the Englishman John Fleming had made a tube with a glowing filament and a metal plate. Electrons fly from the filament to the plate, but not back: a diode. De Forest added a <b>grid</b> between them. A little voltage on it stops or lets through a whole river of electrons. He called the tube the “Audion”. Today we say triode. It does the same as your transistor: the grid is the base.</p>
       <p>De Forest explained how it worked wrongly and believed there had to be some gas left in the tube. Harold Arnold of the telephone company and Irving Langmuir of General Electric did the opposite: they pumped out all the air. The tube became reliable.</p>

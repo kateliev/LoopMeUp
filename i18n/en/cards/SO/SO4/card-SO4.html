@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/SO/SO4/card-SO4.html (sha1 84292403ee73). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/SO/SO4/card-SO4.html (sha1 222559d7fc8b). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>SO4 · The two-tone siren</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -55,10 +55,10 @@
 
     <div class="box">
       <div class="bar black">14+<small>with maths</small></div>
-      <p>Pin 5 sets how full the tank gets. Usually that is two thirds:</p>
+      <p>Pin 5 sets the threshold to which the capacitor charges (usually 2/3):</p>
       <span class="eq">4.5 × 2 / 3 = 3 V</span>
-      <p>The slow chip moves this level up and down. A higher level means longer filling:</p>
-      <span class="eq">bigger T → smaller f</span>
+      <p>The slow chip shifts this threshold up and down. A higher threshold means a longer charge:</p>
+      <span class="eq">longer T → lower f</span>
     </div>
 
     <div class="box">
@@ -68,7 +68,7 @@
         <li>2 × 555 (CMOS: TLC555 or ICM7555)</li>
         <li>Everything for TI3 (without the LED)</li>
         <li>Everything for SO2</li>
-        <li>Resistor 100&nbsp;kΩ</li>
+        <li>100&nbsp;kΩ resistor</li>
         <li>Breadboard and jumper wires</li>
       </ul>
       <div class="tier1">Level 2 — on a breadboard.</div>
@@ -100,7 +100,7 @@
   <div class="box care">
     <div class="bar">Be careful</div>
     <ul>
-      <li>The circuit does not show the resistors and capacitors of the two chips. They are as in TI3 and SO2.</li>
+      <li>The diagram omits the resistors and capacitors for the two chips — wire them as in TI3 and SO2.</li>
       <li>Test each half on its own before you connect them.</li>
       <li>Wire everything up before connecting the battery. A chip inserted backwards gets hot — disconnect immediately.</li>
     </ul>
@@ -144,7 +144,7 @@
     <div class="badge">SO4</div>
     <div class="title">
       <div class="crumb">Electronics&nbsp;/&nbsp;<b>SO · Sound</b>&nbsp;/&nbsp;<b>SO4</b>&nbsp;/&nbsp;history</div>
-      <h1>A circuit commands a circuit</h1>
+      <h1>One circuit controls another</h1>
       <div class="sub">Robert Moog and the synthesizer</div>
     </div>
   </header>

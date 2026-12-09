@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/SE/SE1/card-SE1.html (sha1 be195c406ca0). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/SE/SE1/card-SE1.html (sha1 dd9e12c907a1). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>SE1 · The night light</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -48,10 +48,10 @@
 
     <div class="box">
       <div class="bar black">14+<small>with maths</small></div>
-      <p>The two resistors share the 4.5&nbsp;V. In the light the photoresistor is, for example, 3&nbsp;kΩ:</p>
+      <p>The two resistors form a voltage divider. In bright light the photoresistor drops to, say, 3&nbsp;kΩ:</p>
       <span class="eq">U = 4.5 × 3 / (47 + 3)</span>
       <span class="eq">U ≈ 0.27 V → dark</span>
-      <p>In the dark it is more than 100&nbsp;kΩ. The base reaches 0.7&nbsp;V and the transistor opens.</p>
+      <p>In the dark it rises above 100&nbsp;kΩ. The base reaches 0.7&nbsp;V and the transistor turns on.</p>
     </div>
 
     <div class="box">
@@ -59,8 +59,8 @@
       <ul class="parts">
         <li>3×AA battery box (4.5&nbsp;V) + batteries</li>
         <li>BC547 transistor (NPN)</li>
-        <li>Photoresistor (for example GL5528)</li>
-        <li>Resistors 47&nbsp;kΩ and 220&nbsp;Ω</li>
+        <li>Photoresistor / LDR (e.g. GL5528)</li>
+        <li>47&nbsp;kΩ and 220&nbsp;Ω resistors</li>
         <li>LED</li>
         <li>Breadboard and jumper wires</li>
       </ul>
@@ -102,7 +102,7 @@
   <div class="box more">
     <div class="bar rules"><span>Try more</span></div>
     <ul>
-      <li>Replace 47&nbsp;kΩ with a 100&nbsp;kΩ knob and a 10&nbsp;kΩ resistor in a row. Set when it should come on.</li>
+      <li>Replace the 47&nbsp;kΩ resistor with a 100&nbsp;kΩ knob and a 10&nbsp;kΩ resistor in series, and adjust the darkness threshold.</li>
       <li>Swap the places of the photoresistor and the 47&nbsp;kΩ resistor. What does the lamp do now?</li>
     </ul>
   </div>
@@ -118,9 +118,9 @@
   <div class="box gloss">
     <div class="bar">Glossary</div>
     <div>
-      <b>photoresistor</b> — its resistance falls in the light<br>
-      <b>sensor</b> — a part that senses the world<br>
-      <b>divider</b> — two resistors that share the voltage
+      <b>photoresistor</b> — a resistor whose resistance drops in the light<br>
+      <b>sensor</b> — a component that senses the world around it<br>
+      <b>voltage divider</b> — two resistors that share a voltage between them
     </div>
   </div>
 
@@ -133,7 +133,7 @@
 </article>
 
 <!-- STORY -->
-<article class="sheet story" style="--s:12.4pt">
+<article class="sheet story" style="--s:12.3pt">
   <header>
     <div class="badge">SE1</div>
     <div class="title">
@@ -163,7 +163,7 @@
       <p class="lead">In 1873 one measurement on an undersea cable kept coming out different. The light turned out to be to blame.</p>
       <p>Willoughby Smith was in charge of testing the telegraph cables under the Atlantic. While the ship lays them, someone on shore must keep checking that they are sound. For this Smith was looking for a material with a very high resistance. He chose selenium, an element discovered in 1817 and named after the Moon.</p>
       <p>But the selenium rods behaved strangely. Sometimes they let through more current, sometimes less. He and his assistant Joseph May noticed that it depended on whether the lid of the box was open. Smith checked carefully: the shadow of a hand was enough. On 4 February 1873 he wrote about it to London. For the first time an electric circuit could “see”.</p>
-      <p>Alexander Bell at once imagined a telephone without a wire. The voice makes a thin mirror vibrate, the mirror makes a sunbeam vibrate, and at the other end selenium turns the vibration into current. On 3 June 1880 his assistant Charles Tainter spoke from a roof in Washington, and Bell heard the words 213 metres away. He called it the photophone and to the end of his life thought it his greatest invention, greater even than the telephone. Only the clouds got in the way.</p>
+      <p>Alexander Graham Bell immediately pictured a wireless telephone. A voice vibrates a thin mirror, the mirror modulates a sunbeam, and at the far end a selenium cell turns the flickering light back into current. On 3 June 1880, his assistant Charles Tainter spoke from a rooftop in Washington, and Bell heard every word 213 metres away. Bell called it the photophone, and to the end of his life considered it his greatest invention — greater even than the telephone. Only clouds stood in its way.</p>
       <p>A hundred years later the idea came back. The internet crosses the oceans along glass fibres, as blinking light.</p>
       <p>Your photoresistor is usually made of cadmium sulphide. Light frees electrons in it, and they carry the current.</p>
     </div>

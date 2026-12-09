@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/RA/RA1/card-RA1.html (sha1 9b6a591dfc89). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/RA/RA1/card-RA1.html (sha1 96c9dac21b73). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>RA1 · Tuned circuit</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -46,20 +46,20 @@
 
     <div class="box">
       <div class="bar black">14+<small>with maths</small></div>
-      <p>The frequency of the swing:</p>
+      <p>The resonant frequency of the circuit:</p>
       <span class="eq">f = 1 / (2π × √(L × C))</span>
       <span class="eq">√(0.1 × 0.0000001) = 0.0001</span>
       <span class="eq">f ≈ 1 / 0.00063 ≈ 1600 Hz</span>
       <p>The piezo is a small capacitor too, so you hear a little lower.</p>
-      <p>4 times bigger C means 2 times lower f.</p>
+      <p>4 times the capacitance C gives half the frequency f.</p>
     </div>
 
     <div class="box">
       <div class="bar hatch"><span>Parts</span></div>
       <ul class="parts">
         <li>3×AA battery box (4.5&nbsp;V) + batteries</li>
-        <li>Choke (coil) 100&nbsp;mH</li>
-        <li>Capacitors 100&nbsp;nF and 1&nbsp;µF, non-polarised, at least 50&nbsp;V</li>
+        <li>100&nbsp;mH inductor (choke coil)</li>
+        <li>100&nbsp;nF and 1&nbsp;µF non-polarised capacitors (rated at least 50&nbsp;V)</li>
         <li>470&nbsp;Ω resistor</li>
         <li>Passive piezo disc</li>
         <li>Push button</li>
@@ -87,7 +87,7 @@
       <li>Connect the coil, the capacitor and the piezo in parallel.</li>
       <li>Connect the button and the resistor to “+”.</li>
       <li>Press and let go. When does it ring: when you press or when you let go?</li>
-      <li>Take out the capacitor. Then put in 1&nbsp;µF. Which is highest and which is lowest?</li>
+      <li>Try removing the capacitor, then try fitting the 1&nbsp;µF one. Which gives the highest pitch, and which the lowest?</li>
     </ol>
   </div>
 
@@ -119,9 +119,9 @@
   <div class="box gloss">
     <div class="bar">Glossary</div>
     <div>
-      <b>tuned circuit</b> — a coil and a capacitor together<br>
-      <b>resonance</b> — pushing at just the right time<br>
-      <b>mH</b> — millihenry; how “heavy” the coil is
+      <b>tuned circuit</b> — a coil and a capacitor working together<br>
+      <b>resonance</b> — pushing in time with a natural swing<br>
+      <b>mH</b> — millihenry, a unit of inductance (how “heavy” the coil feels to changes in current)
     </div>
   </div>
 
