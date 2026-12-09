@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/TI/TI3/card-TI3.html (sha1 a5b682978ca3). Correct the text in the catalog, not here. -->
+<meta charset="utf-8">
+<title>TI3 · The heart</title>
+<link rel="stylesheet" href="../../../../../cards/circuit-font.css">
+<link rel="stylesheet" href="../../../../../cards/card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">TI3</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>TI · Time and charge</b>&nbsp;/&nbsp;<b>TI3</b></div>
+      <h1>The heart</h1>
+      <div class="sub">a blinker with a 555 chip</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">CIRCUIT</span>
+<div class="diagram" style="--tile:35pt">
+<pre>┌─┬──┬─┐
+│ {resistor_v}  │ │
+│ │ {chip_tl}{pin_top}{chip_h}{pin_top}{chip_tr}
+│ ├─{pin_left}   {chip_v}
+{battery_plus_up} {resistor_v} {chip_v}   {pin_right}─┐
+│ ├─{pin_left}   {chip_v} {resistor_v}
+│ ├─{pin_left}   {chip_v} {led_down}
+│ {electrolytic_plus_up} {chip_bl}{chip_h}{pin_bottom}{chip_h}{chip_br} │
+└─┴───┴───┘</pre>
+<span class="e" style="--r:2;--c:3">10&nbsp;kΩ</span>
+<span class="w" style="--r:5;--c:3">47&nbsp;kΩ</span>
+<span class="chip" style="--r:5.5;--c:7">555</span>
+<span class="w" style="--r:8;--c:2.86">10&nbsp;µF</span>
+<span class="e" style="--r:6;--c:11">470&nbsp;Ω</span>
+<span class="e" style="--r:7;--c:11.3">LED</span>
+<span class="pin" style="--r:3.42;--c:6">8</span>
+<span class="pin" style="--r:3.42;--c:8">4</span>
+<span class="pin" style="--r:4;--c:5.42">7</span>
+<span class="pin" style="--r:5;--c:8.58">3</span>
+<span class="pin" style="--r:6;--c:5.42">6</span>
+<span class="pin" style="--r:7;--c:5.42">2</span>
+<span class="pin" style="--r:7.58;--c:7">1</span>
+</div>
+    <div class="netlist">8,4 → +;&ensp;1 → −;&ensp;+ → 10k → 7 → 47k → 6,2 → C(10µF) → −;&ensp;3 → 470Ω → LED → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>in words</small></div>
+      <p>The 555 chip watches the tank. When it is full, the chip empties it. When it is empty, the chip fills it again.</p>
+      <p>While the tank fills, the LED is lit. While it empties, it is dark.</p>
+      <p>Nobody presses anything. The circuit blinks by itself.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>with maths</small></div>
+      <p>One blink lasts:</p>
+      <span class="eq">T ≈ 0.7 × (R₁ + 2×R₂) × C</span>
+      <span class="eq">0.7 × 104 000 × 0.00001</span>
+      <span class="eq">T ≈ 0.73 s</span>
+      <p>Beats per minute:</p>
+      <span class="eq">60 / 0.73 ≈ 82</span>
+      <p>Almost like a heart.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Parts</span></div>
+      <ul class="parts">
+        <li>Battery box 3×AA (4.5&nbsp;V) + batteries</li>
+        <li>555 (CMOS: TLC555 or ICM7555)</li>
+        <li>Resistors 10&nbsp;kΩ, 47&nbsp;kΩ, 470&nbsp;Ω</li>
+        <li>Capacitor 10&nbsp;µF</li>
+        <li>LED</li>
+        <li>Breadboard and jumper wires</li>
+      </ul>
+      <div class="tier1">Level 2 — on a breadboard.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">TI3</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>TI · Time and charge</b>&nbsp;/&nbsp;<b>TI3</b>&nbsp;/&nbsp;more</div>
+      <h1>More on this</h1>
+      <div class="sub">task · care · experiments</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Task</div>
+    <ol>
+      <li>Put the chip across the middle of the board. Find pin 1.</li>
+      <li>Connect pins 8 and 4 to “+”, and pin 1 to “−”.</li>
+      <li>Connect the two resistors and the capacitor: pins 7, 6 and 2. Pins 6 and 2 are joined.</li>
+      <li>Connect the 470&nbsp;Ω resistor and the LED to pin 3. Check everything once more and connect the battery.</li>
+      <li>Count the blinks for one minute. Compare them with your pulse.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Be careful</div>
+    <ul>
+      <li>The notch on the chip marks the start. Pin 1 is to the left of it, then you count anticlockwise.</li>
+      <li>Connect everything first, then the battery. A chip the wrong way round gets hot: disconnect at once.</li>
+      <li>The capacitor has its “+” towards pins 6 and 2.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Try more</span></div>
+    <ul>
+      <li>Change 10&nbsp;µF for 1&nbsp;µF. What do you see?</li>
+      <li>Touch the top of the chip with your finger. Is it cool? It should be.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">In the tree</div>
+    <div class="treelinks">
+      <span class="k">before&nbsp;◂</span>&nbsp; <b>TI1</b> The tank&nbsp;· <b>MO4</b> The buzzer<br>
+      <span class="k">next&nbsp;▸</span>&nbsp; <b>TI4</b> Fast and slow&nbsp;· <b>SO2</b> The siren
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Words</div>
+    <div>
+      <b>chip</b> — many tiny parts in one small case<br>
+      <b>555</b> — a chip that measures time<br>
+      <b>breadboard</b> — the holes in one short row are connected
+    </div>
+  </div>
+
+  <div class="notes">Notes</div>
+
+  <footer>
+    <span>Electronics · strand TI · card TI3</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+
+<!-- STORY -->
+<article class="sheet story" style="--s:12.6pt">
+  <header>
+    <div class="badge">TI3</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>TI · Time and charge</b>&nbsp;/&nbsp;<b>TI3</b>&nbsp;/&nbsp;history</div>
+      <h1>A chip drawn by hand</h1>
+      <div class="sub">Hans Camenzind and the 555 timer</div>
+    </div>
+  </header>
+
+  <section class="tale">
+    <div class="side">
+      <div class="box">
+        <div class="bar black">When and where</div>
+        <dl>
+          <dt>1971<small>Sunnyvale, USA</small></dt><dd>Camenzind draws the 555.</dd>
+          <dt>1972<small>Sunnyvale, USA</small></dt><dd>Signetics brings the chip to market.</dd>
+        </dl>
+      </div>
+      <div class="box aside">
+        <div class="bar rules"><span>Two thirds</span></div>
+        <p>The tank counts as full at ⅔ of the battery voltage and as empty at ⅓. So the blinking hardly depends on the battery.</p>
+      </div>
+      <div class="box read">
+        <div class="bar">Read more</div>
+        <a href="https://en.wikipedia.org/wiki/555_timer_IC"><svg class="qr" viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="QR code"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM12 0h1v1h-1zM14 0h1v1h-1zM17 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM14 1h1v1h-1zM16 1h1v1h-1zM17 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM13 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM18 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM15 3h1v1h-1zM17 3h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM17 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM14 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM14 7h1v1h-1zM16 7h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM11 8h1v1h-1zM15 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM1 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM19 10h1v1h-1zM21 10h1v1h-1zM25 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM4 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1zM9 11h1v1h-1zM12 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM18 11h1v1h-1zM21 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM0 12h1v1h-1zM2 12h1v1h-1zM3 12h1v1h-1zM6 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM13 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM22 12h1v1h-1zM28 12h1v1h-1zM0 13h1v1h-1zM1 13h1v1h-1zM3 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM18 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM22 13h1v1h-1zM23 13h1v1h-1zM27 13h1v1h-1zM28 13h1v1h-1zM1 14h1v1h-1zM3 14h1v1h-1zM6 14h1v1h-1zM7 14h1v1h-1zM9 14h1v1h-1zM11 14h1v1h-1zM15 14h1v1h-1zM19 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM28 14h1v1h-1zM4 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1zM14 15h1v1h-1zM16 15h1v1h-1zM18 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM3 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM7 16h1v1h-1zM13 16h1v1h-1zM15 16h1v1h-1zM20 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM28 16h1v1h-1zM2 17h1v1h-1zM3 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM10 17h1v1h-1zM13 17h1v1h-1zM15 17h1v1h-1zM17 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM22 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM23 18h1v1h-1zM25 18h1v1h-1zM28 18h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM10 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM18 19h1v1h-1zM20 19h1v1h-1zM21 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM0 20h1v1h-1zM1 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM15 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM27 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM15 21h1v1h-1zM17 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM28 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM18 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM12 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM14 24h1v1h-1zM15 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM27 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM10 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM15 25h1v1h-1zM17 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM28 25h1v1h-1zM0 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM14 26h1v1h-1zM15 26h1v1h-1zM17 26h1v1h-1zM18 26h1v1h-1zM20 26h1v1h-1zM24 26h1v1h-1zM27 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM18 27h1v1h-1zM20 27h1v1h-1zM23 27h1v1h-1zM25 27h1v1h-1zM0 28h1v1h-1zM1 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM9 28h1v1h-1zM10 28h1v1h-1zM11 28h1v1h-1zM13 28h1v1h-1zM16 28h1v1h-1zM18 28h1v1h-1zM20 28h1v1h-1zM21 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM28 28h1v1h-1z"/></svg><b>555 timer IC</b>Wikipedia<span class="url">en.wikipedia.org/<wbr>wiki/<wbr>555_timer_IC</span></a>
+      </div>
+    </div>
+    <div class="box text">
+      <div class="bar hatch"><span>The story</span></div>
+      <p class="lead">In 1971 an engineer with no steady job rented a room among Chinese restaurants in California. There he drew the best-selling chip in the world.</p>
+      <p>Hans Camenzind was a Swiss who had come to America as a young man. He worked for the company Signetics, but left to write a book. Then he offered his old employer a deal: pay him half a salary and lend him instruments, and he would make a universal timer. The company’s engineers objected that anyone could put one together from ready-made parts. But the sales director, Art Fury, said yes.</p>
+      <p>The first design passed the tests and had nine pins. Soon after, Camenzind saw how to replace one complicated part with an ordinary resistor. The pins became eight, and the chip fitted the smallest and cheapest case. Sometimes the best part is the one you take out.</p>
+      <p>Then the masks had to be made. Camenzind cut by hand, with a knife on plastic film, the drawing of each of the twenty or so transistors. It took him weeks. At the end the film was shrunk hundreds of times and transferred onto silicon.</p>
+      <p>The chip came out in 1972 for 75 cents. Since then it has gone into toys, alarms and satellites. Even in the 21st century, by some estimates, more than a billion are made each year.</p>
+      <p>It is said that the name 555 comes from the three 5-kilohm resistors inside. Camenzind denied it: Fury simply liked the number. But the three resistors really are there. They divide the voltage into three and tell the chip when the tank is “full” and when it is “empty”.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>Electronics · card TI3 · history</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+<!-- /STORY -->
+
+</body>
+</html>

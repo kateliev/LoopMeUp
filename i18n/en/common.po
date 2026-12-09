@@ -391,7 +391,7 @@ msgstr "Battery box 3×AA (4.5&nbsp;V) + batteries"
 #: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
 #: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
 msgid "Макетна платка и жички"
-msgstr ""
+msgstr "Breadboard and jumper wires"
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
@@ -422,7 +422,7 @@ msgstr ""
 #: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
 #: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
 msgid "Ниво 2 — на макетна платка."
-msgstr ""
+msgstr "Level 2 — on a breadboard."
 
 #: BI1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: BI2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
@@ -1601,7 +1601,7 @@ msgstr ""
 #: BI3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: SO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Провери всяка половина отделно, преди да ги свържеш."
-msgstr ""
+msgstr "Test each half on its own before you connect them."
 
 #: BI4:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[4]/a[1]/~1
@@ -2870,7 +2870,7 @@ msgstr ""
 #: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Резистор 1&nbsp;kΩ"
-msgstr ""
+msgstr "Resistor 1&nbsp;kΩ"
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
@@ -2906,7 +2906,7 @@ msgstr ""
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "2 × резистор 1&nbsp;kΩ"
-msgstr ""
+msgstr "2 × resistor 1&nbsp;kΩ"
 
 #: MB1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: MB2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
@@ -2935,7 +2935,7 @@ msgstr ""
 #: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Светодиод (червен)"
-msgstr ""
+msgstr "LED (red)"
 
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[3]
 #: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
@@ -2992,7 +2992,7 @@ msgstr ""
 #: SO3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[6]
 #: SO4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[4]
 msgid "ПИЕЗО"
-msgstr ""
+msgstr "PIEZO"
 
 #: MB3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[4]
 #: SE2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[2]
@@ -3262,26 +3262,26 @@ msgstr ""
 #: SE2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: SO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Сирената от SO2"
-msgstr ""
+msgstr "The siren from SO2"
 
 #: SE2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: SO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: SO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: TI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Жички"
-msgstr ""
+msgstr "Jumper wires"
 
 #: SE2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: SO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Не дръж пиезото до ухото си."
-msgstr ""
+msgstr "Do not hold the piezo to your ear."
 
 #: SE3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[4]
 #: SE6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[2]
 #: TI3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[6]
 #: TI4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[6]
 msgid "СВЕТО-<br>ДИОД"
-msgstr ""
+msgstr "LED"
 
 #: SE3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
@@ -3309,18 +3309,18 @@ msgstr ""
 #: SO4:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: SO5:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>SO · Звук</b>&nbsp;/&nbsp;<b>{ID}</b>"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>SO · Sound</b>&nbsp;/&nbsp;<b>{ID}</b>"
 
 #: SO1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
 #: SO5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
 msgid "РЕЗИСТОР<br>100&nbsp;Ω"
-msgstr ""
+msgstr "RESISTOR<br>100&nbsp;Ω"
 
 #: SO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 #: parts:/article.sheet[1]/nav[1]/section[5]/ul.buy[1]/li[5]/~0/span[3]
 msgid "Метална пила"
-msgstr ""
+msgstr "Metal file"
 
 #: SO1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: SO2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
@@ -3328,7 +3328,7 @@ msgstr ""
 #: SO4:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: SO5:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>SO · Звук</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>SO · Sound</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;more"
 
 #: SO1:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: SO2:/article.sheet.back[2]/footer[1]/~0/span[1]
@@ -3336,7 +3336,7 @@ msgstr ""
 #: SO4:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: SO5:/article.sheet.back[2]/footer[1]/~0/span[1]
 msgid "Електроника · направление SO · карта {ID}"
-msgstr ""
+msgstr "Electronics · strand SO · card {ID}"
 
 #: SO1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: SO2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
@@ -3344,35 +3344,35 @@ msgstr ""
 #: SO4:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: SO5:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>SO · Звук</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>SO · Sound</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;history"
 
 #: SO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: TI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Мигачът от TI3"
-msgstr ""
+msgstr "The blinker from TI3"
 
 #: SO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: SO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: TI3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: TI4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Първо свържи всичко, после батерията. Обърнат чип се нагрява — изключи веднага."
-msgstr ""
+msgstr "Connect everything first, then the battery. A chip the wrong way round gets hot: disconnect at once."
 
 #: SO3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[7]
 #: TI4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[7]
 msgid "КОПЧЕ<br>100&nbsp;kΩ"
-msgstr ""
+msgstr "KNOB<br>100&nbsp;kΩ"
 
 #: SO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: TI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[6]/~0/span[3]
 msgid "Потенциометър 100&nbsp;kΩ"
-msgstr ""
+msgstr "Potentiometer 100&nbsp;kΩ"
 
 #: SO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: TI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Още един резистор 10&nbsp;kΩ"
-msgstr ""
+msgstr "One more resistor 10&nbsp;kΩ"
 
 #: ST1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: ST2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
@@ -3419,43 +3419,43 @@ msgstr "Electronics · card {ID} · guide"
 #: TI3:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: TI4:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>TI · Време и заряд</b>&nbsp;/&nbsp;<b>{ID}</b>"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>TI · Time and charge</b>&nbsp;/&nbsp;<b>{ID}</b>"
 
 #: TI1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
 #: TI2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
 msgid "РЕЗИСТОР<br>1&nbsp;kΩ"
-msgstr ""
+msgstr "RESISTOR<br>1&nbsp;kΩ"
 
 #: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[7]/~0/span[3]
 msgid "Кондензатор 1000&nbsp;µF, 10&nbsp;V или повече"
-msgstr ""
+msgstr "Capacitor 1000&nbsp;µF, 10&nbsp;V or more"
 
 #: TI1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: TI2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: TI3:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: TI4:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>TI · Време и заряд</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>TI · Time and charge</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;more"
 
 #: TI1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 #: TI2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Кондензаторът има посока. Дългото краче е „+“. Обърнат, той може да се повреди и да се пръсне."
-msgstr ""
+msgstr "The capacitor has a direction. The long leg is “+”. The wrong way round, it can be damaged and burst."
 
 #: TI1:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: TI2:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: TI3:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: TI4:/article.sheet.back[2]/footer[1]/~0/span[1]
 msgid "Електроника · направление TI · карта {ID}"
-msgstr ""
+msgstr "Electronics · strand TI · card {ID}"
 
 #: TI1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: TI2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: TI3:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: TI4:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>TI · Време и заряд</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>TI · Time and charge</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;history"
 
 #: TR1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: TR2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
