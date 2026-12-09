@@ -483,8 +483,8 @@ msgid "Резистор 10&nbsp;kΩ"
 msgstr "Resistor 10&nbsp;kΩ"
 
 #: BI4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
-msgid "Намери крачетата на дисплея в листа му. При 5611AS: a=7, b=6, c=4, d=2, e=1, f=9, g=10, K=3 и 8."
-msgstr "Find the pins of the display in its data sheet. On the 5611AS: a=7, b=6, c=4, d=2, e=1, f=9, g=10, K=3 and 8."
+msgid "Намери крачетата на дисплея в справочния му лист. При 5611AS: a=7, b=6, c=4, d=2, e=1, f=9, g=10, K=3 и 8."
+msgstr "Check the display’s pinout in its datasheet. On the 5611AS: a=7, b=6, c=4, d=2, e=1, f=9, g=10, K=3 and 8."
 
 #: BI4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Свържи чипа: 16 и 3 на „+“, а 8, 2 и 15 на „−“."

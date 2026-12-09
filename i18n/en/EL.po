@@ -504,7 +504,7 @@ msgstr "Your quiz is a little switchboard. The questions and answers are the sub
 
 #: EL12:/title[1]
 msgid "{ID} · Молив вместо копче"
-msgstr "{ID} · A pencil for a knob"
+msgstr "{ID} · A pencil instead of a knob"
 
 #: EL12:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
 msgid "ЧЕРТА<br>С МОЛИВ"
@@ -1832,7 +1832,7 @@ msgstr "Move the clips further apart on the pencil lead. Does the LED get dimmer
 
 #: EL6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>EL12</b> Молив вместо копче&nbsp;· <b>EL7</b>&nbsp;· <b>EL11</b>"
-msgstr "&nbsp; <b>EL12</b> A pencil for a knob&nbsp;· <b>EL7</b>&nbsp;· <b>EL11</b>"
+msgstr "&nbsp; <b>EL12</b> A pencil instead of a knob&nbsp;· <b>EL7</b>&nbsp;· <b>EL11</b>"
 
 #: EL6:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>проводник</b> — пропуска тока (метал, графит)<br>\n      <b>изолатор</b> — спира тока (пластмаса, дърво)<br>\n      <b>съпротивление</b> — колко „тясна“ е тръбата (Ω)"

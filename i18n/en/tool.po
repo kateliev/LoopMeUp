@@ -16,19 +16,19 @@ msgstr "the file is in another card’s folder: {0}"
 
 msgctxt "tool"
 msgid "лице и гръб са 2 страници, а тук са {0}"
-msgstr "front and back are 2 pages, but here there are {0}"
+msgstr "front and back must be 2 pages, found {0}"
 
 msgctxt "tool"
 msgid "няма история"
-msgstr "no history page"
+msgstr "missing history page"
 
 msgctxt "tool"
 msgid "има незатворена страница"
-msgstr "a page is not closed"
+msgstr "unclosed page tag"
 
 msgctxt "tool"
 msgid "в заглавието пише {0}"
-msgstr "the header says {0}"
+msgstr "header badge says {0}"
 
 msgctxt "tool"
 msgid "схема"
@@ -36,35 +36,35 @@ msgstr "circuit"
 
 msgctxt "tool"
 msgid "има непреведен текст: python tool/i18n.py status {0}"
-msgstr "some text is not translated: python tool/i18n.py status {0}"
+msgstr "untranslated text remaining: python tool/i18n.py status {0}"
 
 msgctxt "tool"
 msgid "споменава {0}, а такава карта няма"
-msgstr "mentions {0}, but there is no such card"
+msgstr "mentions {0}, which does not exist"
 
 msgctxt "tool"
 msgid "липсва картинка {0}"
-msgstr "picture missing: {0}"
+msgstr "missing picture: {0}"
 
 msgctxt "tool"
 msgid "заглавието в съдържанието е друго"
-msgstr "the title in the contents is different"
+msgstr "title differs from the table of contents"
 
 msgctxt "tool"
 msgid "няма я в съдържанието"
-msgstr "not in the contents"
+msgstr "missing from the table of contents"
 
 msgctxt "tool"
 msgid "Електроника · За печат"
-msgstr "Electronics · To print"
+msgstr "Electronics · Print setup"
 
 msgctxt "tool"
 msgid "За печат"
-msgstr "To print"
+msgstr "Print setup"
 
 msgctxt "tool"
 msgid "Събрано на {0}. Промениш ли карта, пусни инструмента пак."
-msgstr "Collected on {0}. If you change a card, run the tool again."
+msgstr "Collected on {0}. Re-run the tool after editing any card."
 
 msgctxt "tool"
 msgid "Какво"
@@ -128,7 +128,7 @@ msgstr ", flip on the long edge"
 
 msgctxt "tool"
 msgid "празна страница: следващата започва на нов лист"
-msgstr "blank page: the next one starts on a new sheet"
+msgstr "blank page: the next section starts on a fresh sheet"
 
 msgctxt "tool"
 msgid "Страници: {0} · листове: {1}"
@@ -156,19 +156,19 @@ msgstr "the page"
 
 msgctxt "tool"
 msgid "{0} е с {1} mm по-дълга от листа"
-msgstr "{0} is {1} mm longer than the sheet"
+msgstr "{0} overflows the sheet by {1} mm"
 
 msgctxt "tool"
 msgid "{0} излиза вдясно от полето"
-msgstr "{0} goes past the right margin"
+msgstr "{0} extends past the right margin"
 
 msgctxt "tool"
 msgid "шрифтът {0} не се зареди. Провери интернета и отвори пак"
-msgstr "the font {0} did not load. Check the internet connection and open the page again"
+msgstr "font {0} did not load — check your internet connection and reload"
 
 msgctxt "tool"
 msgid "Зареждам шрифтовете…"
-msgstr "Loading the fonts…"
+msgstr "Loading fonts…"
 
 msgctxt "tool"
 msgid "Всичко е наред."

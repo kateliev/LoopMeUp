@@ -111,7 +111,7 @@ Adapted on purpose, not word for word:
 | Електроника / направление / карта | Electronics / strand / card |
 | Задача · Внимавай · Опитай още | Task · Be careful · Try more |
 | В дървото · преди · следва · по-късно · не работи? | In the tree · before · next · later · not working? |
-| Речник · Бележки | Words · Notes |
+| Речник · Бележки | Glossary · Notes |
 | с думи · с математика · с код | in words · with maths · with code |
 | Части · Ниво 1 | Parts · Level 1 |
 | СХЕМА · КАРТИНКА | CIRCUIT · PICTURE |

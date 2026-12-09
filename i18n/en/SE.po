@@ -859,8 +859,8 @@ msgid "Предположи: ще работи ли през хартия? Пр�
 msgstr "Guess: will it work through paper? Through your hand? Reflected off the wall? Try it."
 
 #: SE6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
-msgid "Обърнат приемник изгаря. При другите видове крачетата са подредени различно. Виж листа му."
-msgstr "A receiver the wrong way round burns out. Other types have their legs in a different order. Check the data sheet."
+msgid "Обърнат приемник изгаря. При други модели крачетата са подредени различно — виж справочния му лист."
+msgstr "Connecting the receiver backwards will burn it out. Other models use a different pinout — check the datasheet."
 
 #: SE6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Не сменяй резистора 1&nbsp;kΩ с по-малък."

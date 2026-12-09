@@ -88,7 +88,7 @@ msgstr "Parts list: level 1"
 
 #: parts:/article.sheet[1]/header[1]/div.title[1]/div.sub[2]
 msgid "само с кабелчета · една и съща част служи в много карти"
-msgstr "leads only · the same part serves many cards"
+msgstr "clip leads only · the same parts are reused across many cards"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/div.strand[1]
 msgid "Захранване и свързване"
@@ -96,7 +96,7 @@ msgstr "Power and connecting"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Кутийка 3×AA с жички"
-msgstr "Battery box 3×AA with wires"
+msgstr "3×AA battery box with wire leads"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[1]/~0/small[4]
 msgid "всички"
@@ -104,7 +104,7 @@ msgstr "all"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Алкална батерия AA"
-msgstr "Alkaline AA battery"
+msgstr "AA alkaline battery"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[2]/~0/small[4]
 msgid "всички, и MO9"
@@ -112,7 +112,7 @@ msgstr "all, and MO9"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[3]/~0/span[3]
 msgid "Втора кутийка с 3 батерии"
-msgstr "Second box with 3 batteries"
+msgstr "Second 3×AA battery box with batteries"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[3]/~0/small[4]
 msgid "само MO10"
@@ -140,11 +140,11 @@ msgstr "Light and switches"
 
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Крушка E10, 4.5–6&nbsp;V, 0.3&nbsp;A, с фасунга"
-msgstr "Bulb E10, 4.5–6&nbsp;V, 0.3&nbsp;A, with holder"
+msgstr "E10 bulb, 4.5–6&nbsp;V, 0.3&nbsp;A, with holder"
 
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Превключвател с 3 крачета, с уши за щипки"
-msgstr "Changeover switch with 3 legs, with tags for clips"
+msgstr "3-pin changeover switch, with tags for clips"
 
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[2]/~0/small[4]
 msgid "всички ключета; EL8"
@@ -156,7 +156,7 @@ msgstr "Push button with tags for clips"
 
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[4]/~0/span[3]
 msgid "Ярък червен светодиод 5&nbsp;mm"
-msgstr "Bright red LED 5&nbsp;mm"
+msgstr "5&nbsp;mm bright red LED"
 
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[4]/~0/small[4]
 msgid "всички; 4 за BI7"
@@ -175,8 +175,8 @@ msgid "Движение и магнити"
 msgstr "Motion and magnets"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[1]/~0/span[3]
-msgid "Мотор 3–6&nbsp;V, еднакви"
-msgstr "Motor 3–6&nbsp;V, identical"
+msgid "Мотор 3–6&nbsp;V (два еднакви)"
+msgstr "3–6&nbsp;V DC motor (matching pair)"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[1]/~0/small[4]
 msgid "MO1; два за MO7"
@@ -188,23 +188,23 @@ msgstr "Soft propeller for the motor"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[3]/~0/span[3]
 msgid "Мека тръбичка за двете оси"
-msgstr "Soft tube for the two shafts"
+msgstr "Flexible tubing to couple the two shafts"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[4]/~0/span[3]
-msgid "Лакирана жица 0.25&nbsp;mm (около 220&nbsp;m)"
-msgstr "Enamelled wire 0.25&nbsp;mm (about 220&nbsp;m)"
+msgid "Лакирана медна жица 0.25&nbsp;mm (около 220&nbsp;m)"
+msgstr "0.25&nbsp;mm enamelled copper wire (about 220&nbsp;m)"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[5]/~0/span[3]
-msgid "Лакирана жица 0.5&nbsp;mm"
-msgstr "Enamelled wire 0.5&nbsp;mm"
+msgid "Лакирана медна жица 0.5&nbsp;mm"
+msgstr "0.5&nbsp;mm enamelled copper wire"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[6]/~0/span[3]
 msgid "Магнитно ключе (рийд), нормално отворено"
-msgstr "Magnetic switch (reed), normally open"
+msgstr "Reed switch (magnetic switch), normally open"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[7]/~0/span[3]
-msgid "Силен магнит около 2×5&nbsp;cm, еднакви"
-msgstr "Strong magnet about 2×5&nbsp;cm, identical"
+msgid "Силен магнит около 2×5&nbsp;cm (четири еднакви)"
+msgstr "Strong magnet, about 2×5&nbsp;cm (four matching)"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[7]/~0/small[4]
 msgid "MO6; един за MO5, MO9, SO5"
@@ -216,7 +216,7 @@ msgstr "Sound"
 
 #: parts:/article.sheet[1]/nav[1]/section[4]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Говорител 8&nbsp;Ω, малък"
-msgstr "Loudspeaker 8&nbsp;Ω, small"
+msgstr "Small 8&nbsp;Ω loudspeaker"
 
 #: parts:/article.sheet[1]/nav[1]/section[5]/div.strand[1]
 msgid "От железарията"
@@ -224,14 +224,14 @@ msgstr "From the hardware shop"
 
 #: parts:/article.sheet[1]/nav[1]/section[5]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Твърда медна жица, гола, 1.5–2&nbsp;mm"
-msgstr "Stiff copper wire, bare, 1.5–2&nbsp;mm"
+msgstr "Bare stiff copper wire, 1.5–2&nbsp;mm"
 
 #: parts:/article.sheet[1]/nav[1]/section[5]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Поцинкован пирон"
 msgstr "Galvanised nail"
 
 #: parts:/article.sheet[1]/nav[1]/section[5]/ul.buy[1]/li[3]/~0/span[3]
-msgid "Железен пирон, 8&nbsp;cm и по-дълъг"
+msgid "Железен пирон, 8&nbsp;cm или по-дълъг"
 msgstr "Iron nail, 8&nbsp;cm or longer"
 
 #: parts:/article.sheet[1]/nav[1]/section[5]/ul.buy[1]/li[4]/~0/span[3]
@@ -240,7 +240,7 @@ msgstr "Steel strip and screw"
 
 #: parts:/article.sheet[1]/nav[1]/section[5]/ul.buy[1]/li[6]/~0/span[3]
 msgid "Шкурка, ситна"
-msgstr "Sandpaper, fine"
+msgstr "Fine sandpaper"
 
 #: parts:/article.sheet[1]/nav[1]/section[6]/div.strand[1]
 msgid "По желание"
@@ -248,7 +248,7 @@ msgstr "Optional"
 
 #: parts:/article.sheet[1]/nav[1]/section[6]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Слънчева клетка 2&nbsp;V, поне 150&nbsp;mA, и соларен мотор (RF-300)"
-msgstr "Solar cell 2&nbsp;V, at least 150&nbsp;mA, and solar motor (RF-300)"
+msgstr "2&nbsp;V solar cell (at least 150&nbsp;mA) and solar motor (RF-300)"
 
 #: parts:/article.sheet[1]/nav[1]/section[6]/ul.buy[1]/li[1]/~0/small[4]
 msgid "само EL13"
@@ -268,7 +268,7 @@ msgstr "Resistors 0.25&nbsp;W"
 
 #: parts:/article.sheet[1]/nav[1]/section[7]/p.hint[1]
 msgid "Числото вдясно е колко трябват наведнъж. Най-лесно е да купиш готов комплект. Тринадесетте по 10&nbsp;kΩ са за BI7, за другите карти стигат 6."
-msgstr "The number on the right is how many you need at once. The easiest is to buy a ready-made kit. The thirteen 10&nbsp;kΩ are for BI7; for the other cards 6 are enough."
+msgstr "The number on the right shows how many you need at once. Buying an assortment kit is easiest. Thirteen 10&nbsp;kΩ resistors are needed for BI7; 6 are enough for all other cards."
 
 #: parts:/article.sheet[1]/nav[1]/section[8]/div.strand[1]
 msgid "От вкъщи"
@@ -284,11 +284,11 @@ msgstr "Spares"
 
 #: parts:/article.sheet[1]/nav[1]/section[9]/p.hint[1]
 msgid "Списъкът е без резерва. Най-лесно изгарят или се чупят светодиодите, магнитното ключе и транзисторите BC547B. Ако са евтини, вземи по 1–2 повече."
-msgstr "The list has no spares. The parts that most easily burn out or break are the LEDs, the magnetic switch and the BC547B transistors. If they are cheap, get 1–2 extra of each."
+msgstr "The list does not include spares. LEDs, the reed switch and BC547B transistors burn out or break most easily — if they are cheap, buy 1–2 extra of each."
 
 #: parts:/article.sheet[1]/nav[1]/section[9]/p.hint[2]
 msgid "Батериите да са алкални, не акумулаторни: три акумулаторни дават само 3.6&nbsp;V. Крушката и моторите ги изтощават, затова с времето ще трябват нови."
-msgstr "The batteries should be alkaline, not rechargeable: three rechargeables give only 3.6&nbsp;V. The bulb and the motors run them down, so in time you will need new ones."
+msgstr "Use alkaline batteries, not rechargeable ones: three rechargeables give only 3.6&nbsp;V. The bulb and motors drain them quickly, so you will need fresh ones in time."
 
 #: parts:/article.sheet[1]/nav[1]/section[9]/p.hint[3]
 msgid "Жицата 0.25&nbsp;mm става и там, където в картата пише 0.3&nbsp;mm."
@@ -312,7 +312,7 @@ msgstr "Board and switches"
 
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Макетна платка, 830 точки"
-msgstr "Breadboard, 830 points"
+msgstr "830-point breadboard"
 
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[1]/~0/small[4]
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[2]/~0/small[4]
@@ -321,19 +321,19 @@ msgstr "TI3 onwards"
 
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Комплект жички за платка"
-msgstr "Set of jumper wires for the board"
+msgstr "Breadboard jumper wire kit"
 
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[3]/~0/span[3]
 msgid "Превключвател с 3 крачета, за платка"
-msgstr "Changeover switch with 3 legs, for the board"
+msgstr "3-pin changeover switch, breadboard-mount"
 
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[4]/~0/span[3]
 msgid "Бутон за платка"
-msgstr "Push button for the board"
+msgstr "Tactile push button, breadboard-mount"
 
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[5]/~0/span[3]
-msgid "Потенциометър 10&nbsp;kΩ (стават 3)"
-msgstr "Potentiometer 10&nbsp;kΩ (3 will do)"
+msgid "Потенциометър 10&nbsp;kΩ (общо стават 3)"
+msgstr "10&nbsp;kΩ potentiometer (making 3 in total)"
 
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[5]/~0/small[4]
 msgid "само SE5"
@@ -345,7 +345,7 @@ msgstr "Transistors and sensors"
 
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Транзистор BC547B"
-msgstr "Transistor BC547B"
+msgstr "BC547B transistor"
 
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[1]/~0/small[4]
 msgid "TR2, SE1; пет за BI7"
@@ -353,11 +353,11 @@ msgstr "TR2, SE1; five for BI7"
 
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[4]/~0/span[3]
 msgid "Фоторезистор GL5528"
-msgstr "Photoresistor GL5528"
+msgstr "GL5528 photoresistor (LDR)"
 
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[7]/~0/span[3]
-msgid "Приемник TSOP38238"
-msgstr "Receiver TSOP38238"
+msgid "Инфрачервен приемник TSOP38238"
+msgstr "TSOP38238 infrared receiver"
 
 #: parts:/article.sheet[2]/nav[1]/section[3]/div.strand[1]
 msgid "Кондензатори"
@@ -365,43 +365,43 @@ msgstr "Capacitors"
 
 #: parts:/article.sheet[2]/nav[1]/section[3]/ul.buy[1]/li[1]/~0/span[3]
 msgid "10&nbsp;µF, електролитен"
-msgstr "10&nbsp;µF, electrolytic"
+msgstr "10&nbsp;µF electrolytic"
 
 #: parts:/article.sheet[2]/nav[1]/section[3]/ul.buy[1]/li[2]/~0/span[3]
 msgid "1&nbsp;µF, керамичен, 50&nbsp;V"
-msgstr "1&nbsp;µF, ceramic, 50&nbsp;V"
+msgstr "1&nbsp;µF ceramic, 50&nbsp;V"
 
 #: parts:/article.sheet[2]/nav[1]/section[4]/div.strand[1]
 msgid "Чипове (DIP, за платка)"
-msgstr "Chips (DIP, for the board)"
+msgstr "Chips (DIP package, for breadboard)"
 
 #: parts:/article.sheet[2]/nav[1]/section[4]/ul.buy[1]/li[1]/~0/span[3]
 msgid "555, CMOS: TLC555 или ICM7555"
-msgstr "555, CMOS: TLC555 or ICM7555"
+msgstr "CMOS 555 timer: TLC555 or ICM7555"
 
 #: parts:/article.sheet[2]/nav[1]/section[4]/ul.buy[1]/li[1]/~0/small[4]
 msgid "TI3; два за SO4"
 msgstr "TI3; two for SO4"
 
 #: parts:/article.sheet[2]/nav[1]/section[4]/ul.buy[1]/li[7]/~0/span[3]
-msgid "Дисплей 5611AS, общ катод"
-msgstr "Display 5611AS, common cathode"
+msgid "7-сегментен дисплей 5611AS, общ катод"
+msgstr "5611AS 7-segment display, common cathode"
 
 #: parts:/article.sheet[2]/nav[1]/section[5]/div.strand[1]
 msgid "Звук и радио"
 msgstr "Sound and radio"
 
 #: parts:/article.sheet[2]/nav[1]/section[5]/ul.buy[1]/li[1]/~0/span[3]
-msgid "Пиезо плочка с жички (пасивна)"
-msgstr "Piezo disc with wires (passive)"
+msgid "Пиезоплочка с жички (пасивна)"
+msgstr "Passive piezo disc with wire leads"
 
 #: parts:/article.sheet[2]/nav[1]/section[5]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Кристална слушалка, високоомна"
-msgstr "Crystal earpiece, high impedance"
+msgstr "High-impedance crystal earpiece"
 
 #: parts:/article.sheet[2]/nav[1]/section[5]/ul.buy[1]/li[3]/~0/span[3]
 msgid "Дросел 100&nbsp;mH"
-msgstr "Choke 100&nbsp;mH"
+msgstr "100&nbsp;mH inductor (choke)"
 
 #: parts:/article.sheet[2]/nav[1]/section[5]/ul.buy[1]/li[4]/~0/span[3]
 msgid "Променлив кондензатор, до 270&nbsp;pF"
@@ -409,11 +409,11 @@ msgstr "Variable capacitor, up to 270&nbsp;pF"
 
 #: parts:/article.sheet[2]/nav[1]/section[5]/ul.buy[1]/li[5]/~0/span[3]
 msgid "Диод 1N34A, Д9 или BAT85"
-msgstr "Diode 1N34A, D9 or BAT85"
+msgstr "1N34A, D9 or BAT85 diode"
 
 #: parts:/article.sheet[2]/nav[1]/section[5]/ul.buy[1]/li[6]/~0/span[3]
 msgid "Метален кол за земя"
-msgstr "Metal stake for the earth"
+msgstr "Metal earth rod (ground stake)"
 
 #: parts:/article.sheet[2]/nav[1]/section[6]/ul.buy[1]/li[1]/~0/span[3]
 msgid "micro:bit и USB кабел"
@@ -425,7 +425,7 @@ msgstr "Crocodile-to-pin lead"
 
 #: parts:/article.sheet[2]/nav[1]/section[7]/div.strand[1]
 msgid "Внимавай при покупка"
-msgstr "Be careful when you buy"
+msgstr "Buying notes"
 
 #: parts:/article.sheet[2]/nav[1]/section[7]/p.hint[1]
 msgid "Силните магнити са опасни, ако се глътнат. Дръж ги далече от малки деца."
@@ -433,15 +433,15 @@ msgstr "Strong magnets are dangerous if swallowed. Keep them away from small chi
 
 #: parts:/article.sheet[2]/nav[1]/section[7]/p.hint[2]
 msgid "555 трябва да е CMOS. Обикновеният NE555 не е сигурен под 4.5&nbsp;V."
-msgstr "The 555 must be CMOS. The ordinary NE555 is not reliable below 4.5&nbsp;V."
+msgstr "The 555 must be a CMOS version. A standard NE555 is unreliable below 4.5&nbsp;V."
 
 #: parts:/article.sheet[2]/nav[1]/section[7]/p.hint[3]
-msgid "Зумерът е активен (свири сам). Пиезо плочката е пасивна: залепи я на картонена кутия, за да се чува по-силно."
-msgstr "The buzzer is active (it sounds by itself). The piezo disc is passive: stick it on a cardboard box to make it louder."
+msgid "Зумерът е активен (свири сам). Пиезоплочката е пасивна: залепи я върху картонена кутия, за да се чува по-силно."
+msgstr "The buzzer is active (it sounds on its own). The piezo disc is passive: tape it onto a cardboard box to make it louder."
 
 #: parts:/article.sheet[2]/nav[1]/section[7]/p.hint[4]
 msgid "Чиповете трябва да са DIP, с крачета за платка, а не SMD."
-msgstr "The chips must be DIP, with legs for the board, not SMD."
+msgstr "Chips must be in DIP packages (with pins for a breadboard), not surface-mount (SMD)."
 
 #: parts:/article.sheet[2]/nav[1]/section[7]/p.hint[5]
 msgid "RGB светодиодът и дисплеят са с общ катод („−“)."

@@ -24,7 +24,7 @@ msgstr "Counting with lights"
 #: BI1:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
 #: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[1]/a[1]/span.sub[2]
 msgid "числата на компютъра"
-msgstr "the numbers of a computer"
+msgstr "numbers inside a computer"
 
 #: BI1:/article.sheet[1]/section.circuit[1]/span.tag[1]
 #: BI2:/article.sheet[1]/section.circuit[1]/span.tag[1]
@@ -365,7 +365,7 @@ msgstr "Parts"
 #: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
 #: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
 msgid "Кутийка 3×AA (4.5&nbsp;V) + батерии"
-msgstr "Battery box 3×AA (4.5&nbsp;V) + batteries"
+msgstr "3×AA battery box (4.5&nbsp;V) + batteries"
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
@@ -576,7 +576,7 @@ msgstr "More on this"
 #: TR3:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
 #: TR4:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
 msgid "задача · внимание · опити"
-msgstr "task · care · experiments"
+msgstr "task · safety · experiments"
 
 #: BI1:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
 #: BI2:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
@@ -1070,7 +1070,7 @@ msgstr "&nbsp; <b>BI2</b> The counter"
 #: TR3:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
 #: TR4:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
 msgid "Речник"
-msgstr "Words"
+msgstr "Glossary"
 
 #: BI1:/article.sheet.back[2]/div.notes[6]
 #: BI2:/article.sheet.back[2]/div.notes[6]
@@ -1532,7 +1532,7 @@ msgstr "The counter"
 #: BI2:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
 #: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[2]/a[1]/span.sub[2]
 msgid "чип 4017 брои натискания"
-msgstr "chip 4017 counts presses"
+msgstr "a 4017 chip counts button presses"
 
 #: BI2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[1]
 #: BI4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[1]
@@ -1548,7 +1548,7 @@ msgstr "BUTTON"
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Кондензатор 1&nbsp;µF (керамичен)"
-msgstr "Capacitor 1&nbsp;µF (ceramic)"
+msgstr "1&nbsp;µF ceramic capacitor"
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
@@ -1568,7 +1568,7 @@ msgstr "Push button"
 #: LO6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: LO7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Докосни нещо метално, преди да пипнеш чипа. Искрата от пуловера може да го повреди."
-msgstr "Touch something metal before you touch the chip. The spark from your jumper can damage it."
+msgstr "Touch something metal before handling the chip. A static spark from your jumper can damage it."
 
 #: BI2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: BI3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
@@ -1576,7 +1576,7 @@ msgstr "Touch something metal before you touch the chip. The spark from your jum
 #: LO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: LO6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Първо свържи всичко, после батерията. Ако чипът се нагрява, изключи веднага."
-msgstr "Connect everything first, then the battery. If the chip gets hot, disconnect at once."
+msgstr "Wire everything up before connecting the battery. If the chip gets hot, disconnect immediately."
 
 #: BI3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[3]/a[1]/~1
@@ -1586,7 +1586,7 @@ msgstr "Clock and counter"
 #: BI3:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
 #: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[3]/a[1]/span.sub[2]
 msgid "светлините тичат сами"
-msgstr "the lights run by themselves"
+msgstr "lights that run on their own"
 
 #: BI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: BI5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
@@ -1596,7 +1596,7 @@ msgstr "The blinker from TI3 (with a 555)"
 #: BI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: BI5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Кондензатор 1&nbsp;µF"
-msgstr "Capacitor 1&nbsp;µF"
+msgstr "1&nbsp;µF capacitor"
 
 #: BI3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: SO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
@@ -1611,7 +1611,7 @@ msgstr "Show the digit"
 #: BI4:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
 #: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[4]/a[1]/span.sub[2]
 msgid "чип 4026 + седемсегментен дисплей"
-msgstr "chip 4026 + seven-segment display"
+msgstr "4026 chip + seven-segment display"
 
 #: BI5:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[5]/a[1]/~1
@@ -1707,7 +1707,7 @@ msgstr "C"
 #: BI6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 #: BI7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Батериите трябва да са свежи. Под 4.2&nbsp;V гласуването се обърква."
-msgstr "The batteries must be fresh. Below 4.2&nbsp;V the voting gets mixed up."
+msgstr "Use fresh batteries: below 4.2&nbsp;V the voting circuit becomes unreliable."
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 #: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
@@ -1815,7 +1815,7 @@ msgstr "Bulb with holder"
 #: EL1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: SE3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "2 × кабелче с крокодилче"
-msgstr "2 × crocodile clip lead"
+msgstr "2 × crocodile clip leads"
 
 #: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
 #: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
@@ -1852,7 +1852,7 @@ msgstr "2 × crocodile clip lead"
 #: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
 #: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
 msgid "Ниво 1 — само с кабелчета, без макетна платка."
-msgstr "Level 1 — leads only, no breadboard."
+msgstr "Level 1 — clip leads only, no breadboard."
 
 #: EL10:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: EL11:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
@@ -1947,7 +1947,7 @@ msgstr "LED"
 #: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: parts:/article.sheet[1]/nav[1]/section[4]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Активен зумер 3–5&nbsp;V"
-msgstr "Active buzzer 3–5&nbsp;V"
+msgstr "3–5&nbsp;V active buzzer"
 
 #: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
@@ -1967,7 +1967,7 @@ msgstr "Sticky tape"
 #: LO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "7 × кабелче с крокодилче"
-msgstr "7 × crocodile clip lead"
+msgstr "7 × crocodile clip leads"
 
 #: EL11:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[11]/a[1]/~1
@@ -1999,7 +1999,7 @@ msgstr "CLIPS"
 #: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[8]
 #: ST2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "4 × кабелче с крокодилче"
-msgstr "4 × crocodile clip lead"
+msgstr "4 × crocodile clip leads"
 
 #: EL11:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: EL12:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
@@ -2020,7 +2020,7 @@ msgstr "1876<small>Boston</small>"
 #: EL12:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[12]/a[1]/~1
 msgid "Молив вместо копче"
-msgstr "A pencil for a knob"
+msgstr "A pencil instead of a knob"
 
 #: EL12:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
 #: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[12]/a[1]/span.sub[2]
@@ -2076,7 +2076,7 @@ msgstr "Bright red LED"
 #: ST2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Резистор 220&nbsp;Ω"
-msgstr "Resistor 220&nbsp;Ω"
+msgstr "220&nbsp;Ω resistor"
 
 #: EL12:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 #: EL2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
@@ -2103,7 +2103,7 @@ msgstr "Switch"
 #: MO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 #: ST1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "5 × кабелче с крокодилче"
-msgstr "5 × crocodile clip lead"
+msgstr "5 × crocodile clip leads"
 
 #: EL13:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[13]/a[1]/~1
@@ -2161,7 +2161,7 @@ msgstr "switch + bulb"
 #: EL2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: MO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "3 × кабелче с крокодилче"
-msgstr "3 × crocodile clip lead"
+msgstr "3 × crocodile clip leads"
 
 #: EL3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[3]/a[1]/~1
@@ -2178,7 +2178,7 @@ msgstr "LED + resistor"
 #: EL7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: MO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Светодиод 5&nbsp;mm"
-msgstr "LED 5&nbsp;mm"
+msgstr "5&nbsp;mm LED"
 
 #: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[1]/th[3]
 #: LO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
@@ -2207,7 +2207,7 @@ msgstr "series connection"
 #: LO1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 #: LO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Остави резистора в редицата."
-msgstr "Leave the resistor in the row."
+msgstr "Always keep the resistor in series."
 
 #: EL4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: ST2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
@@ -2232,7 +2232,7 @@ msgstr "parallel connection"
 #: EL5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "2 × резистор 220&nbsp;Ω"
-msgstr "2 × resistor 220&nbsp;Ω"
+msgstr "2 × 220&nbsp;Ω resistors"
 
 #: EL6:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[6]/a[1]/~1
@@ -2242,7 +2242,7 @@ msgstr "What conducts?"
 #: EL6:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
 #: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[6]/a[1]/span.sub[2]
 msgid "уред за изпитване"
-msgstr "a tester"
+msgstr "conductivity tester"
 
 #: EL6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: TI1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
@@ -2273,7 +2273,7 @@ msgstr "one lamp, two switches"
 #: LO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
 msgid "6 × кабелче с крокодилче"
-msgstr "6 × crocodile clip lead"
+msgstr "6 × crocodile clip leads"
 
 #: EL8:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: EL9:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
@@ -2316,7 +2316,7 @@ msgstr "The multimeter"
 #: ST2:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
 #: index:/article.sheet[1]/nav[1]/section[1]/ol.toc[1]/li[2]/a[1]/span.sub[2]
 msgid "уред, който вижда тока"
-msgstr "a meter that sees the current"
+msgstr "a meter that sees electricity"
 
 #: ST3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[1]/ol.toc[1]/li[3]/a[1]/~1
@@ -2386,7 +2386,7 @@ msgstr "The magnetic switch"
 #: MO5:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
 #: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[5]/a[1]/span.sub[2]
 msgid "ключе без допиране"
-msgstr "a switch with no touching"
+msgstr "a contactless switch"
 
 #: MO6:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[6]/a[1]/~1
@@ -2436,7 +2436,7 @@ msgstr "Relay"
 #: MO10:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
 #: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[10]/a[1]/span.sub[2]
 msgid "едната верига включва другата"
-msgstr "one circuit switches on the other"
+msgstr "one circuit switches another on"
 
 #: TI1:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[4]/ol.toc[1]/li[1]/a[1]/~1
@@ -2556,7 +2556,7 @@ msgstr "The amplifier"
 #: TR3:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
 #: index:/article.sheet[2]/nav[1]/section[1]/ol.toc[1]/li[3]/a[1]/span.sub[2]
 msgid "един транзистор прави тихото силно"
-msgstr "one transistor makes the quiet loud"
+msgstr "one transistor makes quiet sounds loud"
 
 #: TR4:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[2]/nav[1]/section[1]/ol.toc[1]/li[4]/a[1]/~1
@@ -2611,7 +2611,7 @@ msgstr "Hand theremin"
 #: SE2:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
 #: index:/article.sheet[2]/nav[1]/section[3]/ol.toc[1]/li[2]/a[1]/span.sub[2]
 msgid "сирена, която слуша сянката"
-msgstr "a siren that listens to a shadow"
+msgstr "a siren that responds to shadow"
 
 #: SE3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[2]/nav[1]/section[3]/ol.toc[1]/li[3]/a[1]/~1
@@ -2686,7 +2686,7 @@ msgstr "The chip does it"
 #: LO4:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
 #: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[4]/a[1]/span.sub[2]
 msgid "чип 4081, четири пъти „И“"
-msgstr "chip 4081, four times “AND”"
+msgstr "the 4081 chip: four AND gates"
 
 #: LO5:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[5]/a[1]/~1
@@ -2696,7 +2696,7 @@ msgstr "King NAND"
 #: LO5:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
 #: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[5]/a[1]/span.sub[2]
 msgid "от един вид елемент — всички"
-msgstr "everything from one kind of gate"
+msgstr "every gate built from just one kind"
 
 #: LO6:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[6]/a[1]/~1
@@ -2706,7 +2706,7 @@ msgstr "Different"
 #: LO6:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
 #: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[6]/a[1]/span.sub[2]
 msgid "чип 4070, изключващо ИЛИ"
-msgstr "chip 4070, exclusive OR"
+msgstr "the 4070 chip: exclusive OR (XOR)"
 
 #: LO7:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[7]/a[1]/~1
@@ -2785,7 +2785,7 @@ msgstr "Electronics&nbsp;/&nbsp;<b>LO · Logic</b>&nbsp;/&nbsp;<b>{ID}</b>"
 #: LO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "2 × ключе"
-msgstr "2 × switch"
+msgstr "2 × switches"
 
 #: LO1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: LO2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
@@ -2861,7 +2861,7 @@ msgstr "Write down:"
 #: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "2 × резистор 10&nbsp;kΩ"
-msgstr "2 × resistor 10&nbsp;kΩ"
+msgstr "2 × 10&nbsp;kΩ resistors"
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
@@ -2870,28 +2870,28 @@ msgstr "2 × resistor 10&nbsp;kΩ"
 #: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Резистор 1&nbsp;kΩ"
-msgstr "Resistor 1&nbsp;kΩ"
+msgstr "1&nbsp;kΩ resistor"
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 #: LO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "Ярък светодиод (червен)"
-msgstr "Bright LED (red)"
+msgstr "Bright red LED"
 
 #: LO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 #: LO6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Свържи всички свободни входове на чипа (5, 6, 8, 9, 12, 13) с „−“. Иначе той се държи странно."
-msgstr "Connect all the unused inputs of the chip (5, 6, 8, 9, 12, 13) to “−”. If not, it behaves strangely."
+msgstr "Connect all unused chip inputs (5, 6, 8, 9, 12, 13) to “−”; floating inputs make it behave erratically."
 
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Чип 4011 (CD4011BE)"
-msgstr "Chip 4011 (CD4011BE)"
+msgstr "4011 chip (CD4011BE)"
 
 #: LO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 #: LO7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Свържи 14 на „+“, 7 на „−“, а входовете 8, 9, 12 и 13 на „−“."
-msgstr "Connect 14 to “+”, 7 to “−”, and the inputs 8, 9, 12 and 13 to “−”."
+msgstr "Connect pin 14 to “+”, pin 7 to “−”, and unused inputs 8, 9, 12 and 13 to “−”."
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
@@ -2901,12 +2901,12 @@ msgstr "Try it"
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "2 × бутон"
-msgstr "2 × push button"
+msgstr "2 × push buttons"
 
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "2 × резистор 1&nbsp;kΩ"
-msgstr "2 × resistor 1&nbsp;kΩ"
+msgstr "2 × 1&nbsp;kΩ resistors"
 
 #: MB1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: MB2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
@@ -2935,12 +2935,12 @@ msgstr "micro:bit, USB cable or batteries"
 #: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Светодиод (червен)"
-msgstr "LED (red)"
+msgstr "Red LED"
 
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[3]
 #: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Резистор 470&nbsp;Ω"
-msgstr "Resistor 470&nbsp;Ω"
+msgstr "470&nbsp;Ω resistor"
 
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[6]
 #: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[2]
@@ -2952,7 +2952,7 @@ msgstr "Computer with MakeCode"
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.tier1[2]
 #: MB4:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.tier1[2]
 msgid "Ниво 3 — micro:bit и кабелчета."
-msgstr "Level 3 — micro:bit and leads."
+msgstr "Level 3 — micro:bit and clip leads."
 
 #: MB1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: MB2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
@@ -2967,7 +2967,7 @@ msgstr "Electronics&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>{ID}</b>&n
 #: MB4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: MB5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "На крачетата на micro:bit — само 3&nbsp;V. Никога не закачай кутийката 4.5&nbsp;V на краче 0, 1, 2 или 3V."
-msgstr "Only 3&nbsp;V on the pins of the micro:bit. Never clip the 4.5&nbsp;V battery box to pin 0, 1, 2 or 3V."
+msgstr "micro:bit pins tolerate at most 3&nbsp;V. Never clip the 4.5&nbsp;V battery box to pin 0, 1, 2 or 3V."
 
 #: MB1:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: MB2:/article.sheet.back[2]/footer[1]/~0/span[1]
@@ -3011,7 +3011,7 @@ msgstr "MOTOR"
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[5]
 #: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Пасивно пиезо"
-msgstr "Passive piezo"
+msgstr "Passive piezo disc"
 
 #: MO10:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: MO1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
@@ -3042,7 +3042,7 @@ msgstr "Electronics&nbsp;/&nbsp;<b>MO · Motion and magnetism</b>&nbsp;/&nbsp;<b
 #: MO1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 #: MO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Пръстите, косата и очите — далече от перката."
-msgstr "Fingers, hair and eyes away from the propeller."
+msgstr "Keep fingers, hair and eyes clear of the spinning propeller."
 
 #: MO10:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: MO1:/article.sheet.back[2]/footer[1]/~0/span[1]
@@ -3074,7 +3074,7 @@ msgstr "Electronics&nbsp;/&nbsp;<b>MO · Motion and magnetism</b>&nbsp;/&nbsp;<b
 #: MO7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: MO8:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Включвай за по няколко секунди."
-msgstr "Switch on for a few seconds at a time."
+msgstr "Only switch on for a few seconds at a time."
 
 #: MO10:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: MO6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
@@ -3117,7 +3117,7 @@ msgstr "MAGNET"
 #: SO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Резистор 100&nbsp;Ω"
-msgstr "Resistor 100&nbsp;Ω"
+msgstr "100&nbsp;Ω resistor"
 
 #: MO8:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[8]/~0/span[3]
@@ -3127,7 +3127,7 @@ msgstr "Compass"
 #: MO9:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: SO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Не слагай магнити в устата! Глътнати магнити са много опасни — веднага на 112."
-msgstr "Do not put magnets in your mouth! Swallowed magnets are very dangerous: call 112 at once."
+msgstr "Never put magnets in your mouth! Swallowed magnets are extremely dangerous — call 112 (or 999) at once."
 
 #: MO9:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: TR1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
@@ -3186,12 +3186,12 @@ msgstr "<b>Never in a storm!</b> Take the aerial down if you hear thunder."
 #: RA2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: RA3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Антената стои далече от електрически жици и никога не минава над тях. Опъва я възрастен."
-msgstr "The aerial stays far from power lines and never passes over them. An adult puts it up."
+msgstr "Keep the aerial well clear of power lines and never run it over them. An adult must put it up."
 
 #: RA2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: RA3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Земята е метален кол във влажна пръст. Никога контакт, нито газова тръба."
-msgstr "The earth is a metal stake in damp soil. Never a socket, and never a gas pipe."
+msgstr "Use a metal stake in damp soil for the earth connection — never a mains socket or a gas pipe."
 
 #: SE1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: SE2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
@@ -3205,7 +3205,7 @@ msgstr "Electronics&nbsp;/&nbsp;<b>SE · Senses</b>&nbsp;/&nbsp;<b>{ID}</b>"
 #: SE1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: SE4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Транзистор BC547 (NPN)"
-msgstr "Transistor BC547 (NPN)"
+msgstr "BC547 transistor (NPN)"
 
 #: SE1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: SE2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
@@ -3223,8 +3223,8 @@ msgstr "Electronics&nbsp;/&nbsp;<b>SE · Senses</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp
 #: TR2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: TR3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: TR4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
-msgid "Провери крачетата на транзистора в листа му (E, B, C). При различните видове са подредени различно."
-msgstr "Check the legs of the transistor in its data sheet (E, B, C). Different types have them in a different order."
+msgid "Провери крачетата на транзистора (E, B, C) в справочния му лист — при различните модели са подредени различно."
+msgstr "Check the transistor’s pinout (E, B, C) in its datasheet — different models arrange the pins differently."
 
 #: SE1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: SE2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
@@ -3233,7 +3233,7 @@ msgstr "Check the legs of the transistor in its data sheet (E, B, C). Different 
 #: TR2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: TR4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Първо свържи всичко, после батерията. Ако нещо се нагрява, изключи веднага."
-msgstr "Connect everything first, then the battery. If anything gets hot, disconnect at once."
+msgstr "Wire everything up before connecting the battery. If anything gets hot, disconnect immediately."
 
 #: SE1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: TR2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
@@ -3286,17 +3286,17 @@ msgstr "LED"
 #: SE3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "2 × Транзистор BC547 (NPN)"
-msgstr "2 × transistor BC547 (NPN)"
+msgstr "2 × BC547 transistors (NPN)"
 
 #: SE4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[5]/~0/span[3]
 msgid "Термистор NTC 10&nbsp;kΩ"
-msgstr "Thermistor NTC 10&nbsp;kΩ"
+msgstr "10&nbsp;kΩ NTC thermistor"
 
 #: SE4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[6]/~0/span[3]
 msgid "Потенциометър 10&nbsp;kΩ"
-msgstr "Potentiometer 10&nbsp;kΩ"
+msgstr "10&nbsp;kΩ potentiometer"
 
 #: SE5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[6]/~0/span[3]
@@ -3356,7 +3356,7 @@ msgstr "The blinker from TI3"
 #: TI3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: TI4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Първо свържи всичко, после батерията. Обърнат чип се нагрява — изключи веднага."
-msgstr "Connect everything first, then the battery. A chip the wrong way round gets hot: disconnect at once."
+msgstr "Wire everything up before connecting the battery. A chip inserted backwards gets hot — disconnect immediately."
 
 #: SO3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[7]
 #: TI4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[7]
@@ -3367,12 +3367,12 @@ msgstr "KNOB<br>100&nbsp;kΩ"
 #: TI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[6]/~0/span[3]
 msgid "Потенциометър 100&nbsp;kΩ"
-msgstr "Potentiometer 100&nbsp;kΩ"
+msgstr "100&nbsp;kΩ potentiometer"
 
 #: SO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: TI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Още един резистор 10&nbsp;kΩ"
-msgstr "One more resistor 10&nbsp;kΩ"
+msgstr "One more 10&nbsp;kΩ resistor"
 
 #: ST1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: ST2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
@@ -3429,7 +3429,7 @@ msgstr "RESISTOR<br>1&nbsp;kΩ"
 #: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[7]/~0/span[3]
 msgid "Кондензатор 1000&nbsp;µF, 10&nbsp;V или повече"
-msgstr "Capacitor 1000&nbsp;µF, 10&nbsp;V or more"
+msgstr "1000&nbsp;µF capacitor, 10&nbsp;V or higher"
 
 #: TI1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: TI2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
@@ -3441,7 +3441,7 @@ msgstr "Electronics&nbsp;/&nbsp;<b>TI · Time and charge</b>&nbsp;/&nbsp;<b>{ID}
 #: TI1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 #: TI2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Кондензаторът има посока. Дългото краче е „+“. Обърнат, той може да се повреди и да се пръсне."
-msgstr "The capacitor has a direction. The long leg is “+”. The wrong way round, it can be damaged and burst."
+msgstr "This electrolytic capacitor is polarised: the longer leg is “+”. Connected backwards, it can fail and burst."
 
 #: TI1:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: TI2:/article.sheet.back[2]/footer[1]/~0/span[1]
@@ -3467,12 +3467,12 @@ msgstr "Electronics&nbsp;/&nbsp;<b>TR · The transistor</b>&nbsp;/&nbsp;<b>{ID}<
 #: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Транзистор TIP120"
-msgstr "Transistor TIP120"
+msgstr "TIP120 transistor"
 
 #: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[3]/~0/span[3]
 msgid "Диод 1N4001"
-msgstr "Diode 1N4001"
+msgstr "1N4001 diode"
 
 #: TR1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: TR2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
@@ -3498,4 +3498,4 @@ msgstr "Electronics&nbsp;/&nbsp;<b>TR · The transistor</b>&nbsp;/&nbsp;<b>{ID}<
 #: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Транзистор BC547B (NPN)"
-msgstr "Transistor BC547B (NPN)"
+msgstr "BC547B transistor (NPN)"
