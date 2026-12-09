@@ -27,6 +27,7 @@ import hashlib
 import html
 import re
 import sys
+import urllib.parse
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -422,7 +423,7 @@ def build_page(lang, path, T, have=None):
 
     def link(m):                                 # the QR code and the address follow the link of the language
         url = html.unescape(m[1])
-        short = re.sub('^https?://', '', url)
+        short = urllib.parse.unquote(re.sub('^https?://', '', url))        # Z%C3%A9nobe is printed as Zénobe
         return f'<a href="{m[1]}">{qr_html(url)}{m[2]}<span class="url">{html.escape(short).replace("/", "/<wbr>")}</span></a>'
     text = re.sub(r'<a href="([^"]*)"><svg class="qr".*?</svg>(.*?)<span class="url">.*?</span></a>', link, text, flags=re.S)
     text = text.replace('aria-label="QR код"', f'aria-label="{T("QR код")}"')        # the label of the QR code (stories.qr)

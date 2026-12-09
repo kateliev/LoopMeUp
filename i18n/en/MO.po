@@ -8,1739 +8,1739 @@ msgstr ""
 
 #: MO1:/title[1]
 msgid "{ID} · Въртележката"
-msgstr ""
+msgstr "{ID} · The spinner"
 
 #: MO1:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Досега токът правеше светлина. Сега ще направи движение."
-msgstr ""
+msgstr "So far the current made light. Now it will make movement."
 
 #: MO1:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Моторът е като воденично колело: водата минава през него и го завърта."
-msgstr ""
+msgstr "The motor is like a water wheel: the water goes through it and turns it."
 
 #: MO1:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Колкото по-силно тече водата, толкова по-бързо се върти колелото."
-msgstr ""
+msgstr "The harder the water flows, the faster the wheel turns."
 
 #: MO1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Моторът пие повече ток, когато му е по-трудно. Например, ако се върти свободно с 0.2&nbsp;A:"
-msgstr ""
+msgstr "A motor drinks more current when it has a harder job. For example, if it turns freely at 0.2&nbsp;A:"
 
 #: MO1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Батерии с 2000&nbsp;mAh стигат за:"
-msgstr ""
+msgstr "Batteries with 2000&nbsp;mAh last for:"
 
 #: MO1:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
 msgid "2000 / 200 = 10 часа"
-msgstr ""
+msgstr "2000 / 200 = 10 hours"
 
 #: MO1:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Спреният мотор е просто дълга жица. Ако тя е 2&nbsp;Ω:"
-msgstr ""
+msgstr "A stalled motor is just a long wire. If it is 2&nbsp;Ω:"
 
 #: MO1:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
 msgid "Това е над 10 пъти повече. Затова загрява."
-msgstr ""
+msgstr "That is more than 10 times as much. That is why it gets hot."
 
 #: MO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Малък мотор (3–&#8288;6&nbsp;V)"
-msgstr ""
+msgstr "Small motor (3–&#8288;6&nbsp;V)"
 
 #: MO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Мека пластмасова перка"
-msgstr ""
+msgstr "Soft plastic propeller"
 
 #: MO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
 msgid "За опита: крушка и още 1 кабелче"
-msgstr ""
+msgstr "For the experiment: a bulb and 1 more lead"
 
 #: MO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Закрепи мотора за масата с тиксо, така че перката да се върти свободно."
-msgstr ""
+msgstr "Tape the motor to the table so that the propeller can turn freely."
 
 #: MO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Свържи както е на схемата. Дръж ръцете си настрана и затвори ключето."
-msgstr ""
+msgstr "Connect it as in the circuit. Keep your hands away and close the switch."
 
 #: MO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Усети вятъра с длан отпред и отзад, но не до самата перка. От коя страна духа?"
-msgstr ""
+msgstr "Feel the wind with your palm in front and behind, but not right at the propeller. Which side does it blow from?"
 
 #: MO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Отвори ключето. Перката спира ли веднага? Защо продължава още малко?"
-msgstr ""
+msgstr "Open the switch. Does the propeller stop at once? Why does it keep going a little?"
 
 #: MO1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Не спирай перката насила. Спреният мотор пие много ток и се нагрява."
-msgstr ""
+msgstr "Do not stop the propeller by force. A stalled motor drinks a lot of current and gets hot."
 
 #: MO1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Не слагай копчето от EL7 да управлява мотора. То е за малък ток и може да изгори."
-msgstr ""
+msgstr "Do not use the knob from EL7 to control the motor. It is for small currents and can burn out."
 
 #: MO1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Сложи крушката в редица с мотора. По-бавно ли се върти? Свети ли крушката?"
-msgstr ""
+msgstr "Put the bulb in a row with the motor. Does it turn more slowly? Does the bulb light?"
 
 #: MO1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "После махни перката. Какво се промени?"
-msgstr ""
+msgstr "Then take the propeller off. What changed?"
 
 #: MO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MO2</b> Напред и назад&nbsp;· <b>MO8</b> Компасът и жицата<br>"
-msgstr ""
+msgstr "&nbsp; <b>MO2</b> Forwards and backwards&nbsp;· <b>MO8</b> The compass and the wire<br>"
 
 #: MO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; моторът се връща в <b>TR1</b> и <b>MB3</b>"
-msgstr ""
+msgstr "&nbsp; the motor comes back in <b>TR1</b> and <b>MB3</b>"
 
 #: MO1:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>мотор</b> — превръща тока в движение<br>\n      <b>перка</b> — върти се и бута въздуха<br>\n      <b>мощност</b> — колко работа върши токът за секунда (P, във ватове)"
-msgstr ""
+msgstr "<b>motor</b> — turns current into movement<br>\n      <b>propeller</b> — turns and pushes the air<br>\n      <b>power</b> — how much work the current does each second (P, in watts)"
 
 #: MO1:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Лодка с батерии"
-msgstr ""
+msgstr "A boat with batteries"
 
 #: MO1:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "първите мотори и техният проблем"
-msgstr ""
+msgstr "the first motors and their problem"
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1821<small>Лондон</small>"
-msgstr ""
+msgstr "1821<small>London</small>"
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Жица с ток обикаля магнита на Фарадей."
-msgstr ""
+msgstr "A wire carrying current goes round Faraday’s magnet."
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1834<small>Потсдам</small>"
-msgstr ""
+msgstr "1834<small>Potsdam</small>"
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Моторът на Якоби вдига тежест."
-msgstr ""
+msgstr "Jacobi’s motor lifts a weight."
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1837<small>Върмонт, САЩ</small>"
-msgstr ""
+msgstr "1837<small>Vermont, USA</small>"
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Патентът на Дейвънпорт."
-msgstr ""
+msgstr "Davenport’s patent."
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
 msgid "1838<small>Санкт Петербург</small>"
-msgstr ""
+msgstr "1838<small>St Petersburg</small>"
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
 msgid "Електрическа лодка по Нева."
-msgstr ""
+msgstr "An electric boat on the Neva."
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=272984"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Moritz_von_Jacobi"
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Мориц фон Якоби</b>Уикипедия"
-msgstr ""
+msgstr "<b>Moritz von Jacobi</b>Wikipedia"
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "През 1838 г. по река Нева в Санкт Петербург тръгна лодка без платна, гребла и пара. Движеше я електрически мотор."
-msgstr ""
+msgstr "In 1838 a boat set off on the river Neva in St Petersburg with no sails, no oars and no steam. An electric motor drove it."
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Пътят дотам започна в едно мазе. На 3 септември 1821 г. Майкъл Фарадей окачи жица, потопи долния ѝ край в чаша с живак около магнит и пусна ток. Жицата започна да обикаля магнита. Според разказите Фарадей затанцувал около масата. Уредът му не вършеше никаква работа, но показваше главното: от ток може да се получи въртене."
-msgstr ""
+msgstr "The road there began in a basement. On 3 September 1821 Michael Faraday hung up a wire, dipped its lower end in a cup of mercury round a magnet and switched on the current. The wire began to go round the magnet. According to the stories, Faraday danced round the table. His device did no useful work, but it showed the main thing: current can make things turn."
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Следващите години бяха надпревара. Във Върмонт, САЩ, ковачът Томас Дейвънпорт и жена му Емили направиха мотор от подкова, тел и батерия. Разказват, че Емили нарязала копринената си рокля, за да изолират жицата. През 1837 г. получиха патент. Нямаше кой да го купи и семейството се разори."
-msgstr ""
+msgstr "The next years were a race. In Vermont, USA, the blacksmith Thomas Davenport and his wife Emily made a motor from a horseshoe, wire and a battery. It is said that Emily cut up her silk dress to insulate the wire. In 1837 they got a patent. Nobody bought it, and the family was ruined."
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Мориц фон Якоби, инженер от Потсдам, показа през 1834 г. мотор, който наистина вдигаше тежест. Руският цар Николай I даде пари да го изпробва в лодка. Тя беше дълга 8 метра и возеше до четиринайсет души, със скоростта на бърз пешеходец."
-msgstr ""
+msgstr "Moritz von Jacobi, an engineer from Potsdam, showed a motor in 1834 that really lifted a weight. The Russian Tsar Nicholas I gave money to try it in a boat. The boat was 8 metres long and carried up to fourteen people, at the speed of someone walking fast."
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Проблемът не беше в мотора, а в батериите. Те бяха огромни, изпускаха вредни пари и изяждаха цинка си. Цинкът струваше много повече от въглищата за парна машина със същата сила. Моторът трябваше да почака още четирийсет години, докато се появи евтин ток от генератори (MO7)."
-msgstr ""
+msgstr "The problem was not the motor, but the batteries. They were huge, gave off harmful fumes and ate up their zinc. The zinc cost much more than the coal for a steam engine of the same power. The motor had to wait another forty years, until cheap current came from generators (MO7)."
 
 #: MO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Днес в една кола има десетки електрически мотори: за чистачките, стъклата, огледалата. А батериите най-после станаха достатъчно добри, за да движат и самата кола."
-msgstr ""
+msgstr "Today a car has dozens of electric motors: for the wipers, the windows, the mirrors. And batteries have at last become good enough to drive the car itself."
 
 #: MO10:/title[1]
 msgid "{ID} · Реле"
-msgstr ""
+msgstr "{ID} · Relay"
 
 #: MO10:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[4]
 msgid "МАГНИТНО КЛЮЧЕ"
-msgstr ""
+msgstr "MAGNETIC SWITCH"
 
 #: MO10:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[5]
 msgid "НАМОТКА ОКОЛО КЛЮЧЕТО"
-msgstr ""
+msgstr "COIL ROUND THE SWITCH"
 
 #: MO10:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Долната верига прави магнит. Горната има ключе, което слуша магнити."
-msgstr ""
+msgstr "The lower circuit makes a magnet. The upper one has a switch that listens to magnets."
 
 #: MO10:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Натискаш долу, а светва горе. Двете вериги не се допират никъде."
-msgstr ""
+msgstr "You press below, and it lights up above. The two circuits do not touch anywhere."
 
 #: MO10:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Така малка верига може да командва голяма. Първите компютри са били от хиляди релета."
-msgstr ""
+msgstr "So a small circuit can command a big one. The first computers were made of thousands of relays."
 
 #: MO10:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Силата на намотката е навивки по ток:"
-msgstr ""
+msgstr "The strength of the coil is the turns times the current:"
 
 #: MO10:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Магнитното ключе се затваря например при 10–30. Значи имаме запас."
-msgstr ""
+msgstr "The magnetic switch closes, for example, at 10–30. So we have some to spare."
 
 #: MO10:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Ако махнем половината навивки:"
-msgstr ""
+msgstr "If we take away half the turns:"
 
 #: MO10:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
 msgid "Може да работи, а може и не. Зависи от ключето."
-msgstr ""
+msgstr "It may work, and it may not. It depends on the switch."
 
 #: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
 msgid "2 × кутийка 3×AA (4.5&nbsp;V) + батерии"
-msgstr ""
+msgstr "2 × battery box 3×AA (4.5&nbsp;V) + batteries"
 
 #: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Магнитно ключе (рийд) от MO5"
-msgstr ""
+msgstr "Magnetic switch (reed) from MO5"
 
 #: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Сламка, в която то влиза"
-msgstr ""
+msgstr "A drinking straw that it fits into"
 
 #: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "5&nbsp;m лакирана жица 0.3&nbsp;mm"
-msgstr ""
+msgstr "5&nbsp;m enamelled wire 0.3&nbsp;mm"
 
 #: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Крушка (около 0.3&nbsp;A)"
-msgstr ""
+msgstr "Bulb (about 0.3&nbsp;A)"
 
 #: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "Ключе, светодиод, резистор 220&nbsp;Ω"
-msgstr ""
+msgstr "Switch, LED, 220&nbsp;Ω resistor"
 
 #: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
 msgid "8 × кабелче с крокодилче"
-msgstr ""
+msgstr "8 × crocodile clip lead"
 
 #: MO10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Отрежи 3&nbsp;cm сламка. Навий 150 навивки в средата ѝ, върху 2&nbsp;cm, все в една посока. Закрепи с тиксо."
-msgstr ""
+msgstr "Cut 3&nbsp;cm of straw. Wind 150 turns in the middle of it, over 2&nbsp;cm, all in the same direction. Fix them with tape."
 
 #: MO10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Изстържи лака от двата края. Плъзни магнитното ключе в сламката, точно в средата."
-msgstr ""
+msgstr "Scrape the enamel off both ends. Slide the magnetic switch into the straw, right into the middle."
 
 #: MO10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Свържи горната верига. Провери с магнит, че светодиодът светва. После махни магнита."
-msgstr ""
+msgstr "Connect the upper circuit. Check with a magnet that the LED lights. Then take the magnet away."
 
 #: MO10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Свържи долната верига. Предположи и затвори ключето. Чуваш ли тихо „цък“?"
-msgstr ""
+msgstr "Connect the lower circuit. Guess, and close the switch. Can you hear a quiet “click”?"
 
 #: MO10:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Крушката трябва да е в примката с намотката. Без нея намотката пари."
-msgstr ""
+msgstr "The bulb must be in the loop with the coil. Without it the coil gets hot."
 
 #: MO10:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Магнитното ключе е стъклено. Не огъвай крачетата до стъклото."
-msgstr ""
+msgstr "The magnetic switch is made of glass. Do not bend the legs next to the glass."
 
 #: MO10:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[4]
 msgid "През него минава само светодиод с резистор. Никога 230&nbsp;V!"
-msgstr ""
+msgstr "Only an LED with a resistor goes through it. Never 230&nbsp;V!"
 
 #: MO10:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Извади ключето наполовина от сламката. Още ли работи?"
-msgstr ""
+msgstr "Pull the switch halfway out of the straw. Does it still work?"
 
 #: MO10:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Направи го с пластинката и винта от MO4: магнитът я дърпа и веригата се прекъсва. Това е „НЕ“ от LO3."
-msgstr ""
+msgstr "Do it with the strip and the screw from MO4: the magnet pulls the strip and the circuit breaks. That is “NOT” from LO3."
 
 #: MO10:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
 msgid "Две релета, чиито ключета са в редица, са „И“. Защо?"
-msgstr ""
+msgstr "Two relays whose switches are in a row make “AND”. Why?"
 
 #: MO10:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>TR1</b> прави същото без движение&nbsp;· <b>LO3</b>"
-msgstr ""
+msgstr "&nbsp; <b>TR1</b> does the same with no movement&nbsp;· <b>LO3</b>"
 
 #: MO10:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>реле</b> — ключе, което се управлява от друга верига<br>\n      <b>рийд</b> — магнитно ключе в стъклена тръбичка"
-msgstr ""
+msgstr "<b>relay</b> — a switch controlled by another circuit<br>\n      <b>reed</b> — a magnetic switch in a glass tube"
 
 #: MO10:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Компютър в хола"
-msgstr ""
+msgstr "A computer in the living room"
 
 #: MO10:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "Конрад Цузе и 2600 релета"
-msgstr ""
+msgstr "Konrad Zuse and 2600 relays"
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1835<small>Принстън, САЩ</small>"
-msgstr ""
+msgstr "1835<small>Princeton, USA</small>"
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Джоузеф Хенри ползва реле."
-msgstr ""
+msgstr "Joseph Henry uses a relay."
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1938<small>Берлин</small>"
-msgstr ""
+msgstr "1938<small>Berlin</small>"
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Готова е първата машина на Цузе."
-msgstr ""
+msgstr "Zuse’s first machine is ready."
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1941<small>Берлин</small>"
-msgstr ""
+msgstr "1941<small>Berlin</small>"
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Z3 работи с програма."
-msgstr ""
+msgstr "The Z3 works from a program."
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
 msgid "1943<small>Берлин</small>"
-msgstr ""
+msgstr "1943<small>Berlin</small>"
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
 msgid "Бомба унищожава Z3."
-msgstr ""
+msgstr "A bomb destroys the Z3."
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[5]
 msgid "1950<small>Цюрих</small>"
-msgstr ""
+msgstr "1950<small>Zurich</small>"
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[5]
 msgid "Z4 започва работа в университета."
-msgstr ""
+msgstr "The Z4 starts work at the university."
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=749714"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Z3_(computer)"
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Z3</b>Уикипедия"
-msgstr ""
+msgstr "<b>Z3</b>Wikipedia"
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "Първият работещ компютър с програма е сглобен в Берлин по време на война, от човек, който мразеше да смята."
-msgstr ""
+msgstr "The first working computer with a program was put together in Berlin during a war, by a man who hated doing sums."
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Релето се появи през 1835 г., когато Джоузеф Хенри в САЩ накара слаб ток от дълга жица да включва силен ток наблизо. За телеграфа това беше спасение: сигналът, отслабнал по пътя, просто натиска ключ, който пуска нов, силен сигнал."
-msgstr ""
+msgstr "The relay appeared in 1835, when Joseph Henry in the USA made a weak current from a long wire switch on a strong current nearby. For the telegraph this was a lifesaver: a signal that has grown weak on the way simply presses a switch, which sends out a new, strong signal."
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Сто години по-късно младият инженер Конрад Цузе пресмяташе самолетни крила. Едни и същи сметки, страница след страница. „Твърде мързелив съм, за да смятам“, шегуваше се той по-късно. През 1936 г. напусна работа и започна да строи машина в хола на родителите си. Първата беше от метални пластинки, изрязани на ръка, и често засядаше."
-msgstr ""
+msgstr "A hundred years later the young engineer Konrad Zuse was calculating aircraft wings. The same sums, page after page. “I was too lazy to calculate,” he joked later. In 1936 he left his job and began to build a machine in his parents’ living room. The first one was made of metal plates cut by hand, and it often jammed."
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Приятелят му Хелмут Шрайер предложи електричество. Релето има две състояния, отворено и затворено. Точно толкова трябват за двоични числа (BI1). Цузе събра стари релета от телефонни централи. Програмата беше пробита на изхвърлена кинолента."
-msgstr ""
+msgstr "His friend Helmut Schreyer suggested electricity. A relay has two states, open and closed. That is exactly what binary numbers need (BI1). Zuse collected old relays from telephone exchanges. The program was punched on discarded cinema film."
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "На 12 май 1941 г. той показа машината Z3. Тя имаше около 2600 релета, а едно умножение траеше около три секунди. Беше първият в света работещ компютър, управляван от програма. Властите не виждаха полза от него и отказаха пари за по-бърза електронна версия. На 21 декември 1943 г. бомба унищожи Z3."
-msgstr ""
+msgstr "On 12 May 1941 he showed the Z3 machine. It had about 2600 relays, and one multiplication took about three seconds. It was the world’s first working computer controlled by a program. The authorities saw no use in it and refused money for a faster electronic version. On 21 December 1943 a bomb destroyed the Z3."
 
 #: MO10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Цузе успя да спаси следващата си машина, Z4, като я извози от Берлин. През 1950 г. тя заработи в университета в Цюрих. Копие на Z3 днес има в Немския музей в Мюнхен."
-msgstr ""
+msgstr "Zuse managed to save his next machine, the Z4, by taking it out of Berlin. In 1950 it began working at the university in Zurich. A copy of the Z3 is in the Deutsches Museum in Munich today."
 
 #: MO2:/title[1]
 msgid "{ID} · Напред и назад"
-msgstr ""
+msgstr "{ID} · Forwards and backwards"
 
 #: MO2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
 msgid "НАПРЕД"
-msgstr ""
+msgstr "FORWARDS"
 
 #: MO2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[7]
 msgid "НАЗАД"
-msgstr ""
+msgstr "BACKWARDS"
 
 #: MO2:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Ако водата тръгне наобратно, и колелото се завърта наобратно."
-msgstr ""
+msgstr "If the water goes the other way, the wheel turns the other way too."
 
 #: MO2:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "На мотора му е все едно откъде идва токът. Той просто тръгва натам."
-msgstr ""
+msgstr "The motor does not care where the current comes from. It just goes that way."
 
 #: MO2:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Намери разликата между двете схеми. Само едно нещо е обърнато."
-msgstr ""
+msgstr "Find the difference between the two circuits. Only one thing is turned round."
 
 #: MO2:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Посоката на тока се записва със знак. Ако напред е „+“, назад е „−“:"
-msgstr ""
+msgstr "The direction of the current is written with a sign. If forwards is “+”, backwards is “−”:"
 
 #: MO2:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
 msgid "напред: U = +4.5 V"
-msgstr ""
+msgstr "forwards:  U = +4.5 V"
 
 #: MO2:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
 msgid "назад:  U = −4.5 V"
-msgstr ""
+msgstr "backwards: U = −4.5 V"
 
 #: MO2:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "За крушката знакът няма значение, защото мощността е с квадрат:"
-msgstr ""
+msgstr "For the bulb the sign does not matter, because the power has a square:"
 
 #: MO2:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Затова тя свети еднакво и в двете посоки."
-msgstr ""
+msgstr "So it shines the same in both directions."
 
 #: MO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
 msgid "Цветно тиксо"
-msgstr ""
+msgstr "Coloured tape"
 
 #: MO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[8]
 msgid "За опита: още 1 светодиод, 1 резистор и 5 кабелчета"
-msgstr ""
+msgstr "For the experiment: 1 more LED, 1 resistor and 5 leads"
 
 #: MO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Залепи малко цветно тиксо на перката, за да виждаш накъде се върти."
-msgstr ""
+msgstr "Stick a little coloured tape on the propeller so you can see which way it turns."
 
 #: MO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Включи за малко. Накъде се върти? Накъде духа?"
-msgstr ""
+msgstr "Switch it on for a moment. Which way does it turn? Which way does it blow?"
 
 #: MO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Отвори ключето и изчакай перката да спре. Размени двете кабелчета при батерията. Първо предположи какво ще стане, после включи."
-msgstr ""
+msgstr "Open the switch and wait for the propeller to stop. Swap the two leads at the battery. First guess what will happen, then switch on."
 
 #: MO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Направи същата размяна с крушката и със светодиода (той винаги с резистора си). Попълни:"
-msgstr ""
+msgstr "Do the same swap with the bulb and with the LED (always with its resistor). Fill in:"
 
 #: MO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[1]
 msgid "крушка"
-msgstr ""
+msgstr "bulb"
 
 #: MO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[2]
 msgid "светодиод"
-msgstr ""
+msgstr "LED"
 
 #: MO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[3]
 msgid "мотор"
-msgstr ""
+msgstr "motor"
 
 #: MO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Разменяй кабелчетата само при отворено ключе и спряна перка."
-msgstr ""
+msgstr "Swap the leads only with the switch open and the propeller stopped."
 
 #: MO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Не допирай двете щипки при батерията една до друга — това е късо съединение."
-msgstr ""
+msgstr "Do not touch the two clips at the battery together. That is a short circuit."
 
 #: MO2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Направи показалец за посоката. Закачи за двете крачета на мотора два клона, всеки със светодиод и свой резистор 220&nbsp;Ω. Двата светодиода гледат в обратни посоки. Кой свети напред? А назад?"
-msgstr ""
+msgstr "Make a direction indicator. Clip two branches to the two legs of the motor, each with an LED and its own 220&nbsp;Ω resistor. The two LEDs face opposite ways. Which one lights for forwards? And for backwards?"
 
 #: MO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[3]
 msgid "виж пак"
-msgstr ""
+msgstr "see again"
 
 #: MO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>EL3</b> Светлина в една посока"
-msgstr ""
+msgstr "&nbsp; <b>EL3</b> Light one way only"
 
 #: MO2:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>полярност</b> — коя страна е „+“ и коя „−“<br>\n      <b>посока на тока</b> — от „+“ към „−“"
-msgstr ""
+msgstr "<b>polarity</b> — which side is “+” and which is “−”<br>\n      <b>direction of current</b> — from “+” to “−”"
 
 #: MO2:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Трамваят обръща"
-msgstr ""
+msgstr "The tram turns back"
 
 #: MO2:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "моторът тръгва по релсите"
-msgstr ""
+msgstr "the motor takes to the rails"
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1879<small>Берлин</small>"
-msgstr ""
+msgstr "1879<small>Berlin</small>"
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Сименс вози посетители с електрически влак."
-msgstr ""
+msgstr "Siemens gives visitors rides on an electric train."
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1881<small>Лихтерфелде</small>"
-msgstr ""
+msgstr "1881<small>Lichterfelde</small>"
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Първата постоянна електрическа трамвайна линия."
-msgstr ""
+msgstr "The first permanent electric tram line."
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1888<small>Ричмънд, САЩ</small>"
-msgstr ""
+msgstr "1888<small>Richmond, USA</small>"
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Спрейг пуска голяма трамвайна мрежа."
-msgstr ""
+msgstr "Sprague starts a large tram network."
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
 msgid "1901<small>София</small>"
-msgstr ""
+msgstr "1901<small>Sofia</small>"
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
 msgid "Тръгва софийският трамвай."
-msgstr ""
+msgstr "The Sofia tram starts running."
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 msgid "Мост от ключове"
-msgstr ""
+msgstr "A bridge of switches"
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "Днес посоката сменят четири транзистора. Схемата прилича на буквата H и затова се нарича H-мост."
-msgstr ""
+msgstr "Today four transistors change the direction. The circuit looks like the letter H, so it is called an H-bridge."
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=69742"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Trams_in_Sofia"
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Трамваи в София</b>Уикипедия"
-msgstr ""
+msgstr "<b>Trams in Sofia</b>Wikipedia"
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "На 1 януари 1901 г. по улиците на София тръгна електрически трамвай. Градът имаше ток едва от два месеца."
-msgstr ""
+msgstr "On 1 January 1901 an electric tram started running in the streets of Sofia. The city had had electricity for only two months."
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Първият електрически влак беше атракция. През лятото на 1879 г. Вернер фон Сименс построи на изложението в Берлин кръгла линия от 300 метра. Малък локомотив дърпаше три вагончета с пътници, седнали гръб до гръб. За четири месеца се повозиха десетки хиляди души."
-msgstr ""
+msgstr "The first electric train was a fairground ride. In the summer of 1879 Werner von Siemens built a round line of 300 metres at the exhibition in Berlin. A small locomotive pulled three little carriages with passengers sitting back to back. In four months tens of thousands of people had a ride."
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "През 1881 г. Сименс пусна в Лихтерфелде, край Берлин, първата постоянна електрическа трамвайна линия. Токът минаваше по самите релси. Конете, които ги настъпеха, подскачаха, и затова по-късно жицата отиде високо над улицата."
-msgstr ""
+msgstr "In 1881 Siemens opened the first permanent electric tram line in Lichterfelde, near Berlin. The current ran through the rails themselves. Horses that stepped on them jumped, so later the wire went high above the street."
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Трудната част беше управлението. Конят спира, тръгва и завива, когато му кажеш. Моторът знае само едно: върти се, докато има ток. Франк Спрейг, бивш морски офицер, реши това в Ричмънд, САЩ, през 1888 г. Градът беше хълмист, а линията дълга 19 километра. Спрейг окачи моторите до самите колела и даде на ватмана ръчка, която променя колко ток получават."
-msgstr ""
+msgstr "The hard part was control. A horse stops, starts and turns when you tell it to. A motor knows only one thing: it turns as long as there is current. Frank Sprague, a former naval officer, solved this in Richmond, USA, in 1888. The city was hilly and the line was 19 kilometres long. Sprague hung the motors right next to the wheels and gave the driver a handle that changes how much current they get."
 
 #: MO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "А назад? Точно както в твоята карта: разменяш връзките и токът минава наобратно. В моторите на трамвая има намотка и на мястото на магнита. Обърнеш ли тока и в двете, нищо не се променя. Затова превключвателят обръща само едната. Старите трамваи имаха кабина в двата края. На последната спирка ватманът взимаше ръчката и минаваше отзад, което вече беше отпред."
-msgstr ""
+msgstr "And backwards? Just as on your card: you swap the connections and the current goes the other way. The motors of a tram have a coil in the place of the magnet too. If you turn the current round in both, nothing changes. So the switch turns round only one of them. Old trams had a cab at both ends. At the last stop the driver took the handle and walked to the back, which was now the front."
 
 #: MO3:/title[1]
 msgid "{ID} · Електромагнитът"
-msgstr ""
+msgstr "{ID} · The electromagnet"
 
 #: MO3:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Когато токът тече по жица, около нея се появява слаба магнитна сила."
-msgstr ""
+msgstr "When current flows along a wire, a weak magnetic force appears around it."
 
 #: MO3:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Навиеш ли жицата много пъти, силите на всички навивки се събират. Железният пирон ги усилва."
-msgstr ""
+msgstr "Wind the wire many times and the forces of all the turns add up. The iron nail makes them stronger."
 
 #: MO3:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Спреш ли водата, силата изчезва."
-msgstr ""
+msgstr "Stop the water and the force disappears."
 
 #: MO3:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Силата зависи от навивките по тока:"
-msgstr ""
+msgstr "The force depends on the turns times the current:"
 
 #: MO3:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Защо е нужна крушката? 150 навивки са около 3.5&nbsp;m жица. При 0.3&nbsp;mm един метър е 0.24&nbsp;Ω:"
-msgstr ""
+msgstr "Why do we need the bulb? 150 turns are about 3.5&nbsp;m of wire. At 0.3&nbsp;mm one metre is 0.24&nbsp;Ω:"
 
 #: MO3:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Батериите ще дадат по-малко, но пак твърде много."
-msgstr ""
+msgstr "The batteries will give less, but still far too much."
 
 #: MO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Железен пирон (около 8&nbsp;cm)"
-msgstr ""
+msgstr "Iron nail (about 8&nbsp;cm)"
 
 #: MO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "6&nbsp;m лакирана жица 0.3&nbsp;mm"
-msgstr ""
+msgstr "6&nbsp;m enamelled wire 0.3&nbsp;mm"
 
 #: MO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "Шкурка, тиксо, кламери"
-msgstr ""
+msgstr "Sandpaper, sticky tape, paper clips"
 
 #: MO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Остави 15&nbsp;cm свободна жица и навий 150 навивки около пирона, все в една посока. Закрепи ги с тиксо."
-msgstr ""
+msgstr "Leave 15&nbsp;cm of wire free and wind 150 turns round the nail, all in the same direction. Fix them with tape."
 
 #: MO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Остави още 15&nbsp;cm и отрежи. Изстържи лака от двата края с шкурка, докато заблестят."
-msgstr ""
+msgstr "Leave another 15&nbsp;cm and cut. Scrape the enamel off both ends with sandpaper until they shine."
 
 #: MO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Свържи както е на схемата. Затвори ключето — крушката показва, че тече ток."
-msgstr ""
+msgstr "Connect it as in the circuit. Close the switch: the bulb shows that current is flowing."
 
 #: MO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Доближи пирона до кламерите. Колко вдига? Отвори ключето. Падат ли всички?"
-msgstr ""
+msgstr "Bring the nail close to the paper clips. How many does it lift? Open the switch. Do they all fall?"
 
 #: MO3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Крушката трябва да е в примката. Без нея намотката е почти късо съединение и се нагрява силно."
-msgstr ""
+msgstr "The bulb must be in the loop. Without it the coil is almost a short circuit and gets very hot."
 
 #: MO3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Включвай за по няколко секунди. Ако нещо се затопли, спри."
-msgstr ""
+msgstr "Switch on for a few seconds at a time. If anything gets warm, stop."
 
 #: MO3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Пиронът е остър. Стържи жицата върху дъска, не върху пръста си."
-msgstr ""
+msgstr "The nail is sharp. Scrape the wire on a board, not on your finger."
 
 #: MO3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Предположи: колко кламера ще вдигне със 75 навивки? А с 200? Пробвай и запиши."
-msgstr ""
+msgstr "Guess: how many paper clips will it lift with 75 turns? And with 200? Try it and write it down."
 
 #: MO3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Извади пирона и пробвай само с намотката. Колко помага желязото?"
-msgstr ""
+msgstr "Take out the nail and try with the coil only. How much does the iron help?"
 
 #: MO3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
 msgid "Размени „+“ и „−“. Пак ли вдига?"
-msgstr ""
+msgstr "Swap “+” and “−”. Does it still lift?"
 
 #: MO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MO8</b> Компасът и жицата<br>"
-msgstr ""
+msgstr "&nbsp; <b>MO8</b> The compass and the wire<br>"
 
 #: MO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MO4</b> Зумерът&nbsp;· <b>MO5</b> Магнитното ключе&nbsp;· <b>MO9</b><br>"
-msgstr ""
+msgstr "&nbsp; <b>MO4</b> The buzzer&nbsp;· <b>MO5</b> The magnetic switch&nbsp;· <b>MO9</b><br>"
 
 #: MO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; намотката се връща в <b>TR1</b>"
-msgstr ""
+msgstr "&nbsp; the coil comes back in <b>TR1</b>"
 
 #: MO3:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>електромагнит</b> — магнит, който се включва и изключва<br>\n      <b>навивка</b> — една обиколка на жицата<br>\n      <b>намотка</b> — всички навивки заедно"
-msgstr ""
+msgstr "<b>electromagnet</b> — a magnet you can switch on and off<br>\n      <b>turn</b> — one time round with the wire<br>\n      <b>coil</b> — all the turns together"
 
 #: MO3:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Подковата на обущаря"
-msgstr ""
+msgstr "The shoemaker’s horseshoe"
 
 #: MO3:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "как магнитът стана силен"
-msgstr ""
+msgstr "how the magnet became strong"
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Араго забелязва, че жица с ток намагнитва желязо."
-msgstr ""
+msgstr "Arago notices that a wire carrying current magnetises iron."
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1825<small>Лондон</small>"
-msgstr ""
+msgstr "1825<small>London</small>"
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Стърджън показва електромагнита си."
-msgstr ""
+msgstr "Sturgeon shows his electromagnet."
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1831<small>Олбани, САЩ</small>"
-msgstr ""
+msgstr "1831<small>Albany, USA</small>"
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Магнит на Хенри държи над 900&nbsp;kg."
-msgstr ""
+msgstr "A magnet by Henry holds more than 900&nbsp;kg."
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 msgid "Твоята жица"
-msgstr ""
+msgstr "Your wire"
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "Жицата за намотки изглежда гола, но е покрита с тънък лак. Той е коприната на Хенри. Затова краищата се стържат."
-msgstr ""
+msgstr "Wire for coils looks bare, but it is covered with a thin enamel. That is Henry’s silk. That is why the ends are scraped."
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=100568"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Electromagnet"
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Електромагнит</b>Уикипедия"
-msgstr ""
+msgstr "<b>Electromagnet</b>Wikipedia"
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "Уилям Стърджън беше чирак при обущар, после войник. През 1825 г. показа магнит, който може да се изключва."
-msgstr ""
+msgstr "William Sturgeon was a shoemaker’s apprentice, then a soldier. In 1825 he showed a magnet that could be switched off."
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Стърджън се научи сам на физика, докато служеше в артилерията. Знаеше, че навита жица с ток се държи като магнит. Той взе желязна пръчка, огъна я като подкова, лакира я и нави около нея 18 намотки гола медна тел. Пусна ток от една батерия. Парчето желязо, леко колкото две шоколадчета, вдигна четири килограма. Прекъсна тока и тежестта падна."
-msgstr ""
+msgstr "Sturgeon taught himself physics while he served in the artillery. He knew that a coiled wire carrying current behaves like a magnet. He took an iron bar, bent it like a horseshoe, varnished it and wound 18 turns of bare copper wire round it. He switched on the current from one battery. The piece of iron, as light as two chocolate bars, lifted four kilograms. He broke the current and the weight fell."
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Защо само 18 намотки? Защото жицата беше гола. Ако две навивки се допрат, токът минава напряко."
-msgstr ""
+msgstr "Why only 18 turns? Because the wire was bare. If two turns touch, the current takes the short cut."
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "В Олбани, САЩ, учителят Джоузеф Хенри намери решение: уви самата жица с копринени ивици. Сега навивките можеха да са плътно една до друга и на много слоеве. През 1831 г. негов магнит за университета Йейл държеше над 900 килограма с една неголяма батерия."
-msgstr ""
+msgstr "In Albany, USA, the teacher Joseph Henry found the answer: he wrapped the wire itself in strips of silk. Now the turns could lie tightly side by side, in many layers. In 1831 a magnet he made for Yale University held more than 900 kilograms with one modest battery."
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Хенри откри и нещо по-тънко. Една дълга намотка и няколко къси, свързани успоредно, се държат различно. Късите искат много ток, но са най-силни отблизо. Дългата иска повече напор, но работи и през километър жица. От това знание се роди телеграфът (EL9)."
-msgstr ""
+msgstr "Henry discovered something subtler too. One long coil and several short ones connected in parallel behave differently. The short ones want a lot of current, but are strongest close by. The long one wants more push, but works even through a kilometre of wire. From this knowledge the telegraph was born (EL9)."
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Хенри рядко бързаше да публикува и не взимаше патенти за откритията си. Смяташе, че те принадлежат на всички. Днес единицата за индуктивност, тоест колко упорито една намотка се противи на промяната на тока, се нарича хенри."
-msgstr ""
+msgstr "Henry seldom hurried to publish and took no patents for his discoveries. He thought they belonged to everyone. Today the unit of inductance, that is, how stubbornly a coil resists a change in the current, is called the henry."
 
 #: MO4:/title[1]
 msgid "{ID} · Зумерът"
-msgstr ""
+msgstr "{ID} · The buzzer"
 
 #: MO4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[1]
 msgid "ПЛАСТИНКА"
-msgstr ""
+msgstr "STRIP"
 
 #: MO4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[2]
 msgid "ВИНТ"
-msgstr ""
+msgstr "SCREW"
 
 #: MO4:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Магнитът стои точно под пластинката и я дърпа. Тя е мостът в същата примка."
-msgstr ""
+msgstr "The magnet is right under the strip and pulls it. The strip is the bridge in the same loop."
 
 #: MO4:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Мостът се вдига и водата спира. Магнитът пуска, мостът пада и водата пак тръгва."
-msgstr ""
+msgstr "The bridge goes up and the water stops. The magnet lets go, the bridge falls and the water flows again."
 
 #: MO4:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "И така много пъти в секунда. Веригата сама се прекъсва."
-msgstr ""
+msgstr "And so on, many times a second. The circuit breaks itself."
 
 #: MO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Ако пластинката трепти 50 пъти в секунда, честотата е:"
-msgstr ""
+msgstr "If the strip vibrates 50 times a second, the frequency is:"
 
 #: MO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Едно трептене трае:"
-msgstr ""
+msgstr "One vibration lasts:"
 
 #: MO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Ако половината от това време веригата е отворена, крушката получава ток само през другата половина."
-msgstr ""
+msgstr "If the circuit is open for half of this time, the bulb gets current only for the other half."
 
 #: MO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Намотката с пирона и крушката от MO3"
-msgstr ""
+msgstr "The coil with the nail, and the bulb from MO3"
 
 #: MO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Пружинираща стоманена пластинка (от машинка за папка)"
-msgstr ""
+msgstr "Springy steel strip (from a folder clip)"
 
 #: MO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Винт за контакт и дъсчица"
-msgstr ""
+msgstr "Contact screw and a small board"
 
 #: MO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Направи го <b>с възрастен</b>. Провери с магнит дали пластинката се привлича."
-msgstr ""
+msgstr "Do this <b>with an adult</b>. Check with a magnet that the strip is attracted."
 
 #: MO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Закрепи единия ѝ край за дъсчицата. Другият да стои на 1–2&nbsp;mm над главата на пирона."
-msgstr ""
+msgstr "Fix one end of it to the board. The other end should be 1–2&nbsp;mm above the head of the nail."
 
 #: MO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Нагласи винта над пластинката, така че тя леко да опира в него отдолу."
-msgstr ""
+msgstr "Set the screw above the strip so that the strip lightly touches it from below."
 
 #: MO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Свържи и затвори ключето. Ако не бръмчи, мести винта по малко. Нагласява се бавно."
-msgstr ""
+msgstr "Connect and close the switch. If it does not buzz, move the screw a little at a time. Setting it up takes patience."
 
 #: MO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Не пипай пластинката и винта, докато бръмчи. Може леко да те щипне."
-msgstr ""
+msgstr "Do not touch the strip and the screw while it buzzes. It can give you a small nip."
 
 #: MO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "На контакта има малки искрички. Дръж хартията настрана."
-msgstr ""
+msgstr "There are little sparks at the contact. Keep paper away."
 
 #: MO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Ръбовете на пластинката може да са остри."
-msgstr ""
+msgstr "The edges of the strip may be sharp."
 
 #: MO4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Направи свободния край на пластинката по-къс или по-дълъг. Как се променя звукът?"
-msgstr ""
+msgstr "Make the free end of the strip shorter or longer. How does the sound change?"
 
 #: MO4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Гледай крушката. По-слаба ли е, отколкото в MO3? Защо?"
-msgstr ""
+msgstr "Watch the bulb. Is it dimmer than in MO3? Why?"
 
 #: MO4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; „верига, която сама се включва и изключва“ се връща в <b>TI3</b>"
-msgstr ""
+msgstr "&nbsp; “a circuit that switches itself on and off” comes back in <b>TI3</b>"
 
 #: MO4:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>зумер</b> — уред, който бръмчи<br>\n      <b>контакт</b> — място, където два метала се допират<br>\n      <b>честота</b> — брой трептения в секунда (f, в херци)"
-msgstr ""
+msgstr "<b>buzzer</b> — a device that buzzes<br>\n      <b>contact</b> — a place where two metals touch<br>\n      <b>frequency</b> — vibrations per second (f, in hertz)"
 
 #: MO4:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Звънецът, който не спира"
-msgstr ""
+msgstr "The bell that never stops"
 
 #: MO4:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "от чукчето на Вагнер до вратата"
-msgstr ""
+msgstr "from Wagner’s hammer to the front door"
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1839<small>Франкфурт</small>"
-msgstr ""
+msgstr "1839<small>Frankfurt</small>"
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Чукът на Вагнер."
-msgstr ""
+msgstr "Wagner’s hammer."
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1840<small>Оксфорд</small>"
-msgstr ""
+msgstr "1840<small>Oxford</small>"
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Тръгва звънецът, който звъни и днес."
-msgstr ""
+msgstr "The bell that still rings today is set going."
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1850<small>САЩ</small>"
-msgstr ""
+msgstr "1850<small>USA</small>"
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Миранд прави звънец с чукче и чашка."
-msgstr ""
+msgstr "Mirand makes a bell with a hammer and a gong."
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 msgid "Чува ли се?"
-msgstr ""
+msgstr "Can you hear it?"
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "Оксфордският звънец е зад двоен стъклен похлупак. Ударите са толкова слаби, че посетителите не го чуват."
-msgstr ""
+msgstr "The Oxford bell is under a double glass cover. The strokes are so weak that visitors cannot hear it."
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=842008"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Doorbell"
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Звънец за врата</b>Уикипедия"
-msgstr ""
+msgstr "<b>Doorbell</b>Wikipedia"
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "В една витрина в Оксфорд от 1840 г. тихо звъни звънец. Батерията му не е сменяна нито веднъж."
-msgstr ""
+msgstr "In a glass case in Oxford a bell has been ringing quietly since 1840. Its battery has never been changed."
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Никой не знае точно какво има в нея. Предполага се, че са хиляди тънки кръгчета от метално фолио и хартия, залети със сяра. За да се разбере, трябва да се отвори, а тогава опитът ще свърши. Между две звънчета се люлее метално топче от 4 милиметра. То носи толкова малък заряд, че батерията почти не се изразходва."
-msgstr ""
+msgstr "Nobody knows exactly what is inside it. It is thought to be thousands of thin discs of metal foil and paper, sealed in sulphur. To find out, you would have to open it, and then the experiment would end. A metal ball 4 millimetres across swings between two bells. It carries so little charge that the battery is hardly used up."
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Обикновеният електрически звънец работи другояче, както твоят зумер: с електромагнит, който сам си прекъсва тока. Идеята хрумна на няколко души. Немецът Йохан Филип Вагнер от Франкфурт я разработи през 30-те години на XIX век и това устройство още се нарича „Вагнеров чук“. Пластинката се дърпа към магнита, контактът се отваря, магнитът отпуска, пластинката се връща. И пак отначало."
-msgstr ""
+msgstr "An ordinary electric bell works differently, like your buzzer: with an electromagnet that breaks its own current. Several people had the idea. The German Johann Philipp Wagner of Frankfurt developed it in the 1830s, and the device is still called “Wagner’s hammer”. The strip is pulled to the magnet, the contact opens, the magnet lets go, the strip springs back. And again from the start."
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Около 1850 г. Джон Миранд добави към трептящата пластинка чукче и метална чашка. Получи се звънецът, който десетилетия наред викаше учениците в час и будеше хората при пожар."
-msgstr ""
+msgstr "Around 1850 John Mirand added a hammer and a metal gong to the vibrating strip. The result was the bell that for decades called pupils to lessons and woke people when there was a fire."
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Вагнеровият чук имаше и втори живот. Всяко рязко прекъсване на тока в намотка дава висок напор. Сложи ли се до нея втора намотка с хиляди навивки, излизат искри от хиляди волтове. Точно с такива апарати работеха първите радиопредаватели (RA1)."
-msgstr ""
+msgstr "Wagner’s hammer had a second life too. Every sudden break of the current in a coil gives a high push. Put a second coil with thousands of turns next to it, and out come sparks of thousands of volts. The first radio transmitters worked with exactly such devices (RA1)."
 
 #: MO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Затова и в твоята карта на контакта прескачат искрички. Те са малки, но идват от същото явление."
-msgstr ""
+msgstr "That is why little sparks jump at the contact on your card too. They are small, but they come from the same thing."
 
 #: MO5:/title[1]
 msgid "{ID} · Магнитното ключе"
-msgstr ""
+msgstr "{ID} · The magnetic switch"
 
 #: MO5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
 msgid "МАГНИТНО<br>КЛЮЧЕ"
-msgstr ""
+msgstr "MAGNETIC<br>SWITCH"
 
 #: MO5:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "В стъклената тръбичка има две тънки железни езичета, които почти се допират."
-msgstr ""
+msgstr "In the little glass tube there are two thin iron reeds that almost touch."
 
 #: MO5:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Магнитът ги кара да се залепят едно за друго и мостът се спуска."
-msgstr ""
+msgstr "The magnet makes them stick to each other, and the bridge comes down."
 
 #: MO5:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Махнеш ли магнита, те сами се разделят."
-msgstr ""
+msgstr "Take the magnet away and they come apart by themselves."
 
 #: MO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Токът е същият като в EL3:"
-msgstr ""
+msgstr "The current is the same as in EL3:"
 
 #: MO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Малките ключета издържат например до 500&nbsp;mA. Запасът е голям:"
-msgstr ""
+msgstr "Small switches can take, for example, up to 500&nbsp;mA. That leaves plenty to spare:"
 
 #: MO5:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
 msgid "500 / 11 ≈ 45 пъти"
-msgstr ""
+msgstr "500 / 11 ≈ 45 times"
 
 #: MO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Но спрян мотор (MO1) пие около 2300&nbsp;mA. Това е над 4 пъти повече от позволеното."
-msgstr ""
+msgstr "But a stalled motor (MO1) drinks about 2300&nbsp;mA. That is more than 4 times the limit."
 
 #: MO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Магнитно ключе (рийд, нормално отворено)"
-msgstr ""
+msgstr "Magnetic switch (reed, normally open)"
 
 #: MO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Един голям магнит"
-msgstr ""
+msgstr "One big magnet"
 
 #: MO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Разгледай ключето отблизо. Виждаш ли двете езичета и дупката между тях?"
-msgstr ""
+msgstr "Look at the switch closely. Can you see the two reeds and the gap between them?"
 
 #: MO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Свържи както е на схемата. Светодиодът е тъмен."
-msgstr ""
+msgstr "Connect it as in the circuit. The LED is dark."
 
 #: MO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Доближавай магнита бавно. На колко сантиметра светва? Отдалечавай го. На колко угасва?"
-msgstr ""
+msgstr "Bring the magnet slowly closer. At how many centimetres does it light? Move it away. At how many does it go out?"
 
 #: MO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Предположи: ще работи ли през хартия? През дърво? През капачка от буркан? Пробвай."
-msgstr ""
+msgstr "Guess: will it work through paper? Through wood? Through a jar lid? Try it."
 
 #: MO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "<b>Не слагай магнити в устата!</b> Глътнати магнити са много опасни — веднага на 112. Пази ги от малки деца."
-msgstr ""
+msgstr "<b>Do not put magnets in your mouth!</b> Swallowed magnets are very dangerous: call 112 at once. Keep them away from small children."
 
 #: MO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Ключето е стъклено. Не огъвай крачетата до самото стъкло."
-msgstr ""
+msgstr "The switch is made of glass. Do not bend the legs right next to the glass."
 
 #: MO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Само за светодиод с резистор. Мотор или крушка може да залепят езичетата завинаги."
-msgstr ""
+msgstr "Only for an LED with a resistor. A motor or a bulb can weld the reeds together for ever."
 
 #: MO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[4]
 msgid "Дръж магнита далече от банкови карти, сърдечни стимулатори и слухови апарати."
-msgstr ""
+msgstr "Keep the magnet away from bank cards, pacemakers and hearing aids."
 
 #: MO5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Направи аларма за кутия: ключето е в кутията, магнитът е на капака. Кога свети — при отворен или при затворен капак?"
-msgstr ""
+msgstr "Make an alarm for a box: the switch is in the box, the magnet is on the lid. When does it light: with the lid open or closed?"
 
 #: MO5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Може ли електромагнитът от MO3 да включи ключето? Ако успееш, едната верига управлява другата, без да се допират. Това е реле."
-msgstr ""
+msgstr "Can the electromagnet from MO3 switch the switch on? If you manage it, one circuit controls the other without touching. That is a relay."
 
 #: MO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MO10</b> Реле<br>"
-msgstr ""
+msgstr "&nbsp; <b>MO10</b> Relay<br>"
 
 #: MO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; „ключе без допиране“ подготвя датчиците в <b>SE</b>"
-msgstr ""
+msgstr "&nbsp; “a switch with no touching” prepares the sensors in <b>SE</b>"
 
 #: MO5:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>магнитно ключе (рийд)</b> — затваря се от магнит<br>\n      <b>нормално отворено</b> — без магнит мостът е вдигнат<br>\n      <b>реле</b> — ключе, което се управлява от друга верига"
-msgstr ""
+msgstr "<b>magnetic switch (reed)</b> — closed by a magnet<br>\n      <b>normally open</b> — without a magnet the bridge is up<br>\n      <b>relay</b> — a switch controlled by another circuit"
 
 #: MO5:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Ключето в стъкло"
-msgstr ""
+msgstr "The switch in glass"
 
 #: MO5:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "два езика, един магнит и много телефони"
-msgstr ""
+msgstr "two reeds, one magnet and many telephones"
 
 #: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1922<small>Петроград</small>"
-msgstr ""
+msgstr "1922<small>Petrograd</small>"
 
 #: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Коваленков описва магнитно управляван контакт."
-msgstr ""
+msgstr "Kovalenkov describes a contact controlled by a magnet."
 
 #: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1936<small>Ню Йорк</small>"
-msgstr ""
+msgstr "1936<small>New York</small>"
 
 #: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Елууд го затваря в стъклена тръбичка."
-msgstr ""
+msgstr "Ellwood seals it in a glass tube."
 
 #: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "70-те<small>цял свят</small>"
-msgstr ""
+msgstr "1970s<small>the whole world</small>"
 
 #: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Милиони такива ключета свързват телефони."
-msgstr ""
+msgstr "Millions of such switches connect telephones."
 
 #: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=133947"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Reed_switch"
 
 #: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Лаборатории „Бел“</b>Уикипедия"
-msgstr ""
+msgstr "<b>Reed switch</b>Wikipedia"
 
 #: MO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "Най-лошият враг на всяко ключе е прахът. През 1936 г. Уолтър Елууд го затвори в стъкло и го включи с магнит."
-msgstr ""
+msgstr "The worst enemy of every switch is dust. In 1936 Walter Ellwood sealed the switch in glass and worked it with a magnet."
 
 #: MO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Телефонните централи по онова време бяха пълни с открити контакти, които се движеха милиони пъти. Прахът, влагата и искрите ги разваляха и цели екипи ги чистеха с четчици. В лабораториите „Бел“ в Ню Йорк Елууд взе две тънки пластинки от желязо и никел, постави ги в стъклена тръбичка и я запълни с газ, в който металът не ръждясва. Никакъв прах, никакво докосване."
-msgstr ""
+msgstr "Telephone exchanges at that time were full of open contacts that moved millions of times. Dust, damp and sparks spoiled them, and whole teams cleaned them with little brushes. At Bell Labs in New York, Ellwood took two thin strips of iron and nickel, put them in a little glass tube and filled it with a gas in which metal does not rust. No dust, no touching."
 
 #: MO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Самият принцип беше описан и по-рано: през 1922 г. професор Валентин Коваленков в Петроград предложи ключе, което се затваря от магнитно поле. Но Елууд го превърна в нещо, което може да се произвежда и да работи с години."
-msgstr ""
+msgstr "The principle itself had been described earlier: in 1922 Professor Valentin Kovalenkov in Petrograd proposed a switch that is closed by a magnetic field. But Ellwood turned it into something that could be mass-produced and work for years."
 
 #: MO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Нарече се <i>reed</i>, тръстика, защото пластинките приличат на езичетата в духовите инструменти. Увиеш ли около стъкълцето намотка, получаваш реле (MO10). През 70-те и 80-те години в телефонните централи работеха милиони такива."
-msgstr ""
+msgstr "It was called a <i>reed</i> switch, because the strips look like the reeds in wind instruments. Wind a coil round the little glass tube and you get a relay (MO10). In the 1970s and 1980s millions of them worked in telephone exchanges."
 
 #: MO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Виж колко е просто. Магнитът превръща двете езичета в малки магнити. Срещнатите им краища стават северен и южен и се привличат. Махнеш ли го, те забравят, защото материалът е подбран да не остава намагнитен."
-msgstr ""
+msgstr "See how simple it is. The magnet turns the two reeds into little magnets. Their facing ends become north and south and attract each other. Take the magnet away and they forget, because the material is chosen so that it does not stay magnetised."
 
 #: MO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Днес тези ключета са в алармите на вратите, в броячите на велосипедите, в някои лаптопи, които заспиват при затваряне. Имаше ги и в ранни електронни сърдечни стимулатори: лекарят доближава магнит отвън и превключва уреда, без да реже."
-msgstr ""
+msgstr "Today these switches are in door alarms, in bicycle speedometers and in some laptops that go to sleep when you close them. They were also in early electronic pacemakers: the doctor brings a magnet close from outside and switches the device over without cutting."
 
 #: MO6:/title[1]
 msgid "{ID} · Динамо"
-msgstr ""
+msgstr "{ID} · Dynamo"
 
 #: MO6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
 msgid "ДВА СВЕТОДИОДА"
-msgstr ""
+msgstr "TWO LEDS"
 
 #: MO6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
 msgid "НАМОТКА с въртящ се магнит"
-msgstr ""
+msgstr "COIL with a turning magnet"
 
 #: MO6:/article.sheet[1]/section.circuit[1]/div.netlist[2]
 msgid "COIL → LED1 → COIL;&ensp;LED2 е успоредно на LED1, но обърнат"
-msgstr ""
+msgstr "COIL → LED1 → COIL;&ensp;LED2 is in parallel with LED1, but turned round"
 
 #: MO6:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "В MO3 токът правеше магнит. Тук е обратното: движещ се магнит прави ток."
-msgstr ""
+msgstr "In MO3 the current made a magnet. Here it is the other way round: a moving magnet makes current."
 
 #: MO6:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Магнитът бута водата в жицата ту натам, ту насам. Затова светодиодите са два: всеки свети в своята посока."
-msgstr ""
+msgstr "The magnet pushes the water in the wire this way and that way. That is why there are two LEDs: each lights for its own direction."
 
 #: MO6:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Няма батерия. Батерията си ти."
-msgstr ""
+msgstr "There is no battery. You are the battery."
 
 #: MO6:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Напрежението зависи от навивките, от силата на магнита и от скоростта:"
-msgstr ""
+msgstr "The voltage depends on the turns, on the strength of the magnet and on the speed:"
 
 #: MO6:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
 msgid "U ~ N × B × S × обороти"
-msgstr ""
+msgstr "U ~ N × B × S × speed"
 
 #: MO6:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Два пъти по-бързо значи два пъти по-голямо напрежение."
-msgstr ""
+msgstr "Twice as fast means twice the voltage."
 
 #: MO6:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Светодиодът пали чак при около 1.8&nbsp;V. Затова бавното въртене не свети."
-msgstr ""
+msgstr "The LED comes on only at about 1.8&nbsp;V. So slow turning gives no light."
 
 #: MO6:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
 msgid "Токът, който сменя посоката си, се нарича променлив."
-msgstr ""
+msgstr "A current that changes direction is called alternating."
 
 #: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
 msgid "60&nbsp;m лакирана жица 0.25&nbsp;mm"
-msgstr ""
+msgstr "60&nbsp;m enamelled wire 0.25&nbsp;mm"
 
 #: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "4 еднакви силни магнита (около 2×5&nbsp;cm)"
-msgstr ""
+msgstr "4 identical strong magnets (about 2×5&nbsp;cm)"
 
 #: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Картонена кутийка 8×8×3&nbsp;cm без дъно и капак"
-msgstr ""
+msgstr "Small cardboard box 8×8×3&nbsp;cm with no bottom and no lid"
 
 #: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Дълъг пирон"
-msgstr ""
+msgstr "Long nail"
 
 #: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "2 × червен светодиод (ярки)"
-msgstr ""
+msgstr "2 × red LED (bright)"
 
 #: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "Шкурка, здраво тиксо"
-msgstr ""
+msgstr "Sandpaper, strong sticky tape"
 
 #: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
 msgid "Ръчна бормашина (с възрастен)"
-msgstr ""
+msgstr "Hand drill (with an adult)"
 
 #: MO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Направи го <b>с възрастен</b>. Пробий кутийката с пирона през средата на двете широки страни. Магнитите трябва да се въртят вътре, без да закачат."
-msgstr ""
+msgstr "Do this <b>with an adult</b>. Push the nail through the box, through the middle of the two wide sides. The magnets must turn inside without catching."
 
 #: MO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Остави 20&nbsp;cm жица и навий останалата около кутийката, от двете страни на пирона: около 250 навивки, все в една посока. Изстържи краищата."
-msgstr ""
+msgstr "Leave 20&nbsp;cm of wire and wind the rest round the box, on both sides of the nail: about 250 turns, all in the same direction. Scrape the ends."
 
 #: MO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Закрепи магнитите здраво за пирона: два отпред и два отзад, така че да се привличат през него."
-msgstr ""
+msgstr "Fix the magnets firmly to the nail: two in front and two behind, so that they attract each other through it."
 
 #: MO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Свържи двата светодиода успоредно, един срещу друг, и ги закачи за жицата. Завърти пирона с пръсти, после с бормашината."
-msgstr ""
+msgstr "Connect the two LEDs in parallel, facing opposite ways, and clip them to the wire. Turn the nail with your fingers, then with the drill."
 
 #: MO6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "<b>Не слагай магнити в устата!</b> Глътнати магнити са много опасни — веднага на 112."
-msgstr ""
+msgstr "<b>Do not put magnets in your mouth!</b> Swallowed magnets are very dangerous: call 112 at once."
 
 #: MO6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Силните магнити щипят. Дръж пръстите си встрани, когато се събират."
-msgstr ""
+msgstr "Strong magnets pinch. Keep your fingers out of the way when they come together."
 
 #: MO6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Провери, че магнитите са здраво закрепени. Носи очила и започни бавно."
-msgstr ""
+msgstr "Check that the magnets are firmly fixed. Wear glasses and start slowly."
 
 #: MO6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Измери с мултиметър (променливо напрежение, AC). Колко волта правиш с пръсти?"
-msgstr ""
+msgstr "Measure with a multimeter (alternating voltage, AC). How many volts do you make with your fingers?"
 
 #: MO6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Върти на тъмно и движи динамото встрани. Виждаш ли как светодиодите се редуват?"
-msgstr ""
+msgstr "Turn it in the dark and move the dynamo sideways. Can you see the LEDs take turns?"
 
 #: MO6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
 msgid "Съедини двата края на намотката. По-трудно ли се върти? Защо?"
-msgstr ""
+msgstr "Join the two ends of the coil. Is it harder to turn? Why?"
 
 #: MO6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MO7</b> Моторът наобратно"
-msgstr ""
+msgstr "&nbsp; <b>MO7</b> The motor in reverse"
 
 #: MO6:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>динамо (генератор)</b> — превръща движението в ток<br>\n      <b>променлив ток</b> — тече ту натам, ту насам"
-msgstr ""
+msgstr "<b>dynamo (generator)</b> — turns movement into current<br>\n      <b>alternating current</b> — flows this way, then that way"
 
 #: MO6:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Чиракът на книговезеца"
-msgstr ""
+msgstr "The bookbinder’s apprentice"
 
 #: MO6:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "Фарадей и токът от магнит"
-msgstr ""
+msgstr "Faraday and current from a magnet"
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1813<small>Лондон</small>"
-msgstr ""
+msgstr "1813<small>London</small>"
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Фарадей започва като помощник на Дейви."
-msgstr ""
+msgstr "Faraday starts as Davy’s assistant."
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1831<small>Лондон</small>"
-msgstr ""
+msgstr "1831<small>London</small>"
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Открива електромагнитната индукция."
-msgstr ""
+msgstr "He discovers electromagnetic induction."
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1832<small>Париж</small>"
-msgstr ""
+msgstr "1832<small>Paris</small>"
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Иполит Пикси прави генератор с ръчка."
-msgstr ""
+msgstr "Hippolyte Pixii makes a generator with a crank."
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 msgid "Защо два светодиода"
-msgstr ""
+msgstr "Why two LEDs"
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "Фарадей видя стрелката да трепва ту наляво, ту надясно. Твоите два светодиода показват същото: всеки свети за едната посока."
-msgstr ""
+msgstr "Faraday saw the needle twitch now left, now right. Your two LEDs show the same: each lights for one direction."
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=112679"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Michael_Faraday"
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Майкъл Фарадей</b>Уикипедия"
-msgstr ""
+msgstr "<b>Michael Faraday</b>Wikipedia"
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "Майкъл Фарадей почти не беше ходил на училище. Научи физика от книгите, които подвързваше."
-msgstr ""
+msgstr "Michael Faraday hardly went to school. He learnt physics from the books he bound."
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Син на беден ковач, на 14 години той стана чирак при книговезец в Лондон. Четеше всичко, което минаваше през ръцете му. Клиент му подари билети за лекциите на прочутия Хъмфри Дейви. Фарадей си води подробни записки, подвърза ги и ги изпрати на Дейви с молба за работа. През 1813 г. го взеха за помощник в лабораторията."
-msgstr ""
+msgstr "The son of a poor blacksmith, at 14 he became apprentice to a bookbinder in London. He read everything that passed through his hands. A customer gave him tickets to the lectures of the famous Humphry Davy. Faraday took detailed notes, bound them and sent them to Davy, asking for a job. In 1813 he was taken on as an assistant in the laboratory."
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "След 1820 г. всички знаеха, че токът прави магнетизъм. Фарадей беше сигурен, че трябва да става и обратното. Опитваше с години и не успяваше: слагаше магнит до жица, а стрелката на уреда стоеше на нула."
-msgstr ""
+msgstr "After 1820 everyone knew that current makes magnetism. Faraday was sure the opposite must happen too. He tried for years and failed: he put a magnet next to a wire, and the needle of the meter stayed at zero."
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "На 29 август 1831 г. той нави две намотки върху железен пръстен. Пусна ток в първата. Стрелката на втората трепна и се върна. Изключи тока и тя трепна на другата страна. Ето каква била тайната: магнитът сам по себе си не прави нищо. Ток се появява само докато магнетизмът се <b>променя</b>. След седмици Фарадей получи ток просто като пъхна магнит в намотка и го извади."
-msgstr ""
+msgstr "On 29 August 1831 he wound two coils on an iron ring. He switched on the current in the first. The needle of the second twitched and went back. He switched off the current and it twitched the other way. So that was the secret: a magnet on its own does nothing. Current appears only while the magnetism is <b>changing</b>. Weeks later Faraday got current simply by pushing a magnet into a coil and pulling it out."
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Почти целият ток в контактите по света се прави така: нещо върти магнит край намотка или намотка край магнит. Водата, вятърът, парата само бутат."
-msgstr ""
+msgstr "Almost all the current in the sockets of the world is made this way: something turns a magnet past a coil or a coil past a magnet. The water, the wind, the steam only push."
 
 #: MO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Предложиха му рицарско звание. Той отказа, защото искал да остане просто „мистър Фарадей“ докрай."
-msgstr ""
+msgstr "He was offered a knighthood. He refused, because he wanted to stay plain “Mr Faraday” to the end."
 
 #: MO7:/title[1]
 msgid "{ID} · Моторът наобратно"
-msgstr ""
+msgstr "{ID} · The motor in reverse"
 
 #: MO7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[2]
 msgid "ТРЪБИЧКА"
-msgstr ""
+msgstr "TUBE"
 
 #: MO7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
 msgid "ДИНАМО"
-msgstr ""
+msgstr "DYNAMO"
 
 #: MO7:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Моторът и динамото са едно и също нещо."
-msgstr ""
+msgstr "The motor and the dynamo are one and the same thing."
 
 #: MO7:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Пуснеш ли ток, моторът се върти. Завъртиш ли го, той пуска ток."
-msgstr ""
+msgstr "Put current in and the motor turns. Turn it and it gives out current."
 
 #: MO7:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Тук първият мотор върти втория. Вторият пали светодиода, без да е свързан с батерията."
-msgstr ""
+msgstr "Here the first motor turns the second. The second lights the LED without being connected to the battery."
 
 #: MO7:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Нищо не е безплатно. Ако първият мотор взима 0.5&nbsp;A:"
-msgstr ""
+msgstr "Nothing is free. If the first motor takes 0.5&nbsp;A:"
 
 #: MO7:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "А светодиодът получава например 3&nbsp;V и 10&nbsp;mA:"
-msgstr ""
+msgstr "And the LED gets, for example, 3&nbsp;V and 10&nbsp;mA:"
 
 #: MO7:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Останалото отива в топлина, триене и шум. Затова няма вечен двигател."
-msgstr ""
+msgstr "The rest goes into heat, friction and noise. That is why there is no perpetual motion machine."
 
 #: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "2 еднакви мотора (3–6&nbsp;V)"
-msgstr ""
+msgstr "2 identical motors (3–6&nbsp;V)"
 
 #: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Мека тръбичка, която стяга двете оси"
-msgstr ""
+msgstr "A soft tube that grips both shafts"
 
 #: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Червен светодиод"
-msgstr ""
+msgstr "Red LED"
 
 #: MO7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Закрепи двата мотора за масата един срещу друг. Съедини осите им с тръбичката."
-msgstr ""
+msgstr "Fix the two motors to the table facing each other. Join their shafts with the tube."
 
 #: MO7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Свържи първия с батерията и ключето, а втория с резистора и светодиода."
-msgstr ""
+msgstr "Connect the first one to the battery and the switch, and the second one to the resistor and the LED."
 
 #: MO7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Предположи: ще светне ли? Затвори ключето."
-msgstr ""
+msgstr "Guess: will it light? Close the switch."
 
 #: MO7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Не свети? Обърни светодиода. Защо посоката има значение?"
-msgstr ""
+msgstr "Not lit? Turn the LED round. Why does the direction matter?"
 
 #: MO7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Пръстите и косата — далече от въртящите се части."
-msgstr ""
+msgstr "Fingers and hair away from the turning parts."
 
 #: MO7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Батерията се свързва само с първия мотор."
-msgstr ""
+msgstr "The battery is connected only to the first motor."
 
 #: MO7:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Махни тръбичката и завърти втория мотор с пръсти. Какво показва мултиметърът?"
-msgstr ""
+msgstr "Take off the tube and turn the second motor with your fingers. What does the multimeter show?"
 
 #: MO7:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Сложи перка на динамото и духай със сешоар на студено. Имаш вятърна централа."
-msgstr ""
+msgstr "Put a propeller on the dynamo and blow on it with a hairdryer on cold. You have a wind power station."
 
 #: MO7:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
 msgid "Закачи още светодиоди. Забавя ли се първият мотор?"
-msgstr ""
+msgstr "Clip on more LEDs. Does the first motor slow down?"
 
 #: MO7:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MO1</b> Въртележката&nbsp;· <b>MO6</b> Динамо"
-msgstr ""
+msgstr "&nbsp; <b>MO1</b> The spinner&nbsp;· <b>MO6</b> Dynamo"
 
 #: MO7:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>коефициент на полезно действие</b> — каква част от енергията стига до целта"
-msgstr ""
+msgstr "<b>efficiency</b> — what part of the energy gets where it should"
 
 #: MO7:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Грешно свързаният кабел"
-msgstr ""
+msgstr "The wrongly connected cable"
 
 #: MO7:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "как Виена откри, че динамото е мотор"
-msgstr ""
+msgstr "how Vienna found out that a dynamo is a motor"
 
 #: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1871<small>Париж</small>"
-msgstr ""
+msgstr "1871<small>Paris</small>"
 
 #: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Грам представя своето динамо."
-msgstr ""
+msgstr "Gramme presents his dynamo."
 
 #: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1873<small>Виена</small>"
-msgstr ""
+msgstr "1873<small>Vienna</small>"
 
 #: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Динамото се оказва и мотор."
-msgstr ""
+msgstr "The dynamo turns out to be a motor too."
 
 #: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1891<small>Лауфен – Франкфурт</small>"
-msgstr ""
+msgstr "1891<small>Lauffen – Frankfurt</small>"
 
 #: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Ток от река стига на 175 километра."
-msgstr ""
+msgstr "Current from a river travels 175 kilometres."
 
 #: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=501417"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Z%C3%A9nobe_Gramme"
 
 #: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Зеноб Грам</b>Уикипедия"
-msgstr ""
+msgstr "<b>Zénobe Gramme</b>Wikipedia"
 
 #: MO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "През 1873 г. на изложението във Виена една машина се завъртя сама. Била свързана, без никой да го е искал, с друга."
-msgstr ""
+msgstr "In 1873, at the exhibition in Vienna, a machine started to turn by itself. Without anyone meaning to, it had been connected to another one."
 
 #: MO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Зеноб Грам беше белгийски дърводелец, който едва пишеше правилно, но имаше златни ръце. В Париж работеше за фирма, която правеше електрически машини. През 1871 г. той представи динамо, което даваше почти равен ток, без силните подскоци на по-старите генератори. С него фирмите започнаха да захранват дъгови лампи и вани за посребряване."
-msgstr ""
+msgstr "Zénobe Gramme was a Belgian carpenter who could hardly spell, but had golden hands. In Paris he worked for a company that made electrical machines. In 1871 he presented a dynamo that gave an almost even current, without the big jumps of the older generators. With it, companies began to power arc lamps and silver-plating baths."
 
 #: MO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Във Виена съдружникът му Иполит Фонтен подготвяше щанда. Едната машина се въртеше от двигател и правеше ток. Според най-разпространения разказ работник свързал погрешка краищата на втора машина, която стояла неподвижно, към първата. Втората започнала да се върти."
-msgstr ""
+msgstr "In Vienna his partner Hippolyte Fontaine was setting up the stand. One machine was turned by an engine and made current. According to the best-known story, a worker by mistake connected the ends of a second machine, which stood still, to the first one. The second one began to turn."
 
 #: MO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Фонтен веднага разбра какво вижда. Сложи между двете машини около километър кабел, закачи втората за помпа и направи малък водопад. Силата се правеше на едно място, а работеше на друго. Дотогава фабриката трябваше да е до реката или до собствената си парна машина."
-msgstr ""
+msgstr "Fontaine understood at once what he was seeing. He put about a kilometre of cable between the two machines, hooked the second one to a pump and made a little waterfall. The power was made in one place and did work in another. Until then a factory had to stand by the river or next to its own steam engine."
 
 #: MO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Че двете машини са едно и също, отделни учени бяха забелязали и преди. Но чак Виена го показа пред публика с машини, които можеха да се купят. Оттам започна електрическият двигател като индустрия."
-msgstr ""
+msgstr "A few scientists had noticed before that the two machines are the same. But Vienna was the first to show it to the public, with machines you could buy. That was the start of the electric motor as an industry."
 
 #: MO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Днес електромобилът прави и двете неща. Когато ускорява, машината му е мотор. Когато спира, колелата въртят същата машина, тя става динамо и връща ток в батерията."
-msgstr ""
+msgstr "Today an electric car does both. When it speeds up, its machine is a motor. When it brakes, the wheels turn the same machine, it becomes a dynamo and puts current back into the battery."
 
 #: MO8:/title[1]
 msgid "{ID} · Компасът и жицата"
-msgstr ""
+msgstr "{ID} · The compass and the wire"
 
 #: MO8:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
 msgid "КОМПАС<br>ПОД ЖИЦАТА"
-msgstr ""
+msgstr "COMPASS<br>UNDER THE WIRE"
 
 #: MO8:/article.sheet[1]/section.circuit[1]/div.netlist[2]
 msgid "BAT.+ → SW → LAMP → WIRE (над компаса) → BAT.−"
-msgstr ""
+msgstr "BAT.+ → SW → LAMP → WIRE (over the compass) → BAT.−"
 
 #: MO8:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Преди 200 години учителят Ханс Оерстед забелязал нещо странно: до жица с ток стрелката на компаса мърда."
-msgstr ""
+msgstr "200 years ago the teacher Hans Ørsted noticed something strange: next to a wire carrying current, the compass needle moves."
 
 #: MO8:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Значи токът прави магнит. Жицата не е желязна, но докато водата тече, около нея има магнитна сила."
-msgstr ""
+msgstr "So current makes a magnet. The wire is not iron, but while the water flows, there is a magnetic force around it."
 
 #: MO8:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Спреш ли тока, стрелката пак сочи север."
-msgstr ""
+msgstr "Stop the current and the needle points north again."
 
 #: MO8:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Силата на полето до права жица, в микротесла (µT), ако r е в метри:"
-msgstr ""
+msgstr "The strength of the field next to a straight wire, in microtesla (µT), if r is in metres:"
 
 #: MO8:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "При 0.3&nbsp;A и 1&nbsp;cm:"
-msgstr ""
+msgstr "At 0.3&nbsp;A and 1&nbsp;cm:"
 
 #: MO8:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Земята дърпа стрелката към север с около 24&nbsp;µT. Ъгълът е:"
-msgstr ""
+msgstr "The Earth pulls the needle north with about 24&nbsp;µT. The angle is:"
 
 #: MO8:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
 msgid "С 5 навивки полето е поне 5 пъти по-силно:"
-msgstr ""
+msgstr "With 5 turns the field is at least 5 times stronger:"
 
 #: MO8:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "1&nbsp;m изолирана жица"
-msgstr ""
+msgstr "1&nbsp;m insulated wire"
 
 #: MO8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Сложи компаса на масата, далече от магнити, батерии и желязо. Изчакай стрелката да спре."
-msgstr ""
+msgstr "Put the compass on the table, away from magnets, batteries and iron. Wait for the needle to stop."
 
 #: MO8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Опъни жицата точно над стрелката, в същата посока (север — юг)."
-msgstr ""
+msgstr "Stretch the wire right over the needle, in the same direction (north–south)."
 
 #: MO8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Предположи: накъде ще мръдне стрелката? Затвори ключето за няколко секунди."
-msgstr ""
+msgstr "Guess: which way will the needle move? Close the switch for a few seconds."
 
 #: MO8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Размени „+“ и „−“. Накъде мърда сега?"
-msgstr ""
+msgstr "Swap “+” and “−”. Which way does it move now?"
 
 #: MO8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
 msgid "Увий жицата 5 пъти около компаса, пак север — юг. Колко повече мърда?"
-msgstr ""
+msgstr "Wrap the wire 5 times round the compass, north–south again. How much more does it move?"
 
 #: MO8:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Крушката трябва да е в примката. Без нея жицата е късо съединение и пари."
-msgstr ""
+msgstr "The bulb must be in the loop. Without it the wire is a short circuit and gets hot."
 
 #: MO8:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Дръж силните магнити далече от компаса. Могат да го развалят завинаги."
-msgstr ""
+msgstr "Keep strong magnets away from the compass. They can spoil it for ever."
 
 #: MO8:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Сложи жицата под компаса. Накъде мърда стрелката?"
-msgstr ""
+msgstr "Put the wire under the compass. Which way does the needle move?"
 
 #: MO8:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Махни крушката и сложи светодиод с резистор 220&nbsp;Ω. Вижда ли се нещо? А с 50 навивки?"
-msgstr ""
+msgstr "Take out the bulb and put in an LED with a 220&nbsp;Ω resistor. Can you see anything? And with 50 turns?"
 
 #: MO8:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MO3</b> Електромагнитът"
-msgstr ""
+msgstr "&nbsp; <b>MO3</b> The electromagnet"
 
 #: MO8:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>магнитно поле</b> — мястото около магнита, където се усеща силата му<br>\n      <b>микротесла (µT)</b> — мярка за силата на полето"
-msgstr ""
+msgstr "<b>magnetic field</b> — the space round a magnet where you can feel its force<br>\n      <b>microtesla (µT)</b> — a measure of the strength of the field"
 
 #: MO8:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Стрелката трепна"
-msgstr ""
+msgstr "The needle twitched"
 
 #: MO8:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "Копенхаген, пролетта на 1820 г."
-msgstr ""
+msgstr "Copenhagen, spring 1820"
 
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1820<small>Копенхаген</small>"
-msgstr ""
+msgstr "1820<small>Copenhagen</small>"
 
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Оерстед описва опита с компаса."
-msgstr ""
+msgstr "Ørsted describes the compass experiment."
 
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Ампер открива силата между две жици."
-msgstr ""
+msgstr "Ampère discovers the force between two wires."
 
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1825<small>Копенхаген</small>"
-msgstr ""
+msgstr "1825<small>Copenhagen</small>"
 
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Оерстед пръв получава алуминий."
-msgstr ""
+msgstr "Ørsted is the first to make aluminium."
 
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 msgid "Опитай пак"
-msgstr ""
+msgstr "Try again"
 
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "Сложи компаса <i>над</i> жицата вместо под нея. Стрелката ще се отклони на другата страна. Това е кръгът на Оерстед."
-msgstr ""
+msgstr "Put the compass <i>over</i> the wire instead of under it. The needle will swing the other way. That is Ørsted’s circle."
 
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=23779"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Hans_Christian_%C3%98rsted"
 
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Ханс Кристиан Оерстед</b>Уикипедия"
-msgstr ""
+msgstr "<b>Hans Christian Ørsted</b>Wikipedia"
 
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "Жица, батерия и компас имаше във всеки добър физичен кабинет. Цели двайсет години почти никой не ги сложи един до друг както трябва."
-msgstr ""
+msgstr "Every good physics room had a wire, a battery and a compass. For twenty whole years almost nobody put them next to each other the right way."
 
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Ханс Кристиан Оерстед беше син на аптекар от малък датски остров и професор в Копенхаген. Вярваше, че силите в природата са свързани, и отдавна подозираше, че електричеството и магнетизмът са роднини. През 1820 г., по време на вечерна лекция, той пусна ток по тънка жица до компас. Стрелката помръдна леко. Публиката не се впечатли."
-msgstr ""
+msgstr "Hans Christian Ørsted was the son of a chemist from a small Danish island, and a professor in Copenhagen. He believed that the forces of nature are connected, and he had long suspected that electricity and magnetism are related. In 1820, during an evening lecture, he passed a current along a thin wire next to a compass. The needle moved slightly. The audience was not impressed."
 
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Често разказват, че станало случайно. Не е съвсем така: Оерстед търсеше тази връзка. През юли той повтори опитите с по-силна батерия и забеляза нещо неочаквано. Стрелката не се насочваше към жицата, нито бягаше от нея. Заставаше <b>напреко</b>. Силата обикаляше около жицата в кръг."
-msgstr ""
+msgstr "People often say it happened by chance. That is not quite true: Ørsted was looking for this connection. In July he repeated the experiments with a stronger battery and noticed something unexpected. The needle did not point at the wire, nor did it run away from it. It stood <b>across</b> it. The force went round the wire in a circle."
 
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "На 21 юли 1820 г. той разпрати на учените в Европа четири страници на латински. Новината избухна. В Париж Франсоа Араго я показа пред Академията през септември. Седмица по-късно Ампер вече обясняваше как две жици с ток се привличат. До края на годината имаше галванометър (ST2). След единайсет години Фарадей откри обратното явление (MO6)."
-msgstr ""
+msgstr "On 21 July 1820 he sent four pages in Latin to the scientists of Europe. The news exploded. In Paris, François Arago showed it to the Academy in September. A week later Ampère was already explaining how two wires carrying current attract each other. By the end of the year there was a galvanometer (ST2). Eleven years later Faraday discovered the opposite effect (MO6)."
 
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Телеграфът, моторът, генераторът, говорителят: всички започват от една стрелка, която трепна."
-msgstr ""
+msgstr "The telegraph, the motor, the generator, the loudspeaker: they all start from one needle that twitched."
 
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Оерстед беше и приятел на Ханс Кристиан Андерсен. Според разказите казал на младия писател, че романът ще го направи прочут, но приказките ще го направят безсмъртен."
-msgstr ""
+msgstr "Ørsted was also a friend of Hans Christian Andersen. According to the stories, he told the young writer that his novels would make him famous, but his fairy tales would make him immortal."
 
 #: MO9:/title[1]
 msgid "{ID} · Мотор, който сам навиваш"
-msgstr ""
+msgstr "{ID} · A motor you wind yourself"
 
 #: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[1]
 msgid "БАТЕРИЯ 1.5 V"
-msgstr ""
+msgstr "BATTERY 1.5 V"
 
 #: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[6]
 #: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[8]
 msgid "БЕЗОПАСНА"
-msgstr ""
+msgstr "SAFETY"
 
 #: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[7]
 #: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[9]
 msgid "ИГЛА"
-msgstr ""
+msgstr "PIN"
 
 #: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[10]
 #: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[12]
 msgid "изстъргано"
-msgstr ""
+msgstr "scraped"
 
 #: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[11]
 msgid "цялото"
-msgstr ""
+msgstr "all round"
 
 #: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[13]
 msgid "само отгоре"
-msgstr ""
+msgstr "top half only"
 
 #: MO9:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Намотката с ток е магнит. Големият магнит я бута и тя се завърта."
-msgstr ""
+msgstr "A coil carrying current is a magnet. The big magnet pushes it and it turns."
 
 #: MO9:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Ако бута през цялото време, тя ще спре на половината път. Затова единият край е изстърган само наполовина."
-msgstr ""
+msgstr "If it pushed all the time, the coil would stop halfway round. So one end is scraped only halfway."
 
 #: MO9:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Половин оборот има ток и бутане. Другата половина намотката лети сама."
-msgstr ""
+msgstr "For half a turn there is current and a push. For the other half the coil flies on by itself."
 
 #: MO9:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "15 навивки около батерия AA са около 0.75&nbsp;m жица. При 0.5&nbsp;mm един метър е 0.09&nbsp;Ω:"
-msgstr ""
+msgstr "15 turns round an AA battery are about 0.75&nbsp;m of wire. At 0.5&nbsp;mm one metre is 0.09&nbsp;Ω:"
 
 #: MO9:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Това е почти късо съединение. С батерията и контактите общо е например 0.5&nbsp;Ω:"
-msgstr ""
+msgstr "That is almost a short circuit. With the battery and the contacts the total is, for example, 0.5&nbsp;Ω:"
 
 #: MO9:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Затова всичко загрява за секунди."
-msgstr ""
+msgstr "That is why everything gets hot within seconds."
 
 #: MO9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
 msgid "Една алкална батерия AA 1.5&nbsp;V"
-msgstr ""
+msgstr "One alkaline AA battery 1.5&nbsp;V"
 
 #: MO9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "1&nbsp;m лакирана жица 0.5&nbsp;mm"
-msgstr ""
+msgstr "1&nbsp;m enamelled wire 0.5&nbsp;mm"
 
 #: MO9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "2 големи безопасни игли"
-msgstr ""
+msgstr "2 large safety pins"
 
 #: MO9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Плосък магнит"
-msgstr ""
+msgstr "Flat magnet"
 
 #: MO9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Шкурка"
-msgstr ""
+msgstr "Sandpaper"
 
 #: MO9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "Тиксо или дебел ластик"
-msgstr ""
+msgstr "Sticky tape or a thick rubber band"
 
 #: MO9:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
 msgid "Ниво 1 — без макетна платка."
-msgstr ""
+msgstr "Level 1 — no breadboard."
 
 #: MO9:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Направи го с възрастен. Навий 15 навивки около батерията и ги свали. Остави по 4&nbsp;cm прав край от двете страни и увий всеки край веднъж около намотката."
-msgstr ""
+msgstr "Do this with an adult. Wind 15 turns round the battery and slide them off. Leave 4&nbsp;cm of straight end on each side and wrap each end once round the coil."
 
 #: MO9:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Изстържи единия край целия, от всички страни."
-msgstr ""
+msgstr "Scrape one end completely, on all sides."
 
 #: MO9:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Дръж намотката изправена, като колело. На другия край изстържи само горната половина."
-msgstr ""
+msgstr "Hold the coil upright, like a wheel. On the other end, scrape only the top half."
 
 #: MO9:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Закрепи иглите за двата края на батерията с ластик. Сложи магнита отгоре."
-msgstr ""
+msgstr "Fix the pins to the two ends of the battery with the rubber band. Put the magnet on top."
 
 #: MO9:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
 msgid "Пъхни краищата в ушите на иглите. Бутни намотката леко. Не тръгва? Бутни я наобратно."
-msgstr ""
+msgstr "Put the ends through the eyes of the pins. Give the coil a gentle push. Does it not start? Push it the other way."
 
 #: MO9:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Намотката и иглите парят! Пускай за 5–10 секунди, после извади намотката. Не оставяй мотора сам."
-msgstr ""
+msgstr "The coil and the pins get hot! Run it for 5–10 seconds, then take the coil out. Do not leave the motor alone."
 
 #: MO9:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Само една алкална батерия 1.5&nbsp;V. Никога акумулаторна, литиева или кутийката 3×AA."
-msgstr ""
+msgstr "Only one alkaline 1.5&nbsp;V battery. Never a rechargeable or lithium one, or the 3×AA box."
 
 #: MO9:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[4]
 msgid "Иглите са остри. Затвори ги, преди да ги закрепиш."
-msgstr ""
+msgstr "The pins are sharp. Close them before you fix them in place."
 
 #: MO9:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Обърни магнита. Накъде се върти сега?"
-msgstr ""
+msgstr "Turn the magnet over. Which way does it turn now?"
 
 #: MO9:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Направи намотка с 10 и с 25 навивки. Коя е по-бърза?"
-msgstr ""
+msgstr "Make a coil with 10 and with 25 turns. Which one is faster?"
 
 #: MO9:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MO6</b> Динамо"
-msgstr ""
+msgstr "&nbsp; <b>MO6</b> Dynamo"
 
 #: MO9:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>ротор</b> — частта, която се върти<br>\n      <b>комутатор</b> — контактът, който включва и изключва тока при въртене"
-msgstr ""
+msgstr "<b>rotor</b> — the part that turns<br>\n      <b>commutator</b> — the contact that switches the current on and off as it turns"
 
 #: MO9:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Монахът с мотора"
-msgstr ""
+msgstr "The monk with the motor"
 
 #: MO9:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "Аньош Йедлик и комутаторът"
-msgstr ""
+msgstr "Ányos Jedlik and the commutator"
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1827<small>Гьор</small>"
-msgstr ""
+msgstr "1827<small>Győr</small>"
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Йедлик започва опитите със саморотори."
-msgstr ""
+msgstr "Jedlik starts his experiments with self-rotors."
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1832<small>Лондон</small>"
-msgstr ""
+msgstr "1832<small>London</small>"
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Стърджън показва мотор с комутатор."
-msgstr ""
+msgstr "Sturgeon shows a motor with a commutator."
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1861<small>Пеща</small>"
-msgstr ""
+msgstr "1861<small>Pest</small>"
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Йедлик прави генератор, който сам засилва магнита си."
-msgstr ""
+msgstr "Jedlik makes a generator that strengthens its own magnet."
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 msgid "Поука"
-msgstr ""
+msgstr "The lesson"
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "Йедлик е пример защо откритията се записват и публикуват. В науката първият е този, който е показал."
-msgstr ""
+msgstr "Jedlik is an example of why discoveries are written down and published. In science, the first is the one who showed it."
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=107216"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/%C3%81nyos_Jedlik"
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Електрически двигател</b>Уикипедия"
-msgstr ""
+msgstr "<b>Ányos Jedlik</b>Wikipedia"
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "Един от първите истински електромотори е построен от унгарски монах. Той така и не си направи труда да го обяви."
-msgstr ""
+msgstr "One of the first real electric motors was built by a Hungarian monk. He never bothered to announce it."
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Аньош Йедлик беше бенедиктинец и учител по физика в Гьор. Около 1827 г. той започна опити с това, което наричаше „електромагнитни саморотори“. Чудеше се на същото, което ще затрудни и теб в {ID}. Намотката се завърта към магнита, стига до него и спира. Как да я накараш да продължи?"
-msgstr ""
+msgstr "Ányos Jedlik was a Benedictine and a physics teacher in Győr. Around 1827 he began experiments with what he called “electromagnetic self-rotors”. He puzzled over the same thing that will trouble you in {ID}. The coil turns towards the magnet, reaches it and stops. How do you make it go on?"
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Отговорът е да смениш посоката на тока точно навреме. Йедлик сложи под намотката две чашки живак, разделени наполовина. Краищата на жицата се плъзгаха в тях и на всеки половин оборот минаваха от едната половина в другата. Токът се обръщаше и привличането ставаше отблъскване. Това е <b>комутатор</b>. Във всеки играчков мотор го има и днес, само че от медни пластинки и четчици."
-msgstr ""
+msgstr "The answer is to change the direction of the current at just the right moment. Jedlik put two cups of mercury under the coil, each divided in half. The ends of the wire slid in them and every half turn passed from one half to the other. The current reversed, and the attraction became a push. That is a <b>commutator</b>. Every toy motor still has one today, only made of copper plates and brushes."
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "В уреда му имаше и трите части на съвременния мотор: неподвижна, въртяща се и комутатор. Той го ползваше в час, за да показва физика, и съобщи за него чак десетилетия по-късно. Затова историята на мотора се пише с други имена. Около 1861 г. построи и генератор, който сам засилва магнита си. Пак не го патентова, а няколко години по-късно същата идея донесе успех на Сименс."
-msgstr ""
+msgstr "His device had all three parts of a modern motor: a still part, a turning part and a commutator. He used it in class to show physics, and reported on it only decades later. That is why the history of the motor is written with other names. Around 1861 he also built a generator that strengthens its own magnet. Again he did not patent it, and a few years later the same idea brought success to Siemens."
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Йедлик направи и нещо, което унгарците пият до днес: през 1826 г. измисли начин да прави газирана вода."
-msgstr ""
+msgstr "Jedlik also made something Hungarians still drink today: in 1826 he came up with a way to make fizzy water."
 
 #: MO9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Твоят изстърган наполовина край е най-простият комутатор. Той не обръща тока, а го спира за половин оборот."
-msgstr ""
+msgstr "Your end that is scraped halfway is the simplest commutator. It does not reverse the current, but stops it for half a turn."

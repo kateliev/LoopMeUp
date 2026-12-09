@@ -3006,7 +3006,7 @@ msgstr ""
 #: MO7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
 #: TR1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[3]
 msgid "МОТОР"
-msgstr ""
+msgstr "MOTOR"
 
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[5]
 #: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
@@ -3024,7 +3024,7 @@ msgstr ""
 #: MO8:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: MO9:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>{ID}</b>"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>MO · Motion and magnetism</b>&nbsp;/&nbsp;<b>{ID}</b>"
 
 #: MO10:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: MO1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
@@ -3037,12 +3037,12 @@ msgstr ""
 #: MO8:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: MO9:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>MO · Motion and magnetism</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;more"
 
 #: MO1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 #: MO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Пръстите, косата и очите — далече от перката."
-msgstr ""
+msgstr "Fingers, hair and eyes away from the propeller."
 
 #: MO10:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: MO1:/article.sheet.back[2]/footer[1]/~0/span[1]
@@ -3055,7 +3055,7 @@ msgstr ""
 #: MO8:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: MO9:/article.sheet.back[2]/footer[1]/~0/span[1]
 msgid "Електроника · направление MO · карта {ID}"
-msgstr ""
+msgstr "Electronics · strand MO · card {ID}"
 
 #: MO10:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: MO1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
@@ -3068,71 +3068,71 @@ msgstr ""
 #: MO8:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: MO9:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>MO · Motion and magnetism</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;history"
 
 #: MO10:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: MO7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: MO8:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Включвай за по няколко секунди."
-msgstr ""
+msgstr "Switch on for a few seconds at a time."
 
 #: MO10:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: MO6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MO3</b> Електромагнитът&nbsp;· <b>MO5</b><br>"
-msgstr ""
+msgstr "&nbsp; <b>MO3</b> The electromagnet&nbsp;· <b>MO5</b><br>"
 
 #: MO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Мотор с мека перка"
-msgstr ""
+msgstr "Motor with a soft propeller"
 
 #: MO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: MO4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: MO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MO3</b> Електромагнитът<br>"
-msgstr ""
+msgstr "&nbsp; <b>MO3</b> The electromagnet<br>"
 
 #: MO3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
 #: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[4]
 #: RA2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[2]
 msgid "НАМОТКА"
-msgstr ""
+msgstr "COIL"
 
 #: MO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: MO8:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Крушка с фасунга (около 0.3&nbsp;A)"
-msgstr ""
+msgstr "Bulb with holder (about 0.3&nbsp;A)"
 
 #: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 #: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1820<small>Париж</small>"
-msgstr ""
+msgstr "1820<small>Paris</small>"
 
 #: MO4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[3]
 #: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[5]
 msgid "МАГНИТ"
-msgstr ""
+msgstr "MAGNET"
 
 #: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 #: SO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Резистор 100&nbsp;Ω"
-msgstr ""
+msgstr "Resistor 100&nbsp;Ω"
 
 #: MO8:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[8]/~0/span[3]
 msgid "Компас"
-msgstr ""
+msgstr "Compass"
 
 #: MO9:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: SO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Не слагай магнити в устата! Глътнати магнити са много опасни — веднага на 112."
-msgstr ""
+msgstr "Do not put magnets in your mouth! Swallowed magnets are very dangerous: call 112 at once."
 
 #: MO9:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: TR1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MO1</b> Въртележката&nbsp;· <b>MO3</b> Електромагнитът<br>"
-msgstr ""
+msgstr "&nbsp; <b>MO1</b> The spinner&nbsp;· <b>MO3</b> The electromagnet<br>"
 
 #: RA1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: RA2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
