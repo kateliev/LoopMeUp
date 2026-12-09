@@ -23,8 +23,8 @@ msgid "Затова светодиодът не угасва изведнъж, �
 msgstr "So the LED does not go out all at once, but slowly."
 
 #: TI1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "Времето зависи от съпротивлението и от капацитета:"
-msgstr "The time depends on the resistance and the capacitance:"
+msgid "Времеконстантата τ зависи от съпротивлението и капацитета:"
+msgstr "The time constant τ depends on resistance and capacitance:"
 
 #: TI1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "След 1&nbsp;s токът пада до около 37&nbsp;% от началния:"
@@ -47,8 +47,8 @@ msgid "Отвори го и брой на глас. До колко стигаш
 msgstr "Open it and count out loud. How far do you get before it goes out completely?"
 
 #: TI1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
-msgid "Не свързвай двете крачета на пълен кондензатор накъсо."
-msgstr "Do not short the two legs of a full capacitor."
+msgid "Не свързвай накъсо крачетата на зареден кондензатор."
+msgstr "Never short-circuit the leads of a charged capacitor."
 
 #: TI1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Махни кондензатора и пробвай пак. Каква е разликата?"
@@ -151,8 +151,8 @@ msgid "Така правим време: с резервоар и тръба."
 msgstr "That is how we make time: with a tank and a pipe."
 
 #: TI2:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "Успоредни кондензатори се събират:"
-msgstr "Capacitors in parallel add up:"
+msgid "При успоредно свързване капацитетите се събират:"
+msgstr "In parallel, capacitances add together:"
 
 #: TI2:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "С резистор 2&nbsp;kΩ вместо 1&nbsp;kΩ:"
@@ -164,15 +164,15 @@ msgstr "Slower, but also weaker: the current is halved."
 
 #: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "2 × кондензатор 1000&nbsp;µF"
-msgstr "2 × capacitor 1000&nbsp;µF"
+msgstr "2 × 1000&nbsp;µF capacitors"
 
 #: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "9 × кабелче с крокодилче"
-msgstr "9 × crocodile clip lead"
+msgstr "9 × crocodile clip leads"
 
 #: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
 msgid "Часовник със секунди"
-msgstr "A clock with seconds"
+msgstr "Watch or timer showing seconds"
 
 #: TI2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Започни с един кондензатор, както в TI1. Измери за колко секунди угасва."
@@ -184,7 +184,7 @@ msgstr "Guess: how long with two? Add the second one in parallel and measure."
 
 #: TI2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Сложи втория резистор в редица с първия. Измери пак."
-msgstr "Put the second resistor in a row with the first. Measure again."
+msgstr "Wire the second 1&nbsp;kΩ resistor in series with the first and time the fade again."
 
 #: TI2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Запиши трите времена:"
@@ -208,7 +208,7 @@ msgstr "Both capacitors face the same way: “+” to “+”."
 
 #: TI2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Какво става, ако сложиш двата кондензатора в редица вместо един до друг? По-дълго ли е, или по-кратко?"
-msgstr "What happens if you put the two capacitors in a row instead of side by side? Is it longer or shorter?"
+msgstr "What happens if you wire the two capacitors in series instead of in parallel — does the LED fade out more slowly or more quickly?"
 
 #: TI2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>TI1</b> Резервоарът<br>"
@@ -219,8 +219,8 @@ msgid "&nbsp; <b>TI3</b> Сърцето"
 msgstr "&nbsp; <b>TI3</b> The heart"
 
 #: TI2:/article.sheet.back[2]/div.box.gloss[5]/div[2]
-msgid "<b>τ (тау)</b> — времето R × C<br>\n      <b>успоредно</b> — един до друг; резервоарите се събират"
-msgstr "<b>τ (tau)</b> — the time R × C<br>\n      <b>in parallel</b> — side by side; the tanks add up"
+msgid "<b>времеконстанта τ (тау)</b> — времето R × C<br>\n      <b>успоредно</b> — един до друг; резервоарите се събират"
+msgstr "<b>time constant τ (tau)</b> — the characteristic time R × C<br>\n      <b>in parallel</b> — wired side by side so capacitances add up"
 
 #: TI2:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Човекът, който спря времето"
@@ -320,19 +320,19 @@ msgstr "Almost like a heart."
 
 #: TI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "555 (CMOS: TLC555 или ICM7555)"
-msgstr "555 (CMOS: TLC555 or ICM7555)"
+msgstr "CMOS 555 timer (TLC555 or ICM7555)"
 
 #: TI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Резистори 10&nbsp;kΩ, 47&nbsp;kΩ, 470&nbsp;Ω"
-msgstr "Resistors 10&nbsp;kΩ, 47&nbsp;kΩ, 470&nbsp;Ω"
+msgstr "10&nbsp;kΩ, 47&nbsp;kΩ and 470&nbsp;Ω resistors"
 
 #: TI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Кондензатор 10&nbsp;µF"
-msgstr "Capacitor 10&nbsp;µF"
+msgstr "10&nbsp;µF electrolytic capacitor"
 
 #: TI3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Сложи чипа през средата на платката. Намери краче 1."
-msgstr "Put the chip across the middle of the board. Find pin 1."
+msgstr "Straddle the chip across the central groove of the breadboard and locate pin 1."
 
 #: TI3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Свържи крачета 8 и 4 с „+“, а краче 1 с „−“."
@@ -375,8 +375,8 @@ msgid "&nbsp; <b>TI4</b> Бързо и бавно&nbsp;· <b>SO2</b> Сирен�
 msgstr "&nbsp; <b>TI4</b> Fast and slow&nbsp;· <b>SO2</b> The siren"
 
 #: TI3:/article.sheet.back[2]/div.box.gloss[5]/div[2]
-msgid "<b>чип</b> — много малки части в една кутийка<br>\n      <b>555</b> — чип, който мери време<br>\n      <b>макетна платка</b> — дупките в един къс ред са свързани"
-msgstr "<b>chip</b> — many tiny parts in one small case<br>\n      <b>555</b> — a chip that measures time<br>\n      <b>breadboard</b> — the holes in one short row are connected"
+msgid "<b>интегрална схема (чип)</b> — много електронни елементи в един корпус<br>\n      <b>555</b> — чип, който мери време<br>\n      <b>макетна платка</b> — дупките в един къс ред са свързани"
+msgstr "<b>integrated circuit (chip)</b> — many tiny components built into one package<br>\n      <b>555</b> — a classic timer chip<br>\n      <b>breadboard</b> — the five holes in each short row are connected underneath"
 
 #: TI3:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Чип, нарисуван на ръка"
@@ -472,7 +472,7 @@ msgstr "Disconnect the battery. Take out the 47&nbsp;kΩ resistor from TI3."
 
 #: TI4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "На негово място сложи резистор 10&nbsp;kΩ и копчето в редица. Ползвай средното и едно крайно краче."
-msgstr "In its place put a 10&nbsp;kΩ resistor and the knob in a row. Use the middle leg and one outer leg."
+msgstr "Replace it with a 10&nbsp;kΩ resistor in series with the potentiometer (using its middle wiper pin and one outer pin)."
 
 #: TI4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Включи и върти. Намери най-бавното и най-бързото мигане."
