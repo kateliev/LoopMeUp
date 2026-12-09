@@ -71,6 +71,15 @@ The styles and the circuit font are shared: the pages link to `cards/card.css` a
 
 ## English (en)
 British spelling (colour, metre, aluminium). Units with a no-break space: `4.5&nbsp;V`.
+Complete since 2026-12-09, not yet proofread by a native speaker.
+
+Adapted on purpose, not word for word:
+- RA2: the stations near Sofia and predavatel.com became instructions that work anywhere.
+- SO3: the Bulgarian children's song became “Twinkle, Twinkle, Little Star”.
+- EL9: the Morse table keeps the Bulgarian order (the codes are in the page, not in the catalog).
+  Each Bulgarian letter maps to the Latin letter with the same code, for EL9 only (`msgctxt "EL9"`).
+- MB1–MB3: the code blocks use the English names of the MakeCode blocks.
+- Some “Read more” links point to a closer English article (for example Reed switch instead of Bell Labs).
 
 | Bulgarian | English |
 | --- | --- |

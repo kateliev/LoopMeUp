@@ -410,6 +410,14 @@ def build_page(lang, path, T, have=None):
         text = text[:a] + new.replace('{ID}', i) + text[b:]
     text = text.replace(f'<html lang="{SOURCE}">', f'<html lang="{lang}">', 1)
 
+    def fit(m):                                  # a story's letter size follows its length (stories.py): keep the fit
+        size = float(m[2])
+        source = re.search(r'<article class="sheet story"[^>]*>.*?</article>', read(path), re.S)
+        new = len(re.sub(r'<svg.*?</svg>|<[^>]+>', '', m[0], flags=re.S))
+        old = len(re.sub(r'<svg.*?</svg>|<[^>]+>', '', source[0], flags=re.S)) if source else new
+        return m[0].replace(m[1], f'--s:{max(11, min(14, size * (old / new) ** .5)):.1f}pt', 1)
+    text = re.sub(r'<article class="sheet story" style="(--s:([\d.]+)pt)">.*?</article>', fit, text, flags=re.S)
+
     def relink(m):                               # links to shared files (styles, pictures) go back to the main folder
         attr, url = m[1], m[2]
         if re.match(r'[a-z]+:|#|/', url):

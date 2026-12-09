@@ -75,378 +75,378 @@ msgstr "BI · Binary counting"
 
 #: parts:/title[1]
 msgid "Електроника · Списък с части"
-msgstr ""
+msgstr "Electronics · Parts list"
 
 #: parts:/article.sheet[1]/header[1]/div.title[1]/div.crumb[1]
 #: parts:/article.sheet[2]/header[1]/div.title[1]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>Части</b>"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>Parts</b>"
 
 #: parts:/article.sheet[1]/header[1]/div.title[1]/h1[1]
 msgid "Списък с части: ниво 1"
-msgstr ""
+msgstr "Parts list: level 1"
 
 #: parts:/article.sheet[1]/header[1]/div.title[1]/div.sub[2]
 msgid "само с кабелчета · една и съща част служи в много карти"
-msgstr ""
+msgstr "leads only · the same part serves many cards"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/div.strand[1]
 msgid "Захранване и свързване"
-msgstr ""
+msgstr "Power and connecting"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Кутийка 3×AA с жички"
-msgstr ""
+msgstr "Battery box 3×AA with wires"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[1]/~0/small[4]
 msgid "всички"
-msgstr ""
+msgstr "all"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Алкална батерия AA"
-msgstr ""
+msgstr "Alkaline AA battery"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[2]/~0/small[4]
 msgid "всички, и MO9"
-msgstr ""
+msgstr "all, and MO9"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[3]/~0/span[3]
 msgid "Втора кутийка с 3 батерии"
-msgstr ""
+msgstr "Second box with 3 batteries"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[3]/~0/small[4]
 msgid "само MO10"
-msgstr ""
+msgstr "MO10 only"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[4]/~0/span[3]
 msgid "Кабелче с крокодилчета"
-msgstr ""
+msgstr "Crocodile clip lead"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[4]/~0/small[4]
 msgid "до 9 наведнъж"
-msgstr ""
+msgstr "up to 9 at once"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[5]/~0/span[3]
 msgid "Тънка изолирана жица"
-msgstr ""
+msgstr "Thin insulated wire"
 
 #: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[5]/~0/small[4]
 msgid "EL9, MO8, EL11; после антена за RA2"
-msgstr ""
+msgstr "EL9, MO8, EL11; then the aerial for RA2"
 
 #: parts:/article.sheet[1]/nav[1]/section[2]/div.strand[1]
 msgid "Светлина и ключета"
-msgstr ""
+msgstr "Light and switches"
 
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Крушка E10, 4.5–6&nbsp;V, 0.3&nbsp;A, с фасунга"
-msgstr ""
+msgstr "Bulb E10, 4.5–6&nbsp;V, 0.3&nbsp;A, with holder"
 
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Превключвател с 3 крачета, с уши за щипки"
-msgstr ""
+msgstr "Changeover switch with 3 legs, with tags for clips"
 
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[2]/~0/small[4]
 msgid "всички ключета; EL8"
-msgstr ""
+msgstr "all switches; EL8"
 
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[3]/~0/span[3]
 msgid "Бутон с уши за щипки"
-msgstr ""
+msgstr "Push button with tags for clips"
 
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[4]/~0/span[3]
 msgid "Ярък червен светодиод 5&nbsp;mm"
-msgstr ""
+msgstr "Bright red LED 5&nbsp;mm"
 
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[4]/~0/small[4]
 msgid "всички; 4 за BI7"
-msgstr ""
+msgstr "all; 4 for BI7"
 
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[5]/~0/span[3]
 msgid "Син или бял светодиод"
-msgstr ""
+msgstr "Blue or white LED"
 
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[5]/~0/small[4]
 msgid "за опитите в EL3, EL4"
-msgstr ""
+msgstr "for the experiments in EL3, EL4"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/div.strand[1]
 msgid "Движение и магнити"
-msgstr ""
+msgstr "Motion and magnets"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Мотор 3–6&nbsp;V, еднакви"
-msgstr ""
+msgstr "Motor 3–6&nbsp;V, identical"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[1]/~0/small[4]
 msgid "MO1; два за MO7"
-msgstr ""
+msgstr "MO1; two for MO7"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Мека перка за мотора"
-msgstr ""
+msgstr "Soft propeller for the motor"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[3]/~0/span[3]
 msgid "Мека тръбичка за двете оси"
-msgstr ""
+msgstr "Soft tube for the two shafts"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[4]/~0/span[3]
 msgid "Лакирана жица 0.25&nbsp;mm (около 220&nbsp;m)"
-msgstr ""
+msgstr "Enamelled wire 0.25&nbsp;mm (about 220&nbsp;m)"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[5]/~0/span[3]
 msgid "Лакирана жица 0.5&nbsp;mm"
-msgstr ""
+msgstr "Enamelled wire 0.5&nbsp;mm"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[6]/~0/span[3]
 msgid "Магнитно ключе (рийд), нормално отворено"
-msgstr ""
+msgstr "Magnetic switch (reed), normally open"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[7]/~0/span[3]
 msgid "Силен магнит около 2×5&nbsp;cm, еднакви"
-msgstr ""
+msgstr "Strong magnet about 2×5&nbsp;cm, identical"
 
 #: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[7]/~0/small[4]
 msgid "MO6; един за MO5, MO9, SO5"
-msgstr ""
+msgstr "MO6; one for MO5, MO9, SO5"
 
 #: parts:/article.sheet[1]/nav[1]/section[4]/div.strand[1]
 msgid "Звук"
-msgstr ""
+msgstr "Sound"
 
 #: parts:/article.sheet[1]/nav[1]/section[4]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Говорител 8&nbsp;Ω, малък"
-msgstr ""
+msgstr "Loudspeaker 8&nbsp;Ω, small"
 
 #: parts:/article.sheet[1]/nav[1]/section[5]/div.strand[1]
 msgid "От железарията"
-msgstr ""
+msgstr "From the hardware shop"
 
 #: parts:/article.sheet[1]/nav[1]/section[5]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Твърда медна жица, гола, 1.5–2&nbsp;mm"
-msgstr ""
+msgstr "Stiff copper wire, bare, 1.5–2&nbsp;mm"
 
 #: parts:/article.sheet[1]/nav[1]/section[5]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Поцинкован пирон"
-msgstr ""
+msgstr "Galvanised nail"
 
 #: parts:/article.sheet[1]/nav[1]/section[5]/ul.buy[1]/li[3]/~0/span[3]
 msgid "Железен пирон, 8&nbsp;cm и по-дълъг"
-msgstr ""
+msgstr "Iron nail, 8&nbsp;cm or longer"
 
 #: parts:/article.sheet[1]/nav[1]/section[5]/ul.buy[1]/li[4]/~0/span[3]
 msgid "Стоманена пластинка и винт"
-msgstr ""
+msgstr "Steel strip and screw"
 
 #: parts:/article.sheet[1]/nav[1]/section[5]/ul.buy[1]/li[6]/~0/span[3]
 msgid "Шкурка, ситна"
-msgstr ""
+msgstr "Sandpaper, fine"
 
 #: parts:/article.sheet[1]/nav[1]/section[6]/div.strand[1]
 msgid "По желание"
-msgstr ""
+msgstr "Optional"
 
 #: parts:/article.sheet[1]/nav[1]/section[6]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Слънчева клетка 2&nbsp;V, поне 150&nbsp;mA, и соларен мотор (RF-300)"
-msgstr ""
+msgstr "Solar cell 2&nbsp;V, at least 150&nbsp;mA, and solar motor (RF-300)"
 
 #: parts:/article.sheet[1]/nav[1]/section[6]/ul.buy[1]/li[1]/~0/small[4]
 msgid "само EL13"
-msgstr ""
+msgstr "EL13 only"
 
 #: parts:/article.sheet[1]/nav[1]/section[6]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Усилвател PAM8403 и аудиокабел"
-msgstr ""
+msgstr "PAM8403 amplifier and audio cable"
 
 #: parts:/article.sheet[1]/nav[1]/section[6]/ul.buy[1]/li[2]/~0/small[4]
 msgid "само за музика в SO5"
-msgstr ""
+msgstr "only for music in SO5"
 
 #: parts:/article.sheet[1]/nav[1]/section[7]/div.strand[1]
 msgid "Резистори 0.25&nbsp;W"
-msgstr ""
+msgstr "Resistors 0.25&nbsp;W"
 
 #: parts:/article.sheet[1]/nav[1]/section[7]/p.hint[1]
 msgid "Числото вдясно е колко трябват наведнъж. Най-лесно е да купиш готов комплект. Тринадесетте по 10&nbsp;kΩ са за BI7, за другите карти стигат 6."
-msgstr ""
+msgstr "The number on the right is how many you need at once. The easiest is to buy a ready-made kit. The thirteen 10&nbsp;kΩ are for BI7; for the other cards 6 are enough."
 
 #: parts:/article.sheet[1]/nav[1]/section[8]/div.strand[1]
 msgid "От вкъщи"
-msgstr ""
+msgstr "From home"
 
 #: parts:/article.sheet[1]/nav[1]/section[8]/p.hint[1]
 msgid "лимони, балони, молив 6B, цветни моливи, лупа, картон, тиксо, кламери, сплит-щифтове, безопасни игли, ластик, сламка, пластмасова чаша, конец, ръчна бормашина (с възрастен)."
-msgstr ""
+msgstr "lemons, balloons, a 6B pencil, coloured pencils, a magnifying glass, card, sticky tape, paper clips, split pins, safety pins, a rubber band, a drinking straw, a plastic cup, thread, a hand drill (with an adult)."
 
 #: parts:/article.sheet[1]/nav[1]/section[9]/div.strand[1]
 msgid "Резерва"
-msgstr ""
+msgstr "Spares"
 
 #: parts:/article.sheet[1]/nav[1]/section[9]/p.hint[1]
 msgid "Списъкът е без резерва. Най-лесно изгарят или се чупят светодиодите, магнитното ключе и транзисторите BC547B. Ако са евтини, вземи по 1–2 повече."
-msgstr ""
+msgstr "The list has no spares. The parts that most easily burn out or break are the LEDs, the magnetic switch and the BC547B transistors. If they are cheap, get 1–2 extra of each."
 
 #: parts:/article.sheet[1]/nav[1]/section[9]/p.hint[2]
 msgid "Батериите да са алкални, не акумулаторни: три акумулаторни дават само 3.6&nbsp;V. Крушката и моторите ги изтощават, затова с времето ще трябват нови."
-msgstr ""
+msgstr "The batteries should be alkaline, not rechargeable: three rechargeables give only 3.6&nbsp;V. The bulb and the motors run them down, so in time you will need new ones."
 
 #: parts:/article.sheet[1]/nav[1]/section[9]/p.hint[3]
 msgid "Жицата 0.25&nbsp;mm става и там, където в картата пише 0.3&nbsp;mm."
-msgstr ""
+msgstr "The 0.25&nbsp;mm wire also works where the card says 0.3&nbsp;mm."
 
 #: parts:/article.sheet[1]/footer[1]/~0/span[1]
 msgid "Електроника · списък с части · 1 / 2"
-msgstr ""
+msgstr "Electronics · parts list · 1 / 2"
 
 #: parts:/article.sheet[2]/header[1]/div.title[1]/h1[1]
 msgid "Списък с части: нива 2 и 3"
-msgstr ""
+msgstr "Parts list: levels 2 and 3"
 
 #: parts:/article.sheet[2]/header[1]/div.title[1]/div.sub[2]
 msgid "макетна платка и micro:bit · добавя се към ниво 1"
-msgstr ""
+msgstr "breadboard and micro:bit · added to level 1"
 
 #: parts:/article.sheet[2]/nav[1]/section[1]/div.strand[1]
 msgid "Платка и ключета"
-msgstr ""
+msgstr "Board and switches"
 
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Макетна платка, 830 точки"
-msgstr ""
+msgstr "Breadboard, 830 points"
 
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[1]/~0/small[4]
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[2]/~0/small[4]
 msgid "TI3 и нататък"
-msgstr ""
+msgstr "TI3 onwards"
 
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Комплект жички за платка"
-msgstr ""
+msgstr "Set of jumper wires for the board"
 
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[3]/~0/span[3]
 msgid "Превключвател с 3 крачета, за платка"
-msgstr ""
+msgstr "Changeover switch with 3 legs, for the board"
 
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[4]/~0/span[3]
 msgid "Бутон за платка"
-msgstr ""
+msgstr "Push button for the board"
 
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[5]/~0/span[3]
 msgid "Потенциометър 10&nbsp;kΩ (стават 3)"
-msgstr ""
+msgstr "Potentiometer 10&nbsp;kΩ (3 will do)"
 
 #: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[5]/~0/small[4]
 msgid "само SE5"
-msgstr ""
+msgstr "SE5 only"
 
 #: parts:/article.sheet[2]/nav[1]/section[2]/div.strand[1]
 msgid "Транзистори и датчици"
-msgstr ""
+msgstr "Transistors and sensors"
 
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Транзистор BC547B"
-msgstr ""
+msgstr "Transistor BC547B"
 
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[1]/~0/small[4]
 msgid "TR2, SE1; пет за BI7"
-msgstr ""
+msgstr "TR2, SE1; five for BI7"
 
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[4]/~0/span[3]
 msgid "Фоторезистор GL5528"
-msgstr ""
+msgstr "Photoresistor GL5528"
 
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[7]/~0/span[3]
 msgid "Приемник TSOP38238"
-msgstr ""
+msgstr "Receiver TSOP38238"
 
 #: parts:/article.sheet[2]/nav[1]/section[3]/div.strand[1]
 msgid "Кондензатори"
-msgstr ""
+msgstr "Capacitors"
 
 #: parts:/article.sheet[2]/nav[1]/section[3]/ul.buy[1]/li[1]/~0/span[3]
 msgid "10&nbsp;µF, електролитен"
-msgstr ""
+msgstr "10&nbsp;µF, electrolytic"
 
 #: parts:/article.sheet[2]/nav[1]/section[3]/ul.buy[1]/li[2]/~0/span[3]
 msgid "1&nbsp;µF, керамичен, 50&nbsp;V"
-msgstr ""
+msgstr "1&nbsp;µF, ceramic, 50&nbsp;V"
 
 #: parts:/article.sheet[2]/nav[1]/section[4]/div.strand[1]
 msgid "Чипове (DIP, за платка)"
-msgstr ""
+msgstr "Chips (DIP, for the board)"
 
 #: parts:/article.sheet[2]/nav[1]/section[4]/ul.buy[1]/li[1]/~0/span[3]
 msgid "555, CMOS: TLC555 или ICM7555"
-msgstr ""
+msgstr "555, CMOS: TLC555 or ICM7555"
 
 #: parts:/article.sheet[2]/nav[1]/section[4]/ul.buy[1]/li[1]/~0/small[4]
 msgid "TI3; два за SO4"
-msgstr ""
+msgstr "TI3; two for SO4"
 
 #: parts:/article.sheet[2]/nav[1]/section[4]/ul.buy[1]/li[7]/~0/span[3]
 msgid "Дисплей 5611AS, общ катод"
-msgstr ""
+msgstr "Display 5611AS, common cathode"
 
 #: parts:/article.sheet[2]/nav[1]/section[5]/div.strand[1]
 msgid "Звук и радио"
-msgstr ""
+msgstr "Sound and radio"
 
 #: parts:/article.sheet[2]/nav[1]/section[5]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Пиезо плочка с жички (пасивна)"
-msgstr ""
+msgstr "Piezo disc with wires (passive)"
 
 #: parts:/article.sheet[2]/nav[1]/section[5]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Кристална слушалка, високоомна"
-msgstr ""
+msgstr "Crystal earpiece, high impedance"
 
 #: parts:/article.sheet[2]/nav[1]/section[5]/ul.buy[1]/li[3]/~0/span[3]
 msgid "Дросел 100&nbsp;mH"
-msgstr ""
+msgstr "Choke 100&nbsp;mH"
 
 #: parts:/article.sheet[2]/nav[1]/section[5]/ul.buy[1]/li[4]/~0/span[3]
 msgid "Променлив кондензатор, до 270&nbsp;pF"
-msgstr ""
+msgstr "Variable capacitor, up to 270&nbsp;pF"
 
 #: parts:/article.sheet[2]/nav[1]/section[5]/ul.buy[1]/li[5]/~0/span[3]
 msgid "Диод 1N34A, Д9 или BAT85"
-msgstr ""
+msgstr "Diode 1N34A, D9 or BAT85"
 
 #: parts:/article.sheet[2]/nav[1]/section[5]/ul.buy[1]/li[6]/~0/span[3]
 msgid "Метален кол за земя"
-msgstr ""
+msgstr "Metal stake for the earth"
 
 #: parts:/article.sheet[2]/nav[1]/section[6]/ul.buy[1]/li[1]/~0/span[3]
 msgid "micro:bit и USB кабел"
-msgstr ""
+msgstr "micro:bit and USB cable"
 
 #: parts:/article.sheet[2]/nav[1]/section[6]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Кабелче щипка–жичка"
-msgstr ""
+msgstr "Crocodile-to-pin lead"
 
 #: parts:/article.sheet[2]/nav[1]/section[7]/div.strand[1]
 msgid "Внимавай при покупка"
-msgstr ""
+msgstr "Be careful when you buy"
 
 #: parts:/article.sheet[2]/nav[1]/section[7]/p.hint[1]
 msgid "Силните магнити са опасни, ако се глътнат. Дръж ги далече от малки деца."
-msgstr ""
+msgstr "Strong magnets are dangerous if swallowed. Keep them away from small children."
 
 #: parts:/article.sheet[2]/nav[1]/section[7]/p.hint[2]
 msgid "555 трябва да е CMOS. Обикновеният NE555 не е сигурен под 4.5&nbsp;V."
-msgstr ""
+msgstr "The 555 must be CMOS. The ordinary NE555 is not reliable below 4.5&nbsp;V."
 
 #: parts:/article.sheet[2]/nav[1]/section[7]/p.hint[3]
 msgid "Зумерът е активен (свири сам). Пиезо плочката е пасивна: залепи я на картонена кутия, за да се чува по-силно."
-msgstr ""
+msgstr "The buzzer is active (it sounds by itself). The piezo disc is passive: stick it on a cardboard box to make it louder."
 
 #: parts:/article.sheet[2]/nav[1]/section[7]/p.hint[4]
 msgid "Чиповете трябва да са DIP, с крачета за платка, а не SMD."
-msgstr ""
+msgstr "The chips must be DIP, with legs for the board, not SMD."
 
 #: parts:/article.sheet[2]/nav[1]/section[7]/p.hint[5]
 msgid "RGB светодиодът и дисплеят са с общ катод („−“)."
-msgstr ""
+msgstr "The RGB LED and the display are common cathode (“−”)."
 
 #: parts:/article.sheet[2]/footer[1]/~0/span[1]
 msgid "Електроника · списък с части · 2 / 2"
-msgstr ""
+msgstr "Electronics · parts list · 2 / 2"
