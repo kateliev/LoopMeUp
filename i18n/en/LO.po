@@ -8,964 +8,964 @@ msgstr ""
 
 #: LO1:/title[1]
 msgid "{ID} · И"
-msgstr ""
+msgstr "{ID} · AND"
 
 #: LO1:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Два моста един след друг. Водата минава само ако и двата са спуснати."
-msgstr ""
+msgstr "Two bridges one after the other. The water gets through only if both are down."
 
 #: LO1:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Свети, ако А <b>И</b> Б са затворени."
-msgstr ""
+msgstr "It lights if A <b>AND</b> B are closed."
 
 #: LO1:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Така говорят компютрите: с „И“, „ИЛИ“ и „НЕ“."
-msgstr ""
+msgstr "This is how computers talk: with “AND”, “OR” and “NOT”."
 
 #: LO1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Затворено ключе е 1, отворено е 0. Светлината Y е:"
-msgstr ""
+msgstr "A closed switch is 1, an open one is 0. The light Y is:"
 
 #: LO1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "„И“ е като умножение."
-msgstr ""
+msgstr "“AND” is like multiplication."
 
 #: LO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Свържи както е на схемата."
-msgstr ""
+msgstr "Connect it as in the circuit."
 
 #: LO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Пробвай четирите възможности. Преди всяка предположи."
-msgstr ""
+msgstr "Try the four possibilities. Before each one, guess."
 
 #: LO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Запиши 1 за „свети“ и 0 за „тъмно“:"
-msgstr ""
+msgstr "Write 1 for “lit” and 0 for “dark”:"
 
 #: LO1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Добави трето ключе. Колко възможности има сега? При колко от тях свети?"
-msgstr ""
+msgstr "Add a third switch. How many possibilities are there now? In how many does it light?"
 
 #: LO1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Измисли нещо вкъщи, което работи с „И“."
-msgstr ""
+msgstr "Think of something at home that works with “AND”."
 
 #: LO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>EL2</b> Ключе и светлина&nbsp;· <b>EL4</b> Две поред<br>"
-msgstr ""
+msgstr "&nbsp; <b>EL2</b> Switch and light&nbsp;· <b>EL4</b> Two in a row<br>"
 
 #: LO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>LO2</b> ИЛИ"
-msgstr ""
+msgstr "&nbsp; <b>LO2</b> OR"
 
 #: LO1:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>И (AND)</b> — 1 само ако всички са 1<br>\n      <b>таблица на истинност</b> — всички възможности и отговорите им"
-msgstr ""
+msgstr "<b>AND</b> — 1 only if all are 1<br>\n      <b>truth table</b> — all the possibilities and their answers"
 
 #: LO1:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Алгебра на мислите"
-msgstr ""
+msgstr "The algebra of thought"
 
 #: LO1:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "Джордж Бул, синът на обущаря"
-msgstr ""
+msgstr "George Boole, the shoemaker’s son"
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1815<small>Линкълн</small>"
-msgstr ""
+msgstr "1815<small>Lincoln</small>"
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Роден е Джордж Бул."
-msgstr ""
+msgstr "George Boole is born."
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1847<small>Лондон</small>"
-msgstr ""
+msgstr "1847<small>London</small>"
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Първата му книга за математическа логика."
-msgstr ""
+msgstr "His first book on mathematical logic."
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1849<small>Корк</small>"
-msgstr ""
+msgstr "1849<small>Cork</small>"
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Става професор без диплома."
-msgstr ""
+msgstr "He becomes a professor without a degree."
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
 msgid "1854<small>Лондон</small>"
-msgstr ""
+msgstr "1854<small>London</small>"
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
 msgid "„Законите на мисълта“."
-msgstr ""
+msgstr "<i>The Laws of Thought</i>."
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 msgid "В компютъра"
-msgstr ""
+msgstr "In the computer"
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "В почти всеки език за програмиране има тип <i>bool</i>. Стойностите му са две: вярно и невярно. Това е неговото име."
-msgstr ""
+msgstr "Almost every programming language has a type called <i>bool</i>. It has two values: true and false. That is where its name comes from."
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=190066"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/George_Boole"
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Джордж Бул</b>Уикипедия"
-msgstr ""
+msgstr "<b>George Boole</b>Wikipedia"
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "Джордж Бул никога не е учил в университет. Той превърна мисленето в сметки, а сметките станаха компютри."
-msgstr ""
+msgstr "George Boole never studied at a university. He turned thinking into sums, and the sums became computers."
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Роден е през 1815 г. в Линкълн, Англия. Баща му беше обущар, който обичаше повече телескопи, отколкото обувки, и работата не вървеше. На 16 години Джордж вече издържаше семейството като учител. Сам научи латински, гръцки, френски, немски, а после и висшата математика, защото учебниците били дълги и излизали по-евтино."
-msgstr ""
+msgstr "He was born in 1815 in Lincoln, England. His father was a shoemaker who loved telescopes more than shoes, and the business did not go well. At 16 George was already supporting the family as a teacher. He taught himself Latin, Greek, French and German, and then higher mathematics, because the textbooks were long and so worked out cheaper."
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "От времето на Аристотел логиката се правеше с думи. Бул попита: ами ако едно твърдение е просто число? Вярно е 1, невярно е 0. Тогава „и“ става умножение: 1 × 1 = 1, а всичко останало дава 0. Точно както твоите две ключета едно след друго. Първата му книга за това излезе през 1847 г., а голямата, „Законите на мисълта“, през 1854 г."
-msgstr ""
+msgstr "Since the time of Aristotle, logic had been done with words. Boole asked: what if a statement is simply a number? True is 1, false is 0. Then “and” becomes multiplication: 1 × 1 = 1, and everything else gives 0. Just like your two switches one after the other. His first book on this came out in 1847, and the big one, <i>The Laws of Thought</i>, in 1854."
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "През 1849 г., без диплома, той стана първият професор по математика в новия колеж в Корк, Ирландия."
-msgstr ""
+msgstr "In 1849, without a degree, he became the first professor of mathematics at the new college in Cork, Ireland."
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "На 24 ноември 1864 г. Бул вървял към лекцията си няколко километра под проливен дъжд и преподавал с мокри дрехи. Разболя се от пневмония. Според разказите жена му Мери вярвала, че болестта се лекува с причината си, и го обвивала в мокри чаршафи. Умря на 8 декември, на 49 години."
-msgstr ""
+msgstr "On 24 November 1864 Boole walked several kilometres to his lecture in pouring rain and taught in wet clothes. He fell ill with pneumonia. According to the stories, his wife Mary believed that an illness is cured by its cause, and wrapped him in wet sheets. He died on 8 December, aged 49."
 
 #: LO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Следващите седемдесет години неговата алгебра беше интересна главно за философи и математици. После един студент в Америка погледна релетата в един шкаф (виж LO2)."
-msgstr ""
+msgstr "For the next seventy years his algebra interested mainly philosophers and mathematicians. Then a student in America looked at the relays in a cabinet (see LO2)."
 
 #: LO2:/title[1]
 msgid "{ID} · ИЛИ"
-msgstr ""
+msgstr "{ID} · OR"
 
 #: LO2:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Два моста един до друг. Стига един да е спуснат и водата минава."
-msgstr ""
+msgstr "Two bridges side by side. As long as one is down, the water gets through."
 
 #: LO2:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Свети, ако А <b>ИЛИ</b> Б е затворено. И двете заедно също може."
-msgstr ""
+msgstr "It lights if A <b>OR</b> B is closed. Both together are fine too."
 
 #: LO2:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "„ИЛИ“ се пише с плюс:"
-msgstr ""
+msgstr "“OR” is written with a plus:"
 
 #: LO2:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Последното не е обикновено събиране. По-голямо от „свети“ няма."
-msgstr ""
+msgstr "The last one is not ordinary addition. There is nothing brighter than “lit”."
 
 #: LO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Свържи двете ключета успоредно."
-msgstr ""
+msgstr "Connect the two switches in parallel."
 
 #: LO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Пробвай четирите възможности. Първо предположи."
-msgstr ""
+msgstr "Try the four possibilities. Guess first."
 
 #: LO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Сравни с таблицата от LO1. Къде е разликата?"
-msgstr ""
+msgstr "Compare it with the table from LO1. Where is the difference?"
 
 #: LO2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Направи: (А ИЛИ Б) И В. Колко ключета ти трябват?"
-msgstr ""
+msgstr "Make: (A OR B) AND C. How many switches do you need?"
 
 #: LO2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Звънецът на входа и този на вратата звънят в едно жилище. „И“ ли е това, или „ИЛИ“?"
-msgstr ""
+msgstr "The bell at the building entrance and the one at the flat door ring in the same flat. Is that “AND” or “OR”?"
 
 #: LO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>LO1</b> И&nbsp;· <b>EL5</b> Две едно до друго<br>"
-msgstr ""
+msgstr "&nbsp; <b>LO1</b> AND&nbsp;· <b>EL5</b> Two side by side<br>"
 
 #: LO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>LO3</b> НЕ"
-msgstr ""
+msgstr "&nbsp; <b>LO3</b> NOT"
 
 #: LO2:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>ИЛИ (OR)</b> — 1, ако поне едно е 1"
-msgstr ""
+msgstr "<b>OR</b> — 1 if at least one is 1"
 
 #: LO2:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Дипломната работа"
-msgstr ""
+msgstr "The master’s thesis"
 
 #: LO2:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "Клод Шанън свързва логиката с жиците"
-msgstr ""
+msgstr "Claude Shannon connects logic to wires"
 
 #: LO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1937<small>Кеймбридж, САЩ</small>"
-msgstr ""
+msgstr "1937<small>Cambridge, USA</small>"
 
 #: LO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Шанън пише дипломната си работа."
-msgstr ""
+msgstr "Shannon writes his master’s thesis."
 
 #: LO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1948<small>Мъри Хил, САЩ</small>"
-msgstr ""
+msgstr "1948<small>Murray Hill, USA</small>"
 
 #: LO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Теория на информацията и думата „бит“."
-msgstr ""
+msgstr "Information theory, and the word “bit”."
 
 #: LO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1950<small>Мъри Хил, САЩ</small>"
-msgstr ""
+msgstr "1950<small>Murray Hill, USA</small>"
 
 #: LO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Мишката „Тезей“ учи лабиринт."
-msgstr ""
+msgstr "Theseus the mouse learns a maze."
 
 #: LO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=241094"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Claude_Shannon"
 
 #: LO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Клод Шанън</b>Уикипедия"
-msgstr ""
+msgstr "<b>Claude Shannon</b>Wikipedia"
 
 #: LO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "През 1937 г. двайсет и една годишен студент забеляза, че ключетата мислят. Наричат дипломната му работа най-важната на века."
-msgstr ""
+msgstr "In 1937 a twenty-one-year-old student noticed that switches think. His master’s thesis has been called the most important of the century."
 
 #: LO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Клод Шанън израсна в малък град в Мичиган. Като момче направи телеграф до дома на приятел, на около километър, като използва телената ограда между тях. В Масачузетския технологичен институт се грижеше за огромна сметачна машина от оси и зъбни колела. Управляваше я шкаф със стотина релета, които щракаха по сложни правила."
-msgstr ""
+msgstr "Claude Shannon grew up in a small town in Michigan. As a boy he made a telegraph to a friend’s house about a kilometre away, using the wire fence between them. At the Massachusetts Institute of Technology he looked after a huge calculating machine of shafts and gears. It was controlled by a cabinet with about a hundred relays, which clicked according to complicated rules."
 
 #: LO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "По онова време такива схеми се правеха с опит и усет. Шанън обаче беше учил и философия и там беше срещнал алгебрата на Бул. Той видя, че двете са едно и също. Ключета едно след друго са „И“. Ключета едно до друго са „ИЛИ“. Значи схемата може да се напише като уравнение, да се опрости на лист и чак тогава да се свърже. Можеше и обратното: всяка логическа задача да стане верига. В работата си той показа и схема, която събира двоични числа."
-msgstr ""
+msgstr "At that time such circuits were made by experience and feel. But Shannon had also studied philosophy, and there he had met Boole’s algebra. He saw that the two were one and the same. Switches one after the other are “AND”. Switches side by side are “OR”. So a circuit can be written as an equation, simplified on paper and only then wired up. It also worked the other way: any logical problem could become a circuit. In his thesis he also showed a circuit that adds binary numbers."
 
 #: LO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "През 1948 г. Шанън направи нещо може би още по-голямо: показа как се мери информацията. Единицата нарече <b>бит</b>, дума, предложена от колегата му Джон Тюки. Затова днес можем да кажем колко „тежи“ една снимка."
-msgstr ""
+msgstr "In 1948 Shannon did something perhaps even bigger: he showed how to measure information. He called the unit the <b>bit</b>, a word suggested by his colleague John Tukey. That is why today we can say how much a photo “weighs”."
 
 #: LO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "В лабораториите „Бел“ го помнеха как кара едноколело по коридорите и жонглира. Построи механична мишка, която се учи да излиза от лабиринт, с памет от релета. И кутия с едно ключе: включиш ли я, отвътре излиза ръка, изключва я и се прибира."
-msgstr ""
+msgstr "At Bell Labs people remembered him riding a unicycle along the corridors and juggling. He built a mechanical mouse that learns to get out of a maze, with a memory made of relays. And a box with one switch: switch it on, and a hand comes out, switches it off and goes back in."
 
 #: LO3:/title[1]
 msgid "{ID} · НЕ"
-msgstr ""
+msgstr "{ID} · NOT"
 
 #: LO3:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Бутонът е лесен път покрай светодиода."
-msgstr ""
+msgstr "The button is an easy path past the LED."
 
 #: LO3:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Не натискаш — водата минава през светодиода и той свети. Натискаш — водата тръгва по лесния път и става тъмно."
-msgstr ""
+msgstr "You do not press: the water goes through the LED and it lights. You press: the water takes the easy path and it goes dark."
 
 #: LO3:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Свети, когато <b>НЕ</b> натискаш."
-msgstr ""
+msgstr "It lights when you do <b>NOT</b> press."
 
 #: LO3:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "„НЕ“ обръща:"
-msgstr ""
+msgstr "“NOT” turns it round:"
 
 #: LO3:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
 msgid "Y = НЕ A"
-msgstr ""
+msgstr "Y = NOT A"
 
 #: LO3:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
 msgid "НЕ 0 = 1"
-msgstr ""
+msgstr "NOT 0 = 1"
 
 #: LO3:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
 msgid "НЕ 1 = 0"
-msgstr ""
+msgstr "NOT 1 = 0"
 
 #: LO3:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "При натиснат бутон целият ток минава през него:"
-msgstr ""
+msgstr "With the button pressed, all the current goes through it:"
 
 #: LO3:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Затова батерията работи и когато е тъмно."
-msgstr ""
+msgstr "So the battery works even when it is dark."
 
 #: LO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Свържи резистора и светодиода. Свети."
-msgstr ""
+msgstr "Connect the resistor and the LED. It lights."
 
 #: LO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Предположи: какво ще стане, ако сложиш бутон успоредно на светодиода?"
-msgstr ""
+msgstr "Guess: what will happen if you put a button in parallel with the LED?"
 
 #: LO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Сложи го и натисни."
-msgstr ""
+msgstr "Put it in and press."
 
 #: LO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[1]
 msgid "не натискам"
-msgstr ""
+msgstr "not pressed"
 
 #: LO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[2]
 msgid "натискам"
-msgstr ""
+msgstr "pressed"
 
 #: LO3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "<b>Резисторът е задължителен.</b> Без него натиснатият бутон прави късо съединение."
-msgstr ""
+msgstr "<b>The resistor is a must.</b> Without it the pressed button makes a short circuit."
 
 #: LO3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Не дръж бутона натиснат дълго. Изразходваш батерията."
-msgstr ""
+msgstr "Do not keep the button pressed for long. You use up the battery."
 
 #: LO3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Сложи две ключета в редица вместо бутона. Получи се „НЕ-И“. Кога е тъмно?"
-msgstr ""
+msgstr "Put two switches in a row instead of the button. That makes “NAND”. When is it dark?"
 
 #: LO3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Къде вкъщи нещо светва, когато НЕ натискаш? Виж хладилника."
-msgstr ""
+msgstr "Where at home does something light up when you do NOT press? Look at the fridge."
 
 #: LO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>LO2</b> ИЛИ<br>"
-msgstr ""
+msgstr "&nbsp; <b>LO2</b> OR<br>"
 
 #: LO3:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>НЕ (NOT)</b> — прави 0 на 1 и 1 на 0<br>\n      <b>НЕ-И (NAND)</b> — „И“, после „НЕ“"
-msgstr ""
+msgstr "<b>NOT</b> — turns 0 into 1 and 1 into 0<br>\n      <b>NAND</b> — “AND”, then “NOT”"
 
 #: LO3:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Влакът, който гаси"
-msgstr ""
+msgstr "The train that switches it off"
 
 #: LO3:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "защо повредата трябва да свети червено"
-msgstr ""
+msgstr "why a fault must show red"
 
 #: LO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1870<small>Ню Йорк</small>"
-msgstr ""
+msgstr "1870<small>New York</small>"
 
 #: LO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Робинсън показва първата си система."
-msgstr ""
+msgstr "Robinson shows his first system."
 
 #: LO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1872<small>САЩ</small>"
-msgstr ""
+msgstr "1872<small>USA</small>"
 
 #: LO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Патентът за затворена релсова верига."
-msgstr ""
+msgstr "The patent for the closed track circuit."
 
 #: LO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1879<small>Пенсилвания</small>"
-msgstr ""
+msgstr "1879<small>Pennsylvania</small>"
 
 #: LO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Системата вече работи по няколко линии."
-msgstr ""
+msgstr "The system is now working on several lines."
 
 #: LO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "Релсите не са място за опити. Тази верига се прави с батерия на масата."
-msgstr ""
+msgstr "Railway tracks are no place for experiments. This circuit is made with a battery on the table."
 
 #: LO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=281229"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Track_circuit"
 
 #: LO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Железопътна автоматика</b>Уикипедия"
-msgstr ""
+msgstr "<b>Track circuit</b>Wikipedia"
 
 #: LO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "През 1872 г. Уилям Робинсън откри как влакът сам да казва къде е. Трикът е същият като в твоята карта: лесен път покрай нещо."
-msgstr ""
+msgstr "In 1872 William Robinson found out how a train can say by itself where it is. The trick is the same as on your card: an easy path past something."
 
 #: LO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "В първите десетилетия на железницата безопасността беше часовник и надежда. Влак тръгва, човек чака няколко минути и пуска следващия. Ако първият е спрял зад завоя, никой не знае."
-msgstr ""
+msgstr "In the first decades of the railway, safety was a clock and a hope. A train sets off, someone waits a few minutes and sends the next one. If the first has stopped round the bend, nobody knows."
 
 #: LO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Американецът Робинсън опита с електричество. Първата му система работеше така: влакът минава, натиска лост и светва сигнал. На изложба през 1870 г. тя вървеше чудесно. После той се замисли какво става, ако жицата се скъса. Сигналът няма да светне и машинистът ще помисли, че пътят е свободен. Повредата изглежда точно като безопасност. Това е най-опасният вид грешка."
-msgstr ""
+msgstr "The American Robinson tried electricity. His first system worked like this: the train passes, presses a lever and a signal lights up. At an exhibition in 1870 it worked beautifully. Then he thought about what happens if the wire breaks. The signal will not light, and the driver will think the line is clear. The fault looks exactly like safety. That is the most dangerous kind of mistake."
 
 #: LO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Затова обърна всичко. В единия край на участъка сложи батерия, свързана с двете релси. В другия край има реле. Докато линията е празна, токът тече, релето е включено и сигналът казва „свободно“. Влезе ли влак, железните му колела и оси съединяват релсите. Токът тръгва по лесния път, релето остава без ток и сигналът казва „спри“."
-msgstr ""
+msgstr "So he turned everything round. At one end of the section he put a battery connected to the two rails. At the other end there is a relay. While the line is empty, the current flows, the relay is on and the signal says “clear”. When a train comes in, its iron wheels and axles join the rails. The current takes the easy path, the relay is left without current and the signal says “stop”."
 
 #: LO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "А ако батерията падне, жица се скъса или релса се счупи? Релето пак остава без ток. Пак „спри“. Всяка повреда води към безопасното. Инженерите наричат това <i>fail-safe</i>."
-msgstr ""
+msgstr "And if the battery fails, a wire breaks or a rail cracks? The relay is again left without current. Again “stop”. Every fault leads to the safe side. Engineers call this <i>fail-safe</i>."
 
 #: LO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Релсовите вериги работят и днес по целия свят. Това е <b>НЕ</b>, което спасява хора: свободно е, когато НЯМА влак."
-msgstr ""
+msgstr "Track circuits still work all over the world today. This is a <b>NOT</b> that saves lives: the line is clear when there is NO train."
 
 #: LO4:/title[1]
 msgid "{ID} · Чипът го прави"
-msgstr ""
+msgstr "{ID} · The chip does it"
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "В чипа няма ключета за пръсти. Има транзистори, които се натискат един друг."
-msgstr ""
+msgstr "In the chip there are no switches for fingers. There are transistors that press each other."
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Той прави същото като LO1: 1 само ако А и Б са 1. Но може да го направи милиони пъти в секунда."
-msgstr ""
+msgstr "It does the same as LO1: 1 only if A and B are 1. But it can do it millions of times a second."
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Резисторите 10&nbsp;kΩ казват на чипа „0“, докато ключето е отворено."
-msgstr ""
+msgstr "The 10&nbsp;kΩ resistors tell the chip “0” while the switch is open."
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "За чипа напрежението е дума:"
-msgstr ""
+msgstr "For the chip, a voltage is a word:"
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Затворено ключе хаби съвсем малко ток през 10&nbsp;kΩ:"
-msgstr ""
+msgstr "A closed switch wastes very little current through 10&nbsp;kΩ:"
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Изходът на чипа е слаб. Затова светодиодът е с 1&nbsp;kΩ и свети по-слабо."
-msgstr ""
+msgstr "The output of the chip is weak. That is why the LED has 1&nbsp;kΩ and is dimmer."
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Чип 4081 (CD4081BE)"
-msgstr ""
+msgstr "Chip 4081 (CD4081BE)"
 
 #: LO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Сложи чипа през средата на платката. Краче 14 отива на „+“, краче 7 на „−“."
-msgstr ""
+msgstr "Put the chip across the middle of the board. Pin 14 goes to “+”, pin 7 to “−”."
 
 #: LO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Свържи свободните входове с „−“: 5, 6, 8, 9, 12 и 13."
-msgstr ""
+msgstr "Connect the unused inputs to “−”: 5, 6, 8, 9, 12 and 13."
 
 #: LO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Свържи двете ключета към крачета 1 и 2, всяко със свой резистор 10&nbsp;kΩ към „−“."
-msgstr ""
+msgstr "Connect the two switches to pins 1 and 2, each with its own 10&nbsp;kΩ resistor to “−”."
 
 #: LO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Свържи резистора 1&nbsp;kΩ и светодиода на краче 3. Включи и попълни:"
-msgstr ""
+msgstr "Connect the 1&nbsp;kΩ resistor and the LED to pin 3. Switch on and fill in:"
 
 #: LO4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Сложи светодиод с 1&nbsp;kΩ и на всеки вход. Сега виждаш и въпроса, и отговора."
-msgstr ""
+msgstr "Put an LED with 1&nbsp;kΩ on each input too. Now you can see the question and the answer."
 
 #: LO4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Извади чипа и сложи 4071 („ИЛИ“). Крачетата 1, 2 и 3 са същите."
-msgstr ""
+msgstr "Take out the chip and put in a 4071 (“OR”). Pins 1, 2 and 3 are the same."
 
 #: LO4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>LO1</b> И&nbsp;· <b>TR1</b> Малко бутва много<br>"
-msgstr ""
+msgstr "&nbsp; <b>LO1</b> AND&nbsp;· <b>TR1</b> A little pushes a lot<br>"
 
 #: LO4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>LO5</b> Царят НЕ-И&nbsp;· <b>LO6</b> Различни"
-msgstr ""
+msgstr "&nbsp; <b>LO5</b> King NAND&nbsp;· <b>LO6</b> Different"
 
 #: LO4:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>логически елемент</b> — прави едно просто „И“, „ИЛИ“ или „НЕ“<br>\n      <b>вход и изход</b> — въпросът и отговорът на чипа"
-msgstr ""
+msgstr "<b>logic gate</b> — does one simple “AND”, “OR” or “NOT”<br>\n      <b>input and output</b> — the question and the answer of the chip"
 
 #: LO4:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Лятото на Килби"
-msgstr ""
+msgstr "Kilby’s summer"
 
 #: LO4:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "как чипът се роди в празна лаборатория"
-msgstr ""
+msgstr "how the chip was born in an empty laboratory"
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1958<small>Далас</small>"
-msgstr ""
+msgstr "1958<small>Dallas</small>"
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Килби показва първата интегрална схема."
-msgstr ""
+msgstr "Kilby shows the first integrated circuit."
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1959<small>Калифорния</small>"
-msgstr ""
+msgstr "1959<small>California</small>"
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Нойс измисля отпечатаните връзки."
-msgstr ""
+msgstr "Noyce comes up with printed connections."
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1968<small>Калифорния</small>"
-msgstr ""
+msgstr "1968<small>California</small>"
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Основана е „Интел“."
-msgstr ""
+msgstr "Intel is founded."
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
 msgid "2000<small>Стокхолм</small>"
-msgstr ""
+msgstr "2000<small>Stockholm</small>"
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
 msgid "Нобелова награда за Килби."
-msgstr ""
+msgstr "The Nobel Prize for Kilby."
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=64756"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Integrated_circuit"
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Интегрална схема</b>Уикипедия"
-msgstr ""
+msgstr "<b>Integrated circuit</b>Wikipedia"
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "През юли 1958 г. всички в „Тексас Инструментс“ бяха в отпуск. Новият инженер още нямаше право на почивка и остана сам."
-msgstr ""
+msgstr "In July 1958 everyone at Texas Instruments was on holiday. The new engineer had no right to time off yet, and stayed on his own."
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Джак Килби беше на 34 години и от няколко месеца в Далас. Инженерите тогава имаха проблем, който наричаха „тиранията на числата“. Можеха да измислят машина с десет хиляди транзистора, но някой трябваше да запои на ръка всички жички. Колкото повече връзки, толкова по-сигурна беше повредата."
-msgstr ""
+msgstr "Jack Kilby was 34 and had been in Dallas for a few months. Engineers then had a problem they called “the tyranny of numbers”. They could design a machine with ten thousand transistors, but someone had to solder all the wires by hand. The more connections, the more certain a fault."
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "В тихата лаборатория Килби си зададе прост въпрос. Транзисторите се правят от полупроводник. А резисторът? Може и той, макар и не най-добрият. И кондензаторът. Тогава защо да не се направят <i>всички</i> части от едно парче?"
-msgstr ""
+msgstr "In the quiet laboratory Kilby asked himself a simple question. Transistors are made from a semiconductor. And a resistor? It can be too, even if not the best one. And a capacitor. So why not make <i>all</i> the parts from one piece?"
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "На 12 септември 1958 г. той показа на началниците си ивичка германий върху стъкло, дълга колкото нокът, с щръкнали жички. Включи я и на екрана се появи равна вълна. Работеше."
-msgstr ""
+msgstr "On 12 September 1958 he showed his bosses a strip of germanium on glass, as long as a fingernail, with wires sticking out. He switched it on, and an even wave appeared on the screen. It worked."
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Няколко месеца по-късно Робърт Нойс от „Феърчайлд“ в Калифорния намери липсващото. При Килби частите се свързваха с тънки златни жички на ръка. Нойс отпечата връзките като тънък слой алуминий върху силиция. Сега цялата схема можеше да се прави като снимка, стотици наведнъж. Фирмите се съдиха години, а двамата мъже винаги признаваха заслугата и на другия."
-msgstr ""
+msgstr "A few months later Robert Noyce of Fairchild in California found the missing piece. In Kilby’s chip the parts were connected with thin gold wires by hand. Noyce printed the connections as a thin layer of aluminium on the silicon. Now the whole circuit could be made like a photograph, hundreds at a time. The companies went to court for years, and the two men always gave each other credit."
 
 #: LO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Нойс по-късно създаде „Интел“ заедно с Гордън Мур. Килби получи Нобелова награда през 2000 г. Нойс не доживя. Твоят 4081 е от семейство чипове, което се продава от края на 60-те години."
-msgstr ""
+msgstr "Noyce later founded Intel together with Gordon Moore. Kilby received the Nobel Prize in 2000. Noyce did not live to see it. Your 4081 belongs to a family of chips sold since the end of the 1960s."
 
 #: LO5:/title[1]
 msgid "{ID} · Царят НЕ-И"
-msgstr ""
+msgstr "{ID} · King NAND"
 
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "„НЕ-И“ дава 0 само когато и двата входа са 1. На схемата е „И“ с точица. Точицата значи „НЕ“."
-msgstr ""
+msgstr "“NAND” gives 0 only when both inputs are 1. In the circuit it is “AND” with a little dot. The dot means “NOT”."
 
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Съединиш ли двата му входа, става просто „НЕ“."
-msgstr ""
+msgstr "Join its two inputs together and it becomes a simple “NOT”."
 
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "„НЕ-И“, а после „НЕ“ — и пак имаш „И“. От този един елемент може да се направи цял компютър."
-msgstr ""
+msgstr "“NAND”, and then “NOT”, and you have “AND” again. A whole computer can be made from this one gate."
 
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Черта значи „НЕ“. Двете обръщания се махат:"
-msgstr ""
+msgstr "A bar means “NOT”. The two turn-rounds cancel out:"
 
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
 msgid "НЕ (НЕ (A · B)) = A · B"
-msgstr ""
+msgstr "NOT (NOT (A · B)) = A · B"
 
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "„ИЛИ“ от три елемента:"
-msgstr ""
+msgstr "“OR” from three gates:"
 
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
 msgid "A + B = НЕ (НЕ A · НЕ B)"
-msgstr ""
+msgstr "A + B = NOT (NOT A · NOT B)"
 
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Това е правило на Де Морган. Провери го с таблица."
-msgstr ""
+msgstr "That is De Morgan’s rule. Check it with a table."
 
 #: LO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Направи само първия елемент: ключетата на 1 и 2, светодиодът с 1&nbsp;kΩ на 3. Кога е тъмно?"
-msgstr ""
+msgstr "Make only the first gate: the switches on 1 and 2, the LED with 1&nbsp;kΩ on 3. When is it dark?"
 
 #: LO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Премести светодиода на краче 4. Свържи 3 с 5 и 6. Какво се получи?"
-msgstr ""
+msgstr "Move the LED to pin 4. Connect 3 to 5 and 6. What did you get?"
 
 #: LO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Направи „ИЛИ“: ключе А към 1 и 2 заедно, ключе Б към 5 и 6 заедно. После махни 8 и 9 от „−“ и свържи 3 с 8, 4 с 9. Светодиодът е на 10."
-msgstr ""
+msgstr "Make “OR”: switch A to 1 and 2 together, switch B to 5 and 6 together. Then take 8 and 9 off “−” and connect 3 to 8 and 4 to 9. The LED is on 10."
 
 #: LO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Свободните входове (8, 9, 12, 13) винаги отиват на „−“."
-msgstr ""
+msgstr "The unused inputs (8, 9, 12, 13) always go to “−”."
 
 #: LO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Изключвай батерията, преди да местиш жички."
-msgstr ""
+msgstr "Disconnect the battery before you move wires."
 
 #: LO5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Колко елемента „НЕ-И“ трябват за „НЕ-ИЛИ“?"
-msgstr ""
+msgstr "How many “NAND” gates do you need for “NOR”?"
 
 #: LO5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Чипът има четири елемента. Можеш ли с тях да направиш „различни“ (LO6)? Нарисувай го първо."
-msgstr ""
+msgstr "The chip has four gates. Can you make “different” (LO6) with them? Draw it first."
 
 #: LO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>LO4</b> Чипът го прави&nbsp;· <b>LO3</b> НЕ<br>"
-msgstr ""
+msgstr "&nbsp; <b>LO4</b> The chip does it&nbsp;· <b>LO3</b> NOT<br>"
 
 #: LO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>LO7</b> Клетка памет"
-msgstr ""
+msgstr "&nbsp; <b>LO7</b> A memory cell"
 
 #: LO5:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>НЕ-И (NAND)</b> — 0 само ако всички входове са 1<br>\n      <b>универсален</b> — от него се правят всички други"
-msgstr ""
+msgstr "<b>NAND</b> — 0 only if all inputs are 1<br>\n      <b>universal</b> — all the others can be made from it"
 
 #: LO5:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Един стига"
-msgstr ""
+msgstr "One is enough"
 
 #: LO5:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "откритието, което лежа в чекмедже"
-msgstr ""
+msgstr "the discovery that lay in a drawer"
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1880<small>САЩ</small>"
-msgstr ""
+msgstr "1880<small>USA</small>"
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Пърс доказва, че един елемент стига."
-msgstr ""
+msgstr "Peirce proves that one gate is enough."
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1886<small>САЩ</small>"
-msgstr ""
+msgstr "1886<small>USA</small>"
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Той описва логика с електрически ключове."
-msgstr ""
+msgstr "He describes logic with electric switches."
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1913<small>Харвард</small>"
-msgstr ""
+msgstr "1913<small>Harvard</small>"
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Шефър го открива повторно."
-msgstr ""
+msgstr "Sheffer discovers it again."
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
 msgid "1987<small>Япония</small>"
-msgstr ""
+msgstr "1987<small>Japan</small>"
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
 msgid "Представена е паметта NAND."
-msgstr ""
+msgstr "NAND memory is presented."
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=49508"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Charles_Sanders_Peirce"
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Чарлс Пърс</b>Уикипедия"
-msgstr ""
+msgstr "<b>Charles Sanders Peirce</b>Wikipedia"
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "Около 1880 г. Чарлс Пърс доказа, че цялата логика може да се построи от една-единствена дума. Не го публикува."
-msgstr ""
+msgstr "Around 1880 Charles Peirce proved that all of logic can be built from one single word. He did not publish it."
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Пърс беше американски философ, математик и мерач. Работеше за службата, която измерваше земното притегляне с махала, и изписа десетки хиляди страници, повечето неиздадени. В една от тях той показа, че „И“, „ИЛИ“ и „НЕ“ са излишен лукс. Стига едно действие: „нито едното, нито другото“. Или пък близнакът му: „не и двете“."
-msgstr ""
+msgstr "Peirce was an American philosopher, mathematician and surveyor. He worked for the service that measured the Earth’s gravity with pendulums, and he filled tens of thousands of pages, most of them never published. On one of them he showed that “AND”, “OR” and “NOT” are an unnecessary luxury. One operation is enough: “neither one nor the other”. Or its twin: “not both”."
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Малко по-късно, през 1886 г., той писа на бивш свой студент, че логическите действия могат да се правят с електрически ключове, и нарисува как. Това е петдесет години преди Шанън (LO2). И това писмо остана незабелязано."
-msgstr ""
+msgstr "A little later, in 1886, he wrote to a former student of his that logical operations could be done with electric switches, and drew how. That was fifty years before Shannon (LO2). This letter went unnoticed too."
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "През 1913 г. Хенри Шефър от Харвард откри същото наново и го публикува. Затова знакът се нарича „черта на Шефър“. Записките на Пърс излязоха чак през 30-те години, когато той отдавна беше мъртъв."
-msgstr ""
+msgstr "In 1913 Henry Sheffer of Harvard discovered the same thing again and published it. That is why the sign is called the “Sheffer stroke”. Peirce’s notes came out only in the 1930s, when he had long been dead."
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "За философите това беше елегантна дреболия. За инженерите се оказа злато. Фабрика, която прави един вид елемент, го прави евтино и добре. От него строиш каквото искаш. Освен това „НЕ-И“ иска само четири транзистора, докато „И“ иска шест: то всъщност е „НЕ-И“ с едно „НЕ“ отзад, точно както го сглоби ти."
-msgstr ""
+msgstr "For philosophers this was an elegant trifle. For engineers it turned out to be gold. A factory that makes one kind of gate makes it cheaply and well. You build whatever you want from it. Besides, “NAND” needs only four transistors, while “AND” needs six: it is really “NAND” with a “NOT” behind it, exactly as you put it together."
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Името стигна и до магазина. Паметта в телефона, във флашката и в SSD диска се нарича <b>NAND</b>, от <i>not and</i>. Клетките ѝ са свързани една след друга, като в елемента „НЕ-И“. Създаде я екипът на Фуджио Масуока в „Тошиба“ през 1987 г."
-msgstr ""
+msgstr "The name even reached the shops. The memory in a phone, a USB stick and an SSD drive is called <b>NAND</b>, from <i>not and</i>. Its cells are connected one after the other, as in the “NAND” gate. It was created by Fujio Masuoka’s team at Toshiba in 1987."
 
 #: LO6:/title[1]
 msgid "{ID} · Различни"
-msgstr ""
+msgstr "{ID} · Different"
 
 #: LO6:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Този елемент пита: „Различни ли сте?“"
-msgstr ""
+msgstr "This gate asks: “Are you different?”"
 
 #: LO6:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Ако А и Б са еднакви, е тъмно. Ако са различни, свети."
-msgstr ""
+msgstr "If A and B are the same, it is dark. If they are different, it lights."
 
 #: LO6:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Така работи лампа с две ключета в коридор: щракнеш ли което и да е, тя се сменя."
-msgstr ""
+msgstr "That is how a lamp with two switches in a corridor works: click either one and it changes."
 
 #: LO6:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Изключващо „ИЛИ“:"
-msgstr ""
+msgstr "Exclusive “OR”:"
 
 #: LO6:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Точно така се събират две двоични цифри. Преносът е „И“:"
-msgstr ""
+msgstr "That is exactly how two binary digits are added. The carry is “AND”:"
 
 #: LO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Чип 4070 (CD4070BE)"
-msgstr ""
+msgstr "Chip 4070 (CD4070BE)"
 
 #: LO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Вземи веригата от LO4. Изключи батерията и смени чипа с 4070. Крачетата са същите."
-msgstr ""
+msgstr "Take the circuit from LO4. Disconnect the battery and change the chip for a 4070. The pins are the same."
 
 #: LO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Предположи четирите отговора. После провери и попълни:"
-msgstr ""
+msgstr "Guess the four answers. Then check and fill in:"
 
 #: LO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Остави А затворено и щракай само Б. Какво прави чипът с Б сега?"
-msgstr ""
+msgstr "Leave A closed and click only B. What does the chip do with B now?"
 
 #: LO6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Направи код: приятел избира тайно А, ти избираш Б. Познай неговото А само по светодиода."
-msgstr ""
+msgstr "Make a code: a friend secretly chooses A, you choose B. Guess their A from the LED alone."
 
 #: LO6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Сложи и 4081 до него със същите А и Б. Имаш машина, която събира 1 + 1."
-msgstr ""
+msgstr "Put a 4081 next to it as well, with the same A and B. You have a machine that adds 1 + 1."
 
 #: LO6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>LO4</b> Чипът го прави&nbsp;· <b>EL8</b> Стълбищна лампа<br>"
-msgstr ""
+msgstr "&nbsp; <b>LO4</b> The chip does it&nbsp;· <b>EL8</b> Staircase light<br>"
 
 #: LO6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; двоичните числа идват в <b>BI1</b>"
-msgstr ""
+msgstr "&nbsp; binary numbers come in <b>BI1</b>"
 
 #: LO6:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>изключващо ИЛИ (XOR)</b> — 1, ако двете са различни<br>\n      <b>пренос</b> — цифрата, която минава в следващата колона"
-msgstr ""
+msgstr "<b>exclusive OR (XOR)</b> — 1 if the two are different<br>\n      <b>carry</b> — the digit that moves to the next column"
 
 #: LO6:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Шифърът, който не се чупи"
-msgstr ""
+msgstr "The cipher that cannot be broken"
 
 #: LO6:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "какво може едно „различни ли са“"
-msgstr ""
+msgstr "what one “are they different?” can do"
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1882<small>Калифорния</small>"
-msgstr ""
+msgstr "1882<small>California</small>"
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Милър описва еднократен ключ."
-msgstr ""
+msgstr "Miller describes a one-time key."
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1917<small>Ню Йорк</small>"
-msgstr ""
+msgstr "1917<small>New York</small>"
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Вернам сравнява две ленти с релета."
-msgstr ""
+msgstr "Vernam compares two tapes with relays."
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1963<small>Москва – Вашингтон</small>"
-msgstr ""
+msgstr "1963<small>Moscow – Washington</small>"
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Пряка линия с еднократни ленти."
-msgstr ""
+msgstr "A direct line with one-time tapes."
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "Хвърляй монета за ключ. Запиши буква като пет бита (BI1 с още една лампичка) и я заключи. Приятел с твоя ключ ще я отключи."
-msgstr ""
+msgstr "Toss a coin for the key. Write a letter as five bits (BI1 with one more light) and lock it. A friend with your key will unlock it."
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=165160"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Cryptography"
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Криптография</b>Уикипедия"
-msgstr ""
+msgstr "<b>Cryptography</b>Wikipedia"
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "Има само един шифър, за който е доказано, че никой компютър няма да го разбие. Прави се с елемента от твоята карта."
-msgstr ""
+msgstr "There is only one cipher that has been proved no computer will ever break. It is made with the gate on your card."
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "През 1917 г. Гилбърт Вернам, инженер в американската телефонна компания AT&amp;T, трябваше да скрие съобщенията на телетипа. Телетипът пращаше всяка буква като пет дупки или не-дупки върху лента: пет бита. Вернам добави втора лента, ключ, и накара релетата да сравняват двете. Еднакви ли са, излиза 0. Различни ли са, излиза 1. Това е <b>изключващо ИЛИ</b>."
-msgstr ""
+msgstr "In 1917 Gilbert Vernam, an engineer at the American telephone company AT&amp;T, had to hide the messages of the teleprinter. The teleprinter sent each letter as five holes or no-holes on a tape: five bits. Vernam added a second tape, a key, and made relays compare the two. If they are the same, out comes 0. If they are different, out comes 1. That is <b>exclusive OR</b>."
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Красотата е в обратния път. Приложиш ли същия ключ втори път, получаваш началното съобщение. Опитай: 1 с ключ 1 дава 0. После 0 с ключ 1 дава пак 1. Една и съща машина заключва и отключва."
-msgstr ""
+msgstr "The beauty is in the way back. Apply the same key a second time and you get the original message. Try it: 1 with key 1 gives 0. Then 0 with key 1 gives 1 again. One and the same machine locks and unlocks."
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Капитан Джоузеф Моборн от армията забеляза главното: ако ключът е напълно случаен, дълъг колкото съобщението и се ползва само веднъж, няма как да се отгатне нищо. Всеки възможен текст е еднакво вероятен. През 40-те години Клод Шанън (LO2) го доказа с математика. Самата идея за еднократен ключ банкерът Франк Милър беше описал още през 1882 г., но я забравиха."
-msgstr ""
+msgstr "Captain Joseph Mauborgne of the army noticed the main thing: if the key is completely random, as long as the message and used only once, there is no way to guess anything. Every possible text is equally likely. In the 1940s Claude Shannon (LO2) proved it with mathematics. The idea of a one-time key itself had been described by the banker Frank Miller as early as 1882, but it was forgotten."
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "След Кубинската криза, когато светът едва избегна ядрена война, Москва и Вашингтон прокараха пряка линия. Тя тръгна на 30 август 1963 г. Не беше червен телефон, а телетип. Пазеше я тъкмо този шифър, с еднократни ленти, разнасяни от посолствата."
-msgstr ""
+msgstr "After the Cuban Missile Crisis, when the world only just avoided nuclear war, Moscow and Washington set up a direct line. It opened on 30 August 1963. It was not a red telephone, but a teleprinter. It was protected by exactly this cipher, with one-time tapes carried by the embassies."
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Слабото място е ключът. Съветски шпиони използваха някои ленти два пъти и американците прочетоха част от писмата им."
-msgstr ""
+msgstr "The weak point is the key. Soviet spies used some tapes twice, and the Americans read part of their letters."
 
 #: LO7:/title[1]
 msgid "{ID} · Клетка памет"
-msgstr ""
+msgstr "{ID} · A memory cell"
 
 #: LO7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[8]
 msgid "НЕ Q"
-msgstr ""
+msgstr "NOT Q"
 
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Изходът на всеки елемент е вход на другия. Те се държат един друг, точно като транзисторите в TR2."
-msgstr ""
+msgstr "The output of each gate is an input of the other. They hold each other, just like the transistors in TR2."
 
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Бутон „1“ записва единица. Бутон „0“ записва нула. Пуснеш ли бутона, клетката помни."
-msgstr ""
+msgstr "Button “1” writes a one. Button “0” writes a zero. Let go of the button and the cell remembers."
 
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Бързата памет в процесорите работи по същата идея."
-msgstr ""
+msgstr "The fast memory in processors works on the same idea."
 
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Един бит е 0 или 1. Осем бита са един байт:"
-msgstr ""
+msgstr "One bit is 0 or 1. Eight bits are one byte:"
 
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
 msgid "2⁸ = 256 възможности"
-msgstr ""
+msgstr "2⁸ = 256 possibilities"
 
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "За един байт трябват осем такива клетки. За 1 мегабайт:"
-msgstr ""
+msgstr "One byte needs eight such cells. For 1 megabyte:"
 
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
 msgid "1 000 000 × 8 = 8 милиона"
-msgstr ""
+msgstr "1 000 000 × 8 = 8 million"
 
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "2 × ярък светодиод"
-msgstr ""
+msgstr "2 × bright LED"
 
 #: LO7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Сложи резисторите 10&nbsp;kΩ от „+“ към крачета 1 и 6. Бутоните са от тях към „−“."
-msgstr ""
+msgstr "Put the 10&nbsp;kΩ resistors from “+” to pins 1 and 6. The buttons go from those pins to “−”."
 
 #: LO7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Свържи на кръст: 3 с 5 и 4 с 2. Сложи светодиодите на 3 и 4."
-msgstr ""
+msgstr "Connect crosswise: 3 to 5 and 4 to 2. Put the LEDs on 3 and 4."
 
 #: LO7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Натисни „1“ и пусни. Натисни „0“ и пусни. Помни ли?"
-msgstr ""
+msgstr "Press “1” and let go. Press “0” and let go. Does it remember?"
 
 #: LO7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Дъгичката значи: жичките се пресичат, но не се допират."
-msgstr ""
+msgstr "The little arc means: the wires cross, but do not touch."
 
 #: LO7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Тук резисторите са към „+“, не към „−“ като в LO4."
-msgstr ""
+msgstr "Here the resistors go to “+”, not to “−” as in LO4."
 
 #: LO7:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Натисни двата бутона заедно. Защо светят и двата светодиода?"
-msgstr ""
+msgstr "Press both buttons together. Why do both LEDs light?"
 
 #: LO7:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Намери в TR2 същите части: кое на кое отговаря?"
-msgstr ""
+msgstr "Find the same parts in TR2: which matches which?"
 
 #: LO7:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>TR2</b> Веригата, която помни&nbsp;· <b>LO5</b> Царят НЕ-И<br>"
-msgstr ""
+msgstr "&nbsp; <b>TR2</b> The circuit that remembers&nbsp;· <b>LO5</b> King NAND<br>"
 
 #: LO7:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>бит</b> — 0 или 1<br>\n      <b>байт</b> — осем бита<br>\n      <b>Q</b> — името на изхода, който помни"
-msgstr ""
+msgstr "<b>bit</b> — 0 or 1<br>\n      <b>byte</b> — eight bits<br>\n      <b>Q</b> — the name of the output that remembers"
 
 #: LO7:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Бебето от Манчестър"
-msgstr ""
+msgstr "The Manchester Baby"
 
 #: LO7:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "как компютрите се научиха да помнят"
-msgstr ""
+msgstr "how computers learnt to remember"
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1948<small>Манчестър</small>"
-msgstr ""
+msgstr "1948<small>Manchester</small>"
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "„Бебето“ изпълнява програма от паметта си."
-msgstr ""
+msgstr "The “Baby” runs a program from its own memory."
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1966<small>САЩ</small>"
-msgstr ""
+msgstr "1966<small>USA</small>"
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Денард измисля клетка с един транзистор."
-msgstr ""
+msgstr "Dennard comes up with a cell with one transistor."
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1970<small>Калифорния</small>"
-msgstr ""
+msgstr "1970<small>California</small>"
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Чипът „Интел 1103“."
-msgstr ""
+msgstr "The Intel 1103 chip."
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 msgid "1024 бита"
-msgstr ""
+msgstr "1024 bits"
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "Толкова помнеше и „Бебето“, и чипът от 1970 г. Телефон със 128 гигабайта помни около милиард пъти повече."
-msgstr ""
+msgstr "That is how much both the “Baby” and the 1970 chip remembered. A phone with 128 gigabytes remembers about a billion times more."
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=210612"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Manchester_Baby"
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Компютърна памет</b>Уикипедия"
-msgstr ""
+msgstr "<b>Manchester Baby</b>Wikipedia"
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "На 21 юни 1948 г. машина, наречена „Бебето“, мисли 52 минути и даде верен отговор. За пръв път програмата беше вътре в самата нея."
-msgstr ""
+msgstr "On 21 June 1948 a machine called the “Baby” thought for 52 minutes and gave the right answer. For the first time the program was inside the machine itself."
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Ранните компютри смятаха, но почти не помнеха. Новата задача значеше часове местене на кабели. Учените искаха програмата да се пази в електронна памет, заедно с числата. Само че такава памет нямаше."
-msgstr ""
+msgstr "Early computers calculated, but hardly remembered anything. A new task meant hours of moving cables. Scientists wanted the program to be kept in electronic memory, together with the numbers. But there was no such memory."
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Фреди Уилямс и Том Килбърн бяха работили през войната по радари. Знаеха, че електронният лъч оставя върху екрана петънце заряд. То изчезва за части от секундата, но ако го прочетеш и презапишеш навреме, остава колкото искаш. Така те превърнаха екран в памет от 1024 бита. За да я изпитат, построиха в Манчестър малък компютър. Първата програма имаше 17 команди и търсеше най-големия делител на едно число."
-msgstr ""
+msgstr "Freddie Williams and Tom Kilburn had worked on radar during the war. They knew that an electron beam leaves a small spot of charge on a screen. It fades in a fraction of a second, but if you read it and write it again in time, it stays as long as you like. So they turned a screen into a memory of 1024 bits. To test it, they built a small computer in Manchester. The first program had 17 instructions and looked for the highest factor of a number."
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "През 50-те и 60-те години паметта стана от магнитни пръстенчета, нанизани на жички. Нанизваха ги на ръка, един пръстен за всеки бит."
-msgstr ""
+msgstr "In the 1950s and 1960s memory was made of little magnetic rings threaded on wires. They were threaded by hand, one ring for each bit."
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "През 1966 г. Робърт Денард от IBM намери най-простата клетка: един транзистор и един кондензатор. Зареден е 1, празен е 0. Кондензаторът изтича, затова се дозарежда много пъти в секунда, точно като екрана на Уилямс. През 1970 г. „Интел“ пусна такъв чип с 1024 бита и пръстенчетата скоро изчезнаха."
-msgstr ""
+msgstr "In 1966 Robert Dennard of IBM found the simplest cell: one transistor and one capacitor. Charged is 1, empty is 0. The capacitor leaks, so it is topped up many times a second, just like Williams’s screen. In 1970 Intel brought out such a chip with 1024 bits, and the little rings soon disappeared."
 
 #: LO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Твоята клетка от два елемента „НЕ-И“ е другият вид. Тя не изтича и е много бърза, но заема повече място. Затова процесорът държи малко такава памет до себе си, а голямата е по метода на Денард."
-msgstr ""
+msgstr "Your cell of two “NAND” gates is the other kind. It does not leak and it is very fast, but it takes up more room. So a processor keeps a little of this memory close by, and the big memory is made Dennard’s way."

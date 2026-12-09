@@ -998,7 +998,7 @@ msgstr "next&nbsp;▸"
 #: BI1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: LO7:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>BI2</b> Броячът"
-msgstr ""
+msgstr "&nbsp; <b>BI2</b> The counter"
 
 #: BI1:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
 #: BI2:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
@@ -1568,7 +1568,7 @@ msgstr "Push button"
 #: LO6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: LO7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Докосни нещо метално, преди да пипнеш чипа. Искрата от пуловера може да го повреди."
-msgstr ""
+msgstr "Touch something metal before you touch the chip. The spark from your jumper can damage it."
 
 #: BI2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: BI3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
@@ -1576,7 +1576,7 @@ msgstr ""
 #: LO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: LO6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Първо свържи всичко, после батерията. Ако чипът се нагрява, изключи веднага."
-msgstr ""
+msgstr "Connect everything first, then the battery. If the chip gets hot, disconnect at once."
 
 #: BI3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[3]/a[1]/~1
@@ -2776,7 +2776,7 @@ msgstr "now you are the engineer"
 #: LO6:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: LO7:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>{ID}</b>"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>LO · Logic</b>&nbsp;/&nbsp;<b>{ID}</b>"
 
 #: LO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: LO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
@@ -2795,7 +2795,7 @@ msgstr "2 × switch"
 #: LO6:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: LO7:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>LO · Logic</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;more"
 
 #: LO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[1]
 #: LO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[1]
@@ -2837,7 +2837,7 @@ msgstr "A=1 B=1"
 #: LO6:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: LO7:/article.sheet.back[2]/footer[1]/~0/span[1]
 msgid "Електроника · направление LO · карта {ID}"
-msgstr ""
+msgstr "Electronics · strand LO · card {ID}"
 
 #: LO1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: LO2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
@@ -2847,12 +2847,12 @@ msgstr ""
 #: LO6:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: LO7:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>LO · Logic</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;history"
 
 #: LO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 #: LO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Запиши:"
-msgstr ""
+msgstr "Write down:"
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
@@ -2876,27 +2876,27 @@ msgstr "Resistor 1&nbsp;kΩ"
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 #: LO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "Ярък светодиод (червен)"
-msgstr ""
+msgstr "Bright LED (red)"
 
 #: LO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 #: LO6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Свържи всички свободни входове на чипа (5, 6, 8, 9, 12, 13) с „−“. Иначе той се държи странно."
-msgstr ""
+msgstr "Connect all the unused inputs of the chip (5, 6, 8, 9, 12, 13) to “−”. If not, it behaves strangely."
 
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Чип 4011 (CD4011BE)"
-msgstr ""
+msgstr "Chip 4011 (CD4011BE)"
 
 #: LO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 #: LO7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Свържи 14 на „+“, 7 на „−“, а входовете 8, 9, 12 и 13 на „−“."
-msgstr ""
+msgstr "Connect 14 to “+”, 7 to “−”, and the inputs 8, 9, 12 and 13 to “−”."
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 msgid "Опитай"
-msgstr ""
+msgstr "Try it"
 
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
