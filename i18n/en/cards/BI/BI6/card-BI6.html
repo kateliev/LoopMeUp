@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/BI/BI6/card-BI6.html (sha1 39f8cc28c22d). Correct the text in the catalog, not here. -->
+<meta charset="utf-8">
+<title>BI6 · Voting</title>
+<link rel="stylesheet" href="../../../../../cards/circuit-font.css">
+<link rel="stylesheet" href="../../../../../cards/card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">BI6</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>BI · Binary counting</b>&nbsp;/&nbsp;<b>BI6</b></div>
+      <h1>Voting</h1>
+      <div class="sub">two transistors add three bits</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">CIRCUIT</span>
+<div class="diagram" style="--tile:25pt">
+<pre>      ┌────┬─┬─┬─┐
+{input_switch}┬{resistor}┐  {resistor_v}    {resistor_v} {resistor_v} {resistor_v} │
+ └{resistor}{hop}┬─┴─┬──{npn} │ {led_down} │
+{input_switch}┬{resistor}┤│   {resistor_v}  {led_down} │ │ │
+ └{resistor}{hop}┤   │  │ │ │ │
+{input_switch}┬{resistor}┤│   ├──{hop}─┴─┘ {battery_plus_up}
+ └{resistor}{hop}┘   │  │     │
+   ├────{npn}  │     │
+   {resistor_v}    │  │     │
+   └────┴──┴─────┘</pre>
+<span class="in" style="--r:2;--c:0.1">A</span>
+<span class="in" style="--r:4;--c:0.1">B</span>
+<span class="in" style="--r:6;--c:0.1">C</span>
+<span class="in" style="--r:1.45;--c:3.6">6 × 10k</span>
+<span class="e" style="--r:2;--c:7">22k</span>
+<span class="w" style="--r:2;--c:12">470</span>
+<span class="w" style="--r:2;--c:14">1k</span>
+<span class="w" style="--r:2;--c:16">470</span>
+<span class="e" style="--r:4;--c:9">4.7k</span>
+<span class="w" style="--r:4.1;--c:11.9">„1“</span>
+<span class="w" style="--r:3.1;--c:15.9">„2“</span>
+<span class="e" style="--r:9;--c:4">1.5k</span>
+<span class="e" style="--r:8.3;--c:10">T1</span>
+<span class="in" style="--r:2.4;--c:10.6">T2</span>
+</div>
+    <div class="netlist">A,B,C → 10k → T1.B and T2.B;&ensp;T1.C → 4.7k → T2.B;&ensp;T2.E → LED“1”;&ensp;LED“2” → T1.C</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>in words</small></div>
+      <p>Each switch that is up gives one vote. The resistors add up the votes.</p>
+      <p>The first transistor asks: “Are there at least two?” If yes, the light worth 2 comes on.</p>
+      <p>The second asks: “Is one left without a pair?” If yes, the light for 1 comes on. Add up the lights and you have the answer.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>with maths</small></div>
+      <p>T1 opens with at least two votes:</p>
+      <span class="eq">1 vote:  0.46 V → closed</span>
+      <span class="eq">2 votes: 0.92 V → open</span>
+      <p>T2 counts the votes plus 2 “bonus” when T1 is closed. It needs at least 3:</p>
+      <span class="eq">1 vote:  1 + 2 = 3 → lit</span>
+      <span class="eq">2 votes: 2 + 0 = 2 → dark</span>
+      <span class="eq">3 votes: 3 + 0 = 3 → lit</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Parts</span></div>
+      <ul class="parts">
+        <li>Battery box 3×AA (4.5&nbsp;V) + batteries</li>
+        <li>2 × transistor BC547B (NPN)</li>
+        <li>3 × changeover switch (3 legs)</li>
+        <li>Resistors: 6 × 10k, 2 × 470&nbsp;Ω, 1k, 1.5k, 4.7k, 22k</li>
+        <li>2 × red LED</li>
+        <li>Breadboard and jumper wires</li>
+      </ul>
+      <div class="tier1">Level 2 — on a breadboard.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">BI6</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>BI · Binary counting</b>&nbsp;/&nbsp;<b>BI6</b>&nbsp;/&nbsp;more</div>
+      <h1>More on this</h1>
+      <div class="sub">task · care · experiments</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Task</div>
+    <ol>
+      <li>Connect the changeover switches: one outer leg to “+”, the other to “−”. The middle one is A, B or C.</li>
+      <li>Make T1 and the light “2”. Check: it lights with two and with three votes.</li>
+      <li>Add T2 and the light “1”. Check all the possibilities.</li>
+      <li>Write down which lights are lit:<span class="fill"><span>0 votes</span><span>1 vote</span><span>2 votes</span><span>3 votes</span></span></li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Be careful</div>
+    <ul>
+      <li>The batteries must be fresh. Below 4.2&nbsp;V the voting gets mixed up.</li>
+      <li>Use red LEDs. Other colours need more voltage, and the second question does not work.</li>
+      <li>A changeover switch is always on “+” or on “−”, never in the air.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Try more</span></div>
+    <ul>
+      <li>Measure the base of T1 with a multimeter at 1 and at 2 votes. Does it match the sums?</li>
+      <li>Make a voting machine for three: what shall we watch tonight?</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">In the tree</div>
+    <div class="treelinks">
+      <span class="k">before&nbsp;◂</span>&nbsp; <b>TR4</b> Logic from a transistor&nbsp;· <b>BI1</b>&nbsp;· <b>LO6</b><br>
+      <span class="k">next&nbsp;▸</span>&nbsp; <b>BI7</b> The calculator
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Words</div>
+    <div>
+      <b>adder</b> — a circuit that adds bits<br>
+      <b>carry</b> — the two that goes to the next place<br>
+      <b>threshold</b> — how many votes are needed
+    </div>
+  </div>
+
+  <div class="notes">Notes</div>
+
+  <footer>
+    <span>Electronics · strand BI · card BI6</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+
+<!-- STORY -->
+<article class="sheet story" style="--s:12.6pt">
+  <header>
+    <div class="badge">BI6</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>BI · Binary counting</b>&nbsp;/&nbsp;<b>BI6</b>&nbsp;/&nbsp;history</div>
+      <h1>The machine nobody wanted</h1>
+      <div class="sub">Edison’s first patent</div>
+    </div>
+  </header>
+
+  <section class="tale">
+    <div class="side">
+      <div class="box">
+        <div class="bar black">When and where</div>
+        <dl>
+          <dt>1869<small>Boston</small></dt><dd>Patent 90 646, for counting votes electrically.</dd>
+          <dt>1917<small>Wisconsin, USA</small></dt><dd>The first parliament with electric voting.</dd>
+          <dt>1973<small>Washington</small></dt><dd>The House of Representatives votes electronically.</dd>
+        </dl>
+      </div>
+      <div class="box aside">
+        <div class="bar rules"><span>Is there a winner?</span></div>
+        <p>With three voters, the light “2” is lit whenever at least two say yes. It is the majority.</p>
+      </div>
+      <div class="box read">
+        <div class="bar">Read more</div>
+        <a href="https://en.wikipedia.org/wiki/Thomas_Edison"><svg class="qr" viewBox="0 0 33 33" shape-rendering="crispEdges" role="img" aria-label="QR code"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM9 0h1v1h-1zM11 0h1v1h-1zM12 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM21 0h1v1h-1zM23 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM29 0h1v1h-1zM30 0h1v1h-1zM31 0h1v1h-1zM32 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM12 1h1v1h-1zM15 1h1v1h-1zM16 1h1v1h-1zM18 1h1v1h-1zM21 1h1v1h-1zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM14 2h1v1h-1zM15 2h1v1h-1zM19 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM29 2h1v1h-1zM30 2h1v1h-1zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM12 3h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM21 3h1v1h-1zM23 3h1v1h-1zM24 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM20 4h1v1h-1zM22 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM17 5h1v1h-1zM19 5h1v1h-1zM23 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM14 7h1v1h-1zM16 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM21 7h1v1h-1zM22 7h1v1h-1zM23 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM17 8h1v1h-1zM19 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM24 8h1v1h-1zM26 8h1v1h-1zM27 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM23 9h1v1h-1zM26 9h1v1h-1zM27 9h1v1h-1zM29 9h1v1h-1zM30 9h1v1h-1zM32 9h1v1h-1zM3 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM25 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM17 11h1v1h-1zM18 11h1v1h-1zM23 11h1v1h-1zM28 11h1v1h-1zM29 11h1v1h-1zM30 11h1v1h-1zM31 11h1v1h-1zM32 11h1v1h-1zM1 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM24 12h1v1h-1zM25 12h1v1h-1zM27 12h1v1h-1zM28 12h1v1h-1zM29 12h1v1h-1zM31 12h1v1h-1zM32 12h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM15 13h1v1h-1zM18 13h1v1h-1zM24 13h1v1h-1zM26 13h1v1h-1zM29 13h1v1h-1zM31 13h1v1h-1zM32 13h1v1h-1zM0 14h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM7 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM18 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM29 14h1v1h-1zM30 14h1v1h-1zM31 14h1v1h-1zM1 15h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM10 15h1v1h-1zM11 15h1v1h-1zM15 15h1v1h-1zM18 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM29 15h1v1h-1zM30 15h1v1h-1zM0 16h1v1h-1zM3 16h1v1h-1zM6 16h1v1h-1zM7 16h1v1h-1zM11 16h1v1h-1zM15 16h1v1h-1zM17 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM32 16h1v1h-1zM3 17h1v1h-1zM5 17h1v1h-1zM9 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM13 17h1v1h-1zM16 17h1v1h-1zM18 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM23 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM29 17h1v1h-1zM30 17h1v1h-1zM32 17h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM24 18h1v1h-1zM26 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM1 19h1v1h-1zM4 19h1v1h-1zM8 19h1v1h-1zM11 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM28 19h1v1h-1zM29 19h1v1h-1zM30 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM6 20h1v1h-1zM11 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM21 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM27 20h1v1h-1zM29 20h1v1h-1zM32 20h1v1h-1zM0 21h1v1h-1zM4 21h1v1h-1zM7 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM16 21h1v1h-1zM20 21h1v1h-1zM21 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM30 21h1v1h-1zM32 21h1v1h-1zM0 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM17 22h1v1h-1zM19 22h1v1h-1zM21 22h1v1h-1zM25 22h1v1h-1zM28 22h1v1h-1zM29 22h1v1h-1zM30 22h1v1h-1zM31 22h1v1h-1zM0 23h1v1h-1zM4 23h1v1h-1zM5 23h1v1h-1zM7 23h1v1h-1zM8 23h1v1h-1zM9 23h1v1h-1zM10 23h1v1h-1zM13 23h1v1h-1zM16 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM23 23h1v1h-1zM25 23h1v1h-1zM28 23h1v1h-1zM29 23h1v1h-1zM30 23h1v1h-1zM31 23h1v1h-1zM32 23h1v1h-1zM0 24h1v1h-1zM3 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM17 24h1v1h-1zM18 24h1v1h-1zM19 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM29 24h1v1h-1zM32 24h1v1h-1zM8 25h1v1h-1zM13 25h1v1h-1zM14 25h1v1h-1zM16 25h1v1h-1zM17 25h1v1h-1zM18 25h1v1h-1zM19 25h1v1h-1zM20 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM30 25h1v1h-1zM32 25h1v1h-1zM0 26h1v1h-1zM1 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM14 26h1v1h-1zM15 26h1v1h-1zM16 26h1v1h-1zM17 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM30 26h1v1h-1zM31 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM9 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM16 27h1v1h-1zM17 27h1v1h-1zM18 27h1v1h-1zM20 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM29 27h1v1h-1zM30 27h1v1h-1zM0 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM9 28h1v1h-1zM11 28h1v1h-1zM12 28h1v1h-1zM15 28h1v1h-1zM16 28h1v1h-1zM20 28h1v1h-1zM21 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM29 28h1v1h-1zM31 28h1v1h-1zM0 29h1v1h-1zM2 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM6 29h1v1h-1zM8 29h1v1h-1zM9 29h1v1h-1zM11 29h1v1h-1zM14 29h1v1h-1zM15 29h1v1h-1zM17 29h1v1h-1zM18 29h1v1h-1zM21 29h1v1h-1zM25 29h1v1h-1zM28 29h1v1h-1zM30 29h1v1h-1zM32 29h1v1h-1zM0 30h1v1h-1zM2 30h1v1h-1zM3 30h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM8 30h1v1h-1zM9 30h1v1h-1zM11 30h1v1h-1zM12 30h1v1h-1zM14 30h1v1h-1zM15 30h1v1h-1zM16 30h1v1h-1zM17 30h1v1h-1zM20 30h1v1h-1zM21 30h1v1h-1zM22 30h1v1h-1zM23 30h1v1h-1zM26 30h1v1h-1zM27 30h1v1h-1zM29 30h1v1h-1zM0 31h1v1h-1zM6 31h1v1h-1zM12 31h1v1h-1zM15 31h1v1h-1zM21 31h1v1h-1zM22 31h1v1h-1zM28 31h1v1h-1zM29 31h1v1h-1zM30 31h1v1h-1zM0 32h1v1h-1zM1 32h1v1h-1zM2 32h1v1h-1zM3 32h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM8 32h1v1h-1zM10 32h1v1h-1zM12 32h1v1h-1zM13 32h1v1h-1zM14 32h1v1h-1zM15 32h1v1h-1zM16 32h1v1h-1zM17 32h1v1h-1zM22 32h1v1h-1zM23 32h1v1h-1zM24 32h1v1h-1zM25 32h1v1h-1zM26 32h1v1h-1zM27 32h1v1h-1zM29 32h1v1h-1zM30 32h1v1h-1zM31 32h1v1h-1z"/></svg><b>Thomas Edison</b>Wikipedia<span class="url">en.wikipedia.org/<wbr>wiki/<wbr>Thomas_Edison</span></a>
+      </div>
+    </div>
+    <div class="box text">
+      <div class="bar hatch"><span>The story</span></div>
+      <p class="lead">At 22 Thomas Edison got his first patent: for a machine that counts votes. He did not sell a single one.</p>
+      <p>It was 1869. Edison worked as a telegraph operator in Boston and knew from the papers how slowly Congress voted. The names are called one by one, each answers “yes” or “no”, the clerk writes it down. For hours.</p>
+      <p>He made a device with a switch for each member. You turn it left or right, the current goes along a wire and pointers add up the two sides by themselves. The name is printed in the “yes” or the “no” column. Fast, accurate, honest.</p>
+      <p>His partner took it to Washington. The chairman of the committee looked at it and declared that if there was one invention on earth they did not want, this was it. Slow voting was useful to politicians. While the names are read out, they persuade colleagues, make deals, win time. The fast machine would have taken away their most important tool.</p>
+      <p>Edison remembered the lesson: never again invent something nobody will buy. From then on he always asked first who needed it.</p>
+      <p>Electric voting came all the same. In 1917 the parliament of the state of Wisconsin brought it in. The House of Representatives in Washington, for which the machine had been meant, began voting electronically only in 1973, more than a hundred years later. Today the Bulgarian National Assembly votes with an electronic system too.</p>
+      <p>Your circuit is even cleverer than his: it does not only count, it shows the sum in binary.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>Electronics · card BI6 · history</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+<!-- /STORY -->
+
+</body>
+</html>

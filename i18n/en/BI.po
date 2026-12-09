@@ -8,575 +8,575 @@ msgstr ""
 
 #: BI1:/title[1]
 msgid "{ID} · Броене със светлини"
-msgstr ""
+msgstr "{ID} · Counting with lights"
 
 #: BI1:/article.sheet[1]/section.circuit[1]/div.netlist[2]
 msgid "+ → SW8 → 220Ω → LED8 → −;&ensp;същото за 4, 2 и 1"
-msgstr ""
+msgstr "+ → SW8 → 220Ω → LED8 → −;&ensp;the same for 4, 2 and 1"
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Всяка лампичка струва различно: 8, 4, 2 или 1."
-msgstr ""
+msgstr "Each light is worth something different: 8, 4, 2 or 1."
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Събери само тези, които светят. Светят 4 и 1? Това е 5."
-msgstr ""
+msgstr "Add up only the ones that are lit. 4 and 1 are lit? That is 5."
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "С четири лампички можеш да покажеш всяко число от 0 до 15."
-msgstr ""
+msgstr "With four lights you can show every number from 0 to 15."
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Всяко място е два пъти по-голямо от съседното отдясно:"
-msgstr ""
+msgstr "Each place is twice as big as its neighbour on the right:"
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "С n лампички има:"
-msgstr ""
+msgstr "With n lights there are:"
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[4]
 msgid "2ⁿ възможности"
-msgstr ""
+msgstr "2ⁿ possibilities"
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "4 × светодиод"
-msgstr ""
+msgstr "4 × LED"
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "4 × резистор 220&nbsp;Ω"
-msgstr ""
+msgstr "4 × resistor 220&nbsp;Ω"
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "4 × ключе"
-msgstr ""
+msgstr "4 × switch"
 
 #: BI1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Направи четири еднакви клона: ключе, резистор, светодиод."
-msgstr ""
+msgstr "Make four identical branches: switch, resistor, LED."
 
 #: BI1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Залепи под тях листчета: 8, 4, 2, 1."
-msgstr ""
+msgstr "Stick labels under them: 8, 4, 2, 1."
 
 #: BI1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Покажи 3, после 6, после 10."
-msgstr ""
+msgstr "Show 3, then 6, then 10."
 
 #: BI1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Брой от 0 до 15, без да пропускаш. Кое ключе щрака най-често?"
-msgstr ""
+msgstr "Count from 0 to 15 without skipping. Which switch clicks most often?"
 
 #: BI1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
 msgid "Покажи годините си. Стигат ли лампичките?"
-msgstr ""
+msgstr "Show your age. Are there enough lights?"
 
 #: BI1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Всеки светодиод си иска собствен резистор."
-msgstr ""
+msgstr "Each LED needs its own resistor."
 
 #: BI1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Един показва число, другият го познава. После си сменете местата."
-msgstr ""
+msgstr "One shows a number, the other guesses it. Then swap places."
 
 #: BI1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Добави пета лампичка. Колко струва тя? Докъде броиш сега?"
-msgstr ""
+msgstr "Add a fifth light. What is it worth? How far can you count now?"
 
 #: BI1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
 msgid "Брой на пръсти по този начин. Докъде стигаш с една ръка?"
-msgstr ""
+msgstr "Count on your fingers this way. How far do you get with one hand?"
 
 #: BI1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>EL5</b> Две едно до друго&nbsp;· <b>LO6</b> Различни<br>"
-msgstr ""
+msgstr "&nbsp; <b>EL5</b> Two side by side&nbsp;· <b>LO6</b> Different<br>"
 
 #: BI1:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>двоично число</b> — записано само с 0 и 1<br>\n      <b>разряд</b> — мястото на цифрата; то казва колко струва"
-msgstr ""
+msgstr "<b>binary number</b> — written with 0 and 1 only<br>\n      <b>place</b> — where a digit stands; it says what the digit is worth"
 
 #: BI1:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Писмото от Пекин"
-msgstr ""
+msgstr "The letter from Peking"
 
 #: BI1:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "Лайбниц, нулите и единиците"
-msgstr ""
+msgstr "Leibniz, the zeros and the ones"
 
 #: BI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "XI век<small>Китай</small>"
-msgstr ""
+msgstr "11th century<small>China</small>"
 
 #: BI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Шао Юн подрежда 64-те знака."
-msgstr ""
+msgstr "Shao Yong arranges the 64 signs."
 
 #: BI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1679<small>Хановер</small>"
-msgstr ""
+msgstr "1679<small>Hanover</small>"
 
 #: BI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Лайбниц описва двоичното смятане и машина за него."
-msgstr ""
+msgstr "Leibniz describes binary arithmetic and a machine for it."
 
 #: BI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1703<small>Париж</small>"
-msgstr ""
+msgstr "1703<small>Paris</small>"
 
 #: BI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Излиза статията му."
-msgstr ""
+msgstr "His article comes out."
 
 #: BI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=63881"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Binary_number"
 
 #: BI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Двоична бройна система</b>Уикипедия"
-msgstr ""
+msgstr "<b>Binary number</b>Wikipedia"
 
 #: BI1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "През 1703 г. Готфрид Лайбниц получи писмо от Китай. В него имаше старинна рисунка, пълна с неговите числа."
-msgstr ""
+msgstr "In 1703 Gottfried Leibniz received a letter from China. In it was an ancient drawing full of his numbers."
 
 #: BI1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Лайбниц беше философ, юрист, дипломат и един от най-големите математици на времето си. Работеше в Хановер и от десетилетия си играеше с мисълта, че за всички числа стигат две цифри: 0 и 1. Вместо единици, десетици и стотици има единици, двойки, четворки, осмици. Точно твоите четири лампички. Мечтаеше и за машина, която да смята така с топчета и отвори. Отвореното е 1, затвореното е 0."
-msgstr ""
+msgstr "Leibniz was a philosopher, lawyer, diplomat and one of the greatest mathematicians of his time. He worked in Hanover, and for decades he had played with the thought that two digits, 0 and 1, are enough for all numbers. Instead of ones, tens and hundreds there are ones, twos, fours, eights. Exactly your four lights. He also dreamt of a machine that would calculate like this with marbles and holes. Open is 1, closed is 0."
 
 #: BI1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Лайбниц си пишеше с мисионера Йоаким Буве в Пекин. Буве му изпрати 64-те знака от древната китайска книга „И Дзин“. Всеки е от шест черти, цели или прекъснати. Ако едната черта е 0, а другата 1, подредбата на рисунката брои от 0 до 63. Лайбниц беше поразен и същата година публикува статията си. Днес смятаме, че подредбата е дело на учения Шао Юн от XI век и че той не е мислил за аритметика. Но редът е същият."
-msgstr ""
+msgstr "Leibniz wrote letters to the missionary Joachim Bouvet in Peking. Bouvet sent him the 64 signs from the ancient Chinese book <i>I Ching</i>. Each is made of six lines, whole or broken. If one kind of line is 0 and the other 1, the order of the drawing counts from 0 to 63. Leibniz was amazed and published his article the same year. Today we think the order was the work of the scholar Shao Yong in the 11th century, and that he was not thinking of arithmetic. But the order is the same."
 
 #: BI1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Други също бяха идвали тук. Индиецът Пингала описал много преди това стихотворни ритми с кратки и дълги срички по подобен начин. Англичанинът Томас Хариът смятал двоично около 1600 г., но не го публикувал."
-msgstr ""
+msgstr "Others had been here too. Long before, the Indian Pingala described rhythms of verse with short and long syllables in a similar way. The Englishman Thomas Harriot calculated in binary around 1600, but did not publish it."
 
 #: BI1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Двеста години двоичните числа бяха любопитна играчка. После дойдоха релетата и лампите. За тях е трудно да различат десет различни напрежения, но е лесно да кажат има ток или няма ток."
-msgstr ""
+msgstr "For two hundred years binary numbers were a curious toy. Then came relays and tubes. For them it is hard to tell ten different voltages apart, but easy to say whether there is current or not."
 
 #: BI2:/title[1]
 msgid "{ID} · Броячът"
-msgstr ""
+msgstr "{ID} · The counter"
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Чипът има редица врати и отваря само една. При всяко натискане отваря следващата."
-msgstr ""
+msgstr "The chip has a row of doors and opens only one. Each press opens the next one."
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "След четвъртата светлина той сам се връща в началото."
-msgstr ""
+msgstr "After the fourth light it goes back to the start by itself."
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Бутонът подскача, когато го натискаш. Малкият кондензатор изглажда подскачането, за да се брои само веднъж."
-msgstr ""
+msgstr "The button bounces when you press it. The small capacitor smooths out the bounce so that it counts only once."
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Изглаждането трае около:"
-msgstr ""
+msgstr "The smoothing lasts about:"
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Краче 10 е петият изход. То натиска „нулиране“ (15) и броячът има:"
-msgstr ""
+msgstr "Pin 10 is the fifth output. It presses “reset” (15), and the counter has:"
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
 msgid "4 състояния: 0, 1, 2, 3"
-msgstr ""
+msgstr "4 states: 0, 1, 2, 3"
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "За 10 състояния свържи 15 с „−“."
-msgstr ""
+msgstr "For 10 states, connect 15 to “−”."
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Чип 4017 (CD4017BE)"
-msgstr ""
+msgstr "Chip 4017 (CD4017BE)"
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "4 × ярък светодиод"
-msgstr ""
+msgstr "4 × bright LED"
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Резистори 10&nbsp;kΩ и 1&nbsp;kΩ"
-msgstr ""
+msgstr "Resistors 10&nbsp;kΩ and 1&nbsp;kΩ"
 
 #: BI2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Свържи 16 на „+“, а 8 и 13 на „−“. Свържи 10 с 15."
-msgstr ""
+msgstr "Connect 16 to “+”, and 8 and 13 to “−”. Connect 10 to 15."
 
 #: BI2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Свържи бутона от „+“ към 14. Резисторът 10&nbsp;kΩ и кондензаторът са от 14 към „−“."
-msgstr ""
+msgstr "Connect the button from “+” to 14. The 10&nbsp;kΩ resistor and the capacitor go from 14 to “−”."
 
 #: BI2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Свържи четирите светодиода на крачета 3, 2, 4 и 7 в този ред. Късите им крачета са заедно, през 1&nbsp;kΩ към „−“."
-msgstr ""
+msgstr "Connect the four LEDs to pins 3, 2, 4 and 7, in that order. Their short legs are joined, through 1&nbsp;kΩ to “−”."
 
 #: BI2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Включи и натискай. Познай кой ще светне при десетото натискане."
-msgstr ""
+msgstr "Switch on and press. Guess which one will light at the tenth press."
 
 #: BI2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Крачетата не са подредени по ред. Следвай числата на схемата."
-msgstr ""
+msgstr "The pins are not in order. Follow the numbers in the circuit."
 
 #: BI2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Махни кондензатора. Прескача ли броячът понякога?"
-msgstr ""
+msgstr "Take out the capacitor. Does the counter sometimes skip?"
 
 #: BI2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Направи светофар: три светодиода и краче 7 към 15. Кои крачета ползваш?"
-msgstr ""
+msgstr "Make traffic lights: three LEDs and pin 7 to 15. Which pins do you use?"
 
 #: BI2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>BI1</b> Броене със светлини&nbsp;· <b>LO7</b> Клетка памет<br>"
-msgstr ""
+msgstr "&nbsp; <b>BI1</b> Counting with lights&nbsp;· <b>LO7</b> A memory cell<br>"
 
 #: BI2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>BI3</b> Часовник и брояч"
-msgstr ""
+msgstr "&nbsp; <b>BI3</b> Clock and counter"
 
 #: BI2:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>брояч</b> — чип, който помни колко пъти си натиснал<br>\n      <b>нулиране</b> — връщане в началото<br>\n      <b>подскачане</b> — контактът се допира няколко пъти вместо веднъж"
-msgstr ""
+msgstr "<b>counter</b> — a chip that remembers how many times you pressed<br>\n      <b>reset</b> — going back to the start<br>\n      <b>bounce</b> — the contact touches several times instead of once"
 
 #: BI2:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Да броиш атоми"
-msgstr ""
+msgstr "Counting atoms"
 
 #: BI2:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "броячът, който изпревари окото"
-msgstr ""
+msgstr "the counter that outran the eye"
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1908<small>Манчестър</small>"
-msgstr ""
+msgstr "1908<small>Manchester</small>"
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Гайгер и Ръдърфорд броят частици с електричество."
-msgstr ""
+msgstr "Geiger and Rutherford count particles with electricity."
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1928<small>Кил</small>"
-msgstr ""
+msgstr "1928<small>Kiel</small>"
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Тръбата на Гайгер и Мюлер."
-msgstr ""
+msgstr "The Geiger–Müller tube."
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1932<small>Кеймбридж</small>"
-msgstr ""
+msgstr "1932<small>Cambridge</small>"
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Уин-Уилямс описва електронен двоичен брояч."
-msgstr ""
+msgstr "Wynn-Williams describes an electronic binary counter."
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=54966"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Geiger_counter"
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Гайгеров брояч</b>Уикипедия"
-msgstr ""
+msgstr "<b>Geiger counter</b>Wikipedia"
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "Преди да има броячи, в лабораториите броеше човек. Седеше в тъмното и броеше искрици, докато очите му откажат."
-msgstr ""
+msgstr "Before there were counters, a person did the counting in laboratories. They sat in the dark and counted tiny flashes until their eyes gave up."
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Ърнест Ръдърфорд изучаваше частиците, които излитат от радиоактивните вещества. Когато такава частица удари екран от цинков сулфид, се появява слаб проблясък. Ханс Гайгер и студентът Ърнест Марсдън прекараха в Манчестър стотици часове с микроскоп. Броиш минута, после почиваш. Точно така, през 1909 г., те видяха, че някои частици отскачат назад от златно фолио. От това Ръдърфорд разбра, че атомът има ядро."
-msgstr ""
+msgstr "Ernest Rutherford studied the particles that fly out of radioactive substances. When such a particle hits a screen of zinc sulphide, a faint flash appears. Hans Geiger and the student Ernest Marsden spent hundreds of hours with a microscope in Manchester. You count for a minute, then rest. In exactly this way, in 1909, they saw that some particles bounced back from gold foil. From this Rutherford understood that the atom has a nucleus."
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Гайгер обаче мразеше броенето. Още през 1908 г. с Ръдърфорд направиха тръба, която дава електрически удар за всяка частица. През 1928 г., вече в Кил, с ученика си Валтер Мюлер я усъвършенства. Това е Гайгеровият брояч, който щрака."
-msgstr ""
+msgstr "But Geiger hated counting. As early as 1908 he and Rutherford made a tube that gives an electric pulse for each particle. In 1928, by then in Kiel, he improved it with his student Walther Müller. That is the Geiger counter that clicks."
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Появи се нов проблем. Ударите идваха по-бързо, отколкото механичният брояч можеше да се завърти. В лабораторията „Кавендиш“ в Кеймбридж уелсецът Ерик Уин-Уилямс намери изход. Той направи верига, която пропуска само всеки втори удар. Свърза няколко една след друга: всеки втори, всеки четвърти, всеки осми. Механизмът вече имаше време, а лампичките показваха остатъка в двоичен вид. Описа го през 1932 г."
-msgstr ""
+msgstr "A new problem appeared. The pulses came faster than the mechanical counter could turn. At the Cavendish Laboratory in Cambridge, the Welshman Eric Wynn-Williams found a way out. He made a circuit that lets through only every second pulse. He connected several one after the other: every second, every fourth, every eighth. The mechanism now had time, and little lamps showed the remainder in binary. He described it in 1932."
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Така електрониката за пръв път започна да брои. Твоят 4017 също дели: свързан докрай, той дава един сигнал на всеки десет удара. Така часовникът прави от секундите минути."
-msgstr ""
+msgstr "That is how electronics first began to count. Your 4017 divides too: connected all the way, it gives one signal for every ten pulses. That is how a clock makes minutes out of seconds."
 
 #: BI3:/title[1]
 msgid "{ID} · Часовник и брояч"
-msgstr ""
+msgstr "{ID} · Clock and counter"
 
 #: BI3:/article.sheet[1]/section.circuit[1]/div.netlist[2]
 msgid "555(TI3).3 → 4017.14;&ensp;4017: 16 → +;&ensp;8,13 → −;&ensp;3,2,4,7 → LED1..4 → 1k → −;&ensp;10 → 15;&ensp;R и C на 555 са както в TI3"
-msgstr ""
+msgstr "555(TI3).3 → 4017.14;&ensp;4017: 16 → +;&ensp;8,13 → −;&ensp;3,2,4,7 → LED1..4 → 1k → −;&ensp;10 → 15;&ensp;R and C of the 555 as in TI3"
 
 #: BI3:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "В BI2 пръстът ти натискаше. Сега натиска сърцето от TI3."
-msgstr ""
+msgstr "In BI2 your finger did the pressing. Now the heart from TI3 presses."
 
 #: BI3:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Всеки удар мести светлината с една напред. Нищо не пипаш, а тя тича."
-msgstr ""
+msgstr "Each beat moves the light one step on. You touch nothing, and it runs."
 
 #: BI3:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Така работи всеки компютър: часовник тиктака и броячът върви."
-msgstr ""
+msgstr "That is how every computer works: a clock ticks and the counter moves on."
 
 #: BI3:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Мигачът от TI3 има период 0.73&nbsp;s. Една обиколка е 4 удара:"
-msgstr ""
+msgstr "The blinker from TI3 has a period of 0.73&nbsp;s. One round is 4 beats:"
 
 #: BI3:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "С кондензатор 1&nbsp;µF вместо 10&nbsp;µF е 10 пъти по-бързо:"
-msgstr ""
+msgstr "With a 1&nbsp;µF capacitor instead of 10&nbsp;µF it is 10 times faster:"
 
 #: BI3:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Процесорът в телефона прави милиарди удари в секунда."
-msgstr ""
+msgstr "The processor in a phone makes billions of beats a second."
 
 #: BI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Броячът от BI2 (без бутона)"
-msgstr ""
+msgstr "The counter from BI2 (without the button)"
 
 #: BI3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Събери мигача от TI3. Провери, че мига, и изключи батерията."
-msgstr ""
+msgstr "Build the blinker from TI3. Check that it blinks, and disconnect the battery."
 
 #: BI3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Събери брояча от BI2, но без бутона, резистора 10&nbsp;kΩ и кондензатора."
-msgstr ""
+msgstr "Build the counter from BI2, but without the button, the 10&nbsp;kΩ resistor and the capacitor."
 
 #: BI3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Свържи краче 3 на 555 с краче 14 на 4017. Двата чипа ползват една батерия."
-msgstr ""
+msgstr "Connect pin 3 of the 555 to pin 14 of the 4017. The two chips use one battery."
 
 #: BI3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Включи. Смени 10&nbsp;µF с 1&nbsp;µF. Колко бързо тича сега?"
-msgstr ""
+msgstr "Switch on. Change 10&nbsp;µF for 1&nbsp;µF. How fast does it run now?"
 
 #: BI3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "На схемата липсват резисторите и кондензаторът на 555. Те са както в TI3."
-msgstr ""
+msgstr "The circuit does not show the resistors and the capacitor of the 555. They are as in TI3."
 
 #: BI3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Подреди светодиодите в кръг. Направи „колело на късмета“."
-msgstr ""
+msgstr "Arrange the LEDs in a circle. Make a “wheel of fortune”."
 
 #: BI3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Сложи копчето от TI4 и нагласи скоростта."
-msgstr ""
+msgstr "Put in the knob from TI4 and set the speed."
 
 #: BI3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>TI3</b> Сърцето&nbsp;· <b>BI2</b> Броячът<br>"
-msgstr ""
+msgstr "&nbsp; <b>TI3</b> The heart&nbsp;· <b>BI2</b> The counter<br>"
 
 #: BI3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>BI4</b> Покажи цифрата&nbsp;· <b>BI5</b> Игра на рефлекси"
-msgstr ""
+msgstr "&nbsp; <b>BI4</b> Show the digit&nbsp;· <b>BI5</b> Reflex game"
 
 #: BI3:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>такт</b> — един удар на часовника<br>\n      <b>часовник</b> — верига, която дава равни удари"
-msgstr ""
+msgstr "<b>clock pulse</b> — one beat of the clock<br>\n      <b>clock</b> — a circuit that gives even beats"
 
 #: BI3:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Камъкът, който тиктака"
-msgstr ""
+msgstr "The stone that ticks"
 
 #: BI3:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "кварцът измества махалото"
-msgstr ""
+msgstr "quartz pushes out the pendulum"
 
 #: BI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1656<small>Хага</small>"
-msgstr ""
+msgstr "1656<small>The Hague</small>"
 
 #: BI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Кристиан Хюйгенс прави часовник с махало."
-msgstr ""
+msgstr "Christiaan Huygens makes a pendulum clock."
 
 #: BI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1927<small>Ню Йорк</small>"
-msgstr ""
+msgstr "1927<small>New York</small>"
 
 #: BI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Първият кварцов часовник."
-msgstr ""
+msgstr "The first quartz clock."
 
 #: BI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1969<small>Токио</small>"
-msgstr ""
+msgstr "1969<small>Tokyo</small>"
 
 #: BI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "„Сейко Астрон“, кварц на китката."
-msgstr ""
+msgstr "The Seiko Astron, quartz on the wrist."
 
 #: BI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=52610"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Quartz_clock"
 
 #: BI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Часовник</b>Уикипедия"
-msgstr ""
+msgstr "<b>Quartz clock</b>Wikipedia"
 
 #: BI3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "На 25 декември 1969 г. в Токио се появи часовник на цената на малка кола. След десет години същата точност струваше колкото обяд."
-msgstr ""
+msgstr "On 25 December 1969 a watch appeared in Tokyo at the price of a small car. Ten years later the same accuracy cost as much as a lunch."
 
 #: BI3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Всеки часовник има две части: нещо, което трепти равномерно, и нещо, което брои. При стенния трепти махалото. При ръчния с пружина трепти колелце, пет до десет пъти в секунда. При твоята карта трепти 555, а брои 4017."
-msgstr ""
+msgstr "Every clock has two parts: something that vibrates evenly, and something that counts. In a wall clock the pendulum swings. In a wound-up wristwatch a little wheel vibrates five to ten times a second. On your card the 555 vibrates and the 4017 counts."
 
 #: BI3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Колкото по-бързо и по-равномерно е трептенето, толкова по-точен е часовникът. През 1927 г. Уорън Марисън и Джоузеф Хортън в лабораториите „Бел“ използваха кристал кварц. Заради пиезоефекта (SO2) той трепти хиляди пъти в секунда почти без отклонение. Часовникът им заемаше цял шкаф. Беше толкова точен, че по-късно с такива уреди забелязаха нещо смайващо: самата Земя не се върти съвсем равномерно."
-msgstr ""
+msgstr "The faster and more even the vibration, the more accurate the clock. In 1927 Warren Marrison and Joseph Horton at Bell Labs used a crystal of quartz. Because of the piezo effect (SO2) it vibrates thousands of times a second with almost no change. Their clock filled a whole cabinet. It was so accurate that later, with such instruments, people noticed something astonishing: the Earth itself does not turn quite evenly."
 
 #: BI3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Шкафът трябваше да стигне до китката. Швейцарци и японци се надпреварваха през 60-те години. Швейцарците имаха прототипи, но японската фирма „Сейко“ първа пусна часовник за продажба: „Астрон“, за 450 000 йени. Отклонението му беше около пет секунди на месец. После чиповете поевтиняха и в Швейцария стотици фабрики затвориха."
-msgstr ""
+msgstr "The cabinet had to get onto the wrist. The Swiss and the Japanese raced each other in the 1960s. The Swiss had prototypes, but the Japanese company Seiko was the first to put a watch on sale: the Astron, for 450 000 yen. It was off by about five seconds a month. Then chips became cheaper, and in Switzerland hundreds of factories closed."
 
 #: BI3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Кварцът в почти всеки часовник трепти точно 32 768 пъти в секунда. Странно число? Раздели го на две петнайсет пъти и ще получиш 1. Значи петнайсет прости делители на две, един след друг, дават точно една секунда."
-msgstr ""
+msgstr "The quartz in almost every watch vibrates exactly 32 768 times a second. A strange number? Divide it by two fifteen times and you get 1. So fifteen simple divide-by-two circuits, one after the other, give exactly one second."
 
 #: BI3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "И компютърът има кварц. Той задава такта, по който вървят всички броячи вътре."
-msgstr ""
+msgstr "A computer has quartz too. It sets the beat that all the counters inside follow."
 
 #: BI4:/title[1]
 msgid "{ID} · Покажи цифрата"
-msgstr ""
+msgstr "{ID} · Show the digit"
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Дисплеят е седем светодиода, подредени като осмица. Наричат се сегменти."
-msgstr ""
+msgstr "The display is seven LEDs arranged like an eight. They are called segments."
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Чипът брои натисканията и знае кои сегменти да светне за всяка цифра."
-msgstr ""
+msgstr "The chip counts the presses and knows which segments to light for each digit."
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Натискаш и виждаш истинско число: 0, 1, 2… 9 и пак 0."
-msgstr ""
+msgstr "You press and see a real number: 0, 1, 2… 9 and 0 again."
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "За 1 светят само b и c. За 8 светят всичките седем. Със седем светлини има:"
-msgstr ""
+msgstr "For 1 only b and c are lit. For 8 all seven are lit. With seven lights there are:"
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
 msgid "2⁷ = 128 рисунки"
-msgstr ""
+msgstr "2⁷ = 128 pictures"
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Чипът ползва само 10 от тях."
-msgstr ""
+msgstr "The chip uses only 10 of them."
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "При 9 → 0 краче 5 дава сигнал за следващия чип. Така се правят десетици."
-msgstr ""
+msgstr "At 9 → 0, pin 5 gives a signal to the next chip. That is how tens are made."
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Чип 4026 (CD4026BE)"
-msgstr ""
+msgstr "Chip 4026 (CD4026BE)"
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Дисплей с общ катод (например 5611AS)"
-msgstr ""
+msgstr "Common-cathode display (for example 5611AS)"
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Резистор 10&nbsp;kΩ"
-msgstr ""
+msgstr "Resistor 10&nbsp;kΩ"
 
 #: BI4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Намери крачетата на дисплея в листа му. При 5611AS: a=7, b=6, c=4, d=2, e=1, f=9, g=10, K=3 и 8."
-msgstr ""
+msgstr "Find the pins of the display in its data sheet. On the 5611AS: a=7, b=6, c=4, d=2, e=1, f=9, g=10, K=3 and 8."
 
 #: BI4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Свържи чипа: 16 и 3 на „+“, а 8, 2 и 15 на „−“."
-msgstr ""
+msgstr "Connect the chip: 16 and 3 to “+”, and 8, 2 and 15 to “−”."
 
 #: BI4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Свържи седемте жички от чипа към сегментите. Зачертавай всяка на схемата."
-msgstr ""
+msgstr "Connect the seven wires from the chip to the segments. Cross off each one in the circuit."
 
 #: BI4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Свържи бутона към краче 1, както в BI2. Включи и брой."
-msgstr ""
+msgstr "Connect the button to pin 1, as in BI2. Switch on and count."
 
 #: BI4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Дисплеят трябва да е с общ катод. С общ анод няма да свети."
-msgstr ""
+msgstr "The display must be common cathode. A common anode one will not light."
 
 #: BI4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Само с 4.5&nbsp;V. При по-голямо напрежение всеки сегмент иска свой резистор."
-msgstr ""
+msgstr "Only with 4.5&nbsp;V. At a higher voltage each segment needs its own resistor."
 
 #: BI4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Коя цифра ползва най-малко сегменти? А най-много?"
-msgstr ""
+msgstr "Which digit uses the fewest segments? And the most?"
 
 #: BI4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Кои букви можеш да напишеш със седем сегмента?"
-msgstr ""
+msgstr "Which letters can you write with seven segments?"
 
 #: BI4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
 msgid "Имаш ли втори чип и дисплей? Свържи краче 5 на първия с краче 1 на втория."
-msgstr ""
+msgstr "Do you have a second chip and display? Connect pin 5 of the first to pin 1 of the second."
 
 #: BI4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>BI2</b> Броячът<br>"
-msgstr ""
+msgstr "&nbsp; <b>BI2</b> The counter<br>"
 
 #: BI4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>BI5</b> Игра на рефлекси"
-msgstr ""
+msgstr "&nbsp; <b>BI5</b> Reflex game"
 
 #: BI4:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>сегмент</b> — една чертичка от цифрата<br>\n      <b>общ катод (K)</b> — всички „−“ крачета са заедно"
-msgstr ""
+msgstr "<b>segment</b> — one little bar of the digit<br>\n      <b>common cathode (K)</b> — all the “−” legs are joined"
 
 #: BI4:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Седем чертички"
-msgstr ""
+msgstr "Seven little bars"
 
 #: BI4:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "как цифрите станаха светлина"
-msgstr ""
+msgstr "how digits became light"
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1908<small>САЩ</small>"
-msgstr ""
+msgstr "1908<small>USA</small>"
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Ууд описва цифри от светещи части."
-msgstr ""
+msgstr "Wood describes digits made of glowing parts."
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1910<small>САЩ</small>"
-msgstr ""
+msgstr "1910<small>USA</small>"
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Седемчастно табло в електроцентрала."
-msgstr ""
+msgstr "A seven-part board in a power station."
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1955<small>САЩ</small>"
-msgstr ""
+msgstr "1955<small>USA</small>"
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "На пазара излиза лампата „Никси“."
-msgstr ""
+msgstr "The Nixie tube goes on sale."
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
 msgid "1972<small>САЩ</small>"
-msgstr ""
+msgstr "1972<small>USA</small>"
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
 msgid "Часовникът „Пулсар“ с червени цифри."
-msgstr ""
+msgstr "The Pulsar watch with red digits."
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 msgid "Сметка"
-msgstr ""
+msgstr "A sum"
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "Всяка от 7-те части свети или не. Това са 2⁷ = 128 възможни знака. Ползваме само десет. Кои букви можеш да напишеш?"
-msgstr ""
+msgstr "Each of the 7 parts is lit or not. That makes 2⁷ = 128 possible signs. We use only ten. Which letters can you write?"
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://en.wikipedia.org/?curid=1437811"
@@ -584,580 +584,580 @@ msgstr ""
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Seven-segment display</b>Уикипедия, на английски"
-msgstr ""
+msgstr "<b>Seven-segment display</b>Wikipedia"
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "Твоята осмица от седем части е по-стара от телевизора, транзистора и дори от повечето коли."
-msgstr ""
+msgstr "Your eight of seven parts is older than the television, the transistor and even most cars."
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Идеята да се сглобява всяка цифра от няколко чертички се появи в патенти още в първите години на XX век. През 1908 г. американецът Франк Ууд описа табло с осем светещи части. Осмата беше наклонена, за да изглежда четворката красива. През 1910 г. седемчастно табло с крушки показваше заповеди в котелното на една електроцентрала. После почти го забравиха: крушките горяха, топлеха и искаха много превключватели."
-msgstr ""
+msgstr "The idea of building each digit from a few bars appeared in patents in the very first years of the 20th century. In 1908 the American Frank Wood described a board with eight glowing parts. The eighth was slanted, so that the four looked nice. In 1910 a seven-part board with bulbs showed orders in the boiler room of a power station. Then it was almost forgotten: bulbs burnt out, got hot and needed a lot of switches."
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "През 50-те години цифрите светеха по друг начин. В лампата „Никси“ има десет тънки жички, огънати като 0, 1, 2 и така до 9, една зад друга. Която получи напрежение, около нея свети оранжев неон. Формите са истински, като нарисувани с перо, и много хора ги събират и днес."
-msgstr ""
+msgstr "In the 1950s digits glowed another way. In the Nixie tube there are ten thin wires, bent into 0, 1, 2 and so on to 9, one behind the other. Around the one that gets a voltage, orange neon glows. The shapes are real, as if drawn with a pen, and many people still collect them today."
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Седемте чертички се върнаха със светодиодите. Всяка част е един светодиод, токът е малък, а чипът лесно решава кои да светят. Към 1970 г. червени цифри имаше в калкулаторите и в първия електронен ръчен часовник „Пулсар“ от 1972 г. Той струваше повече от хиляда долара и показваше часа само докато натискаш бутон, за да не изтощи батерията."
-msgstr ""
+msgstr "The seven bars came back with LEDs. Each part is one LED, the current is small, and a chip can easily decide which ones to light. By 1970 there were red digits in calculators, and in the first electronic wristwatch, the Pulsar of 1972. It cost more than a thousand dollars and showed the time only while you pressed a button, so as not to run down the battery."
 
 #: BI4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "За художника на букви седемте черти са жестоко ограничение. Няма криви, няма дебело и тънко. И все пак всеки ги чете от пръв поглед. Виж 6 и 9: някои чипове им рисуват опашка, други не. Какво прави твоят 4026?"
-msgstr ""
+msgstr "For a letter designer, seven bars are a cruel limit. No curves, no thick and thin. And yet everyone reads them at a glance. Look at 6 and 9: some chips give them a tail, others do not. What does your 4026 do?"
 
 #: BI5:/title[1]
 msgid "{ID} · Игра на рефлекси"
-msgstr ""
+msgstr "{ID} · Reflex game"
 
 #: BI5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[2]
 msgid "СТОП"
-msgstr ""
+msgstr "STOP"
 
 #: BI5:/article.sheet[1]/section.circuit[1]/div.netlist[2]
 msgid "555.3 → 4026.1;&ensp;+ → BTN → 4026.2;&ensp;2 → 10k → −;&ensp;16,3 → +;&ensp;8,15 → −;&ensp;555: както в TI3, но R2 = 68k и C = 1µF"
-msgstr ""
+msgstr "555.3 → 4026.1;&ensp;+ → BTN → 4026.2;&ensp;2 → 10k → −;&ensp;16,3 → +;&ensp;8,15 → −;&ensp;555: as in TI3, but R2 = 68k and C = 1µF"
 
 #: BI5:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Часовникът тиктака 10 пъти в секунда. Цифрите летят от 0 до 9."
-msgstr ""
+msgstr "The clock ticks 10 times a second. The digits fly from 0 to 9."
 
 #: BI5:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Докато държиш „СТОП“, броячът не слуша часовника и цифрата замръзва."
-msgstr ""
+msgstr "While you hold “STOP”, the counter does not listen to the clock, and the digit freezes."
 
 #: BI5:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Приятел казва число. Можеш ли да спреш точно на него?"
-msgstr ""
+msgstr "A friend says a number. Can you stop exactly on it?"
 
 #: BI5:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Новият период на часовника:"
-msgstr ""
+msgstr "The new period of the clock:"
 
 #: BI5:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Всяка цифра стои само една десета от секундата. Човек реагира за около 0.25&nbsp;s:"
-msgstr ""
+msgstr "Each digit stays for only a tenth of a second. A person reacts in about 0.25&nbsp;s:"
 
 #: BI5:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
 msgid "0.25 / 0.1 ≈ 2–3 цифри"
-msgstr ""
+msgstr "0.25 / 0.1 ≈ 2–3 digits"
 
 #: BI5:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Трябва да натиснеш по-рано!"
-msgstr ""
+msgstr "You have to press earlier!"
 
 #: BI5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Дисплеят от BI4"
-msgstr ""
+msgstr "The display from BI4"
 
 #: BI5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Резистори 68&nbsp;kΩ и 10&nbsp;kΩ"
-msgstr ""
+msgstr "Resistors 68&nbsp;kΩ and 10&nbsp;kΩ"
 
 #: BI5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Вземи BI4. Махни бутона, резистора и кондензатора от краче 1."
-msgstr ""
+msgstr "Take BI4. Remove the button, the resistor and the capacitor from pin 1."
 
 #: BI5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Събери 555 както в TI3, но с 68&nbsp;kΩ вместо 47&nbsp;kΩ и 1&nbsp;µF вместо 10&nbsp;µF. Свържи краче 3 с краче 1 на 4026."
-msgstr ""
+msgstr "Build the 555 as in TI3, but with 68&nbsp;kΩ instead of 47&nbsp;kΩ and 1&nbsp;µF instead of 10&nbsp;µF. Connect pin 3 to pin 1 of the 4026."
 
 #: BI5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Махни краче 2 на 4026 от „−“. Свържи го с бутона към „+“ и с резистора 10&nbsp;kΩ към „−“."
-msgstr ""
+msgstr "Take pin 2 of the 4026 off “−”. Connect it through the button to “+” and through the 10&nbsp;kΩ resistor to “−”."
 
 #: BI5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Играйте по 10 опита. Запишете точките:"
-msgstr ""
+msgstr "Play 10 tries each. Write down the points:"
 
 #: BI5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "На схемата липсват резисторите и кондензаторът на 555."
-msgstr ""
+msgstr "The circuit does not show the resistors and the capacitor of the 555."
 
 #: BI5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Дъгичката значи: жичките не се допират."
-msgstr ""
+msgstr "The little arc means: the wires do not touch."
 
 #: BI5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Сложи копчето от TI4. Намери скорост, при която печелиш половината пъти."
-msgstr ""
+msgstr "Put in the knob from TI4. Find a speed at which you win half the time."
 
 #: BI5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Затвори очи и спирай само по усет. По-трудно ли е?"
-msgstr ""
+msgstr "Close your eyes and stop by feel only. Is it harder?"
 
 #: BI5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>BI3</b> Часовник и брояч&nbsp;· <b>BI4</b> Покажи цифрата<br>"
-msgstr ""
+msgstr "&nbsp; <b>BI3</b> Clock and counter&nbsp;· <b>BI4</b> Show the digit<br>"
 
 #: BI5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; същата игра, но с код: <b>MB5</b>"
-msgstr ""
+msgstr "&nbsp; the same game, but with code: <b>MB5</b>"
 
 #: BI5:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>рефлекс</b> — колко бързо отговаряш<br>\n      <b>разрешаване</b> — вход, който казва „брой“ или „чакай“"
-msgstr ""
+msgstr "<b>reflex</b> — how fast you respond<br>\n      <b>enable</b> — an input that says “count” or “wait”"
 
 #: BI5:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Колко бърза е мисълта?"
-msgstr ""
+msgstr "How fast is a thought?"
 
 #: BI5:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "жабешкият нерв и часовникът"
-msgstr ""
+msgstr "the frog’s nerve and the clock"
 
 #: BI5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1796<small>Гринуич</small>"
-msgstr ""
+msgstr "1796<small>Greenwich</small>"
 
 #: BI5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Помощник е уволнен заради закъсненията си."
-msgstr ""
+msgstr "An assistant is dismissed for being late."
 
 #: BI5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1849<small>Кьонигсберг</small>"
-msgstr ""
+msgstr "1849<small>Königsberg</small>"
 
 #: BI5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Хелмхолц измерва скоростта в нерва."
-msgstr ""
+msgstr "Helmholtz measures the speed in a nerve."
 
 #: BI5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1868<small>Утрехт</small>"
-msgstr ""
+msgstr "1868<small>Utrecht</small>"
 
 #: BI5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Дондерс измерва времето за избор."
-msgstr ""
+msgstr "Donders measures the time to choose."
 
 #: BI5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=189863"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Hermann_von_Helmholtz"
 
 #: BI5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Херман фон Хелмхолц</b>Уикипедия"
-msgstr ""
+msgstr "<b>Hermann von Helmholtz</b>Wikipedia"
 
 #: BI5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "До 1849 г. учените смятаха, че нервният сигнал е мигновен. Херман Хелмхолц го измери. Оказа се по-бавен от съвременен влак."
-msgstr ""
+msgstr "Until 1849 scientists thought that a nerve signal was instant. Hermann Helmholtz measured it. It turned out to be slower than a modern train."
 
 #: BI5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Всичко тръгна от едно уволнение. През 1796 г. кралският астроном в Гринуич изгони помощника си Кинебрук, защото записвал преминаването на звездите с почти секунда закъснение. Двайсет години по-късно немецът Фридрих Бесел прочете за случая и се зачуди. Сравни себе си с други астрономи и откри, че всеки закъснява по свой начин. Помощникът не е бил мързелив. Бил е човек."
-msgstr ""
+msgstr "It all began with a dismissal. In 1796 the Astronomer Royal at Greenwich sent away his assistant Kinnebrook, because he recorded the passing of the stars almost a second late. Twenty years later the German Friedrich Bessel read about the case and wondered. He compared himself with other astronomers and found that each one is late in his own way. The assistant had not been lazy. He had been human."
 
 #: BI5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Хелмхолц, лекар и физик в Кьонигсберг, искаше да знае защо. Взе жабешки мускул с нерва му. Пусна удар близо до мускула, после по-далеч, и измери с електричество разликата във времето: около хилядна от секундата. От нея излезе скорост около 30 метра в секунда. При човека най-бързите нерви стигат над 100."
-msgstr ""
+msgstr "Helmholtz, a doctor and physicist in Königsberg, wanted to know why. He took a frog’s muscle with its nerve. He gave the nerve a pulse close to the muscle, then further away, and measured the difference in time with electricity: about a thousandth of a second. From that came a speed of about 30 metres a second. In people the fastest nerves reach more than 100."
 
 #: BI5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "През 60-те години на XIX век холандецът Франс Дондерс направи следващата стъпка. Той измери колко време трябва да натиснеш бутон, щом видиш светлина. После усложни: натисни само ако е червена. Разликата е времето, за което мозъкът <b>решава</b>. За пръв път някой премери мисъл."
-msgstr ""
+msgstr "In the 1860s the Dutchman Franciscus Donders took the next step. He measured how long it takes to press a button when you see a light. Then he made it harder: press only if it is red. The difference is the time the brain takes to <b>decide</b>. For the first time someone had measured a thought."
 
 #: BI5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Обикновено човек реагира на светлина за около четвърт секунда. При спринт старт, направен по-бързо от една десета след изстрела, се смята за фалстарт: никой не може да чуе и да тръгне толкова бързо."
-msgstr ""
+msgstr "A person usually reacts to light in about a quarter of a second. In sprinting, a start less than a tenth of a second after the gun counts as a false start: nobody can hear and move that fast."
 
 #: BI5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Във веригата ти цифрата се сменя на всяка десета от секундата. Колко цифри минават, докато пръстът послуша окото?"
-msgstr ""
+msgstr "In your circuit the digit changes every tenth of a second. How many digits go by before your finger obeys your eye?"
 
 #: BI6:/title[1]
 msgid "{ID} · Гласуване"
-msgstr ""
+msgstr "{ID} · Voting"
 
 #: BI6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[13]
 msgid "Т1"
-msgstr ""
+msgstr "T1"
 
 #: BI6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[14]
 msgid "Т2"
-msgstr ""
+msgstr "T2"
 
 #: BI6:/article.sheet[1]/section.circuit[1]/div.netlist[2]
 msgid "А,Б,В → 10k → Т1.B и Т2.B;&ensp;Т1.C → 4.7k → Т2.B;&ensp;Т2.E → LED„1“;&ensp;LED„2“ → Т1.C"
-msgstr ""
+msgstr "A,B,C → 10k → T1.B and T2.B;&ensp;T1.C → 4.7k → T2.B;&ensp;T2.E → LED“1”;&ensp;LED“2” → T1.C"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Всяко ключе, вдигнато нагоре, дава един глас. Резисторите събират гласовете."
-msgstr ""
+msgstr "Each switch that is up gives one vote. The resistors add up the votes."
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Първият транзистор пита: „Поне два ли са?“ Ако да, светва лампичката, която струва 2."
-msgstr ""
+msgstr "The first transistor asks: “Are there at least two?” If yes, the light worth 2 comes on."
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Вторият пита: „Остана ли един без двойка?“ Ако да, светва лампичката за 1. Събери лампичките и имаш отговора."
-msgstr ""
+msgstr "The second asks: “Is one left without a pair?” If yes, the light for 1 comes on. Add up the lights and you have the answer."
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Т1 се отваря при поне два гласа:"
-msgstr ""
+msgstr "T1 opens with at least two votes:"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
 msgid "1 глас:  0.46 V → затворен"
-msgstr ""
+msgstr "1 vote:  0.46 V → closed"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
 msgid "2 гласа: 0.92 V → отворен"
-msgstr ""
+msgstr "2 votes: 0.92 V → open"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Т2 брои гласовете плюс 2 „бонус“, когато Т1 е затворен. Трябват му поне 3:"
-msgstr ""
+msgstr "T2 counts the votes plus 2 “bonus” when T1 is closed. It needs at least 3:"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
 msgid "1 глас: 1 + 2 = 3 → свети"
-msgstr ""
+msgstr "1 vote:  1 + 2 = 3 → lit"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[4]
 msgid "2 гласа: 2 + 0 = 2 → тъмно"
-msgstr ""
+msgstr "2 votes: 2 + 0 = 2 → dark"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[5]
 msgid "3 гласа: 3 + 0 = 3 → свети"
-msgstr ""
+msgstr "3 votes: 3 + 0 = 3 → lit"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "2 × Транзистор BC547B (NPN)"
-msgstr ""
+msgstr "2 × transistor BC547B (NPN)"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "3 × превключвател (3 крачета)"
-msgstr ""
+msgstr "3 × changeover switch (3 legs)"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Резистори: 6 × 10k, 2 × 470&nbsp;Ω, 1k, 1.5k, 4.7k, 22k"
-msgstr ""
+msgstr "Resistors: 6 × 10k, 2 × 470&nbsp;Ω, 1k, 1.5k, 4.7k, 22k"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "2 × червен светодиод"
-msgstr ""
+msgstr "2 × red LED"
 
 #: BI6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Свържи превключвателите: едното крайно краче на „+“, другото на „−“. Средното е А, Б или В."
-msgstr ""
+msgstr "Connect the changeover switches: one outer leg to “+”, the other to “−”. The middle one is A, B or C."
 
 #: BI6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Направи Т1 и лампичката „2“. Провери: тя свети при два и при три гласа."
-msgstr ""
+msgstr "Make T1 and the light “2”. Check: it lights with two and with three votes."
 
 #: BI6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Добави Т2 и лампичката „1“. Провери всички възможности."
-msgstr ""
+msgstr "Add T2 and the light “1”. Check all the possibilities."
 
 #: BI6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Запиши кои лампички светят:"
-msgstr ""
+msgstr "Write down which lights are lit:"
 
 #: BI6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[1]
 msgid "0 гласа"
-msgstr ""
+msgstr "0 votes"
 
 #: BI6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[2]
 msgid "1 глас"
-msgstr ""
+msgstr "1 vote"
 
 #: BI6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[3]
 msgid "2 гласа"
-msgstr ""
+msgstr "2 votes"
 
 #: BI6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[4]
 msgid "3 гласа"
-msgstr ""
+msgstr "3 votes"
 
 #: BI6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Ползвай червени светодиоди. Другите цветове искат повече напрежение и вторият въпрос не работи."
-msgstr ""
+msgstr "Use red LEDs. Other colours need more voltage, and the second question does not work."
 
 #: BI6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Превключвателят винаги е на „+“ или на „−“, никога във въздуха."
-msgstr ""
+msgstr "A changeover switch is always on “+” or on “−”, never in the air."
 
 #: BI6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Измери с мултиметър базата на Т1 при 1 и при 2 гласа. Съвпада ли със сметките?"
-msgstr ""
+msgstr "Measure the base of T1 with a multimeter at 1 and at 2 votes. Does it match the sums?"
 
 #: BI6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Направи машина за гласуване за трима: какво ще гледаме довечера?"
-msgstr ""
+msgstr "Make a voting machine for three: what shall we watch tonight?"
 
 #: BI6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>TR4</b> Логика от транзистор&nbsp;· <b>BI1</b>&nbsp;· <b>LO6</b><br>"
-msgstr ""
+msgstr "&nbsp; <b>TR4</b> Logic from a transistor&nbsp;· <b>BI1</b>&nbsp;· <b>LO6</b><br>"
 
 #: BI6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>BI7</b> Калкулаторът"
-msgstr ""
+msgstr "&nbsp; <b>BI7</b> The calculator"
 
 #: BI6:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>суматор</b> — верига, която събира битове<br>\n      <b>пренос</b> — двойката, която отива в следващия разряд<br>\n      <b>праг</b> — колко гласа трябват"
-msgstr ""
+msgstr "<b>adder</b> — a circuit that adds bits<br>\n      <b>carry</b> — the two that goes to the next place<br>\n      <b>threshold</b> — how many votes are needed"
 
 #: BI6:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Машината, която никой не искаше"
-msgstr ""
+msgstr "The machine nobody wanted"
 
 #: BI6:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "първият патент на Едисън"
-msgstr ""
+msgstr "Edison’s first patent"
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1869<small>Бостън</small>"
-msgstr ""
+msgstr "1869<small>Boston</small>"
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Патент 90 646 за електрическо броене на гласове."
-msgstr ""
+msgstr "Patent 90 646, for counting votes electrically."
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1917<small>Уисконсин, САЩ</small>"
-msgstr ""
+msgstr "1917<small>Wisconsin, USA</small>"
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Първият парламент с електрическо гласуване."
-msgstr ""
+msgstr "The first parliament with electric voting."
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1973<small>Вашингтон</small>"
-msgstr ""
+msgstr "1973<small>Washington</small>"
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Камарата на представителите гласува електронно."
-msgstr ""
+msgstr "The House of Representatives votes electronically."
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 msgid "Има ли победител?"
-msgstr ""
+msgstr "Is there a winner?"
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "При трима гласуващи лампичката „2“ свети винаги, когато „за“ са поне двама. Тя е мнозинството."
-msgstr ""
+msgstr "With three voters, the light “2” is lit whenever at least two say yes. It is the majority."
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "На 22 години Томас Едисън получи първия си патент: за машина, която брои гласове. Не продаде нито една."
-msgstr ""
+msgstr "At 22 Thomas Edison got his first patent: for a machine that counts votes. He did not sell a single one."
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Беше 1869 г. Едисън работеше като телеграфист в Бостън и знаеше от вестниците колко бавно гласува Конгресът. Викат имената едно по едно, всеки отговаря „да“ или „не“, писарят записва. Часове наред."
-msgstr ""
+msgstr "It was 1869. Edison worked as a telegraph operator in Boston and knew from the papers how slowly Congress voted. The names are called one by one, each answers “yes” or “no”, the clerk writes it down. For hours."
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Той направи уред с ключ за всеки депутат. Завърташ наляво или надясно, токът минава по жица и стрелките сами сумират двете страни. Името се отпечатва в колоната „да“ или „не“. Бързо, точно, честно."
-msgstr ""
+msgstr "He made a device with a switch for each member. You turn it left or right, the current goes along a wire and pointers add up the two sides by themselves. The name is printed in the “yes” or the “no” column. Fast, accurate, honest."
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Съдружникът му го занесе във Вашингтон. Председателят на комисията погледна и отсъди, че ако на света има изобретение, което не искат, то е това. Бавното гласуване беше нужно на политиците. Докато четат имената, те убеждават колеги, договарят се, печелят време. Бързата машина щеше да им вземе най-важния инструмент."
-msgstr ""
+msgstr "His partner took it to Washington. The chairman of the committee looked at it and declared that if there was one invention on earth they did not want, this was it. Slow voting was useful to politicians. While the names are read out, they persuade colleagues, make deals, win time. The fast machine would have taken away their most important tool."
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Едисън запомни урока: никога повече да не изобретява нещо, което никой няма да купи. След това винаги питаше първо кому е нужно."
-msgstr ""
+msgstr "Edison remembered the lesson: never again invent something nobody will buy. From then on he always asked first who needed it."
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Електрическо гласуване все пак дойде. През 1917 г. го въведе парламентът на щата Уисконсин. Камарата на представителите във Вашингтон, за която беше мислена машината, започна да гласува електронно чак през 1973 г., след повече от сто години. Днес и в българското Народно събрание се гласува с електронна система."
-msgstr ""
+msgstr "Electric voting came all the same. In 1917 the parliament of the state of Wisconsin brought it in. The House of Representatives in Washington, for which the machine had been meant, began voting electronically only in 1973, more than a hundred years later. Today the Bulgarian National Assembly votes with an electronic system too."
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[7]
 msgid "Твоята верига е още по-умна от неговата: тя не само брои, а показва сбора двоично."
-msgstr ""
+msgstr "Your circuit is even cleverer than his: it does not only count, it shows the sum in binary."
 
 #: BI7:/title[1]
 msgid "{ID} · Калкулаторът"
-msgstr ""
+msgstr "{ID} · The calculator"
 
 #: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[3]
 msgid "А1"
-msgstr ""
+msgstr "A1"
 
 #: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[4]
 msgid "Б1"
-msgstr ""
+msgstr "B1"
 
 #: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[5]
 msgid "А2"
-msgstr ""
+msgstr "A2"
 
 #: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[6]
 msgid "Б2"
-msgstr ""
+msgstr "B2"
 
 #: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[7]
 msgid "Т5"
-msgstr ""
+msgstr "T5"
 
 #: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[8]
 msgid "свети „1“"
-msgstr ""
+msgstr "lights “1”"
 
 #: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[9]
 msgid "светят „2“ и „4“"
-msgstr ""
+msgstr "lights “2” and “4”"
 
 #: BI7:/article.sheet[1]/section.circuit[1]/div.netlist[2]
 msgid "BI6(1): В → −;&ensp;Т1.C(1) → 10k → Т5.B;&ensp;+ → 1k → Т5.C;&ensp;Т5.E → −;&ensp;Т5.C → В на BI6(2)"
-msgstr ""
+msgstr "BI6(1): C → −;&ensp;T1.C(1) → 10k → T5.B;&ensp;+ → 1k → T5.C;&ensp;T5.E → −;&ensp;T5.C → C of BI6(2)"
 
 #: BI7:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Първото число е на А, второто на Б. Всяко има две ключета: едното струва 1, другото 2."
-msgstr ""
+msgstr "The first number is on A, the second on B. Each has two switches: one is worth 1, the other 2."
 
 #: BI7:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Първата половина събира единиците. Ако станат две, тя праща пренос към втората. Точно както в училище пренасяш „едно наум“."
-msgstr ""
+msgstr "The first half adds the ones. If they make two, it sends a carry to the second half. Just as at school, when you “carry one”."
 
 #: BI7:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Събираш до 3 + 3 = 6, без нито един чип."
-msgstr ""
+msgstr "You add up to 3 + 3 = 6, without a single chip."
 
 #: BI7:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Пример: 3 + 1"
-msgstr ""
+msgstr "Example: 3 + 1"
 
 #: BI7:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Т5 е „НЕ“. Когато Т1 се отвори, той изпраща 1 към втората половина."
-msgstr ""
+msgstr "T5 is a “NOT”. When T1 opens, it sends a 1 to the second half."
 
 #: BI7:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Лампичките струват 1, 2 и 4:"
-msgstr ""
+msgstr "The lights are worth 1, 2 and 4:"
 
 #: BI7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "2 × суматорът от BI6"
-msgstr ""
+msgstr "2 × the adder from BI6"
 
 #: BI7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Общо 5 × BC547B"
-msgstr ""
+msgstr "5 × BC547B in all"
 
 #: BI7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "4 × превключвател с три крачета"
-msgstr ""
+msgstr "4 × changeover switch with three legs"
 
 #: BI7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Още 10&nbsp;kΩ и 1&nbsp;kΩ за Т5"
-msgstr ""
+msgstr "One more 10&nbsp;kΩ and 1&nbsp;kΩ for T5"
 
 #: BI7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "Голяма макетна платка и жички"
-msgstr ""
+msgstr "Large breadboard and jumper wires"
 
 #: BI7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Направи два суматора от BI6. Провери всеки отделно, с три превключвателя."
-msgstr ""
+msgstr "Make two adders from BI6. Test each one on its own, with three changeover switches."
 
 #: BI7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "На първия свържи В с „−“. Той събира само А1 и Б1."
-msgstr ""
+msgstr "On the first one, connect C to “−”. It adds only A1 and B1."
 
 #: BI7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Направи Т5: 10&nbsp;kΩ от колектора на Т1 на първия суматор към базата, 1&nbsp;kΩ от „+“ към колектора, емитерът на „−“. Колекторът отива на В на втория."
-msgstr ""
+msgstr "Make T5: 10&nbsp;kΩ from the collector of T1 on the first adder to the base, 1&nbsp;kΩ from “+” to the collector, the emitter to “−”. The collector goes to C of the second."
 
 #: BI7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Залепи листчета на лампичките: 1, 2 и 4. Лампичката „2“ на първия суматор показва само преноса. Не я брой."
-msgstr ""
+msgstr "Stick labels on the lights: 1, 2 and 4. The light “2” on the first adder shows only the carry. Do not count it."
 
 #: BI7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
 msgid "Пробвай 1+1, 2+1, 3+2 и 3+3."
-msgstr ""
+msgstr "Try 1+1, 2+1, 3+2 and 3+3."
 
 #: BI7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Провери половините отделно, преди да ги свържеш."
-msgstr ""
+msgstr "Test the halves on their own before you connect them."
 
 #: BI7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Двете половини и Т5 ползват една и съща батерия."
-msgstr ""
+msgstr "The two halves and T5 use the same battery."
 
 #: BI7:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Колко суматора трябват за числа до 15? А до 255?"
-msgstr ""
+msgstr "How many adders do you need for numbers up to 15? And up to 255?"
 
 #: BI7:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Направи изваждане наум: кое число трябва да добавиш към 2, за да светнат само 4 и 1?"
-msgstr ""
+msgstr "Do a subtraction in your head: which number must you add to 2 so that only 4 and 1 light?"
 
 #: BI7:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
 msgid "Сложи кутия с надпис „КАЛКУЛАТОР“ и го покажи в училище."
-msgstr ""
+msgstr "Put it in a box labelled “CALCULATOR” and show it at school."
 
 #: BI7:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>BI6</b> Гласуване&nbsp;· <b>BI1</b> Броене със светлини"
-msgstr ""
+msgstr "&nbsp; <b>BI6</b> Voting&nbsp;· <b>BI1</b> Counting with lights"
 
 #: BI7:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>двуразрядно число</b> — две двоични цифри: от 0 до 3<br>\n      <b>„наум“</b> — пренос към следващия разряд"
-msgstr ""
+msgstr "<b>two-digit number</b> — two binary digits: from 0 to 3<br>\n      <b>“carry one”</b> — the carry to the next place"
 
 #: BI7:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Синът на Иван от Бояджик"
-msgstr ""
+msgstr "The son of Ivan from Boyadzhik"
 
 #: BI7:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "Атанасов и сметачът в мазето"
-msgstr ""
+msgstr "Atanasoff and the computer in the basement"
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1937<small>САЩ</small>"
-msgstr ""
+msgstr "1937<small>USA</small>"
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Джордж Стибиц събира двоично с релета на кухненската маса."
-msgstr ""
+msgstr "George Stibitz adds in binary with relays on the kitchen table."
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1939<small>Еймс, Айова</small>"
-msgstr ""
+msgstr "1939<small>Ames, Iowa</small>"
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Прототипът на Атанасов и Бери работи."
-msgstr ""
+msgstr "The Atanasoff–Berry prototype works."
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1965<small>София</small>"
-msgstr ""
+msgstr "1965<small>Sofia</small>"
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Калкулаторът „Елка 6521“."
-msgstr ""
+msgstr "The Elka 6521 calculator."
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
 msgid "1973<small>Минеаполис</small>"
-msgstr ""
+msgstr "1973<small>Minneapolis</small>"
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
 msgid "Съдът признава Атанасов."
-msgstr ""
+msgstr "The court recognises Atanasoff."
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=22749"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/John_Vincent_Atanasoff"
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Джон Атанасов</b>Уикипедия"
-msgstr ""
+msgstr "<b>John Vincent Atanasoff</b>Wikipedia"
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "Една зимна вечер Джон Атанасов карал кола без посока, ядосан, че не може да измисли сметачна машина. Спрял чак в другия щат."
-msgstr ""
+msgstr "One winter evening John Atanasoff drove his car aimlessly, angry that he could not think up a calculating machine. He stopped only in the next state."
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Баща му Иван е роден през 1876 г. в Бояджик, край Ямбол. Като бебе губи своя баща, убит от османски войници след Априлското въстание. По-късно заминава за Америка и става електроинженер. Синът му Джон расте с неговите книги и със сметачна линийка."
-msgstr ""
+msgstr "His father Ivan was born in 1876 in Boyadzhik, near Yambol in Bulgaria. As a baby he lost his own father, killed by Ottoman soldiers after the April Uprising. Later he went to America and became an electrical engineer. His son John grew up with his books and with a slide rule."
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "През 30-те години Атанасов е професор в Айова. Студентите му решават огромни системи уравнения на ръка, със седмици. В онази вечер, в крайпътно заведение в Илинойс, идеите се подреждат: електронни лампи вместо зъбни колела, двоични числа вместо десетични, кондензатори за памет, които се дозареждат, и събиране с логика. Записва ги на салфетка."
-msgstr ""
+msgstr "In the 1930s Atanasoff was a professor in Iowa. His students solved huge systems of equations by hand, for weeks. That evening, in a roadside tavern in Illinois, the ideas fell into place: vacuum tubes instead of gears, binary numbers instead of decimal, capacitors for memory that are topped up, and addition done with logic. He wrote them on a napkin."
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "През есента на 1939 г., с 650 долара и помощта на студента Клифърд Бери, прототипът работи. Голямата машина в мазето на физическия факултет има около 300 лампи. Войната я прекъсва, а по-късно я разглобяват, без да го питат."
-msgstr ""
+msgstr "In the autumn of 1939, with 650 dollars and the help of the student Clifford Berry, the prototype worked. The big machine in the basement of the physics department had about 300 tubes. The war interrupted it, and later it was taken apart without anyone asking him."
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Когато се появява прочутият ENIAC, всички го смятат за първия електронен сметач. На 19 октомври 1973 г. американски съд постановява, че идеи в него идват от Атанасов, и отменя патента."
-msgstr ""
+msgstr "When the famous ENIAC appeared, everyone considered it the first electronic computer. On 19 October 1973 an American court ruled that ideas in it came from Atanasoff, and cancelled the patent."
 
 #: BI7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "И България има свое място тук. През 1965 г. екип на Стефан Ангелов, Любомир Антонов и Петър Попов създава „Елка 6521“, един от първите електронни калкулатори в света. Името идва от „електронен калкулатор“."
-msgstr ""
+msgstr "Bulgaria has its own place here too. In 1965 a team of Stefan Angelov, Lyubomir Antonov and Petar Popov created the Elka 6521, one of the first electronic calculators in the world. The name comes from the Bulgarian for “electronic calculator”."

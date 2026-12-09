@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/BI/BI4/card-BI4.html (sha1 850eef25e8a7). Correct the text in the catalog, not here. -->
+<meta charset="utf-8">
+<title>BI4 · Show the digit</title>
+<link rel="stylesheet" href="../../../../../cards/circuit-font.css">
+<link rel="stylesheet" href="../../../../../cards/card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">BI4</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>BI · Binary counting</b>&nbsp;/&nbsp;<b>BI4</b></div>
+      <h1>Show the digit</h1>
+      <div class="sub">chip 4026 + seven-segment display</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">CIRCUIT</span>
+<div class="diagram" style="--tile:28pt">
+<pre>┌──┬───┐
+│  {button_v} {chip_tl}{chip_h}{pin_top}{chip_h}{chip_tr}{chip_tl}{chip_h}{chip_h}{chip_tr}
+│  ├─{pin_left}   {pin_right}{pin_left}  {chip_v}
+│ ┌┤ {chip_v}   {pin_right}{pin_left}  {chip_v}
+│ {capacitor_v}{resistor_v} {chip_v}   {pin_right}{pin_left}  {chip_v}
+{battery_plus_up} ││ {chip_v}   {pin_right}{pin_left}  {chip_v}
+│ ││ {chip_v}   {pin_right}{pin_left}  {chip_v}
+│ ││ {chip_v}   {pin_right}{pin_left}  {chip_v}
+│ ││ {chip_v}   {pin_right}{pin_left}  {chip_v}
+│ ││ {chip_bl}{chip_h}{pin_bottom}{chip_h}{chip_br}{chip_bl}{pin_bottom}{chip_h}{chip_br}
+└─┴┴───┴───┘</pre>
+<span class="e" style="--r:2;--c:4.3">BUTTON</span>
+<span class="w" style="--r:5;--c:2.75">1µF</span>
+<span class="e" style="--r:5;--c:4.05">10k</span>
+<span class="chip" style="--r:6;--c:7.9">4026</span>
+<span class="in" style="--r:6;--c:12.8"><span style="position:static;transform:none;font-size:44pt;font-weight:1000">8</span></span>
+<span class="pin" style="--r:2.42;--c:8">16,3</span>
+<span class="pin" style="--r:3;--c:6.42">1</span>
+<span class="pin" style="--r:3;--c:9.58">10</span>
+<span class="pin" style="--r:3;--c:11.42">a</span>
+<span class="pin" style="--r:4;--c:9.58">12</span>
+<span class="pin" style="--r:4;--c:11.42">b</span>
+<span class="pin" style="--r:5;--c:9.58">13</span>
+<span class="pin" style="--r:5;--c:11.42">c</span>
+<span class="pin" style="--r:6;--c:9.58">9</span>
+<span class="pin" style="--r:6;--c:11.42">d</span>
+<span class="pin" style="--r:7;--c:9.58">11</span>
+<span class="pin" style="--r:7;--c:11.42">e</span>
+<span class="pin" style="--r:8;--c:9.58">6</span>
+<span class="pin" style="--r:8;--c:11.42">f</span>
+<span class="pin" style="--r:9;--c:9.58">7</span>
+<span class="pin" style="--r:9;--c:11.42">g</span>
+<span class="pin" style="--r:9.58;--c:8">8,2,15</span>
+<span class="pin" style="--r:9.58;--c:12">K</span>
+</div>
+    <div class="netlist">16,3 → +;&ensp;8,2,15 → −;&ensp;+ → BTN → 1;&ensp;1 → 10k, 1µF → −;&ensp;10,12,13,9,11,6,7 → a,b,c,d,e,f,g;&ensp;K → −</div>
+  </section>
+
+  <section class="cols">
+    <div class="box">
+      <div class="bar">8–14<small>in words</small></div>
+      <p>The display is seven LEDs arranged like an eight. They are called segments.</p>
+      <p>The chip counts the presses and knows which segments to light for each digit.</p>
+      <p>You press and see a real number: 0, 1, 2… 9 and 0 again.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>with maths</small></div>
+      <p>For 1 only b and c are lit. For 8 all seven are lit. With seven lights there are:</p>
+      <span class="eq">2⁷ = 128 pictures</span>
+      <p>The chip uses only 10 of them.</p>
+      <p>At 9 → 0, pin 5 gives a signal to the next chip. That is how tens are made.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Parts</span></div>
+      <ul class="parts">
+        <li>Battery box 3×AA (4.5&nbsp;V) + batteries</li>
+        <li>Chip 4026 (CD4026BE)</li>
+        <li>Common-cathode display (for example 5611AS)</li>
+        <li>Resistor 10&nbsp;kΩ</li>
+        <li>Capacitor 1&nbsp;µF (ceramic)</li>
+        <li>Push button</li>
+        <li>Breadboard and jumper wires</li>
+      </ul>
+      <div class="tier1">Level 2 — on a breadboard.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">BI4</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>BI · Binary counting</b>&nbsp;/&nbsp;<b>BI4</b>&nbsp;/&nbsp;more</div>
+      <h1>More on this</h1>
+      <div class="sub">task · care · experiments</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Task</div>
+    <ol>
+      <li>Find the pins of the display in its data sheet. On the 5611AS: a=7, b=6, c=4, d=2, e=1, f=9, g=10, K=3 and 8.</li>
+      <li>Connect the chip: 16 and 3 to “+”, and 8, 2 and 15 to “−”.</li>
+      <li>Connect the seven wires from the chip to the segments. Cross off each one in the circuit.</li>
+      <li>Connect the button to pin 1, as in BI2. Switch on and count.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Be careful</div>
+    <ul>
+      <li>The display must be common cathode. A common anode one will not light.</li>
+      <li>Only with 4.5&nbsp;V. At a higher voltage each segment needs its own resistor.</li>
+      <li>Touch something metal before you touch the chip. The spark from your jumper can damage it.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Try more</span></div>
+    <ul>
+      <li>Which digit uses the fewest segments? And the most?</li>
+      <li>Which letters can you write with seven segments?</li>
+      <li>Do you have a second chip and display? Connect pin 5 of the first to pin 1 of the second.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">In the tree</div>
+    <div class="treelinks">
+      <span class="k">before&nbsp;◂</span>&nbsp; <b>BI2</b> The counter<br>
+      <span class="k">next&nbsp;▸</span>&nbsp; <b>BI5</b> Reflex game
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Words</div>
+    <div>
+      <b>segment</b> — one little bar of the digit<br>
+      <b>common cathode (K)</b> — all the “−” legs are joined
+    </div>
+  </div>
+
+  <div class="notes">Notes</div>
+
+  <footer>
+    <span>Electronics · strand BI · card BI4</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+
+<!-- STORY -->
+<article class="sheet story" style="--s:13.2pt">
+  <header>
+    <div class="badge">BI4</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>BI · Binary counting</b>&nbsp;/&nbsp;<b>BI4</b>&nbsp;/&nbsp;history</div>
+      <h1>Seven little bars</h1>
+      <div class="sub">how digits became light</div>
+    </div>
+  </header>
+
+  <section class="tale">
+    <div class="side">
+      <div class="box">
+        <div class="bar black">When and where</div>
+        <dl>
+          <dt>1908<small>USA</small></dt><dd>Wood describes digits made of glowing parts.</dd>
+          <dt>1910<small>USA</small></dt><dd>A seven-part board in a power station.</dd>
+          <dt>1955<small>USA</small></dt><dd>The Nixie tube goes on sale.</dd>
+          <dt>1972<small>USA</small></dt><dd>The Pulsar watch with red digits.</dd>
+        </dl>
+      </div>
+      <div class="box aside">
+        <div class="bar rules"><span>A sum</span></div>
+        <p>Each of the 7 parts is lit or not. That makes 2⁷ = 128 possible signs. We use only ten. Which letters can you write?</p>
+      </div>
+      <div class="box read">
+        <div class="bar">Read more</div>
+        <a href="https://en.wikipedia.org/?curid=1437811"><svg class="qr" viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="QR code"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM8 0h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM14 1h1v1h-1zM16 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM12 2h1v1h-1zM13 2h1v1h-1zM15 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM13 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM17 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM15 4h1v1h-1zM17 4h1v1h-1zM19 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM11 5h1v1h-1zM13 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM11 8h1v1h-1zM17 8h1v1h-1zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h1v1h-1zM28 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM8 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM14 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM28 9h1v1h-1zM0 10h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM14 10h1v1h-1zM18 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM3 11h1v1h-1zM7 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM28 11h1v1h-1zM0 12h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM11 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM23 12h1v1h-1zM25 12h1v1h-1zM26 12h1v1h-1zM2 13h1v1h-1zM3 13h1v1h-1zM4 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM18 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM28 13h1v1h-1zM0 14h1v1h-1zM6 14h1v1h-1zM7 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM14 14h1v1h-1zM17 14h1v1h-1zM18 14h1v1h-1zM19 14h1v1h-1zM20 14h1v1h-1zM24 14h1v1h-1zM26 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM10 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM27 15h1v1h-1zM0 16h1v1h-1zM2 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM9 16h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM16 16h1v1h-1zM18 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM23 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM1 17h1v1h-1zM7 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM13 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM20 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM0 18h1v1h-1zM2 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM8 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM21 18h1v1h-1zM22 18h1v1h-1zM26 18h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM9 19h1v1h-1zM10 19h1v1h-1zM16 19h1v1h-1zM17 19h1v1h-1zM18 19h1v1h-1zM21 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h1v1h-1zM3 20h1v1h-1zM6 20h1v1h-1zM7 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM13 20h1v1h-1zM15 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM26 20h1v1h-1zM8 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM10 23h1v1h-1zM12 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM27 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM14 24h1v1h-1zM15 24h1v1h-1zM17 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM26 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM8 25h1v1h-1zM9 25h1v1h-1zM10 25h1v1h-1zM13 25h1v1h-1zM14 25h1v1h-1zM15 25h1v1h-1zM16 25h1v1h-1zM17 25h1v1h-1zM18 25h1v1h-1zM19 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM28 25h1v1h-1zM0 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM8 26h1v1h-1zM10 26h1v1h-1zM14 26h1v1h-1zM17 26h1v1h-1zM21 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM12 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM18 27h1v1h-1zM20 27h1v1h-1zM21 27h1v1h-1zM23 27h1v1h-1zM24 27h1v1h-1zM25 27h1v1h-1zM27 27h1v1h-1zM0 28h1v1h-1zM1 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM13 28h1v1h-1zM14 28h1v1h-1zM15 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM20 28h1v1h-1zM27 28h1v1h-1z"/></svg><b>Seven-segment display</b>Wikipedia<span class="url">en.wikipedia.org/<wbr>?curid=1437811</span></a>
+      </div>
+    </div>
+    <div class="box text">
+      <div class="bar hatch"><span>The story</span></div>
+      <p class="lead">Your eight of seven parts is older than the television, the transistor and even most cars.</p>
+      <p>The idea of building each digit from a few bars appeared in patents in the very first years of the 20th century. In 1908 the American Frank Wood described a board with eight glowing parts. The eighth was slanted, so that the four looked nice. In 1910 a seven-part board with bulbs showed orders in the boiler room of a power station. Then it was almost forgotten: bulbs burnt out, got hot and needed a lot of switches.</p>
+      <p>In the 1950s digits glowed another way. In the Nixie tube there are ten thin wires, bent into 0, 1, 2 and so on to 9, one behind the other. Around the one that gets a voltage, orange neon glows. The shapes are real, as if drawn with a pen, and many people still collect them today.</p>
+      <p>The seven bars came back with LEDs. Each part is one LED, the current is small, and a chip can easily decide which ones to light. By 1970 there were red digits in calculators, and in the first electronic wristwatch, the Pulsar of 1972. It cost more than a thousand dollars and showed the time only while you pressed a button, so as not to run down the battery.</p>
+      <p>For a letter designer, seven bars are a cruel limit. No curves, no thick and thin. And yet everyone reads them at a glance. Look at 6 and 9: some chips give them a tail, others do not. What does your 4026 do?</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>Electronics · card BI4 · history</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+<!-- /STORY -->
+
+</body>
+</html>

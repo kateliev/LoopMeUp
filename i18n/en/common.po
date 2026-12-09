@@ -14,7 +14,7 @@ msgstr ""
 #: BI6:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: BI7:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>{ID}</b>"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>BI · Binary counting</b>&nbsp;/&nbsp;<b>{ID}</b>"
 
 #: BI1:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[1]/a[1]/~1
@@ -432,7 +432,7 @@ msgstr "Level 2 — on a breadboard."
 #: BI6:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: BI7:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>BI · Binary counting</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;more"
 
 #: BI1:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
 #: BI2:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
@@ -1152,7 +1152,7 @@ msgstr "Notes"
 #: BI6:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: BI7:/article.sheet.back[2]/footer[1]/~0/span[1]
 msgid "Електроника · направление BI · карта {ID}"
-msgstr ""
+msgstr "Electronics · strand BI · card {ID}"
 
 #: BI1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: BI2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
@@ -1162,7 +1162,7 @@ msgstr ""
 #: BI6:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: BI7:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>BI · Binary counting</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;history"
 
 #: BI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
@@ -1548,7 +1548,7 @@ msgstr "BUTTON"
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Кондензатор 1&nbsp;µF (керамичен)"
-msgstr ""
+msgstr "Capacitor 1&nbsp;µF (ceramic)"
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
@@ -1591,12 +1591,12 @@ msgstr "the lights run by themselves"
 #: BI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: BI5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Мигачът от TI3 (с 555)"
-msgstr ""
+msgstr "The blinker from TI3 (with a 555)"
 
 #: BI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: BI5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Кондензатор 1&nbsp;µF"
-msgstr ""
+msgstr "Capacitor 1&nbsp;µF"
 
 #: BI3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: SO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
@@ -1702,12 +1702,12 @@ msgstr "B"
 #: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.pin[13]
 #: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[3]/b[1]
 msgid "В"
-msgstr ""
+msgstr "C"
 
 #: BI6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 #: BI7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Батериите трябва да са свежи. Под 4.2&nbsp;V гласуването се обърква."
-msgstr ""
+msgstr "The batteries must be fresh. Below 4.2&nbsp;V the voting gets mixed up."
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 #: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
@@ -1732,7 +1732,7 @@ msgstr "2 + 2 bits with five transistors"
 #: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.pin[11]
 #: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[18]/b[1]
 msgid "С"
-msgstr ""
+msgstr "C"
 
 #: EL10:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: EL11:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
