@@ -8,7 +8,6 @@ i18n/en/
   ST.po EL.po ...  texts used on one card only, by strand
   documents.po     the contents and the parts list
   tool.po          the panel of the print tool
-  unused.po        translations whose Bulgarian text is gone (only for reference)
   cards/...        the translated pages, BUILT from the catalog: do not correct them by hand
   kit/...
 ```
@@ -37,6 +36,8 @@ python tool/i18n.py update en          after a Bulgarian card changes: new texts
 python tool/i18n.py status en          how much of each page is translated
 python tool/i18n.py sheet en EL4 > w   the texts of EL4 not yet translated, as a numbered list
 python tool/i18n.py fill en w          put the translations written in that list into the catalog
+python tool/i18n.py export en t.csv EL4  a table: Bulgarian and English side by side (EL: a strand, all: everything)
+python tool/i18n.py import en t.csv    put the corrections made in that table into the catalog
 python tool/i18n.py build en           write the pages of the language from the catalog
 python tool/preflight.py --lang en     print the translated cards (writes print-en.html)
 python tool/print_check.py --lang en EL3
@@ -47,10 +48,34 @@ python tool/print_check.py --lang en EL3
 the file to `fill`. Text left in Bulgarian is skipped. Add ` own` before the last `===` to keep a translation for that page only.
 `learn en EL4 file.html` does the same from a whole page translated by hand (the tags must be the same).
 
+## Correct in a table
+To read or correct a whole card, a strand or everything, export a table. Open it in Excel, LibreOffice or
+Google Sheets, correct the last column, save it as CSV, and import it:
+
+```
+python tool/i18n.py export en EL3.csv EL3
+python tool/i18n.py import en EL3.csv
+```
+
+| Column | Meaning |
+| --- | --- |
+| `page`, `n`, `id` | where the text is. Do not change them: `import` finds the text by them. |
+| `scope` | `all`: one translation for this text on every page. `page`: for this page only. `tool`: the print panel. |
+| `status` | `ok`: checked. `check`: the Bulgarian changed, the translation is old. `new`: not translated. |
+| `bg` | the Bulgarian text. Change it in the card, not here. |
+| `en` | the translation. Correct it here, and keep the HTML tags. |
+
+- Each text is in the table once, on the first page where it is. It is in the order of the page.
+- A correction of a text with scope `all` changes it on every page. To change it only on one page, write `page` in `scope`.
+- A changed translation is taken as checked. To keep an old translation without a change, write `ok` in `status`.
+- Empty cells and rows that did not change are skipped. `import` then builds the pages again.
+- If Excel shows all in one column, open the file with Data > From Text/CSV and choose UTF-8 and comma.
+  `import` reads commas, semicolons and tabs.
+
 ## When the Bulgarian changes
 Run `update`. A text that changed keeps its old translation, marked `#, fuzzy`, with the old Bulgarian in
 `#| msgid`. Pages are **not** built from fuzzy entries: the Bulgarian text shows until somebody checks the
-translation and removes the `#, fuzzy` line. A changed warning never prints with an old meaning.
+translation and removes the `#, fuzzy` line (or writes `ok` in the table). A changed warning never prints with an old meaning.
 
 ## What is built
 A page is built when its `<title>` is translated. Texts still missing show in Bulgarian, and

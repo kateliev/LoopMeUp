@@ -75,6 +75,7 @@ Vassil has not decided yet if they print with the cards or become a separate boo
 - After you change a Bulgarian card, run `python tool/i18n.py update en`. Changed texts become fuzzy and
   show in Bulgarian until somebody checks them.
 - To translate a card: `sheet en EL4 > file`, write the translations in the file, `fill en file`.
+- To read or correct in a spreadsheet: `export en EL4.csv EL4` (Bulgarian and English side by side), then `import en EL4.csv`.
 - State on 2026-12-09: English is complete: all 69 cards with their stories and guides, the contents,
   the parts list and the print tool. Nobody has proofread it yet, and it was not print-checked
   (Edge did not run): look at `python tool/print_check.py --lang en` before printing.

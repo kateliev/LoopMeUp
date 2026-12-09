@@ -7,6 +7,9 @@
     python tool/i18n.py status en          how much of each page is translated
     python tool/i18n.py sheet en EL3 > w   the texts of EL3 not yet translated, numbered (--all: every text)
     python tool/i18n.py fill en w          put the translations written in that sheet into the catalog
+    python tool/i18n.py export en t.csv EL3   a table of the texts of EL3: Bulgarian and en side by side
+                                           (EL: a whole strand, all: every page, tool: the print panel)
+    python tool/i18n.py import en t.csv    put the corrections made in that table into the catalog
     python tool/i18n.py learn en EL3 F     take the texts of F, a page translated by hand (same tags as the source)
     python tool/i18n.py new de             start a language: an empty catalog
 
@@ -23,6 +26,7 @@ removes the fuzzy mark. A page is built when its <title> is translated.
 The catalog is the source of the translated pages: correct the text there, then run build.
 The strings of the tools (msgctxt "tool") come from T('...') in tool/preflight.py and tool/preflight.js.
 """
+import csv
 import hashlib
 import html
 import re
@@ -581,13 +585,109 @@ def fill(lang, file):
         entries[e.key] = e
         home.setdefault(e.key, 'common' if ctxt is None else 'tool' if ctxt == 'tool' else group(i))
         n += 1
+    save(lang, entries, home)
+    print(f'{lang}: {n} translations from {file}')
+
+
+def save(lang, entries, home):
+    """Writes the catalog back to its files, then update puts the files in order."""
     files = {}
     for k, e in entries.items():
         files.setdefault(home[k], []).append(e)
     for stem, es in files.items():
         write_po(I18N / lang / f'{stem}.po', es, lang, stem)
     update(lang)
-    print(f'{lang}: {n} translations from {file}')
+
+
+# ---------------------------------------------------------------- tables
+
+COLUMNS = ('page', 'n', 'id', 'scope', 'status')
+SCOPES = {'all': 'the same text on every page', 'page': 'this page only', 'tool': 'the print panel'}
+STATES = {'ok': 'checked', 'check': 'the Bulgarian changed: check it', 'new': 'not translated'}
+
+
+def chosen(ids):
+    """EL3 -> that page; EL -> the strand; all -> every page."""
+    out = []
+    for path in pages():
+        i = page_id(path)
+        if 'all' in ids or i in ids or (re.fullmatch(r'[A-Z]{2}\d+', i) and i[:2] in ids):
+            out.append((i, path))
+    return out
+
+
+def export(lang, file, ids):
+    """Writes a table (CSV, UTF-8) of the texts of the pages, in page order: the Bulgarian and the translation
+    side by side, each text once. Open it in a spreadsheet, correct the last column, give it to import_."""
+    entries = catalog(lang)[0]
+    rows, seen = [], set()
+
+    def row(i, n, msgid, ctxt):
+        e = entries.get((ctxt, msgid)) if ctxt else None
+        scope = 'tool' if ctxt == 'tool' else 'page' if e and e.msgstr else 'all'
+        if scope == 'all':
+            e = entries.get((None, msgid))
+        status = 'new' if not (e and e.msgstr) else 'check' if e.fuzzy else 'ok'
+        rows.append([i, n, mark(msgid), scope, status, msgid, e.msgstr if e else ''])
+
+    for i, path in chosen(ids):
+        n = 0
+        for w, a, b, msgid in texts(path):
+            if msgid in seen or (w.endswith('@href') and f'{SOURCE}.wikipedia' not in msgid):
+                continue                         # once per table; a link that is not Bulgarian stays
+            seen.add(msgid)
+            n += 1
+            row(i, n, msgid, i)
+    if 'tool' in ids or 'all' in ids:
+        for n, msgid in enumerate(tool_strings(), 1):
+            row('tool', n, msgid, 'tool')
+    with open(file, 'w', encoding='utf-8-sig', newline='') as f:     # the BOM tells Excel it is UTF-8
+        w = csv.writer(f)
+        w.writerow([*COLUMNS, SOURCE, lang])
+        w.writerows(rows)
+    n = len({r[0] for r in rows})
+    print(f'{lang}: {len(rows)} texts of {n} page{"s" * (n != 1)} in {file}, '
+          f'{sum(r[4] != "ok" for r in rows)} not checked')
+
+
+def import_(lang, file):
+    """Reads a table made by export and puts into the catalog each translation that is new or changed,
+    or whose status was set to ok. scope: all = the text on every page, page = this page only."""
+    entries, home = catalog(lang)
+    known = {}
+    for path in pages():
+        for w, a, b, msgid in texts(path):
+            known.setdefault((page_id(path), mark(msgid)), msgid)
+    known.update({('tool', mark(m)): m for m in tool_strings()})
+    text = Path(file).read_text('utf-8-sig')
+    dialect = csv.Sniffer().sniff(text.split('\n', 1)[0], ',;\t')   # a spreadsheet may save with ; or tabs
+    changed = 0
+    for r in csv.DictReader(text.splitlines(keepends=True), dialect=dialect):
+        i, m, new = (r.get('page') or '').strip(), (r.get('id') or '').strip(), (r.get(lang) or '').replace('\r\n', '\n')
+        scope, status = (r.get('scope') or 'all').strip().lower(), (r.get('status') or '').strip().lower()
+        msgid = known.get((i, m))
+        if msgid is None and known.get((i, mark(r.get(SOURCE) or ''))):
+            msgid = r[SOURCE]                    # a spreadsheet changed the id (1234e567 -> a number)
+        if msgid is None:
+            if i or m:
+                print(f'  {i} {m}: no such text (the Bulgarian changed? export the page again)')
+            continue
+        if not new.strip():
+            continue
+        if scope not in SCOPES:
+            print(f'  {i} {m}: scope must be one of {", ".join(SCOPES)}, not "{scope}"')
+            continue
+        ctxt = 'tool' if i == 'tool' else i if scope == 'page' else None
+        e = entries.get((ctxt, msgid))
+        if e and e.msgstr == new and not (e.fuzzy and status == 'ok'):
+            continue                             # nothing changed
+        if e is None:
+            e = entries[(ctxt, msgid)] = Entry(msgid, ctxt=ctxt)
+            home[e.key] = 'common' if ctxt is None else 'tool' if ctxt == 'tool' else group(i)
+        e.msgstr, e.fuzzy, e.previous = new, False, None
+        changed += 1
+    save(lang, entries, home)
+    print(f'{lang}: {changed} translations from {file}')
 
 
 if __name__ == '__main__':
@@ -606,6 +706,11 @@ if __name__ == '__main__':
         print(sheet(args[0], [a for a in args[1:] if a != '--all'], '--all' in args), end='')
     elif cmd == 'fill':
         fill(*args)
+        build(args[0])
+    elif cmd == 'export':                        # export en table.csv EL3 EL4 | EL | all | tool
+        export(args[0], args[1], args[2:] or ['all'])
+    elif cmd == 'import':
+        import_(*args)
         build(args[0])
     elif cmd == 'new':
         update(args[0])
