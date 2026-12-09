@@ -527,6 +527,8 @@ def sheet(lang, ids, everything=False):
         for w, a, b, msgid in texts(path):
             if msgid in seen or (T(msgid, i) != msgid and not everything):
                 continue
+            if w.endswith('@href') and f'{SOURCE}.wikipedia' not in msgid and not everything:
+                continue                         # a link that is already not Bulgarian
             seen.add(msgid)
             n += 1
             out.append(f'=== {i} {n} {mark(msgid)} ===\n{T(msgid, i) if everything else msgid}')

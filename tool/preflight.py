@@ -25,7 +25,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_diagrams
 from cards import PAGES, REPO, STRANDS
-from i18n import SOURCE, tool_strings, translator
+from i18n import SOURCE, page_id, texts, tool_strings, translator
+from i18n import pages as source_pages
 
 LANG = sys.argv[sys.argv.index('--lang') + 1] if '--lang' in sys.argv else SOURCE
 ROOT = REPO if LANG == SOURCE else REPO / 'i18n' / LANG          # where the pages of the language are
@@ -66,6 +67,8 @@ def check(cards, others):
     for folder in sorted(p for p in (ROOT / 'cards').glob('*/*') if p.is_dir() and p.name not in cards):
         bad.append((folder.name, T('папката няма карта')))
     known = set(cards) | {f.parent.name for f in (REPO / 'cards').glob('*/*/card-*.html')}     # a translation may not have all cards yet
+    missing = set() if LANG == SOURCE else {page_id(p) for p in source_pages() if any(      # the catalog knows what is not translated
+        T(m, page_id(p)) == m for w, a, b, m in texts(p) if not w.endswith('@href'))}
     for i, (path, text) in cards.items():
         sheets = SHEET.findall(text)
         kinds = [kind(s) for s in sheets]
@@ -82,7 +85,7 @@ def check(cards, others):
             bad.append((i, T('в заглавието пише {0}').format(", ".join(sorted(wrong)))))
         for d in re.findall(r'<div class="diagram"[^>]*>\n<pre>(.*?)</pre>', text, flags=re.S):
             bad += [(i, T('схема') + ': ' + e) for e in check_diagrams.check(d)[0]]
-        if LANG != SOURCE and re.search('[\u0400-\u04FF]', re.sub(r'<[^>]+>', ' ', ' '.join(sheets))):
+        if i in missing:
             bad.append((i, T('има непреведен текст: python tool/i18n.py status {0}').format(LANG)))
     strands = '|'.join({i[:2] for i in cards} | set(ORDER))
     for name, (path, text) in [*cards.items(), *others.items()]:

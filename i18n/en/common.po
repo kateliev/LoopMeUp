@@ -1543,7 +1543,7 @@ msgstr "chip 4017 counts presses"
 #: RA1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
 #: TR1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[1]
 msgid "БУТОН"
-msgstr ""
+msgstr "BUTTON"
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
@@ -1559,7 +1559,7 @@ msgstr ""
 #: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 #: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "Бутон"
-msgstr ""
+msgstr "Push button"
 
 #: BI2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: BI4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
@@ -1626,12 +1626,12 @@ msgstr "stop the digit in time"
 #: BI5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[1]
 #: EL10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]/span[1]/span.fill[1]/~0/span[1]
 msgid "играч 1"
-msgstr ""
+msgstr "player 1"
 
 #: BI5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[2]
 #: EL10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]/span[1]/span.fill[1]/~0/span[2]
 msgid "играч 2"
-msgstr ""
+msgstr "player 2"
 
 #: BI5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
 #: EL10:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
@@ -1712,12 +1712,12 @@ msgstr ""
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 #: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=11019"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Thomas_Edison"
 
 #: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 #: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Томас Едисън</b>Уикипедия"
-msgstr ""
+msgstr "<b>Thomas Edison</b>Wikipedia"
 
 #: BI7:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[7]/a[1]/~1
@@ -1918,7 +1918,7 @@ msgstr "a game for a steady hand"
 #: EL10:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[1]
 #: EL9:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
 msgid "ЗУМЕР"
-msgstr ""
+msgstr "BUZZER"
 
 #: EL10:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
 #: EL11:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
@@ -1947,27 +1947,27 @@ msgstr "LED"
 #: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: parts:/article.sheet[1]/nav[1]/section[4]/ul.buy[1]/li[1]/~0/span[3]
 msgid "Активен зумер 3–5&nbsp;V"
-msgstr ""
+msgstr "Active buzzer 3–5&nbsp;V"
 
 #: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: MO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Светодиод и резистор 220&nbsp;Ω"
-msgstr ""
+msgstr "LED and 220&nbsp;Ω resistor"
 
 #: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 #: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 #: MO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 #: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[8]
 msgid "Тиксо"
-msgstr ""
+msgstr "Sticky tape"
 
 #: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
 #: EL5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: LO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "7 × кабелче с крокодилче"
-msgstr ""
+msgstr "7 × crocodile clip lead"
 
 #: EL11:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[11]/a[1]/~1
@@ -1985,7 +1985,7 @@ msgstr "a board that knows the answers"
 #: SO1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
 #: SO5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
 msgid "ЩИПКИ"
-msgstr ""
+msgstr "CLIPS"
 
 #: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
 #: EL3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
@@ -2005,17 +2005,17 @@ msgstr "4 × crocodile clip lead"
 #: EL12:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: EL7:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>EL6</b> Какво провежда?<br>"
-msgstr ""
+msgstr "&nbsp; <b>EL6</b> What conducts?<br>"
 
 #: EL11:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: LO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>LO4</b> Чипът го прави"
-msgstr ""
+msgstr "&nbsp; <b>LO4</b> The chip does it"
 
 #: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 #: SO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1876<small>Бостън</small>"
-msgstr ""
+msgstr "1876<small>Boston</small>"
 
 #: EL12:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[12]/a[1]/~1
@@ -2124,7 +2124,7 @@ msgstr "Multimeter"
 #: EL13:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: MO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MO1</b> Въртележката<br>"
-msgstr ""
+msgstr "&nbsp; <b>MO1</b> The spinner<br>"
 
 #: EL14:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[14]/a[1]/~1
@@ -2207,7 +2207,7 @@ msgstr "series connection"
 #: LO1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 #: LO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Остави резистора в редицата."
-msgstr ""
+msgstr "Leave the resistor in the row."
 
 #: EL4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: ST2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
@@ -2217,7 +2217,7 @@ msgstr "&nbsp; <b>EL3</b> Light one way only<br>"
 #: EL4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 #: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1882<small>Ню Йорк</small>"
-msgstr ""
+msgstr "1882<small>New York</small>"
 
 #: EL5:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[5]/a[1]/~1
@@ -2232,7 +2232,7 @@ msgstr "parallel connection"
 #: EL5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "2 × резистор 220&nbsp;Ω"
-msgstr ""
+msgstr "2 × resistor 220&nbsp;Ω"
 
 #: EL6:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[6]/a[1]/~1
@@ -2247,7 +2247,7 @@ msgstr "a tester"
 #: EL6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: TI1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>EL5</b> Две едно до друго<br>"
-msgstr ""
+msgstr "&nbsp; <b>EL5</b> Two side by side<br>"
 
 #: EL7:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[7]/a[1]/~1
@@ -2273,14 +2273,14 @@ msgstr "one lamp, two switches"
 #: LO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
 msgid "6 × кабелче с крокодилче"
-msgstr ""
+msgstr "6 × crocodile clip lead"
 
 #: EL8:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: EL9:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: MO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: MO8:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>EL2</b> Ключе и светлина<br>"
-msgstr ""
+msgstr "&nbsp; <b>EL2</b> Switch and light<br>"
 
 #: EL9:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[9]/a[1]/~1
