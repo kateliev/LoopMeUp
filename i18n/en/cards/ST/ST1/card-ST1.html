@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/ST/ST1/card-ST1.html (sha1 3fcfabcf3052). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/ST/ST1/card-ST1.html (sha1 527ee1c8d14b). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>ST1 · Lemon battery</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -28,7 +28,7 @@
 │         │
 └─{cell_plus_left}─{cell_plus_left}─{cell_plus_left}─{cell_plus_left}─┘</pre>
 <span style="--r:1;--c:6">RED LED</span>
-<span style="--r:4;--c:6">4 LEMONS IN A ROW</span>
+<span style="--r:4;--c:6">4 LEMONS IN SERIES</span>
 <span class="in" style="--r:3.2;--c:6">“+” = COPPER&nbsp;&nbsp;&nbsp;“−” = NAIL</span>
 </div>
     <div class="netlist">LEMON1.Cu(+) → LED.anode → LED.cathode → LEMON4.Zn(−); LEMON1.Zn → LEMON2.Cu and so on</div>
@@ -44,9 +44,9 @@
 
     <div class="box">
       <div class="bar black">14+<small>with maths</small></div>
-      <p>One lemon gives about 0.9&nbsp;V. In a row the voltages add up:</p>
+      <p>One lemon gives about 0.9&nbsp;V. Connected in series, the voltages add up:</p>
       <span class="eq">U = 4 × 0.9 = 3.6 V</span>
-      <p>But the juice is a very narrow pipe. As soon as the LED comes on, the voltage drops to about 1.7&nbsp;V, and the current is, for example:</p>
+      <p>But lemon juice has high internal resistance. Once the LED turns on, the voltage drops to about 1.7&nbsp;V and the current is only:</p>
       <span class="eq">I ≈ 0.1 mA</span>
       <p>In EL3 the current is 11&nbsp;mA:</p>
       <span class="eq">11 / 0.1 = 110 times more</span>
@@ -81,10 +81,10 @@
   <div class="box task">
     <div class="bar black">Task</div>
     <ol>
-      <li>Press and roll the lemons on the table so that the juice runs inside.</li>
+      <li>Press down and roll the lemons on the table to release the juice inside.</li>
       <li>Push a nail and a copper wire into each lemon, 2&nbsp;cm apart. They must not touch inside.</li>
-      <li>Connect the nail of each lemon to the copper of the next. At the end, one copper and one nail are left free.</li>
-      <li>Guess: how many lemons does it take to light it? Clip the long leg of the LED to the copper and the short leg to the nail.</li>
+      <li>Connect the nail of each lemon to the copper of the next. At the ends, one copper wire and one nail remain free.</li>
+      <li>Guess first: how many lemons will it take to light the LED? Clip the LED’s longer leg to the free copper and the shorter leg to the free nail.</li>
       <li>Turn off the light in the room and look at the LED closely.</li>
     </ol>
   </div>
@@ -93,7 +93,7 @@
     <div class="bar">Be careful</div>
     <ul>
       <li>Do not eat the lemons after the experiment! There is dissolved metal in the juice. Throw them away.</li>
-      <li>There is no resistor here because the lemons are weak. With a real battery an LED always has a resistor.</li>
+      <li>No resistor is needed here because the lemons limit the current themselves. With a real battery, an LED always needs a resistor.</li>
       <li>The nails and the wire are sharp. Push them towards the table, not towards your hand. Wash your hands at the end.</li>
     </ul>
   </div>
@@ -101,7 +101,7 @@
   <div class="box more">
     <div class="bar rules"><span>Try more</span></div>
     <ul>
-      <li>Take one lemon away. Does it still light? And with two?</li>
+      <li>Bypass one lemon. Does the LED still glow? What about with only two?</li>
       <li>Try a potato, an apple or a cup of vinegar.</li>
       <li>Push two identical nails into one lemon. Is there a voltage? Why?</li>
     </ul>
@@ -133,7 +133,7 @@
 </article>
 
 <!-- STORY -->
-<article class="sheet story" style="--s:12.2pt">
+<article class="sheet story" style="--s:12.1pt">
   <header>
     <div class="badge">ST1</div>
     <div class="title">
@@ -149,14 +149,14 @@
         <div class="bar black">When and where</div>
         <dl>
           <dt>1780<small>Bologna</small></dt><dd>Galvani sees a frog’s leg twitch.</dd>
-          <dt>1791<small>Bologna</small></dt><dd>His work on animal electricity comes out.</dd>
+          <dt>1791<small>Bologna</small></dt><dd>He publishes his treatise on animal electricity.</dd>
           <dt>1800<small>Pavia → London</small></dt><dd>Volta describes his pile.</dd>
           <dt>1801<small>Paris</small></dt><dd>Volta shows the pile to Napoleon.</dd>
         </dl>
       </div>
       <div class="box aside">
         <div class="bar rules"><span>Your lemon</span></div>
-        <p>The copper and the zinc in ST1 do the job of Volta’s metals. The lemon juice takes the place of the salt water. The four lemons in a row are his pile.</p>
+        <p>The copper and zinc in ST1 play the role of Volta’s two metals, while lemon juice replaces the brine. Four lemons in series form your own voltaic pile.</p>
       </div>
       <div class="box read">
         <div class="bar">Read more</div>
@@ -166,10 +166,10 @@
     <div class="box text">
       <div class="bar hatch"><span>The story</span></div>
       <p class="lead">The battery was born from an argument between two Italians. One was a doctor, the other a physicist. Between them lay a frog’s leg.</p>
-      <p>Luigi Galvani taught anatomy in Bologna. Around 1780 he noticed that the leg of a dead frog twitched when an electric spark jumped nearby. Later he found something even stranger: the leg twitched without a spark too, as long as two different metals, joined to each other, touched it. Galvani decided that the electricity came from the animal itself. In 1791 he published a work on “animal electricity”, and all of Europe began to repeat his experiments.</p>
-      <p>Alessandro Volta, a professor in Pavia, repeated them too. At first he agreed. Then he began to doubt: what if the frog only <i>shows</i> the current, and the cause is the two metals? To prove it, he took the frog away. He stacked discs of zinc and silver, with card soaked in salt water between them. The taller the pile grew, the stronger the shock his wet fingers felt.</p>
-      <p>On 20 March 1800 Volta described the pile in a letter to the Royal Society in London. Until then people knew only the spark, which is over in an instant. Now, for the first time, they had a current that flowed without stopping.</p>
-      <p>Who won the argument? Both of them, and neither. Volta was right that the frog was not needed. But he was wrong that the touch of the metals was enough: the current comes from a chemical reaction that slowly eats the zinc. And Galvani was right about something else: nerves and muscles really do work with electricity. That is why doctors today can record your heart with a few wires on your skin.</p>
+      <p>Luigi Galvani taught anatomy in Bologna. Around 1780 he noticed that a dead frog’s leg twitched whenever an electric spark jumped nearby. Soon he found something stranger still: the leg twitched with no spark at all, simply when touched by two different metals joined together. Galvani concluded that electricity came from the animal itself. In 1791 he published his treatise on “animal electricity”, and experimenters across Europe rushed to repeat his work.</p>
+      <p>Alessandro Volta, a professor in Pavia, repeated the experiments too. At first he agreed — then he began to doubt: what if the frog was merely <i>detecting</i> the current, while the two metals were creating it? To prove it, he left out the frog altogether, stacking discs of zinc and silver separated by card soaked in brine. The taller the column grew, the sharper the shock his wet fingers felt.</p>
+      <p>On 20 March 1800 Volta described his pile in a letter to the Royal Society in London. Until then, people had only known static sparks that vanished in an instant. For the first time in history, they had a steady electric current.</p>
+      <p>Who won the argument? Both of them — and neither. Volta was right that no frog was needed, though wrong to think contact between metals was enough on its own: the energy comes from a chemical reaction that slowly consumes the zinc. Yet Galvani was right too: nerves and muscles genuinely run on electrical signals, which is why doctors today can record your heartbeat through electrodes on your skin.</p>
     </div>
   </section>
 

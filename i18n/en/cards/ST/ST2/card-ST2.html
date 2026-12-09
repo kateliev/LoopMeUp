@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/ST/ST2/card-ST2.html (sha1 b79eebb0000d). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/ST/ST2/card-ST2.html (sha1 121e995aeb01). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>ST2 · The multimeter</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -41,18 +41,18 @@
     <div class="box">
       <div class="bar">8–14<small>in words</small></div>
       <p>You cannot see the water in the wires. The multimeter measures it for you.</p>
-      <p><b>V</b> measures the push. You touch it on from the side.</p>
-      <p><b>Ω</b> measures how narrow the pipe is. The battery is disconnected.</p>
-      <p><b>mA</b> measures how much water flows. So the water must go through the meter itself.</p>
+      <p><b>V</b> measures the push (voltage). Touch the probes across the part from outside.</p>
+      <p><b>Ω</b> measures how narrow the pipe is (resistance), with the battery disconnected.</p>
+      <p><b>mA</b> measures the flow (current), so the current must pass right through the meter.</p>
     </div>
 
     <div class="box">
       <div class="bar black">14+<small>with maths</small></div>
-      <p>The voltmeter is a huge resistance and lets almost no current through:</p>
+      <p>A voltmeter has huge internal resistance and draws almost no current:</p>
       <span class="eq">4.5 / 10 000 000 ≈ 0 A</span>
-      <p>The ammeter is almost a bare wire. For example, with 1&nbsp;Ω touched straight onto the battery:</p>
+      <p>An ammeter has tiny resistance — almost like a bare wire. At ~1&nbsp;Ω connected straight across the battery:</p>
       <span class="eq">I = 4.5 / 1 = 4.5 A</span>
-      <p>That is a short circuit. The fuse in the meter blows. So mA is measured only in a loop with a resistor.</p>
+      <p>That is a short circuit and blows the meter’s fuse. Always measure mA in series with a load (such as a resistor).</p>
     </div>
 
     <div class="box">
@@ -84,11 +84,11 @@
   <div class="box task">
     <div class="bar black">Task</div>
     <ol>
-      <li>The black probe is in COM, the red one in the socket with V and Ω. Turn to DC voltage: V⎓, 20.</li>
+      <li>Plug the black probe into COM and the red probe into the V/Ω socket. Set the dial to DC voltage: V⎓, 20.</li>
       <li>Red probe on “+”, black on “−” of the battery box. How many volts? Then measure each old battery on its own.</li>
-      <li>Turn to the sound sign. Touch the probes together: it beeps. Test the leads. Which one does not beep?</li>
+      <li>Turn to continuity mode (the soundwave symbol). Touch the probe tips together — it beeps. Test your clip leads: do any stay silent?</li>
       <li>Turn to Ω, 2000 (or 2k). Measure the resistor while it is not connected to anything. Is it exactly 220?</li>
-      <li>With an adult: move the red probe to the mA socket, if it is separate. Choose 200&nbsp;mA and put the meter into the loop. Then at once move the probe back and choose V.</li>
+      <li>With an adult: move the red lead to the mA socket (if separate), select 200&nbsp;mA, and wire the meter into the loop. Afterwards, immediately return the red lead to V and turn the dial back to V.</li>
     </ol>
   </div>
 
@@ -97,7 +97,7 @@
     <ul>
       <li>Never in a wall socket! This meter is only for our batteries.</li>
       <li>Never put mA or A straight between “+” and “−” of a battery. That is a short circuit.</li>
-      <li>Measure resistance and sound only with the battery disconnected.</li>
+      <li>Only measure resistance or continuity (beep mode) with the battery disconnected.</li>
     </ul>
   </div>
 
@@ -105,7 +105,7 @@
     <div class="bar rules"><span>Try more</span></div>
     <ul>
       <li>Swap the probes on the battery. What sign appears?</li>
-      <li>Measure your finger: hold the probes in your two hands, on Ω, 2M. Then wet your fingers.</li>
+      <li>Measure your skin resistance: set the meter to Ω (2M) and pinch one probe tip in each hand. Now dampen your fingers and try again.</li>
     </ul>
   </div>
 
@@ -120,9 +120,9 @@
   <div class="box gloss">
     <div class="bar">Glossary</div>
     <div>
-      <b>probe</b> — the wire with the sharp tip<br>
-      <b>COM</b> — the common socket, always for the black probe<br>
-      <b>V⎓</b> — direct voltage, as from a battery<br>
+      <b>probe</b> — a test lead with a pointed metal tip<br>
+      <b>COM</b> — the common socket, always for the black lead<br>
+      <b>V⎓</b> — DC voltage, as supplied by a battery<br>
       <b>mA</b> — milliampere, one thousandth of an ampere
     </div>
   </div>
@@ -163,9 +163,9 @@
     <div class="bar black">Before you measure</div>
     <ol>
       <li><span><b>Connect the circuit without the meter.</b> Battery, 220&nbsp;Ω resistor, LED. Does it light? Only then measure.</span></li>
-      <li><span><b>Disconnect the battery.</b> The meter will go into the circuit, and parts are moved only with no current.</span></li>
-      <li><span><b>The probes.</b> The black one is in COM. The red one is in the socket marked mA. Not in the 10A socket.</span></li>
-      <li><span><b>The knob.</b> Direct current (A⎓), range 200m. Always start from the big range.</span></li>
+      <li><span><b>Disconnect the battery.</b> The meter goes inside the loop, and you only rewire a circuit with the power off.</span></li>
+      <li><span><b>The probes.</b> Black lead in COM; red lead in the socket marked mA (not 10A).</span></li>
+      <li><span><b>The dial.</b> Set it to DC current (A⎓), 200m range. Always start on the highest mA range.</span></li>
     </ol>
   </div>
 
@@ -175,7 +175,7 @@
       <li><span><b>Break the circuit in one place:</b> unclip the lead between the LED and “−” of the battery.</span></li>
       <li><span><b>Fill the gap with the meter.</b> The red probe goes to the LED, the black one to “−”. Now the current goes through the meter.</span></li>
       <li><span><b>Connect the battery and read.</b> You should see about 11&nbsp;mA. Anything from 9 to 15 is fine: it depends on the batteries and the LED.</span></li>
-      <li><span><b>Disconnect the battery, take out the probes, put the red one back in the V socket.</b> Turn the knob to V or OFF. If you forget, the next battery you measure will blow the fuse.</span></li>
+      <li><span><b>Disconnect the battery, remove the probes, and return the red lead to the V socket.</b> Turn the dial to V or OFF. If you forget, the next voltage check across a battery will blow the fuse.</span></li>
     </ol>
   </div>
 
@@ -184,16 +184,16 @@
       <div class="bar">Be careful</div>
       <ul>
       <li>Never touch the meter on mA straight onto the two ends of a battery.</li>
-      <li>Do not measure motors and bulbs on 200m. They can take more current and blow the fuse.</li>
+      <li>Do not measure motors or bulbs on the 200m range: they can draw more current and blow the fuse.</li>
       <li>Never in the wall socket.</li>
       </ul>
     </div>
     <div class="box more">
       <div class="bar rules"><span>If…</span></div>
       <ul>
-      <li>there is a minus in front of the number, the probes are swapped. Nothing is damaged.</li>
-      <li>it shows only 1 or OL, the current is over the range. Disconnect at once.</li>
-      <li>it shows 0.0, but it lit before the meter, the probe is in the wrong socket or the fuse has blown.</li>
+      <li>there is a minus sign before the number: the probes are reversed. Nothing is harmed.</li>
+      <li>the screen shows only 1 or OL: the current exceeds the range. Disconnect immediately.</li>
+      <li>it reads 0.0 even though the LED lit earlier: the red lead is in the wrong socket, or the fuse has blown.</li>
       </ul>
     </div>
   </div>
@@ -207,7 +207,7 @@
 <!-- /GUIDE -->
 
 <!-- STORY -->
-<article class="sheet story" style="--s:12.1pt">
+<article class="sheet story" style="--s:12.0pt">
   <header>
     <div class="badge">ST2</div>
     <div class="title">
@@ -241,9 +241,9 @@
       <div class="bar hatch"><span>The story</span></div>
       <p class="lead">Donald Macadie looked after telephone lines and was tired of carrying a pile of meters. So he put them together in one.</p>
       <p>You cannot see, hear or smell a current. The first way to measure it came in the autumn of 1820. Only a few months earlier the Dane Ørsted had found that a wire carrying current moves a compass needle (MO8). In Halle, Johann Schweigger had the idea of winding the wire many times round the compass. Each turn added its own push, and the needle began to feel even a very weak current. That was the birth of the galvanometer.</p>
-      <p>But the instrument was fussy. The Earth’s magnetism and every piece of iron nearby confused it. In 1882 the Frenchmen Jacques-Arsène d’Arsonval and Marcel Deprez turned the idea round: the magnet stays still, and the light coil turns. Edward Weston in Newark, USA, made a sturdy portable meter from this. Most meters with a needle work exactly like that.</p>
+      <p>Early galvanometers, however, were fussy: the Earth’s magnetic field and any nearby iron threw them off. In 1882 the Frenchmen Jacques-Arsène d’Arsonval and Marcel Deprez inverted the design: keep a strong magnet fixed and let a light coil pivot inside it. In Newark, USA, Edward Weston turned this into a rugged portable instrument — still how analogue pointer meters work today.</p>
       <p>At the start of the 20th century a technician carried one meter for current, another for voltage and another for resistance. Macadie was an engineer at the British Post Office, which then also ran the telephones. Inside all three meters there is the same thing: a sensitive coil with a needle. Only what is connected around it is different. So one coil, a few resistors, a battery and a switch can do the whole job.</p>
-      <p>In 1923 the meter went on sale under the name AVO: ampere, volt, ohm. It was made, in different models, for more than 80 years. Today there are digits instead of a needle, and a chip instead of a coil. But the turning knob in the middle does the same thing: it chooses which resistor the current goes through.</p>
+      <p>In 1923 his instrument went on sale as the Avometer — for amperes, volts and ohms — and stayed in production across many models for over 80 years. Today a digital display replaces the needle and a chip replaces the moving coil, yet the rotary dial in the middle still does the same job: routing the current through the right internal resistors.</p>
     </div>
   </section>
 

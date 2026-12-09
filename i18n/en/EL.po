@@ -24,11 +24,11 @@ msgstr "Follow the circuit with your finger: start at “+” and see if you com
 
 #: EL1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Три батерии по 1.5&nbsp;V една след друга дават:"
-msgstr "Three batteries of 1.5&nbsp;V, one after the other, give:"
+msgstr "Three 1.5&nbsp;V cells in series give:"
 
 #: EL1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
-msgid "На цокъла на крушката пише за какво е направена, например 4.5&nbsp;V&nbsp;/&nbsp;0.3&nbsp;A. Тогава:"
-msgstr "The base of the bulb says what it is made for, for example 4.5&nbsp;V&nbsp;/&nbsp;0.3&nbsp;A. Then:"
+msgid "На цокъла на крушката са означени номиналното напрежение и ток, например 4.5&nbsp;V&nbsp;/&nbsp;0.3&nbsp;A. Тогава:"
+msgstr "The bulb’s metal base is stamped with its rated voltage and current, e.g. 4.5&nbsp;V&nbsp;/&nbsp;0.3&nbsp;A. From that:"
 
 #: EL1:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "R е съпротивлението на крушката, докато свети. P е нейната мощност."
@@ -40,7 +40,7 @@ msgstr "Clip one lead from “+” to the bulb."
 
 #: EL1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Преди да закачиш второто — предположи: ще светне ли вече? Защо?"
-msgstr "Before you clip the second one, guess: will it light already? Why?"
+msgstr "Before clipping on the second lead, guess: is the bulb lit yet? Why not?"
 
 #: EL1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Закачи второто кабелче от крушката обратно към „−“. Светва!"
@@ -48,7 +48,7 @@ msgstr "Clip the second lead from the bulb back to “−”. It lights!"
 
 #: EL1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Разкачи единия край. Какво става? Закачи го пак на друго място на същото краче — пак ли свети?"
-msgstr "Unclip one end. What happens? Clip it again at another place on the same leg. Does it still light?"
+msgstr "Unclip one end — what happens? Clip it back onto a different spot on the same terminal: does it still light?"
 
 #: EL1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Не свързвай „+“ право към „−“ без нищо между тях — това е късо съединение и кабелчетата се нагряват."
@@ -144,7 +144,7 @@ msgstr "At Menlo Park, near New York, Thomas Edison had put together something n
 
 #: EL1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Едисън и Суон можеха да се съдят с години. Вместо това през 1883 г. основаха обща фирма в Англия. Голямата заслуга на Едисън не е самата жичка. Екипът му направи и всичко останало: генератор, кабели, ключове, фасунги, електромери. Крушка без електроцентрала е просто стъклена топка."
-msgstr "Edison and Swan could have fought in court for years. Instead, in 1883 they started a company together in England. Edison’s great achievement is not the filament itself. His team also made everything else: generators, cables, switches, holders, electricity meters. A bulb without a power station is just a glass ball."
+msgstr "Edison and Swan could have fought in the courts for years; instead, in 1883 they formed a joint company in Britain. Edison’s real triumph was never the filament alone — his team engineered the entire system around it: dynamos, underground mains, switches, lamp-holders and electricity meters. A light bulb without a power station is just a glass ornament."
 
 #: EL1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Бамбукът отдавна го няма. Жичката в твоята крушка е от волфрам, металът с най-високата точка на топене: 3422&nbsp;°C. Патентът за волфрамова жичка е от 1904 г., на Шандор Юст и Франьо Ханаман, а лампите тръгнаха от Будапеща."
@@ -204,7 +204,7 @@ msgstr "Thread the loop onto the snake. Then fix the two ends of the snake to th
 
 #: EL10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Увий тиксо около двата края. Там халката почива, без да писка."
-msgstr "Wrap tape round the two ends. There the loop can rest without beeping."
+msgstr "Wrap insulating tape around both ends of the wire track so the ring has “safe zones” to rest without beeping."
 
 #: EL10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Свържи както е на схемата: едното кабелче е на халката, другото е на змията. Дръжката увий с тиксо."
@@ -368,7 +368,7 @@ msgstr "What is the chance of guessing one question at random?"
 
 #: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Картон"
-msgstr "Card"
+msgstr "Stiff card (cardboard)"
 
 #: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "12 метални сплит-щифта или кламера"
@@ -400,7 +400,7 @@ msgstr "Give the board to someone. One clip goes on the question, the other on t
 
 #: EL11:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Жиците отзад се кръстосват. Трябва да са изолирани, иначе таблото ще лъже."
-msgstr "The wires at the back cross each other. They must be insulated, or the board will lie."
+msgstr "The wires on the back cross over one another — they must be insulated so they cannot short and give false answers."
 
 #: EL11:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Не махай резистора."
@@ -408,7 +408,7 @@ msgstr "Do not take out the resistor."
 
 #: EL11:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Щифтовете са остри отзад. Залепи втори картон."
-msgstr "The pins are sharp at the back. Glue on a second card."
+msgstr "Split-pin legs are sharp at the back — cover the rear with a second sheet of card."
 
 #: EL11:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Добави активен зумер успоредно на резистора и светодиода. Верният отговор писука."
@@ -423,8 +423,8 @@ msgid "Направи таблото със сменяеми листове. З�
 msgstr "Make the board with sheets you can change. Why will the player soon remember the places?"
 
 #: EL11:/article.sheet.back[2]/div.box.gloss[5]/div[2]
-msgid "<b>изолация</b> — пластмасата около жицата, която спира тока<br>\n      <b>щифт</b> — метално карфиче с две крачета"
-msgstr "<b>insulation</b> — the plastic round the wire that stops the current<br>\n      <b>split pin</b> — a metal pin with two legs"
+msgid "<b>изолация</b> — пластмасата около жицата, която спира тока<br>\n      <b>сплит-щифт</b> — метално кабърче с две разтварящи се крачета"
+msgstr "<b>insulation</b> — the plastic coating around a wire that keeps current inside<br>\n      <b>split pin</b> — a brass paper fastener with two bendable legs"
 
 #: EL11:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Гласът на таблото"
@@ -524,7 +524,7 @@ msgstr "You slide the clip and do what the knob does in EL7."
 
 #: EL12:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Съпротивлението расте с дължината и намалява с ширината:"
-msgstr "The resistance grows with the length and falls with the width:"
+msgstr "Resistance increases with length and decreases with width:"
 
 #: EL12:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
 msgid "R ~ дължина / ширина"
@@ -568,7 +568,7 @@ msgstr "Leave the 220&nbsp;Ω resistor in. When the clips come close or touch, o
 
 #: EL12:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Графитът цапа. Измий си ръцете."
-msgstr "Graphite makes things dirty. Wash your hands."
+msgstr "Soft graphite smudges easily — wash your hands afterwards."
 
 #: EL12:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Начертай тънка и дебела лента с една и съща дължина. Коя свети по-ярко?"
@@ -580,7 +580,7 @@ msgstr "Rub out a small piece in the middle. What happened? Mend it with the pen
 
 #: EL12:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
 msgid "Подостри молив от двете страни и закачи щипките за графита. Колко свети?"
-msgstr "Sharpen a pencil at both ends and clip the clips to the lead. How bright is it?"
+msgstr "Sharpen a pencil at both ends and clip directly onto the two graphite tips. How brightly does the LED glow?"
 
 #: EL12:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>EL7</b> Затъмнителят<br>"
@@ -712,15 +712,15 @@ msgstr "On a cloudy day the light is, for example, 10 times less:"
 
 #: EL13:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
 msgid "Слънчева клетка 2&nbsp;V, поне 150&nbsp;mA"
-msgstr "Solar cell 2&nbsp;V, at least 150&nbsp;mA"
+msgstr "2&nbsp;V solar cell (at least 150&nbsp;mA)"
 
 #: EL13:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Соларен мотор (например RF-300, тръгва под 1&nbsp;V)"
-msgstr "Solar motor (for example RF-300, starts below 1&nbsp;V)"
+msgstr "Low-current solar motor (e.g. RF-300, starts below 1&nbsp;V)"
 
 #: EL13:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Лек картонен диск"
-msgstr "Light card disc"
+msgstr "Lightweight cardboard disc"
 
 #: EL13:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Слънце"
@@ -732,7 +732,7 @@ msgstr "Draw a spiral on the card disc and put it on the shaft of the motor."
 
 #: EL13:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Свържи както е на схемата и излез на слънце. Не тръгва ли? Бутни диска леко с пръст."
-msgstr "Connect it as in the circuit and go out into the sun. Does it not start? Give the disc a gentle push with your finger."
+msgstr "Wire up the circuit as shown and take it into bright sunlight. If it hesitates to start, give the disc a gentle nudge."
 
 #: EL13:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Предположи: какво ще стане, ако закриеш половината клетка? Пробвай."
@@ -776,7 +776,7 @@ msgstr "Swap the two leads. What does the disc do?"
 
 #: EL13:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
 msgid "Свържи две клетки в редица, после успоредно. Кога е по-бързо?"
-msgstr "Connect two cells in a row, then in parallel. When is it faster?"
+msgstr "Connect two solar cells in series, then in parallel. Which spins the motor faster?"
 
 #: EL13:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MO7</b> Моторът наобратно<br>"
@@ -859,8 +859,8 @@ msgid "Ключът към обяснението даде през 1905 г. А�
 msgstr "The key to the explanation came in 1905 from Albert Einstein, then a clerk at the patent office in Bern. Light behaves like a stream of particles, which today we call photons. One photon can knock one electron out of its place. It was for this, and not for the theory of relativity, that Einstein received the Nobel Prize."
 
 #: EL13:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
-msgid "В „Бел“ Дарил Чапин търсеше източник на ток за телефонни линии в горещи и влажни места, където батериите се разваляха. Колегите му Калвин Фулър и Джералд Пиърсън умееха да добавят точни примеси в силиция (EL3). Тримата направиха клетка с около 6 процента полза. Беше ужасно скъпа."
-msgstr "At Bell, Daryl Chapin was looking for a source of current for telephone lines in hot and damp places, where batteries went bad. His colleagues Calvin Fuller and Gerald Pearson knew how to add exact traces of other substances to silicon (EL3). The three of them made a cell with about 6 per cent efficiency. It was terribly expensive."
+msgid "В „Бел“ Дарил Чапин търсеше източник на ток за телефонни линии в горещи и влажни места, където батериите се разваляха. Колегите му Калвин Фулър и Джералд Пиърсън умееха да добавят точни примеси в силиция (EL3). Тримата направиха клетка с КПД около 6 процента. Беше ужасно скъпа."
+msgstr "At Bell Labs, Daryl Chapin was looking for a power source for remote telephone lines in hot, humid climates where dry batteries failed rapidly. His colleagues Calvin Fuller and Gerald Pearson knew how to dope silicon with precise impurities (EL3). Together the three built a silicon solar cell with about 6 per cent efficiency — though at first it was prohibitively expensive."
 
 #: EL13:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Намери се клиент, за когото цената не беше най-важна: космосът. На 17 март 1958 г. излетя „Вангард 1“, спътник с размер на грейпфрут и шест слънчеви клетки. Предавателят с батерия замлъкна още същата година. Слънчевият работи до 1964 г. Спътникът още обикаля Земята и е най-старият изкуствен предмет в орбита."
@@ -868,7 +868,7 @@ msgstr "A customer was found for whom the price was not the main thing: space. O
 
 #: EL13:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Днешните панели превръщат в ток над 20 процента от светлината."
-msgstr "Today’s panels turn more than 20 per cent of the light into current."
+msgstr "Modern solar panels convert over 20 per cent of incoming sunlight into electricity."
 
 #: EL14:/title[1]
 msgid "{ID} · Статично електричество"
@@ -952,7 +952,7 @@ msgstr "A second balloon"
 
 #: EL14:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
 msgid "Без верига и без батерия."
-msgstr "No circuit and no battery."
+msgstr "No circuit or battery needed."
 
 #: EL14:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Накъсай хартийки, по-малки от нокът. Надуй балона и го завържи."
@@ -992,11 +992,11 @@ msgstr "Do not put the balloon in your mouth. A piece of a burst balloon can cho
 
 #: EL14:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Никога не прави искри до бензин, газ или спрей."
-msgstr "Never make sparks near petrol, gas or a spray."
+msgstr "Never make sparks near petrol, flammable gas or aerosol sprays."
 
 #: EL14:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Дръж балона далече от чиповете и micro:bit. Искрата ги поврежда."
-msgstr "Keep the balloon away from the chips and the micro:bit. A spark damages them."
+msgstr "Keep charged balloons away from chips and your micro:bit — a static discharge can ruin them."
 
 #: EL14:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Завържи два балона на конци, натъркай и двата и ги доближи. Защо бягат един от друг?"
@@ -1120,11 +1120,11 @@ msgstr "In the circuit the bridge is up. Is the bulb lit now?"
 
 #: EL2:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
 msgid "Отворено ключе: примката е прекъсната и няма ток."
-msgstr "Open switch: the loop is broken and there is no current."
+msgstr "Switch open: the loop is broken, so no current flows."
 
 #: EL2:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Без ток крушката не получава напрежение. Цялото напрежение е върху отвореното ключе:"
-msgstr "With no current the bulb gets no voltage. All the voltage is across the open switch:"
+msgstr "With zero current, there is no voltage drop across the bulb — the full supply voltage sits across the open switch:"
 
 #: EL2:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
 msgid "U<sub>ключе</sub> = 4.5 V"
@@ -1132,7 +1132,7 @@ msgstr "U<sub>switch</sub> = 4.5 V"
 
 #: EL2:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Затворено ключе: съпротивлението му е почти 0&nbsp;Ω и цялото напрежение отива върху крушката."
-msgstr "Closed switch: its resistance is almost 0&nbsp;Ω, and all the voltage goes to the bulb."
+msgstr "Switch closed: its resistance is nearly 0&nbsp;Ω, so the full 4.5&nbsp;V reaches the bulb."
 
 #: EL2:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
 msgid "U<sub>ключе</sub> ≈ 0 V"
@@ -1140,7 +1140,7 @@ msgstr "U<sub>switch</sub> ≈ 0 V"
 
 #: EL2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Свържи както е на схемата. Пали и гаси."
-msgstr "Connect it as in the circuit. Switch on and off."
+msgstr "Wire up the circuit as shown and switch the lamp on and off."
 
 #: EL2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Предположи: ако преместиш ключето от другата страна на крушката, пак ли ще работи?"
@@ -1160,7 +1160,7 @@ msgstr "Do not connect only the switch between “+” and “−”. When you c
 
 #: EL2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Добави второ ключе в примката. Сега и двете трябва да са затворени, за да свети. (Тихичко: това е „И“ — ще го срещнем пак като LO1.)"
-msgstr "Add a second switch in the loop. Now both must be closed for the light to come on. (Quietly: this is “AND”. We will meet it again as LO1.)"
+msgstr "Wire a second switch in series. Now both switches must be closed for the bulb to light. (Spoiler: that is an “AND” gate — you will meet it again in LO1.)"
 
 #: EL2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>EL3</b> Светлина в една посока&nbsp;·&nbsp;<b>EL8</b>&nbsp;· <b>EL9</b>&nbsp;·&nbsp;по-късно <b>LO1</b>"
@@ -1204,7 +1204,7 @@ msgstr "Newton patents the toggle switch."
 
 #: EL2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "Ключовете на стената работят с 230&nbsp;V. Тази история се чете, не се проверява с отвертка."
-msgstr "The switches on the wall work with 230&nbsp;V. This story is for reading, not for checking with a screwdriver."
+msgstr "Wall switches carry 230&nbsp;V mains. Enjoy this story on the page — never investigate one with a screwdriver."
 
 #: EL2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=57433"
@@ -1255,8 +1255,8 @@ msgid "Резисторът е тясна тръба: не дава да мин�
 msgstr "The resistor is a narrow pipe: it does not let too much water through at once. Without it the LED burns out."
 
 #: EL3:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "Батерията дава 4.5&nbsp;V. Светодиодът пада около 2&nbsp;V върху себе си (право напрежение U<sub>LED</sub>&nbsp;≈&nbsp;2&nbsp;V). Останалото е върху резистора:"
-msgstr "The battery gives 4.5&nbsp;V. The LED takes about 2&nbsp;V for itself (forward voltage U<sub>LED</sub>&nbsp;≈&nbsp;2&nbsp;V). The rest is across the resistor:"
+msgid "Батерията дава 4.5&nbsp;V. Върху светодиода има пад на напрежение около 2&nbsp;V (в права посока U<sub>LED</sub>&nbsp;≈&nbsp;2&nbsp;V). Останалото остава върху резистора:"
+msgstr "The battery supplies 4.5&nbsp;V. The LED has a forward voltage drop of about 2&nbsp;V (U<sub>LED</sub>&nbsp;≈&nbsp;2&nbsp;V), leaving the rest across the resistor:"
 
 #: EL3:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
 msgid "I = U / R  (закон на Ом)"
@@ -1287,8 +1287,8 @@ msgid "Никога светодиод без резистора му — твъ
 msgstr "Never use an LED without its resistor: too much current, and it burns out."
 
 #: EL3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
-msgid "Светодиодът работи само правилно ориентиран."
-msgstr "The LED works only the right way round."
+msgid "Светодиодът свети само ако е свързан с правилна полярност."
+msgstr "An LED lights only when connected with the right polarity."
 
 #: EL3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Не свързвай „+“ право към „−“ — това е късо съединение."
@@ -1296,11 +1296,11 @@ msgstr "Do not connect “+” straight to “−”. That is a short circuit."
 
 #: EL3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Прехвърли за кратко кабелче през резистора (прескочи го) — светодиодът става рязко по-ярък; спри веднага. Затова е тръбата."
-msgstr "For a moment, put a lead across the resistor (skip it). The LED gets much brighter; stop at once. That is why the pipe is there."
+msgstr "Briefly touch a lead across the resistor to bypass it — the LED flares much brighter; remove it immediately! That is why the current-limiting resistor is vital."
 
 #: EL3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
-msgid "Смени светодиода с друг цвят — пада ли същото напрежение? (червен ≈ 1.8 V, син/бял ≈ 3 V)"
-msgstr "Use an LED of another colour. Does it take the same voltage? (red ≈ 1.8 V, blue/white ≈ 3 V)"
+msgid "Смени светодиода с друг цвят — същият ли е падът на напрежение? (червен ≈ 1.8 V, син/бял ≈ 3 V)"
+msgstr "Swap in a different-coloured LED — does it have the same forward voltage drop? (red ≈ 1.8 V, blue/white ≈ 3 V)"
 
 #: EL3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
 msgid "Сложи две кабелчета на едно краче — пречи ли на светенето?"
@@ -1327,8 +1327,8 @@ msgid "&nbsp; <b>ST3</b>&nbsp;· <b>ST4</b> Цветовете на резист
 msgstr "&nbsp; <b>ST3</b>&nbsp;· <b>ST4</b> Resistor colours"
 
 #: EL3:/article.sheet.back[2]/div.box.gloss[5]/div[2]
-msgid "<b>анод</b> — дългото „+“ краче на светодиода<br>\n      <b>катод</b> — късото „−“ краче (плоската страна)<br>\n      <b>полярност</b> — има значение коя посока<br>\n      <b>съпротивление</b> — колко „тясна“ е тръбата (Ω)<br>\n      <b>закон на Ом</b> — I = U / R"
-msgstr "<b>anode</b> — the long “+” leg of the LED<br>\n      <b>cathode</b> — the short “−” leg (flat side)<br>\n      <b>polarity</b> — the direction matters<br>\n      <b>resistance</b> — how “narrow” the pipe is (Ω)<br>\n      <b>Ohm’s law</b> — I = U / R"
+msgid "<b>анод</b> — дългото „+“ краче на светодиода<br>\n      <b>катод</b> — късото „−“ краче (плоската страна)<br>\n      <b>полярност</b> — има значение в коя посока се свързва<br>\n      <b>съпротивление</b> — колко „тясна“ е тръбата (Ω)<br>\n      <b>закон на Ом</b> — I = U / R"
+msgstr "<b>anode</b> — the longer “+” leg of the LED<br>\n      <b>cathode</b> — the shorter “−” leg (flat rim)<br>\n      <b>polarity</b> — when it matters which way round a part is wired<br>\n      <b>resistance</b> — how “narrow” the pipe is (Ω)<br>\n      <b>Ohm’s law</b> — I = U / R"
 
 #: EL3:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Камъкът, който светеше"
@@ -1420,11 +1420,11 @@ msgstr "Glows because"
 
 #: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[3]/td[2]
 msgid "жичката е нажежена"
-msgstr "the filament is red-hot"
+msgstr "its filament is white-hot"
 
 #: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[3]/td[3]
 msgid "електрони падат в дупки"
-msgstr "electrons fall into holes"
+msgstr "electrons recombine with holes"
 
 #: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[4]/td[1]
 msgid "Посока"
@@ -1440,7 +1440,7 @@ msgstr "one only"
 
 #: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[5]/td[1]
 msgid "Става светлина"
-msgstr "Turns into light"
+msgstr "Becomes light"
 
 #: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[5]/td[2]
 msgid "около 5&nbsp;% от енергията"
@@ -1452,7 +1452,7 @@ msgstr "30–50&nbsp;% in good ones"
 
 #: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[6]/td[1]
 msgid "Живот"
-msgstr "Life"
+msgstr "Lifespan"
 
 #: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[6]/td[2]
 msgid "1000 часа"
@@ -1468,7 +1468,7 @@ msgstr "{ID} · Two in a row"
 
 #: EL4:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Двата светодиода са в една редица. Пътят е само един, затова една и съща вода минава и през двата."
-msgstr "The two LEDs are in one row. There is only one path, so the same water goes through both of them."
+msgstr "The two LEDs are wired in a single chain. There is only one path, so the very same water flows through both."
 
 #: EL4:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Те си поделят напора на батерията. Затова всеки свети по-слабо, отколкото един сам."
@@ -1476,11 +1476,11 @@ msgstr "They share the push of the battery. So each one is dimmer than one on it
 
 #: EL4:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
 msgid "Прекъснеш ли редицата където и да е, угасват и двата."
-msgstr "Break the row anywhere and both go out."
+msgstr "Break the chain anywhere and both LEDs go out."
 
 #: EL4:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "Токът е един и същ навсякъде в редицата. Напреженията се събират. Всеки червен светодиод взима около 2&nbsp;V:"
-msgstr "The current is the same everywhere in the row. The voltages add up. Each red LED takes about 2&nbsp;V:"
+msgid "При последователно свързване токът е един и същ навсякъде, а падовете на напрежение се събират. Всеки червен светодиод отнема около 2&nbsp;V:"
+msgstr "In a series circuit the current is identical everywhere while the voltage drops add up. Each red LED drops about 2&nbsp;V:"
 
 #: EL4:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "При един светодиод (EL3) токът беше около 11&nbsp;mA."
@@ -1496,7 +1496,7 @@ msgstr "The battery does not have that much push."
 
 #: EL4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "2 × светодиод 5&nbsp;mm (червени)"
-msgstr "2 × LED 5&nbsp;mm (red)"
+msgstr "2 × 5&nbsp;mm red LEDs"
 
 #: EL4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Свържи EL3 с един светодиод. Запомни колко ярко свети."
@@ -1504,7 +1504,7 @@ msgstr "Connect EL3 with one LED. Remember how bright it is."
 
 #: EL4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Предположи: ако добавиш втори в редицата, какво ще стане?"
-msgstr "Guess: if you add a second one in the row, what will happen?"
+msgstr "Guess: if you wire a second LED in series, what will happen?"
 
 #: EL4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Добави втория по същата посока. Двата светят, но по-слабо."
@@ -1516,11 +1516,11 @@ msgstr "Unclip one of them. What happens to the other? Why?"
 
 #: EL4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
 msgid "Добави трети в редицата. Свети ли още нещо?"
-msgstr "Add a third one in the row. Does anything light now?"
+msgstr "Add a third LED in series. Does anything still light?"
 
 #: EL4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Всички светодиоди в редицата гледат в една посока: дългото краче (анодът) към „+“."
-msgstr "All the LEDs in the row face the same way: the long leg (the anode) towards “+”."
+msgstr "Every LED in the chain must point the same way: longer leg (anode) towards “+”."
 
 #: EL4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Обърни само единия светодиод. Какво става с другия?"
@@ -1528,7 +1528,7 @@ msgstr "Turn only one LED round. What happens to the other?"
 
 #: EL4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Смени единия с друг цвят. Син или бял иска около 3&nbsp;V. Стига ли напорът за двата?"
-msgstr "Change one for another colour. Blue or white wants about 3&nbsp;V. Is the push enough for both?"
+msgstr "Replace one LED with a blue or white one (which needs ~3&nbsp;V). Does a 4.5&nbsp;V battery have enough voltage for both?"
 
 #: EL4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>EL5</b> Две едно до друго&nbsp;·&nbsp;„последователно“ се връща в <b>LO1</b> („И“)"
@@ -1536,7 +1536,7 @@ msgstr "&nbsp; <b>EL5</b> Two side by side&nbsp;·&nbsp;“in series” comes ba
 
 #: EL4:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>последователно</b> — в една редица, с един път<br>\n      <b>напрежение</b> — напорът; в редицата се поделя"
-msgstr "<b>in series</b> — in one row, with one path<br>\n      <b>voltage</b> — the push; in a row it is shared"
+msgstr "<b>in series</b> — wired end-to-end along a single path<br>\n      <b>voltage</b> — the electrical push, shared among parts in series"
 
 #: EL4:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Елхата на мистър Джонсън"
@@ -1600,7 +1600,7 @@ msgstr "Cheap and simple, but with one drawback. If one bulb burns out, the path
 
 #: EL4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "По-късните малки лампички имат хитрост. Под жичката е навито тънко проводниче с изолация. Докато крушката е здрава, то не прави нищо. Изгори ли жичката, цялото напрежение на редицата се стоварва върху това място, изолацията се пробива и проводничето затваря пътя. Останалите светят, но всяка получава малко повече от преди. Затова изгорялата трябва да се смени скоро."
-msgstr "Later little lights have a trick. Under the filament there is a thin wire, wound up, with insulation. While the bulb is good, it does nothing. When the filament burns out, the whole voltage of the row lands on that spot, the insulation breaks down and the little wire closes the path. The others stay lit, but each gets a little more than before. So the burnt-out one must be changed soon."
+msgstr "Modern incandescent fairy lights hide a clever shunt: a turn of fine oxide-coated wire wrapped beneath the filament. While the filament is intact, the shunt does nothing. The instant a filament burns through, the full mains voltage appears across that dead bulb, breaks down the thin oxide layer, and welds the shunt closed so the rest of the string stays lit — though each surviving bulb now runs slightly hotter, so the dead one should still be replaced soon."
 
 #: EL5:/title[1]
 msgid "{ID} · Две едно до друго"
@@ -1631,8 +1631,8 @@ msgid "Токовете се събират:"
 msgstr "The currents add up:"
 
 #: EL5:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
-msgid "Батерии AA с 2000&nbsp;mAh стигат приблизително за:"
-msgstr "AA batteries with 2000&nbsp;mAh last roughly:"
+msgid "Батерии AA с капацитет 2000&nbsp;mAh стигат приблизително за:"
+msgstr "AA cells with a capacity of 2000&nbsp;mAh will run this for roughly:"
 
 #: EL5:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
 msgid "2000 / 23 ≈ 87 часа"
@@ -1644,7 +1644,7 @@ msgstr "With one branch it is twice as long."
 
 #: EL5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "2 × светодиод 5&nbsp;mm"
-msgstr "2 × LED 5&nbsp;mm"
+msgstr "2 × 5&nbsp;mm LEDs"
 
 #: EL5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Направи двата клона: във всеки има резистор и светодиод."
@@ -1664,7 +1664,7 @@ msgstr "Guess: if you unclip one branch, will the other go out? Try it."
 
 #: EL5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
 msgid "Сравни яркостта с редицата от EL4."
-msgstr "Compare the brightness with the row from EL4."
+msgstr "Compare the brightness with the series circuit from EL4."
 
 #: EL5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Всеки клон си иска собствен резистор."
@@ -1728,7 +1728,7 @@ msgstr "1900<small>Pancharevo</small>"
 
 #: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
 msgid "Водна централа дава ток на София."
-msgstr "A hydroelectric station gives current to Sofia."
+msgstr "A hydroelectric station supplies electricity to Sofia."
 
 #: EL5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "В три следобед на 4 септември 1882 г. Едисън пусна тока в една банка на Уолстрийт. Лампите светнаха и нищо не избухна."
@@ -1784,7 +1784,7 @@ msgstr "I ≈ 11 mA — bright"
 
 #: EL6:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Пръст: R<sub>x</sub> е например 100&nbsp;000&nbsp;Ω"
-msgstr "Finger: R<sub>x</sub> is, for example, 100&nbsp;000&nbsp;Ω"
+msgstr "Dry finger: R<sub>x</sub> ≈ 100&nbsp;000&nbsp;Ω"
 
 #: EL6:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
 msgid "I ≈ 0.025 mA — тъмно"
@@ -1804,7 +1804,7 @@ msgstr "Connect it as in the circuit. Touch the two clips together: does it ligh
 
 #: EL6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Събери предмети: монета, ключ, молив (дървото и графита), мокра гъба, пластмаса, хартия. Изпитай и пръста си."
-msgstr "Collect things: a coin, a key, a pencil (the wood and the lead), a wet sponge, plastic, paper. Test your finger too."
+msgstr "Gather test objects: a coin, a key, a pencil (both wood and graphite core), a damp sponge, plastic, paper — and test your own finger too."
 
 #: EL6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "За всеки предмет първо предположи: ще светне ли?"
@@ -1812,7 +1812,7 @@ msgstr "For each thing, guess first: will it light?"
 
 #: EL6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Допри щипките до предмета. Подреди всичко на две купчинки: „свети“ и „тъмно“."
-msgstr "Touch the clips to the thing. Sort everything into two piles: “lit” and “dark”."
+msgstr "Touch both clips to each item and sort them into two piles: “conducts (lit)” and “insulates (dark)”."
 
 #: EL6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Изпитвай така само с малката батерия. Никога не пъхай нищо в контакт!"
@@ -1928,7 +1928,7 @@ msgstr "KNOB"
 
 #: EL7:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
 msgid "Потенциометърът е тръба, която можеш да притискаш с копче."
-msgstr "The potentiometer is a pipe that you can squeeze with a knob."
+msgstr "A potentiometer is like a pipe you can pinch narrower by turning a knob."
 
 #: EL7:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
 msgid "Завърташ натам — тръбата е широко отворена и светодиодът е ярък. Завърташ обратно — почти е затворена и той едва мъждука."
@@ -1939,8 +1939,8 @@ msgid "На схемата копчето е правоъгълник като �
 msgstr "In the circuit the knob is a rectangle like the resistor, but with an arrow. The arrow means: “this changes”."
 
 #: EL7:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "Копчето и резисторът са в една редица, затова съпротивленията се събират:"
-msgstr "The knob and the resistor are in one row, so the resistances add up:"
+msgid "Потенциометърът (като реостат) и резисторът са свързани последователно, затова съпротивленията им се събират:"
+msgstr "Wired as a rheostat in series with the fixed resistor, their resistances add up:"
 
 #: EL7:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
 msgid "I = 2.5 V / (220 + R<sub>копче</sub>)"
@@ -1960,11 +1960,11 @@ msgstr "The current becomes about 46 times smaller. At 0&nbsp;Ω only the resist
 
 #: EL7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Потенциометър (например 10&nbsp;kΩ)"
-msgstr "Potentiometer (for example 10&nbsp;kΩ)"
+msgstr "10&nbsp;kΩ potentiometer"
 
 #: EL7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Копчето има три крачета. Закачи едно кабелче на средното и едно на някое от крайните. Третото остава свободно."
-msgstr "The knob has three legs. Clip one lead to the middle one and one to one of the outer ones. The third stays free."
+msgstr "The potentiometer has three pins. Clip one lead to the middle pin (wiper) and one to either outer pin; leave the third pin unconnected."
 
 #: EL7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Свържи всичко както е на схемата и затвори ключето."
@@ -2136,11 +2136,11 @@ msgstr "In LO6 the chip does the opposite: it lights when they are different."
 
 #: EL8:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "2 × превключвател (3 крачета)"
-msgstr "2 × changeover switch (3 legs)"
+msgstr "2 × 3-pin changeover switches"
 
 #: EL8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Вземи два превключвателя с три крачета. Средното е общото."
-msgstr "Take two changeover switches with three legs. The middle one is the common one."
+msgstr "Take two 3-pin changeover switches. The middle pin is the common terminal."
 
 #: EL8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Свържи средното краче на първия с „+“, а средното на втория с крушката."
@@ -2176,7 +2176,7 @@ msgstr "down 1 up 1"
 
 #: EL8:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Само с нашата батерия! Ключетата на стената са с 230&nbsp;V и убиват. Не ги отваряй."
-msgstr "Only with our battery! The switches on the wall carry 230&nbsp;V, and that kills. Do not open them."
+msgstr "Use our 4.5&nbsp;V battery only! Mains wall switches carry lethal 230&nbsp;V — never open them."
 
 #: EL8:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "На средните крачета са „+“ и крушката. Не закачай „−“ на ключетата."
@@ -2196,7 +2196,7 @@ msgstr "&nbsp; <b>LO6</b> Different&nbsp;· the same switches are in <b>BI6</b>"
 
 #: EL8:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>превключвател</b> — ключе, което избира един от два пътя<br>\n      <b>общо краче</b> — средното, от което тръгват двата пътя"
-msgstr "<b>changeover switch</b> — a switch that chooses one of two paths<br>\n      <b>common leg</b> — the middle one, where the two paths start"
+msgstr "<b>changeover switch</b> — a switch that routes current along one of two paths<br>\n      <b>common terminal</b> — the middle pin where the two paths branch"
 
 #: EL8:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Къщата на водопада"
@@ -2288,7 +2288,7 @@ msgstr "A dot lasts 1 unit and a dash 3. The pause inside a letter is 1, between
 
 #: EL9:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "За СОС (без края):"
-msgstr "For SOS (without the end):"
+msgstr "For SOS (excluding final pause):"
 
 #: EL9:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "При точка от 0.2&nbsp;s:"
@@ -2296,11 +2296,11 @@ msgstr "With a dot of 0.2&nbsp;s:"
 
 #: EL9:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
 msgid "20&nbsp;m тънка жица (отиване и връщане) са около 2&nbsp;Ω. При 30&nbsp;mA се губят само:"
-msgstr "20&nbsp;m of thin wire (there and back) is about 2&nbsp;Ω. At 30&nbsp;mA only this is lost:"
+msgstr "20&nbsp;m of thin wire (out and back) adds only ~2&nbsp;Ω, so at 30&nbsp;mA the voltage lost along the line is just:"
 
 #: EL9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Активен зумер 3–5&nbsp;V (със свой генератор)"
-msgstr "Active buzzer 3–5&nbsp;V (with its own oscillator)"
+msgstr "3–5&nbsp;V active buzzer (built-in oscillator)"
 
 #: EL9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "2 дълги жици (по 5–10&nbsp;m)"
@@ -2420,7 +2420,7 @@ msgstr ""
 
 #: EL9:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Зумерът не се дърпа и не се лепи до ухото. Силен е."
-msgstr "Do not pull the buzzer, and do not stick it to your ear. It is loud."
+msgstr "Do not tug the buzzer’s wires or hold it right against your ear — it is loud."
 
 #: EL9:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Жиците по пода спъват. Опъни ги до стената и ги прибери след играта."
@@ -2428,7 +2428,7 @@ msgstr "Wires on the floor trip people up. Run them along the wall and put them 
 
 #: EL9:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Обърнат зумер мълчи. Размени двете му крачета."
-msgstr "A buzzer the wrong way round stays silent. Swap its two legs."
+msgstr "Connected backwards, an active buzzer stays silent — swap its two leads."
 
 #: EL9:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Сложи светодиод с резистор 220&nbsp;Ω успоредно на зумера. Предавай със светлина."

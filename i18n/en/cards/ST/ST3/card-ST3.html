@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/ST/ST3/card-ST3.html (sha1 b96219e82abd). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/ST/ST3/card-ST3.html (sha1 c219bed8d121). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>ST3 · It does not work! Now what?</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -43,9 +43,9 @@
   <section class="cols">
     <div class="box">
       <div class="bar">8–14<small>in words</small></div>
-      <p>It does not work? Great! Now you are a detective. Every engineer’s first try often fails.</p>
+      <p>Not working? Brilliant — now you are a detective! Even experienced engineers rarely get a circuit right on the first try.</p>
       <p>The water must go round the whole loop. Start with your finger at “+” and follow the path to “−”. Where is it broken?</p>
-      <p>Check only one thing at a time. If not, you will not know what helped.</p>
+      <p>Change only one thing at a time, otherwise you will not know which fix solved the problem.</p>
     </div>
 
     <div class="box">
@@ -56,7 +56,7 @@
       <span class="eq">after the resistor: about 2 V</span>
       <span class="eq">after the LED:      0 V</span>
       <p>4.5&nbsp;V everywhere up to the LED? Then the path is broken after that point, or the LED is the wrong way round.</p>
-      <p>Look where the number is wrong for the first time.</p>
+      <p>The fault lies just before the first point where the reading looks wrong.</p>
     </div>
 
     <div class="box">
@@ -65,7 +65,7 @@
         <li>The circuit that does not work</li>
         <li>Multimeter</li>
         <li>Fresh batteries</li>
-        <li>One lead that surely works</li>
+        <li>One known-good clip lead</li>
         <li>Spare LED</li>
         <li>Patience</li>
       </ul>
@@ -89,9 +89,9 @@
     <div class="bar black">Task</div>
     <ol>
       <li><span><b>Short or hot?</b> Does something smell or get warm? Disconnect the battery at once. Look for bare metal parts that touch.</span></li>
-      <li><span><b>Battery.</b> Are they all the right way round? Does the box give more than 4&nbsp;V? Try it with the bulb from EL1.</span></li>
-      <li><span><b>Direction.</b> Turn the LED round. The long leg goes to “+”. Check the diodes, the chips and the capacitors with “+” too.</span></li>
-      <li><span><b>Contact.</b> Wiggle the leads one by one. Swap a doubtful one for a good one. On the breadboard: is the leg in the right row?</span></li>
+      <li><span><b>Battery.</b> Are all cells inserted the right way round? Does the box give over 4&nbsp;V? Test it with the bulb from EL1.</span></li>
+      <li><span><b>Polarity.</b> Flip the LED round — the longer leg goes towards “+”. Also check diodes, chips and polarised (“+”) capacitors.</span></li>
+      <li><span><b>Contact.</b> Wiggle each clip lead in turn, swapping any suspect lead for your known-good one. On a breadboard, check that connected pins share the same row.</span></li>
       <li><span><b>Resistor.</b> Is it the right one? 220&nbsp;Ω and 220&nbsp;kΩ look alike, but with 220&nbsp;kΩ it stays dark. See ST4.</span></li>
       <li><span><b>Still nothing?</b> Take it all apart and start from EL1. Add one part at a time and check.</span></li>
     </ol>
@@ -118,7 +118,7 @@
     <div class="bar">In the tree</div>
     <div class="treelinks">
       <span class="k">before&nbsp;◂</span>&nbsp; <b>EL3</b> Light one way only&nbsp;· <b>ST2</b> The multimeter<br>
-      <span class="k">later&nbsp;▸</span>&nbsp; for every card that does not start
+      <span class="k">later&nbsp;▸</span>&nbsp; whenever any later circuit refuses to work
     </div>
   </div>
 
@@ -168,9 +168,9 @@
     <div class="bar black">Step by step</div>
     <ol>
       <li><span><b>The battery.</b> Meter on V⎓, 20. Measure the box. If it is under 4&nbsp;V, change the batteries and try again.</span></li>
-      <li><span><b>Is there a short?</b> Disconnect the battery and close the switch. Meter on the sound sign, probes on the two ends where the box was. If it beeps, there is a short. Find it before you go on.</span></li>
+      <li><span><b>Is there a short?</b> Disconnect the battery and close the switch. Set the meter to continuity (beep symbol) and touch the probes where the battery wires were. If it beeps, there is a short circuit — find it before going on.</span></li>
       <li><span><b>Set the meter for current:</b> the red probe in mA, the knob on A⎓, 200m (see the guide to ST2).</span></li>
-      <li><span><b>Open the switch and connect the battery.</b> Touch the probes to the two legs of the switch. The current goes through the meter, and nothing has to come apart.  Read the number and turn the page.</span></li>
+      <li><span><b>Open the switch and connect the battery.</b> Touch the probes across the two terminals of the switch. Current now flows through the meter without taking the circuit apart. Read the number and turn over.</span></li>
     </ol>
   </div>
 
@@ -179,7 +179,7 @@
       <ul>
       <li>Never bridge the resistor or the battery.</li>
       <li>The numbers are for 4.5&nbsp;V, 220&nbsp;Ω and a red LED. Do not measure motors and bulbs like this.</li>
-      <li>At the end, put the red probe back in the V socket.</li>
+      <li>Afterwards, return the red probe to the V socket.</li>
       </ul>
     </div>
 
@@ -206,9 +206,9 @@
       <tr><td>9–15&nbsp;mA, lit</td><td>in the switch: without it everything works</td><td>Change the switch or its leads.</td></tr>
       <tr><td>0.0&nbsp;mA, dark</td><td>a broken path, an LED the wrong way round or a huge resistor (220&nbsp;kΩ)</td><td>Turn the LED round. Check the colours (ST4). Then search with a bridge.</td></tr>
       <tr><td>0.1–5&nbsp;mA, dim</td><td>a resistor that is too big: 2.2&nbsp;kΩ gives about 1&nbsp;mA</td><td>Read the colours (ST4).</td></tr>
-      <tr><td>about 20&nbsp;mA, dark</td><td>the current goes round the LED, or the LED is broken through</td><td>Move the legs apart. Change the LED.</td></tr>
-      <tr><td>over 30&nbsp;mA, 1 or OL</td><td>a resistor that is too small, or a path round it</td><td>Disconnect at once! Check the resistor.</td></tr>
-      <tr><td>jumps about</td><td>bad contact</td><td>Wiggle the leads one by one. At the guilty one the number jumps.</td></tr>
+      <tr><td>about 20&nbsp;mA, dark</td><td>current is bypassing the LED, or the LED has failed short</td><td>Move the legs apart. Change the LED.</td></tr>
+      <tr><td>over 30&nbsp;mA, 1 or OL</td><td>resistor value too low, or a short bypassing it</td><td>Disconnect at once! Check the resistor.</td></tr>
+      <tr><td>jumps around</td><td>bad contact</td><td>Wiggle the leads one by one. At the guilty one the number jumps.</td></tr>
     </table>
   </div>
 
@@ -232,7 +232,7 @@
 <!-- /GUIDE -->
 
 <!-- STORY -->
-<article class="sheet story" style="--s:12.4pt">
+<article class="sheet story" style="--s:12.3pt">
   <header>
     <div class="badge">ST3</div>
     <div class="title">
@@ -267,7 +267,7 @@
       <p>The computer was called the Mark II. It was made for the US Navy, and instead of chips it had thousands of relays: switches that an electromagnet opens and closes (MO10). Relay number 70 in panel F did not work. A moth was stuck in it.</p>
       <p>The operators took it out, taped it into the machine’s logbook and wrote: “First actual case of bug being found.” The page, moth and all, is kept today at the Smithsonian museum in Washington.</p>
       <p>The joke is funny because the word already existed. A <i>bug</i> is an insect, but engineers also used the word for small faults. Thomas Edison used it in a letter as early as 1878: the idea comes all at once, he wrote, and then the “bugs” show up, and it takes months of work to get rid of them.</p>
-      <p>The person who told the moth story most often was Grace Hopper, a mathematician and Navy officer who worked with the machine. She did not find the moth, but thanks to her every programmer knows it. Hopper did something far more important: in 1952 she made a program that puts machine code together by itself from short commands. That idea leads to the languages we program in today, Python too (MB4).</p>
+      <p>The person who made the moth famous was Grace Hopper, a mathematician and naval officer on the Mark II team. She was not the one who found the insect, yet thanks to her every programmer knows the tale. Hopper achieved something far more lasting: in 1952 she wrote the first compiler, a program that automatically translates human-readable commands into machine code — paving the way for modern programming languages, including Python (MB4).</p>
       <p>Notice how a fault like this is found. Nobody replaces the whole machine. The search gets narrower: which panel, which relay, which contact. It is the same with your circuit. The only difference is the number of parts.</p>
     </div>
   </section>

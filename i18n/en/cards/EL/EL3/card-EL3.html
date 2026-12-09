@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/EL/EL3/card-EL3.html (sha1 ea4b84aab005). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/EL/EL3/card-EL3.html (sha1 d3b3eb011030). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>EL3 · Light one way only</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -45,7 +45,7 @@
 
     <div class="box">
       <div class="bar black">14+<small>with maths</small></div>
-      <p>The battery gives 4.5&nbsp;V. The LED takes about 2&nbsp;V for itself (forward voltage U<sub>LED</sub>&nbsp;≈&nbsp;2&nbsp;V). The rest is across the resistor:</p>
+      <p>The battery supplies 4.5&nbsp;V. The LED has a forward voltage drop of about 2&nbsp;V (U<sub>LED</sub>&nbsp;≈&nbsp;2&nbsp;V), leaving the rest across the resistor:</p>
       <span class="eq">U<sub>R</sub> = 4.5 − 2 = 2.5 V</span>
       <span class="eq">I = U / R  (Ohm’s law)</span>
       <span class="eq">I = 2.5 V / 220 Ω ≈ 11 mA</span>
@@ -91,7 +91,7 @@
     <div class="bar">Be careful</div>
     <ul>
       <li>Never use an LED without its resistor: too much current, and it burns out.</li>
-      <li>The LED works only the right way round.</li>
+      <li>An LED lights only when connected with the right polarity.</li>
       <li>Do not connect “+” straight to “−”. That is a short circuit.</li>
     </ul>
   </div>
@@ -99,8 +99,8 @@
   <div class="box more">
     <div class="bar rules"><span>Try more</span></div>
     <ul>
-      <li>For a moment, put a lead across the resistor (skip it). The LED gets much brighter; stop at once. That is why the pipe is there.</li>
-      <li>Use an LED of another colour. Does it take the same voltage? (red ≈ 1.8 V, blue/white ≈ 3 V)</li>
+      <li>Briefly touch a lead across the resistor to bypass it — the LED flares much brighter; remove it immediately! That is why the current-limiting resistor is vital.</li>
+      <li>Swap in a different-coloured LED — does it have the same forward voltage drop? (red ≈ 1.8 V, blue/white ≈ 3 V)</li>
       <li>Put two leads on one leg. Does it stop the light?</li>
       <li>Take the switch away and see if you can do the same as in EL2.</li>
     </ul>
@@ -118,9 +118,9 @@
   <div class="box gloss">
     <div class="bar">Glossary</div>
     <div>
-      <b>anode</b> — the long “+” leg of the LED<br>
-      <b>cathode</b> — the short “−” leg (flat side)<br>
-      <b>polarity</b> — the direction matters<br>
+      <b>anode</b> — the longer “+” leg of the LED<br>
+      <b>cathode</b> — the shorter “−” leg (flat rim)<br>
+      <b>polarity</b> — when it matters which way round a part is wired<br>
       <b>resistance</b> — how “narrow” the pipe is (Ω)<br>
       <b>Ohm’s law</b> — I = U / R
     </div>
@@ -171,10 +171,10 @@
       <table class="ifs">
         <tr><th></th><th>Bulb</th><th>LED</th></tr>
         <tr><td>Inside</td><td>a metal filament</td><td>a semiconductor crystal</td></tr>
-        <tr><td>Glows because</td><td>the filament is red-hot</td><td>electrons fall into holes</td></tr>
+        <tr><td>Glows because</td><td>its filament is white-hot</td><td>electrons recombine with holes</td></tr>
         <tr><td>Direction</td><td>does not matter</td><td>one only</td></tr>
-        <tr><td>Turns into light</td><td>about 5&nbsp;% of the energy</td><td>30–50&nbsp;% in good ones</td></tr>
-        <tr><td>Life</td><td>1000 hours</td><td>tens of thousands</td></tr>
+        <tr><td>Becomes light</td><td>about 5&nbsp;% of the energy</td><td>30–50&nbsp;% in good ones</td></tr>
+        <tr><td>Lifespan</td><td>1000 hours</td><td>tens of thousands</td></tr>
       </table>
     </div>
   </section>

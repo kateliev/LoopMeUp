@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/EL/EL4/card-EL4.html (sha1 0f33180b4486). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/EL/EL4/card-EL4.html (sha1 21c04783dbcd). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>EL4 · Two in a row</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -39,14 +39,14 @@
   <section class="cols">
     <div class="box">
       <div class="bar">8–14<small>in words</small></div>
-      <p>The two LEDs are in one row. There is only one path, so the same water goes through both of them.</p>
+      <p>The two LEDs are wired in a single chain. There is only one path, so the very same water flows through both.</p>
       <p>They share the push of the battery. So each one is dimmer than one on its own.</p>
-      <p>Break the row anywhere and both go out.</p>
+      <p>Break the chain anywhere and both LEDs go out.</p>
     </div>
 
     <div class="box">
       <div class="bar black">14+<small>with maths</small></div>
-      <p>The current is the same everywhere in the row. The voltages add up. Each red LED takes about 2&nbsp;V:</p>
+      <p>In a series circuit the current is identical everywhere while the voltage drops add up. Each red LED drops about 2&nbsp;V:</p>
       <span class="eq">U<sub>R</sub> = 4.5 − 2 − 2 = 0.5 V</span>
       <span class="eq">I = 0.5 V / 220 Ω ≈ 2.3 mA</span>
       <p>With one LED (EL3) the current was about 11&nbsp;mA.</p>
@@ -59,7 +59,7 @@
       <div class="bar hatch"><span>Parts</span></div>
       <ul class="parts">
         <li>3×AA battery box (4.5&nbsp;V) + batteries</li>
-        <li>2 × LED 5&nbsp;mm (red)</li>
+        <li>2 × 5&nbsp;mm red LEDs</li>
         <li>220&nbsp;Ω resistor</li>
         <li>Switch</li>
         <li>5 × crocodile clip leads</li>
@@ -84,17 +84,17 @@
     <div class="bar black">Task</div>
     <ol>
       <li>Connect EL3 with one LED. Remember how bright it is.</li>
-      <li>Guess: if you add a second one in the row, what will happen?</li>
+      <li>Guess: if you wire a second LED in series, what will happen?</li>
       <li>Add the second one the same way round. Both light, but more dimly.</li>
       <li>Unclip one of them. What happens to the other? Why?</li>
-      <li>Add a third one in the row. Does anything light now?</li>
+      <li>Add a third LED in series. Does anything still light?</li>
     </ol>
   </div>
 
   <div class="box care">
     <div class="bar">Be careful</div>
     <ul>
-      <li>All the LEDs in the row face the same way: the long leg (the anode) towards “+”.</li>
+      <li>Every LED in the chain must point the same way: longer leg (anode) towards “+”.</li>
       <li>Always keep the resistor in series.</li>
     </ul>
   </div>
@@ -103,7 +103,7 @@
     <div class="bar rules"><span>Try more</span></div>
     <ul>
       <li>Turn only one LED round. What happens to the other?</li>
-      <li>Change one for another colour. Blue or white wants about 3&nbsp;V. Is the push enough for both?</li>
+      <li>Replace one LED with a blue or white one (which needs ~3&nbsp;V). Does a 4.5&nbsp;V battery have enough voltage for both?</li>
     </ul>
   </div>
 
@@ -118,8 +118,8 @@
   <div class="box gloss">
     <div class="bar">Glossary</div>
     <div>
-      <b>in series</b> — in one row, with one path<br>
-      <b>voltage</b> — the push; in a row it is shared
+      <b>in series</b> — wired end-to-end along a single path<br>
+      <b>voltage</b> — the electrical push, shared among parts in series
     </div>
   </div>
 
@@ -132,7 +132,7 @@
 </article>
 
 <!-- STORY -->
-<article class="sheet story" style="--s:12.3pt">
+<article class="sheet story" style="--s:12.1pt">
   <header>
     <div class="badge">EL4</div>
     <div class="title">
@@ -167,7 +167,7 @@
       <p>The host, Edward Johnson, was a partner of Edison’s. Until then trees were decorated with real candles, and fires were not rare. Johnson ordered bulbs the size of a walnut, wired them by hand and set the tree on a turning stand. The New York papers decided it was an advertisement and wrote nothing. The tree was described by a reporter from a Detroit paper.</p>
       <p>For years such decorations were only for the rich: you needed an electrician, and often your own generator. When the current came into homes, the makers had a problem to solve. The mains in America gives about 120 volts, and the little bulb could take 15. The answer is on your card: connect eight bulbs one after the other and they will share the push. Eight times 15 makes 120.</p>
       <p>Cheap and simple, but with one drawback. If one bulb burns out, the path is broken and all of them go out. Generations of fathers and mothers spent the evening before Christmas changing the bulbs one by one until they found the guilty one.</p>
-      <p>Later little lights have a trick. Under the filament there is a thin wire, wound up, with insulation. While the bulb is good, it does nothing. When the filament burns out, the whole voltage of the row lands on that spot, the insulation breaks down and the little wire closes the path. The others stay lit, but each gets a little more than before. So the burnt-out one must be changed soon.</p>
+      <p>Modern incandescent fairy lights hide a clever shunt: a turn of fine oxide-coated wire wrapped beneath the filament. While the filament is intact, the shunt does nothing. The instant a filament burns through, the full mains voltage appears across that dead bulb, breaks down the thin oxide layer, and welds the shunt closed so the rest of the string stays lit — though each surviving bulb now runs slightly hotter, so the dead one should still be replaced soon.</p>
     </div>
   </section>
 
