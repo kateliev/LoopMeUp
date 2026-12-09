@@ -1,5 +1,7 @@
 // The panel of print.html: chooses the pages, puts them in order and measures them.
-// DATA comes from tool/preflight.py: cards, strands, documents, problems, made.
+// DATA comes from tool/preflight.py: cards, strands, documents, problems, made, t (the words of the panel in the language).
+// Every text of the panel is T(…) with the Bulgarian text in quotes: tool/i18n.py finds them for the catalog. {0} {1} are filled in.
+const T = (s, ...a) => (DATA.t[s] || s).replace(/\{(\d)\}/g, (m, k) => a[k]);
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const doc = $('#doc'), all = [...doc.children];
 const pagesOf = (of, kind) => all.filter(p => p.dataset.of === of && p.dataset.kind === kind);
@@ -8,21 +10,21 @@ const box = (name, value, text, on = true, type = 'checkbox') =>
 const strands = [...new Set(DATA.cards.map(i => i.slice(0, 2)))];
 
 $('#panel').innerHTML = `
-  <div><h1>За печат</h1><p>Събрано на ${DATA.made}. Промениш ли карта, пусни инструмента пак.</p></div>
-  <div><h2>Какво</h2><div class="row">
+  <div><h1>${T('За печат')}</h1><p>${T('Събрано на {0}. Промениш ли карта, пусни инструмента пак.', DATA.made)}</p></div>
+  <div><h2>${T('Какво')}</h2><div class="row">
     ${DATA.documents.map(([f, t]) => box('document', f, t)).join('')}
-    ${box('kind', 'card', 'Карти')}${box('kind', 'guide', 'Гидове')}${box('kind', 'story', 'Истории')}</div></div>
-  <div><h2>Кои карти</h2>
-    ${strands.map(s => `<div class="strand">${box('strand', s, `${s} · ${DATA.strands[s] || ''}`)}
+    ${box('kind', 'card', T('Карти'))}${box('kind', 'guide', T('Гидове'))}${box('kind', 'story', T('Истории'))}</div></div>
+  <div><h2>${T('Кои карти')}</h2>
+    ${strands.map(s => `<div class="strand">${box('strand', s, DATA.strands[s] || s)}
       <div class="row">${DATA.cards.filter(i => i.slice(0, 2) === s).map(i => box('card', i, i)).join('')}</div></div>`).join('')}</div>
-  <div><h2>Подредба</h2><div class="row">
-    ${box('order', 'card', 'Историята е след своята карта', true, 'radio')}
-    ${box('order', 'book', 'Историите са накрая, като книжка', false, 'radio')}</div></div>
-  <div><h2>Хартия</h2><div class="row">
-    ${box('sides', '2', 'Двустранно', true, 'radio')}${box('sides', '1', 'Едностранно', false, 'radio')}</div></div>
-  <div><h2>Проверка</h2><ul id="report"></ul></div>
-  <div class="go"><button type="submit">Печат</button><div><p id="count"></p>
-    <p>В прозореца за печат: A4, мащаб 100&nbsp;%, полета „По подразбиране“ или „Без“<span id="flip">, обръщане по дългата страна</span>.</p></div></div>`;
+  <div><h2>${T('Подредба')}</h2><div class="row">
+    ${box('order', 'card', T('Историята е след своята карта'), true, 'radio')}
+    ${box('order', 'book', T('Историите са накрая, като книжка'), false, 'radio')}</div></div>
+  <div><h2>${T('Хартия')}</h2><div class="row">
+    ${box('sides', '2', T('Двустранно'), true, 'radio')}${box('sides', '1', T('Едностранно'), false, 'radio')}</div></div>
+  <div><h2>${T('Проверка')}</h2><ul id="report"></ul></div>
+  <div class="go"><button type="submit">${T('Печат')}</button><div><p id="count"></p>
+    <p>${T('В прозореца за печат: A4, мащаб 100&nbsp;%, полета „По подразбиране“ или „Без“')}<span id="flip">${T(', обръщане по дългата страна')}</span>.</p></div></div>`;
 
 const values = name => $$(`#panel [name=${name}]:checked`).map(e => e.value);
 
@@ -41,6 +43,7 @@ function arrange() {
     if (two && unit.length > 1 && out.length % 2) {
       const blank = document.createElement('article');
       blank.className = 'sheet blank';
+      blank.dataset.note = T('празна страница: следващата започва на нов лист');
       out.push(blank);
     }
     out.push(...unit);
@@ -52,7 +55,7 @@ function arrange() {
     if (p.dataset.of && !seen.has(p.dataset.of)) { seen.add(p.dataset.of); p.id = p.dataset.of; }
   }
   const leaves = two ? Math.ceil(out.length / 2) : out.length;
-  $('#count').textContent = out.length ? `Страници: ${out.length} · листове: ${leaves}` : 'Нищо не е избрано.';
+  $('#count').textContent = out.length ? T('Страници: {0} · листове: {1}', out.length, leaves) : T('Нищо не е избрано.');
   $('#flip').hidden = !two;
   $('#panel button').disabled = !out.length;
   for (const s of strands) {
@@ -70,12 +73,12 @@ function measure(pages) {
   ruler.remove();
   const bad = [];
   for (const p of pages) {
-    const name = { card: 'картата', guide: 'гидът', story: 'историята', document: 'страницата' }[p.dataset.kind], r = p.getBoundingClientRect();
+    const name = { card: T('картата'), guide: T('гидът'), story: T('историята'), document: T('страницата') }[p.dataset.kind], r = p.getBoundingClientRect();
     if (!name) continue;
     const over = r.height / mm - 297;
-    if (over > .5) bad.push([p.dataset.of, `${name} е с ${Math.ceil(over)} mm по-дълга от листа`]);
+    if (over > .5) bad.push([p.dataset.of, T('{0} е с {1} mm по-дълга от листа', name, Math.ceil(over))]);
     const wide = [...p.querySelectorAll('*')].some(e => !e.closest('svg') && e.getBoundingClientRect().right > r.right - 9 * mm);
-    if (wide) bad.push([p.dataset.of, `${name} излиза вдясно от полето`]);
+    if (wide) bad.push([p.dataset.of, T('{0} излиза вдясно от полето', name)]);
   }
   return bad;
 }
@@ -83,15 +86,15 @@ function measure(pages) {
 async function fonts() {
   const need = ['1000 20px "Sofia Sans"', '500 20px "Sofia Sans"', '800 20px "JetBrains Mono"', '20px "LoopMeUp Circuit"'];
   const got = await Promise.all(need.map(f => document.fonts.load(f, 'Жa─').catch(() => [])));
-  return need.filter((f, i) => !got[i].length).map(f => ['', `шрифтът ${f.match(/"(.*)"/)[1]} не се зареди. Провери интернета и отвори пак`]);
+  return need.filter((f, i) => !got[i].length).map(f => ['', T('шрифтът {0} не се зареди. Провери интернета и отвори пак', f.match(/"(.*)"/)[1])]);
 }
 
 let fontProblems = null;
 function report(pages) {
-  if (!fontProblems) { $('#report').innerHTML = '<li>Зареждам шрифтовете…</li>'; return; }
+  if (!fontProblems) { $('#report').innerHTML = `<li>${T('Зареждам шрифтовете…')}</li>`; return; }
   const shown = new Set(pages.map(p => p.dataset.of));
   const bad = [...fontProblems, ...measure(pages), ...DATA.problems.filter(([of]) => shown.has(of) || !all.some(p => p.dataset.of === of))];
-  $('#report').replaceChildren(...(bad.length ? bad : [['', 'Всичко е наред.']]).map(([of, text]) => {
+  $('#report').replaceChildren(...(bad.length ? bad : [['', T('Всичко е наред.')]]).map(([of, text]) => {
     const li = document.createElement('li');
     if (of) {
       const a = document.createElement(shown.has(of) ? 'a' : 'b');

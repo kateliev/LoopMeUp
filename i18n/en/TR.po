@@ -1,0 +1,579 @@
+# LoopMeUp, strand TR. Language: en. Source: Bulgarian (bg).
+# Written by tool/i18n.py update. Edit the msgstr lines; keep the HTML tags of msgid.
+# Copyright 2026 Vassil Kateliev. CC BY-NC-SA 4.0.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+#: TR1:/title[1]
+msgid "{ID} · Малко бутва много"
+msgstr ""
+
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Транзисторът е кран. Тънка струйка в базата (B) отваря голямата тръба от колектора (C) към емитера (E)."
+msgstr ""
+
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Бутонът пуска само тънката струйка. Моторът получава голямата."
+msgstr ""
+
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Диодът е страничен изход: когато спреш мотора, намотката му бута още малко и токът има къде да мине."
+msgstr ""
+
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "TIP120 има два прехода в базата, около 1.4&nbsp;V общо:"
+msgstr ""
+
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Моторът взима например 300&nbsp;mA:"
+msgstr ""
+
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
+msgid "300 / 3 = 100 пъти"
+msgstr ""
+
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Малкият ток управлява 100 пъти по-голям."
+msgstr ""
+
+#: TR1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Сложи транзистора на платката. Намери B, C и E."
+msgstr ""
+
+#: TR1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Свържи мотора между „+“ и C, а E с „−“."
+msgstr ""
+
+#: TR1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Сложи диода успоредно на мотора. Ивицата му гледа към „+“."
+msgstr ""
+
+#: TR1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Свържи бутона и резистора към B. Дръж перката свободна и натисни."
+msgstr ""
+
+#: TR1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
+msgid "Предположи: какво ще стане, ако махнеш резистора от B и го закачиш на „−“?"
+msgstr ""
+
+#: TR1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Диодът е с ивицата към „+“. Обърнат, той прави късо съединение при натискане."
+msgstr ""
+
+#: TR1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Пръстите, косата и очите — далече от перката. Не я спирай насила."
+msgstr ""
+
+#: TR1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Смени бутона с две жички и ги допри с мокър пръст. Помръдва ли моторът?"
+msgstr ""
+
+#: TR1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Сложи крушка вместо мотора. Свети ли като в EL2?"
+msgstr ""
+
+#: TR1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TR2</b> Веригата, която помни&nbsp;· <b>SE1</b> Нощната лампа<br>"
+msgstr ""
+
+#: TR1:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>транзистор</b> — кран за ток<br>\n      <b>база (B)</b> — малкото краче, което управлява<br>\n      <b>колектор и емитер</b> — входът и изходът на голямата тръба"
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Три жички и кламер"
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "раждането на транзистора"
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1925<small>Канада</small>"
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Юлиус Лилиенфелд патентова идея за транзистор, но няма от какво да го направи."
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1947<small>Мъри Хил, САЩ</small>"
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Първият работещ транзистор."
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1956<small>Стокхолм</small>"
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Нобелова награда за Бардийн, Братейн и Шокли."
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=50055"
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Транзистор</b>Уикипедия"
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Първият транзистор беше грозен: парче германий, пластмасов триъгълник, ивица златно фолио и пружина от кламер."
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Телефонната компания „Бел“ имаше проблем. За разговори през цяла Америка сигналът трябваше да се усилва, а усилвателите бяха с електронни лампи. Те горяха, топлеха и изяждаха много ток. След войната в лабораторията в Мъри Хил, Ню Джърси, група физици получи задача да търси замяна от полупроводник (EL3)."
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Ръководеше я Уилям Шокли. Неговата идея не проработи. Теоретикът Джон Бардийн разбра защо, а Уолтър Братейн, с най-сръчните ръце в групата, строеше опит след опит. Накрая той облепи ръба на пластмасов триъгълник със златно фолио и го сряза с бръснач точно на върха. Двата златни края останаха на косъм един от друг. Притисна ги към германия."
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "На 16 декември 1947 г. слаб ток в единия край управляваше по-силен ток в другия. Седмица по-късно чуха през уреда усилен човешки глас. Колегата им Джон Пиърс предложи името <b>транзистор</b>."
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Шокли беше бесен, че голямото откритие стана без него. Затвори се и за около месец измисли по-здрав вид, с три слоя в един кристал. Твоят транзистор има тъкмо такъв строеж: емитер, база, колектор."
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "През 1956 г. тримата получиха заедно Нобелова награда. Бардийн взе и втора, за свръхпроводниците. Днес в един чип за телефон има над десет милиарда транзистора. Никой предмет не е произвеждан в такова количество."
+msgstr ""
+
+#: TR2:/title[1]
+msgid "{ID} · Веригата, която помни"
+msgstr ""
+
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Двата транзистора се гледат. Когато единият е отворен, той държи другия затворен."
+msgstr ""
+
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Натиснеш ли бутон, те си сменят местата. Пуснеш ли го, остават така."
+msgstr ""
+
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Веригата помни кой бутон си натиснал последен."
+msgstr ""
+
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Отвореният транзистор сваля колектора си почти до 0&nbsp;V. За да се отвори другият, му трябват около 0.7&nbsp;V:"
+msgstr ""
+
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
+msgid "0.1 V &lt; 0.7 V → затворен"
+msgstr ""
+
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Две състояния са една частица памет:"
+msgstr ""
+
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
+msgid "1 бит = 0 или 1"
+msgstr ""
+
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "2 × светодиод"
+msgstr ""
+
+#: TR2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Направи лявата половина: резистор, светодиод 1 и транзистор."
+msgstr ""
+
+#: TR2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Направи дясната половина по същия начин."
+msgstr ""
+
+#: TR2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Свържи двата резистора 10&nbsp;kΩ на кръст: от колектора на единия към базата на другия."
+msgstr ""
+
+#: TR2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Сложи бутоните между всяка база и „−“. Включи."
+msgstr ""
+
+#: TR2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
+msgid "Натисни бутон 1 и го пусни. После бутон 2. Кой светодиод свети?"
+msgstr ""
+
+#: TR2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Дъгичката на схемата значи: жичките се пресичат, но не се допират."
+msgstr ""
+
+#: TR2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Изключи батерията и я включи пак. Помни ли веригата?"
+msgstr ""
+
+#: TR2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Натисни двата бутона заедно и ги пусни. Кой печели? Винаги ли същият?"
+msgstr ""
+
+#: TR2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Гасящият светодиод може да мъждука съвсем слабо. Откъде минава този ток?"
+msgstr ""
+
+#: TR2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; същата памет, но с чип: <b>LO7</b>"
+msgstr ""
+
+#: TR2:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>памет</b> — верига, която остава такава, каквато си я оставил<br>\n      <b>бит</b> — най-малката памет: 0 или 1"
+msgstr ""
+
+#: TR2:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Колосът, който помнеше"
+msgstr ""
+
+#: TR2:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "двойката, която пази един бит"
+msgstr ""
+
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1918<small>Лондон</small>"
+msgstr ""
+
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Екълс и Джордан измислят тригера."
+msgstr ""
+
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1944<small>Блечли парк</small>"
+msgstr ""
+
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "„Колос“ чете шифъра „Лоренц“."
+msgstr ""
+
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1975<small>Лондон</small>"
+msgstr ""
+
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Държавата показва първите снимки на машината."
+msgstr ""
+
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=638823"
+msgstr ""
+
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Colossus Mark I</b>Уикипедия"
+msgstr ""
+
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "През 1944 г. в английско имение работеше машина с около 1600 лампи. Съществуването ѝ остана тайна трийсет години."
+msgstr ""
+
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Всичко започна с две електронни лампи. През 1918 г. Уилям Екълс и Франк Джордан в Лондон ги свързаха така, че всяка да държи другата изключена. Веригата имаше две устойчиви положения и стоеше в едното, докато не я бутнеш в другото. Точно твоята карта, само че с лампи вместо с транзистори. Днес се нарича <b>тригер</b>."
+msgstr ""
+
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Двайсет и пет години по-късно Великобритания се опитваше да чете шифъра „Лоренц“, с който Хитлер говореше с генералите си. В имението Блечли парк математиците знаеха как, но сметките бяха твърде много за хора. Телефонният инженер Томи Флауърс предложи машина с над хиляда лампи. Началниците се усъмниха: лампите горят и такава машина никога няма да работи. Флауърс знаеше от телефонните централи, че лампите горят най-често при включване. Значи просто не бива да се изключва."
+msgstr ""
+
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Той започна да я строи, като плащаше част от нещата от джоба си. „Колос“ заработи в Блечли в началото на 1944 г. Четеше перфолента с 5000 знака в секунда и броеше съвпадения с помощта на тригери. Подобреният модел тръгна на 1 юни 1944 г., пет дни преди десанта в Нормандия."
+msgstr ""
+
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "След войната повечето машини бяха разглобени, а Флауърс получи заповед да изгори чертежите. Когато поиска заем, за да построи подобен компютър, банката му отказа: такова нещо не можело да работи. А той нямаше право да каже, че вече е работило."
+msgstr ""
+
+#: TR3:/title[1]
+msgid "{ID} · Усилвателят"
+msgstr ""
+
+#: TR3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[5]
+msgid "ПИЕЗО<br>(микрофон)"
+msgstr ""
+
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "В TR1 кранът беше или отворен, или затворен. Тук го държим наполовина отворен."
+msgstr ""
+
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Пиезото усеща почукване и леко помръдва крана. Голямата вода повтаря същото движение, но много по-силно."
+msgstr ""
+
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Така работят усилвателите в радиото, слуховия апарат и китарата."
+msgstr ""
+
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Резисторът 1&nbsp;MΩ държи колектора около средата:"
+msgstr ""
+
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Усилването е около:"
+msgstr ""
+
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Със свързана слушалка е по-малко, но пак десетки пъти."
+msgstr ""
+
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Пиезо плочка (за микрофон)"
+msgstr ""
+
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Кристална слушалка (високоомна)"
+msgstr ""
+
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Резистори 4.7&nbsp;kΩ и 1&nbsp;MΩ"
+msgstr ""
+
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+msgid "2 × кондензатор 100&nbsp;nF (надпис 104)"
+msgstr ""
+
+#: TR3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Първо закачи пиезото право към слушалката. Драскай го с нокът. Чуваш ли нещо?"
+msgstr ""
+
+#: TR3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Направи усилвателя: транзистора, 4.7&nbsp;kΩ от „+“ към колектора и 1&nbsp;MΩ от колектора към базата."
+msgstr ""
+
+#: TR3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Свържи пиезото и слушалката, всяко през свой кондензатор. Включи."
+msgstr ""
+
+#: TR3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Драскай пак със същата сила. Каква е разликата?"
+msgstr ""
+
+#: TR3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Сложи слушалката до ухото чак след като включиш. Не удряй силно пиезото."
+msgstr ""
+
+#: TR3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Обикновени слушалки за телефон не стават. Трябва кристална."
+msgstr ""
+
+#: TR3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Залепи пиезото за масата. Чуваш ли как някой пише на другия край?"
+msgstr ""
+
+#: TR3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Измери напрежението на колектора. Около средата ли е?"
+msgstr ""
+
+#: TR3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Залепи го на китара или на кутия с ластици."
+msgstr ""
+
+#: TR3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TR4</b> Логика от транзистор<br>"
+msgstr ""
+
+#: TR3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; същият усилвател е в <b>RA3</b>"
+msgstr ""
+
+#: TR3:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>усилване</b> — колко пъти излиза по-голямо<br>\n      <b>работна точка</b> — наполовина отвореният кран<br>\n      <b>MΩ</b> — мегаом, един милион ома"
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Лампата с решетка"
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "как шепотът прекоси Америка"
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1904<small>Лондон</small>"
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Флеминг прави диод с нажежена жичка."
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1906<small>Ню Йорк</small>"
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Де Форест добавя решетката."
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1915<small>Ню Йорк – Сан Франциско</small>"
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Телефонен разговор през целия континент."
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=187251"
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Електронна лампа</b>Уикипедия"
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "През 1906 г. Лий де Форест сложи в стъклена лампа една допълнителна жичка. Той самият не разбираше добре защо работи."
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Дотогава нямаше усилватели. Телефонният сигнал отслабваше по жицата и след хиляда-две километра не се чуваше нищо. Радиото се долавяше едва-едва. Токът можеше да се пусне и да се спре, но слабото не можеше да стане силно."
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Англичанинът Джон Флеминг беше направил през 1904 г. лампа с нажежена жичка и метална пластина. Електроните летят от жичката към пластината, но не и обратно: диод. Де Форест добави между тях <b>решетка</b>. Малко напрежение върху нея спира или пропуска цяла река електрони. Нарече лампата „аудион“. Днес казваме триод. Тя прави същото като твоя транзистор: решетката е базата."
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Де Форест обясняваше действието ѝ погрешно и вярваше, че в лампата трябва да има остатък от газ. Харолд Арнолд от телефонната компания и Ървинг Лангмюър от „Дженерал Електрик“ направиха обратното: изпомпаха въздуха докрай. Лампата стана надеждна."
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "На 25 януари 1915 г. беше открита телефонната линия Ню Йорк – Сан Франциско, 5500 километра. От единия край Александър Бел повтори думите си от 1876 г.: „Мистър Уотсън, елате тук.“ Уотсън отговори от другия, че този път ще му трябва седмица."
+msgstr ""
+
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Триодът даде на света радиото, киното със звук и първите електронни компютри. Царува четирийсет години, докато не дойде транзисторът. Някои китаристи и днес предпочитат усилватели с лампи."
+msgstr ""
+
+#: TR4:/title[1]
+msgid "{ID} · Логика от транзистор"
+msgstr ""
+
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Това е бутонът от LO3, но го натиска ток, а не пръст."
+msgstr ""
+
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Стига едно от ключетата да е затворено и транзисторът дава лесен път покрай светодиода. Става тъмно."
+msgstr ""
+
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Свети само когато <b>нито</b> А, <b>нито</b> Б. Това е „НЕ-ИЛИ“. От такива части беше направен компютърът на „Аполо“."
+msgstr ""
+
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Таблицата:"
+msgstr ""
+
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Токът в базата при едно ключе:"
+msgstr ""
+
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Той управлява около 20&nbsp;mA през транзистора."
+msgstr ""
+
+#: TR4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Направи го само с ключе А. Кога свети? Това е „НЕ“."
+msgstr ""
+
+#: TR4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Добави ключе Б със своя резистор. Предположи четирите отговора."
+msgstr ""
+
+#: TR4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Провери и запиши:"
+msgstr ""
+
+#: TR4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Направи „НЕ-И“: сложи втори транзистор под първия (E на първия към C на втория). Ключе Б вече управлява втория. Кога е тъмно сега?"
+msgstr ""
+
+#: TR4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Не махай резисторите 10&nbsp;kΩ. Без тях базата изгаря."
+msgstr ""
+
+#: TR4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Сложи още един транзистор след светодиода, за да обърнеш отговора. Какво се получи?"
+msgstr ""
+
+#: TR4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Сравни „НЕ-И“ с чипа от LO5. Вътре е почти същото."
+msgstr ""
+
+#: TR4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TR1</b>&nbsp;· <b>LO3</b> НЕ<br>"
+msgstr ""
+
+#: TR4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>LO4</b> Чипът го прави&nbsp;· <b>BI6</b> Гласуване"
+msgstr ""
+
+#: TR4:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>НЕ-ИЛИ (NOR)</b> — 1 само ако всички са 0"
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "До Луната с НЕ-ИЛИ"
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "един елемент, повторен хиляди пъти"
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1961<small>Кеймбридж, САЩ</small>"
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Институтът получава поръчката за компютъра."
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1968<small>Орбита около Луната</small>"
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "„Аполо 8“ лети с него."
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1969<small>Луната</small>"
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Аларма 1202 и успешно кацане."
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=89270"
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Аполо 11</b>Уикипедия"
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Компютърът, който свали хора на Луната, беше направен почти изцяло от един елемент. Ти току-що го сглоби."
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "В началото на 60-те години инженерите от Масачузетския технологичен институт имаха странна задача: компютър, който да се побере в космически кораб. Тогавашните заемаха стаи. Елдън Хол настоя да се използват интегрални схеми, съвсем ново и скъпо нещо. За да са сигурни в качеството, решиха да купуват само един вид логически елемент и да го изпитват безмилостно."
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Избраха <b>НЕ-ИЛИ</b>. От него може да се направи всичко останало: И, ИЛИ, НЕ, памет, събиране. Компютърът за полетите с хора имаше около 2800 чипа, повечето с по два такива елемента. Тежеше 32 килограма и помнеше по-малко, отколкото заема една снимка в телефона днес."
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Програмата беше буквално изтъкана. Работнички в завод край Бостън прекарваха жица през магнитно пръстенче за единица или покрай него за нула. Грешка значеше тъкане отначало."
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "На 20 юли 1969 г., минути преди кацането на „Аполо 11“, на екрана светна аларма 1202. Компютърът беше претоварен от ненужни данни на радара. Но програмистите, сред които и Маргарет Хамилтън, бяха предвидили това: той сам изоставяше маловажното и продължаваше с най-важното. От Хюстън казаха: продължавайте. Нийл Армстронг и Бъз Олдрин кацнаха."
+msgstr ""
+
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "По време на работата програмата „Аполо“ купуваше огромна част от чиповете в Америка. Така цената им падна и скоро те стигнаха и до хората."
+msgstr ""

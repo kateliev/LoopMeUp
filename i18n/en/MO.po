@@ -1,0 +1,1746 @@
+# LoopMeUp, strand MO. Language: en. Source: Bulgarian (bg).
+# Written by tool/i18n.py update. Edit the msgstr lines; keep the HTML tags of msgid.
+# Copyright 2026 Vassil Kateliev. CC BY-NC-SA 4.0.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+#: MO1:/title[1]
+msgid "{ID} · Въртележката"
+msgstr ""
+
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Досега токът правеше светлина. Сега ще направи движение."
+msgstr ""
+
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Моторът е като воденично колело: водата минава през него и го завърта."
+msgstr ""
+
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Колкото по-силно тече водата, толкова по-бързо се върти колелото."
+msgstr ""
+
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Моторът пие повече ток, когато му е по-трудно. Например, ако се върти свободно с 0.2&nbsp;A:"
+msgstr ""
+
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Батерии с 2000&nbsp;mAh стигат за:"
+msgstr ""
+
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
+msgid "2000 / 200 = 10 часа"
+msgstr ""
+
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Спреният мотор е просто дълга жица. Ако тя е 2&nbsp;Ω:"
+msgstr ""
+
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
+msgid "Това е над 10 пъти повече. Затова загрява."
+msgstr ""
+
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Малък мотор (3–&#8288;6&nbsp;V)"
+msgstr ""
+
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Мека пластмасова перка"
+msgstr ""
+
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+msgid "За опита: крушка и още 1 кабелче"
+msgstr ""
+
+#: MO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Закрепи мотора за масата с тиксо, така че перката да се върти свободно."
+msgstr ""
+
+#: MO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Свържи както е на схемата. Дръж ръцете си настрана и затвори ключето."
+msgstr ""
+
+#: MO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Усети вятъра с длан отпред и отзад, но не до самата перка. От коя страна духа?"
+msgstr ""
+
+#: MO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Отвори ключето. Перката спира ли веднага? Защо продължава още малко?"
+msgstr ""
+
+#: MO1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Не спирай перката насила. Спреният мотор пие много ток и се нагрява."
+msgstr ""
+
+#: MO1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Не слагай копчето от EL7 да управлява мотора. То е за малък ток и може да изгори."
+msgstr ""
+
+#: MO1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Сложи крушката в редица с мотора. По-бавно ли се върти? Свети ли крушката?"
+msgstr ""
+
+#: MO1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "После махни перката. Какво се промени?"
+msgstr ""
+
+#: MO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MO2</b> Напред и назад&nbsp;· <b>MO8</b> Компасът и жицата<br>"
+msgstr ""
+
+#: MO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; моторът се връща в <b>TR1</b> и <b>MB3</b>"
+msgstr ""
+
+#: MO1:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>мотор</b> — превръща тока в движение<br>\n      <b>перка</b> — върти се и бута въздуха<br>\n      <b>мощност</b> — колко работа върши токът за секунда (P, във ватове)"
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Лодка с батерии"
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "първите мотори и техният проблем"
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1821<small>Лондон</small>"
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Жица с ток обикаля магнита на Фарадей."
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1834<small>Потсдам</small>"
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Моторът на Якоби вдига тежест."
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1837<small>Върмонт, САЩ</small>"
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Патентът на Дейвънпорт."
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1838<small>Санкт Петербург</small>"
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Електрическа лодка по Нева."
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=272984"
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Мориц фон Якоби</b>Уикипедия"
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "През 1838 г. по река Нева в Санкт Петербург тръгна лодка без платна, гребла и пара. Движеше я електрически мотор."
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Пътят дотам започна в едно мазе. На 3 септември 1821 г. Майкъл Фарадей окачи жица, потопи долния ѝ край в чаша с живак около магнит и пусна ток. Жицата започна да обикаля магнита. Според разказите Фарадей затанцувал около масата. Уредът му не вършеше никаква работа, но показваше главното: от ток може да се получи въртене."
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Следващите години бяха надпревара. Във Върмонт, САЩ, ковачът Томас Дейвънпорт и жена му Емили направиха мотор от подкова, тел и батерия. Разказват, че Емили нарязала копринената си рокля, за да изолират жицата. През 1837 г. получиха патент. Нямаше кой да го купи и семейството се разори."
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Мориц фон Якоби, инженер от Потсдам, показа през 1834 г. мотор, който наистина вдигаше тежест. Руският цар Николай I даде пари да го изпробва в лодка. Тя беше дълга 8 метра и возеше до четиринайсет души, със скоростта на бърз пешеходец."
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Проблемът не беше в мотора, а в батериите. Те бяха огромни, изпускаха вредни пари и изяждаха цинка си. Цинкът струваше много повече от въглищата за парна машина със същата сила. Моторът трябваше да почака още четирийсет години, докато се появи евтин ток от генератори (MO7)."
+msgstr ""
+
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Днес в една кола има десетки електрически мотори: за чистачките, стъклата, огледалата. А батериите най-после станаха достатъчно добри, за да движат и самата кола."
+msgstr ""
+
+#: MO10:/title[1]
+msgid "{ID} · Реле"
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[4]
+msgid "МАГНИТНО КЛЮЧЕ"
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[5]
+msgid "НАМОТКА ОКОЛО КЛЮЧЕТО"
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Долната верига прави магнит. Горната има ключе, което слуша магнити."
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Натискаш долу, а светва горе. Двете вериги не се допират никъде."
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Така малка верига може да командва голяма. Първите компютри са били от хиляди релета."
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Силата на намотката е навивки по ток:"
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Магнитното ключе се затваря например при 10–30. Значи имаме запас."
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Ако махнем половината навивки:"
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
+msgid "Може да работи, а може и не. Зависи от ключето."
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+msgid "2 × кутийка 3×AA (4.5&nbsp;V) + батерии"
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Магнитно ключе (рийд) от MO5"
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Сламка, в която то влиза"
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "5&nbsp;m лакирана жица 0.3&nbsp;mm"
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Крушка (около 0.3&nbsp;A)"
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+msgid "Ключе, светодиод, резистор 220&nbsp;Ω"
+msgstr ""
+
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+msgid "8 × кабелче с крокодилче"
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Отрежи 3&nbsp;cm сламка. Навий 150 навивки в средата ѝ, върху 2&nbsp;cm, все в една посока. Закрепи с тиксо."
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Изстържи лака от двата края. Плъзни магнитното ключе в сламката, точно в средата."
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Свържи горната верига. Провери с магнит, че светодиодът светва. После махни магнита."
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Свържи долната верига. Предположи и затвори ключето. Чуваш ли тихо „цък“?"
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Крушката трябва да е в примката с намотката. Без нея намотката пари."
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Магнитното ключе е стъклено. Не огъвай крачетата до стъклото."
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[4]
+msgid "През него минава само светодиод с резистор. Никога 230&nbsp;V!"
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Извади ключето наполовина от сламката. Още ли работи?"
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Направи го с пластинката и винта от MO4: магнитът я дърпа и веригата се прекъсва. Това е „НЕ“ от LO3."
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Две релета, чиито ключета са в редица, са „И“. Защо?"
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TR1</b> прави същото без движение&nbsp;· <b>LO3</b>"
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>реле</b> — ключе, което се управлява от друга верига<br>\n      <b>рийд</b> — магнитно ключе в стъклена тръбичка"
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Компютър в хола"
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "Конрад Цузе и 2600 релета"
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1835<small>Принстън, САЩ</small>"
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Джоузеф Хенри ползва реле."
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1938<small>Берлин</small>"
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Готова е първата машина на Цузе."
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1941<small>Берлин</small>"
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Z3 работи с програма."
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1943<small>Берлин</small>"
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Бомба унищожава Z3."
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[5]
+msgid "1950<small>Цюрих</small>"
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[5]
+msgid "Z4 започва работа в университета."
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=749714"
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Z3</b>Уикипедия"
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Първият работещ компютър с програма е сглобен в Берлин по време на война, от човек, който мразеше да смята."
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Релето се появи през 1835 г., когато Джоузеф Хенри в САЩ накара слаб ток от дълга жица да включва силен ток наблизо. За телеграфа това беше спасение: сигналът, отслабнал по пътя, просто натиска ключ, който пуска нов, силен сигнал."
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Сто години по-късно младият инженер Конрад Цузе пресмяташе самолетни крила. Едни и същи сметки, страница след страница. „Твърде мързелив съм, за да смятам“, шегуваше се той по-късно. През 1936 г. напусна работа и започна да строи машина в хола на родителите си. Първата беше от метални пластинки, изрязани на ръка, и често засядаше."
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Приятелят му Хелмут Шрайер предложи електричество. Релето има две състояния, отворено и затворено. Точно толкова трябват за двоични числа (BI1). Цузе събра стари релета от телефонни централи. Програмата беше пробита на изхвърлена кинолента."
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "На 12 май 1941 г. той показа машината Z3. Тя имаше около 2600 релета, а едно умножение траеше около три секунди. Беше първият в света работещ компютър, управляван от програма. Властите не виждаха полза от него и отказаха пари за по-бърза електронна версия. На 21 декември 1943 г. бомба унищожи Z3."
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Цузе успя да спаси следващата си машина, Z4, като я извози от Берлин. През 1950 г. тя заработи в университета в Цюрих. Копие на Z3 днес има в Немския музей в Мюнхен."
+msgstr ""
+
+#: MO2:/title[1]
+msgid "{ID} · Напред и назад"
+msgstr ""
+
+#: MO2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+msgid "НАПРЕД"
+msgstr ""
+
+#: MO2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[7]
+msgid "НАЗАД"
+msgstr ""
+
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Ако водата тръгне наобратно, и колелото се завърта наобратно."
+msgstr ""
+
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "На мотора му е все едно откъде идва токът. Той просто тръгва натам."
+msgstr ""
+
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Намери разликата между двете схеми. Само едно нещо е обърнато."
+msgstr ""
+
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Посоката на тока се записва със знак. Ако напред е „+“, назад е „−“:"
+msgstr ""
+
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
+msgid "напред: U = +4.5 V"
+msgstr ""
+
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
+msgid "назад:  U = −4.5 V"
+msgstr ""
+
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "За крушката знакът няма значение, защото мощността е с квадрат:"
+msgstr ""
+
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Затова тя свети еднакво и в двете посоки."
+msgstr ""
+
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+msgid "Цветно тиксо"
+msgstr ""
+
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[8]
+msgid "За опита: още 1 светодиод, 1 резистор и 5 кабелчета"
+msgstr ""
+
+#: MO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Залепи малко цветно тиксо на перката, за да виждаш накъде се върти."
+msgstr ""
+
+#: MO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Включи за малко. Накъде се върти? Накъде духа?"
+msgstr ""
+
+#: MO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Отвори ключето и изчакай перката да спре. Размени двете кабелчета при батерията. Първо предположи какво ще стане, после включи."
+msgstr ""
+
+#: MO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Направи същата размяна с крушката и със светодиода (той винаги с резистора си). Попълни:"
+msgstr ""
+
+#: MO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[1]
+msgid "крушка"
+msgstr ""
+
+#: MO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[2]
+msgid "светодиод"
+msgstr ""
+
+#: MO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[3]
+msgid "мотор"
+msgstr ""
+
+#: MO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Разменяй кабелчетата само при отворено ключе и спряна перка."
+msgstr ""
+
+#: MO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Не допирай двете щипки при батерията една до друга — това е късо съединение."
+msgstr ""
+
+#: MO2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Направи показалец за посоката. Закачи за двете крачета на мотора два клона, всеки със светодиод и свой резистор 220&nbsp;Ω. Двата светодиода гледат в обратни посоки. Кой свети напред? А назад?"
+msgstr ""
+
+#: MO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[3]
+msgid "виж пак"
+msgstr ""
+
+#: MO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL3</b> Светлина в една посока"
+msgstr ""
+
+#: MO2:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>полярност</b> — коя страна е „+“ и коя „−“<br>\n      <b>посока на тока</b> — от „+“ към „−“"
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Трамваят обръща"
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "моторът тръгва по релсите"
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1879<small>Берлин</small>"
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Сименс вози посетители с електрически влак."
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1881<small>Лихтерфелде</small>"
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Първата постоянна електрическа трамвайна линия."
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1888<small>Ричмънд, САЩ</small>"
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Спрейг пуска голяма трамвайна мрежа."
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1901<small>София</small>"
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Тръгва софийският трамвай."
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Мост от ключове"
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Днес посоката сменят четири транзистора. Схемата прилича на буквата H и затова се нарича H-мост."
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=69742"
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Трамваи в София</b>Уикипедия"
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "На 1 януари 1901 г. по улиците на София тръгна електрически трамвай. Градът имаше ток едва от два месеца."
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Първият електрически влак беше атракция. През лятото на 1879 г. Вернер фон Сименс построи на изложението в Берлин кръгла линия от 300 метра. Малък локомотив дърпаше три вагончета с пътници, седнали гръб до гръб. За четири месеца се повозиха десетки хиляди души."
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "През 1881 г. Сименс пусна в Лихтерфелде, край Берлин, първата постоянна електрическа трамвайна линия. Токът минаваше по самите релси. Конете, които ги настъпеха, подскачаха, и затова по-късно жицата отиде високо над улицата."
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Трудната част беше управлението. Конят спира, тръгва и завива, когато му кажеш. Моторът знае само едно: върти се, докато има ток. Франк Спрейг, бивш морски офицер, реши това в Ричмънд, САЩ, през 1888 г. Градът беше хълмист, а линията дълга 19 километра. Спрейг окачи моторите до самите колела и даде на ватмана ръчка, която променя колко ток получават."
+msgstr ""
+
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "А назад? Точно както в твоята карта: разменяш връзките и токът минава наобратно. В моторите на трамвая има намотка и на мястото на магнита. Обърнеш ли тока и в двете, нищо не се променя. Затова превключвателят обръща само едната. Старите трамваи имаха кабина в двата края. На последната спирка ватманът взимаше ръчката и минаваше отзад, което вече беше отпред."
+msgstr ""
+
+#: MO3:/title[1]
+msgid "{ID} · Електромагнитът"
+msgstr ""
+
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Когато токът тече по жица, около нея се появява слаба магнитна сила."
+msgstr ""
+
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Навиеш ли жицата много пъти, силите на всички навивки се събират. Железният пирон ги усилва."
+msgstr ""
+
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Спреш ли водата, силата изчезва."
+msgstr ""
+
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Силата зависи от навивките по тока:"
+msgstr ""
+
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Защо е нужна крушката? 150 навивки са около 3.5&nbsp;m жица. При 0.3&nbsp;mm един метър е 0.24&nbsp;Ω:"
+msgstr ""
+
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Батериите ще дадат по-малко, но пак твърде много."
+msgstr ""
+
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Железен пирон (около 8&nbsp;cm)"
+msgstr ""
+
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "6&nbsp;m лакирана жица 0.3&nbsp;mm"
+msgstr ""
+
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+msgid "Шкурка, тиксо, кламери"
+msgstr ""
+
+#: MO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Остави 15&nbsp;cm свободна жица и навий 150 навивки около пирона, все в една посока. Закрепи ги с тиксо."
+msgstr ""
+
+#: MO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Остави още 15&nbsp;cm и отрежи. Изстържи лака от двата края с шкурка, докато заблестят."
+msgstr ""
+
+#: MO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Свържи както е на схемата. Затвори ключето — крушката показва, че тече ток."
+msgstr ""
+
+#: MO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Доближи пирона до кламерите. Колко вдига? Отвори ключето. Падат ли всички?"
+msgstr ""
+
+#: MO3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Крушката трябва да е в примката. Без нея намотката е почти късо съединение и се нагрява силно."
+msgstr ""
+
+#: MO3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Включвай за по няколко секунди. Ако нещо се затопли, спри."
+msgstr ""
+
+#: MO3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Пиронът е остър. Стържи жицата върху дъска, не върху пръста си."
+msgstr ""
+
+#: MO3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Предположи: колко кламера ще вдигне със 75 навивки? А с 200? Пробвай и запиши."
+msgstr ""
+
+#: MO3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Извади пирона и пробвай само с намотката. Колко помага желязото?"
+msgstr ""
+
+#: MO3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Размени „+“ и „−“. Пак ли вдига?"
+msgstr ""
+
+#: MO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MO8</b> Компасът и жицата<br>"
+msgstr ""
+
+#: MO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MO4</b> Зумерът&nbsp;· <b>MO5</b> Магнитното ключе&nbsp;· <b>MO9</b><br>"
+msgstr ""
+
+#: MO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; намотката се връща в <b>TR1</b>"
+msgstr ""
+
+#: MO3:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>електромагнит</b> — магнит, който се включва и изключва<br>\n      <b>навивка</b> — една обиколка на жицата<br>\n      <b>намотка</b> — всички навивки заедно"
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Подковата на обущаря"
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "как магнитът стана силен"
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Араго забелязва, че жица с ток намагнитва желязо."
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1825<small>Лондон</small>"
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Стърджън показва електромагнита си."
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1831<small>Олбани, САЩ</small>"
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Магнит на Хенри държи над 900&nbsp;kg."
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Твоята жица"
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Жицата за намотки изглежда гола, но е покрита с тънък лак. Той е коприната на Хенри. Затова краищата се стържат."
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=100568"
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Електромагнит</b>Уикипедия"
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Уилям Стърджън беше чирак при обущар, после войник. През 1825 г. показа магнит, който може да се изключва."
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Стърджън се научи сам на физика, докато служеше в артилерията. Знаеше, че навита жица с ток се държи като магнит. Той взе желязна пръчка, огъна я като подкова, лакира я и нави около нея 18 намотки гола медна тел. Пусна ток от една батерия. Парчето желязо, леко колкото две шоколадчета, вдигна четири килограма. Прекъсна тока и тежестта падна."
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Защо само 18 намотки? Защото жицата беше гола. Ако две навивки се допрат, токът минава напряко."
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "В Олбани, САЩ, учителят Джоузеф Хенри намери решение: уви самата жица с копринени ивици. Сега навивките можеха да са плътно една до друга и на много слоеве. През 1831 г. негов магнит за университета Йейл държеше над 900 килограма с една неголяма батерия."
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Хенри откри и нещо по-тънко. Една дълга намотка и няколко къси, свързани успоредно, се държат различно. Късите искат много ток, но са най-силни отблизо. Дългата иска повече напор, но работи и през километър жица. От това знание се роди телеграфът (EL9)."
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Хенри рядко бързаше да публикува и не взимаше патенти за откритията си. Смяташе, че те принадлежат на всички. Днес единицата за индуктивност, тоест колко упорито една намотка се противи на промяната на тока, се нарича хенри."
+msgstr ""
+
+#: MO4:/title[1]
+msgid "{ID} · Зумерът"
+msgstr ""
+
+#: MO4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[1]
+msgid "ПЛАСТИНКА"
+msgstr ""
+
+#: MO4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[2]
+msgid "ВИНТ"
+msgstr ""
+
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Магнитът стои точно под пластинката и я дърпа. Тя е мостът в същата примка."
+msgstr ""
+
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Мостът се вдига и водата спира. Магнитът пуска, мостът пада и водата пак тръгва."
+msgstr ""
+
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "И така много пъти в секунда. Веригата сама се прекъсва."
+msgstr ""
+
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Ако пластинката трепти 50 пъти в секунда, честотата е:"
+msgstr ""
+
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Едно трептене трае:"
+msgstr ""
+
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Ако половината от това време веригата е отворена, крушката получава ток само през другата половина."
+msgstr ""
+
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Намотката с пирона и крушката от MO3"
+msgstr ""
+
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Пружинираща стоманена пластинка (от машинка за папка)"
+msgstr ""
+
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Винт за контакт и дъсчица"
+msgstr ""
+
+#: MO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Направи го <b>с възрастен</b>. Провери с магнит дали пластинката се привлича."
+msgstr ""
+
+#: MO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Закрепи единия ѝ край за дъсчицата. Другият да стои на 1–2&nbsp;mm над главата на пирона."
+msgstr ""
+
+#: MO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Нагласи винта над пластинката, така че тя леко да опира в него отдолу."
+msgstr ""
+
+#: MO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Свържи и затвори ключето. Ако не бръмчи, мести винта по малко. Нагласява се бавно."
+msgstr ""
+
+#: MO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Не пипай пластинката и винта, докато бръмчи. Може леко да те щипне."
+msgstr ""
+
+#: MO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "На контакта има малки искрички. Дръж хартията настрана."
+msgstr ""
+
+#: MO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Ръбовете на пластинката може да са остри."
+msgstr ""
+
+#: MO4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Направи свободния край на пластинката по-къс или по-дълъг. Как се променя звукът?"
+msgstr ""
+
+#: MO4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Гледай крушката. По-слаба ли е, отколкото в MO3? Защо?"
+msgstr ""
+
+#: MO4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; „верига, която сама се включва и изключва“ се връща в <b>TI3</b>"
+msgstr ""
+
+#: MO4:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>зумер</b> — уред, който бръмчи<br>\n      <b>контакт</b> — място, където два метала се допират<br>\n      <b>честота</b> — брой трептения в секунда (f, в херци)"
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Звънецът, който не спира"
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "от чукчето на Вагнер до вратата"
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1839<small>Франкфурт</small>"
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Чукът на Вагнер."
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1840<small>Оксфорд</small>"
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Тръгва звънецът, който звъни и днес."
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1850<small>САЩ</small>"
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Миранд прави звънец с чукче и чашка."
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Чува ли се?"
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Оксфордският звънец е зад двоен стъклен похлупак. Ударите са толкова слаби, че посетителите не го чуват."
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=842008"
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Звънец за врата</b>Уикипедия"
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "В една витрина в Оксфорд от 1840 г. тихо звъни звънец. Батерията му не е сменяна нито веднъж."
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Никой не знае точно какво има в нея. Предполага се, че са хиляди тънки кръгчета от метално фолио и хартия, залети със сяра. За да се разбере, трябва да се отвори, а тогава опитът ще свърши. Между две звънчета се люлее метално топче от 4 милиметра. То носи толкова малък заряд, че батерията почти не се изразходва."
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Обикновеният електрически звънец работи другояче, както твоят зумер: с електромагнит, който сам си прекъсва тока. Идеята хрумна на няколко души. Немецът Йохан Филип Вагнер от Франкфурт я разработи през 30-те години на XIX век и това устройство още се нарича „Вагнеров чук“. Пластинката се дърпа към магнита, контактът се отваря, магнитът отпуска, пластинката се връща. И пак отначало."
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Около 1850 г. Джон Миранд добави към трептящата пластинка чукче и метална чашка. Получи се звънецът, който десетилетия наред викаше учениците в час и будеше хората при пожар."
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Вагнеровият чук имаше и втори живот. Всяко рязко прекъсване на тока в намотка дава висок напор. Сложи ли се до нея втора намотка с хиляди навивки, излизат искри от хиляди волтове. Точно с такива апарати работеха първите радиопредаватели (RA1)."
+msgstr ""
+
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Затова и в твоята карта на контакта прескачат искрички. Те са малки, но идват от същото явление."
+msgstr ""
+
+#: MO5:/title[1]
+msgid "{ID} · Магнитното ключе"
+msgstr ""
+
+#: MO5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+msgid "МАГНИТНО<br>КЛЮЧЕ"
+msgstr ""
+
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "В стъклената тръбичка има две тънки железни езичета, които почти се допират."
+msgstr ""
+
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Магнитът ги кара да се залепят едно за друго и мостът се спуска."
+msgstr ""
+
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Махнеш ли магнита, те сами се разделят."
+msgstr ""
+
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Токът е същият като в EL3:"
+msgstr ""
+
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Малките ключета издържат например до 500&nbsp;mA. Запасът е голям:"
+msgstr ""
+
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
+msgid "500 / 11 ≈ 45 пъти"
+msgstr ""
+
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Но спрян мотор (MO1) пие около 2300&nbsp;mA. Това е над 4 пъти повече от позволеното."
+msgstr ""
+
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Магнитно ключе (рийд, нормално отворено)"
+msgstr ""
+
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Един голям магнит"
+msgstr ""
+
+#: MO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Разгледай ключето отблизо. Виждаш ли двете езичета и дупката между тях?"
+msgstr ""
+
+#: MO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Свържи както е на схемата. Светодиодът е тъмен."
+msgstr ""
+
+#: MO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Доближавай магнита бавно. На колко сантиметра светва? Отдалечавай го. На колко угасва?"
+msgstr ""
+
+#: MO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Предположи: ще работи ли през хартия? През дърво? През капачка от буркан? Пробвай."
+msgstr ""
+
+#: MO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "<b>Не слагай магнити в устата!</b> Глътнати магнити са много опасни — веднага на 112. Пази ги от малки деца."
+msgstr ""
+
+#: MO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Ключето е стъклено. Не огъвай крачетата до самото стъкло."
+msgstr ""
+
+#: MO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Само за светодиод с резистор. Мотор или крушка може да залепят езичетата завинаги."
+msgstr ""
+
+#: MO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[4]
+msgid "Дръж магнита далече от банкови карти, сърдечни стимулатори и слухови апарати."
+msgstr ""
+
+#: MO5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Направи аларма за кутия: ключето е в кутията, магнитът е на капака. Кога свети — при отворен или при затворен капак?"
+msgstr ""
+
+#: MO5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Може ли електромагнитът от MO3 да включи ключето? Ако успееш, едната верига управлява другата, без да се допират. Това е реле."
+msgstr ""
+
+#: MO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MO10</b> Реле<br>"
+msgstr ""
+
+#: MO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; „ключе без допиране“ подготвя датчиците в <b>SE</b>"
+msgstr ""
+
+#: MO5:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>магнитно ключе (рийд)</b> — затваря се от магнит<br>\n      <b>нормално отворено</b> — без магнит мостът е вдигнат<br>\n      <b>реле</b> — ключе, което се управлява от друга верига"
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Ключето в стъкло"
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "два езика, един магнит и много телефони"
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1922<small>Петроград</small>"
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Коваленков описва магнитно управляван контакт."
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1936<small>Ню Йорк</small>"
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Елууд го затваря в стъклена тръбичка."
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "70-те<small>цял свят</small>"
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Милиони такива ключета свързват телефони."
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=133947"
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Лаборатории „Бел“</b>Уикипедия"
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Най-лошият враг на всяко ключе е прахът. През 1936 г. Уолтър Елууд го затвори в стъкло и го включи с магнит."
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Телефонните централи по онова време бяха пълни с открити контакти, които се движеха милиони пъти. Прахът, влагата и искрите ги разваляха и цели екипи ги чистеха с четчици. В лабораториите „Бел“ в Ню Йорк Елууд взе две тънки пластинки от желязо и никел, постави ги в стъклена тръбичка и я запълни с газ, в който металът не ръждясва. Никакъв прах, никакво докосване."
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Самият принцип беше описан и по-рано: през 1922 г. професор Валентин Коваленков в Петроград предложи ключе, което се затваря от магнитно поле. Но Елууд го превърна в нещо, което може да се произвежда и да работи с години."
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Нарече се <i>reed</i>, тръстика, защото пластинките приличат на езичетата в духовите инструменти. Увиеш ли около стъкълцето намотка, получаваш реле (MO10). През 70-те и 80-те години в телефонните централи работеха милиони такива."
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Виж колко е просто. Магнитът превръща двете езичета в малки магнити. Срещнатите им краища стават северен и южен и се привличат. Махнеш ли го, те забравят, защото материалът е подбран да не остава намагнитен."
+msgstr ""
+
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Днес тези ключета са в алармите на вратите, в броячите на велосипедите, в някои лаптопи, които заспиват при затваряне. Имаше ги и в ранни електронни сърдечни стимулатори: лекарят доближава магнит отвън и превключва уреда, без да реже."
+msgstr ""
+
+#: MO6:/title[1]
+msgid "{ID} · Динамо"
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+msgid "ДВА СВЕТОДИОДА"
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+msgid "НАМОТКА с въртящ се магнит"
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.circuit[1]/div.netlist[2]
+msgid "COIL → LED1 → COIL;&ensp;LED2 е успоредно на LED1, но обърнат"
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "В MO3 токът правеше магнит. Тук е обратното: движещ се магнит прави ток."
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Магнитът бута водата в жицата ту натам, ту насам. Затова светодиодите са два: всеки свети в своята посока."
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Няма батерия. Батерията си ти."
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Напрежението зависи от навивките, от силата на магнита и от скоростта:"
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
+msgid "U ~ N × B × S × обороти"
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Два пъти по-бързо значи два пъти по-голямо напрежение."
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Светодиодът пали чак при около 1.8&nbsp;V. Затова бавното въртене не свети."
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
+msgid "Токът, който сменя посоката си, се нарича променлив."
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+msgid "60&nbsp;m лакирана жица 0.25&nbsp;mm"
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "4 еднакви силни магнита (около 2×5&nbsp;cm)"
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Картонена кутийка 8×8×3&nbsp;cm без дъно и капак"
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Дълъг пирон"
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "2 × червен светодиод (ярки)"
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+msgid "Шкурка, здраво тиксо"
+msgstr ""
+
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+msgid "Ръчна бормашина (с възрастен)"
+msgstr ""
+
+#: MO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Направи го <b>с възрастен</b>. Пробий кутийката с пирона през средата на двете широки страни. Магнитите трябва да се въртят вътре, без да закачат."
+msgstr ""
+
+#: MO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Остави 20&nbsp;cm жица и навий останалата около кутийката, от двете страни на пирона: около 250 навивки, все в една посока. Изстържи краищата."
+msgstr ""
+
+#: MO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Закрепи магнитите здраво за пирона: два отпред и два отзад, така че да се привличат през него."
+msgstr ""
+
+#: MO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Свържи двата светодиода успоредно, един срещу друг, и ги закачи за жицата. Завърти пирона с пръсти, после с бормашината."
+msgstr ""
+
+#: MO6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "<b>Не слагай магнити в устата!</b> Глътнати магнити са много опасни — веднага на 112."
+msgstr ""
+
+#: MO6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Силните магнити щипят. Дръж пръстите си встрани, когато се събират."
+msgstr ""
+
+#: MO6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Провери, че магнитите са здраво закрепени. Носи очила и започни бавно."
+msgstr ""
+
+#: MO6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Измери с мултиметър (променливо напрежение, AC). Колко волта правиш с пръсти?"
+msgstr ""
+
+#: MO6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Върти на тъмно и движи динамото встрани. Виждаш ли как светодиодите се редуват?"
+msgstr ""
+
+#: MO6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Съедини двата края на намотката. По-трудно ли се върти? Защо?"
+msgstr ""
+
+#: MO6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MO7</b> Моторът наобратно"
+msgstr ""
+
+#: MO6:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>динамо (генератор)</b> — превръща движението в ток<br>\n      <b>променлив ток</b> — тече ту натам, ту насам"
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Чиракът на книговезеца"
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "Фарадей и токът от магнит"
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1813<small>Лондон</small>"
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Фарадей започва като помощник на Дейви."
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1831<small>Лондон</small>"
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Открива електромагнитната индукция."
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1832<small>Париж</small>"
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Иполит Пикси прави генератор с ръчка."
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Защо два светодиода"
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Фарадей видя стрелката да трепва ту наляво, ту надясно. Твоите два светодиода показват същото: всеки свети за едната посока."
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=112679"
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Майкъл Фарадей</b>Уикипедия"
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Майкъл Фарадей почти не беше ходил на училище. Научи физика от книгите, които подвързваше."
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Син на беден ковач, на 14 години той стана чирак при книговезец в Лондон. Четеше всичко, което минаваше през ръцете му. Клиент му подари билети за лекциите на прочутия Хъмфри Дейви. Фарадей си води подробни записки, подвърза ги и ги изпрати на Дейви с молба за работа. През 1813 г. го взеха за помощник в лабораторията."
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "След 1820 г. всички знаеха, че токът прави магнетизъм. Фарадей беше сигурен, че трябва да става и обратното. Опитваше с години и не успяваше: слагаше магнит до жица, а стрелката на уреда стоеше на нула."
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "На 29 август 1831 г. той нави две намотки върху железен пръстен. Пусна ток в първата. Стрелката на втората трепна и се върна. Изключи тока и тя трепна на другата страна. Ето каква била тайната: магнитът сам по себе си не прави нищо. Ток се появява само докато магнетизмът се <b>променя</b>. След седмици Фарадей получи ток просто като пъхна магнит в намотка и го извади."
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Почти целият ток в контактите по света се прави така: нещо върти магнит край намотка или намотка край магнит. Водата, вятърът, парата само бутат."
+msgstr ""
+
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Предложиха му рицарско звание. Той отказа, защото искал да остане просто „мистър Фарадей“ докрай."
+msgstr ""
+
+#: MO7:/title[1]
+msgid "{ID} · Моторът наобратно"
+msgstr ""
+
+#: MO7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[2]
+msgid "ТРЪБИЧКА"
+msgstr ""
+
+#: MO7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+msgid "ДИНАМО"
+msgstr ""
+
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Моторът и динамото са едно и също нещо."
+msgstr ""
+
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Пуснеш ли ток, моторът се върти. Завъртиш ли го, той пуска ток."
+msgstr ""
+
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Тук първият мотор върти втория. Вторият пали светодиода, без да е свързан с батерията."
+msgstr ""
+
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Нищо не е безплатно. Ако първият мотор взима 0.5&nbsp;A:"
+msgstr ""
+
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "А светодиодът получава например 3&nbsp;V и 10&nbsp;mA:"
+msgstr ""
+
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Останалото отива в топлина, триене и шум. Затова няма вечен двигател."
+msgstr ""
+
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "2 еднакви мотора (3–6&nbsp;V)"
+msgstr ""
+
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Мека тръбичка, която стяга двете оси"
+msgstr ""
+
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Червен светодиод"
+msgstr ""
+
+#: MO7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Закрепи двата мотора за масата един срещу друг. Съедини осите им с тръбичката."
+msgstr ""
+
+#: MO7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Свържи първия с батерията и ключето, а втория с резистора и светодиода."
+msgstr ""
+
+#: MO7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Предположи: ще светне ли? Затвори ключето."
+msgstr ""
+
+#: MO7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Не свети? Обърни светодиода. Защо посоката има значение?"
+msgstr ""
+
+#: MO7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Пръстите и косата — далече от въртящите се части."
+msgstr ""
+
+#: MO7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Батерията се свързва само с първия мотор."
+msgstr ""
+
+#: MO7:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Махни тръбичката и завърти втория мотор с пръсти. Какво показва мултиметърът?"
+msgstr ""
+
+#: MO7:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Сложи перка на динамото и духай със сешоар на студено. Имаш вятърна централа."
+msgstr ""
+
+#: MO7:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Закачи още светодиоди. Забавя ли се първият мотор?"
+msgstr ""
+
+#: MO7:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MO1</b> Въртележката&nbsp;· <b>MO6</b> Динамо"
+msgstr ""
+
+#: MO7:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>коефициент на полезно действие</b> — каква част от енергията стига до целта"
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Грешно свързаният кабел"
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "как Виена откри, че динамото е мотор"
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1871<small>Париж</small>"
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Грам представя своето динамо."
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1873<small>Виена</small>"
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Динамото се оказва и мотор."
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1891<small>Лауфен – Франкфурт</small>"
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Ток от река стига на 175 километра."
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=501417"
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Зеноб Грам</b>Уикипедия"
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "През 1873 г. на изложението във Виена една машина се завъртя сама. Била свързана, без никой да го е искал, с друга."
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Зеноб Грам беше белгийски дърводелец, който едва пишеше правилно, но имаше златни ръце. В Париж работеше за фирма, която правеше електрически машини. През 1871 г. той представи динамо, което даваше почти равен ток, без силните подскоци на по-старите генератори. С него фирмите започнаха да захранват дъгови лампи и вани за посребряване."
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Във Виена съдружникът му Иполит Фонтен подготвяше щанда. Едната машина се въртеше от двигател и правеше ток. Според най-разпространения разказ работник свързал погрешка краищата на втора машина, която стояла неподвижно, към първата. Втората започнала да се върти."
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Фонтен веднага разбра какво вижда. Сложи между двете машини около километър кабел, закачи втората за помпа и направи малък водопад. Силата се правеше на едно място, а работеше на друго. Дотогава фабриката трябваше да е до реката или до собствената си парна машина."
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Че двете машини са едно и също, отделни учени бяха забелязали и преди. Но чак Виена го показа пред публика с машини, които можеха да се купят. Оттам започна електрическият двигател като индустрия."
+msgstr ""
+
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Днес електромобилът прави и двете неща. Когато ускорява, машината му е мотор. Когато спира, колелата въртят същата машина, тя става динамо и връща ток в батерията."
+msgstr ""
+
+#: MO8:/title[1]
+msgid "{ID} · Компасът и жицата"
+msgstr ""
+
+#: MO8:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+msgid "КОМПАС<br>ПОД ЖИЦАТА"
+msgstr ""
+
+#: MO8:/article.sheet[1]/section.circuit[1]/div.netlist[2]
+msgid "BAT.+ → SW → LAMP → WIRE (над компаса) → BAT.−"
+msgstr ""
+
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Преди 200 години учителят Ханс Оерстед забелязал нещо странно: до жица с ток стрелката на компаса мърда."
+msgstr ""
+
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Значи токът прави магнит. Жицата не е желязна, но докато водата тече, около нея има магнитна сила."
+msgstr ""
+
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Спреш ли тока, стрелката пак сочи север."
+msgstr ""
+
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Силата на полето до права жица, в микротесла (µT), ако r е в метри:"
+msgstr ""
+
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "При 0.3&nbsp;A и 1&nbsp;cm:"
+msgstr ""
+
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Земята дърпа стрелката към север с около 24&nbsp;µT. Ъгълът е:"
+msgstr ""
+
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
+msgid "С 5 навивки полето е поне 5 пъти по-силно:"
+msgstr ""
+
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "1&nbsp;m изолирана жица"
+msgstr ""
+
+#: MO8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Сложи компаса на масата, далече от магнити, батерии и желязо. Изчакай стрелката да спре."
+msgstr ""
+
+#: MO8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Опъни жицата точно над стрелката, в същата посока (север — юг)."
+msgstr ""
+
+#: MO8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Предположи: накъде ще мръдне стрелката? Затвори ключето за няколко секунди."
+msgstr ""
+
+#: MO8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Размени „+“ и „−“. Накъде мърда сега?"
+msgstr ""
+
+#: MO8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
+msgid "Увий жицата 5 пъти около компаса, пак север — юг. Колко повече мърда?"
+msgstr ""
+
+#: MO8:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Крушката трябва да е в примката. Без нея жицата е късо съединение и пари."
+msgstr ""
+
+#: MO8:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Дръж силните магнити далече от компаса. Могат да го развалят завинаги."
+msgstr ""
+
+#: MO8:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Сложи жицата под компаса. Накъде мърда стрелката?"
+msgstr ""
+
+#: MO8:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Махни крушката и сложи светодиод с резистор 220&nbsp;Ω. Вижда ли се нещо? А с 50 навивки?"
+msgstr ""
+
+#: MO8:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MO3</b> Електромагнитът"
+msgstr ""
+
+#: MO8:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>магнитно поле</b> — мястото около магнита, където се усеща силата му<br>\n      <b>микротесла (µT)</b> — мярка за силата на полето"
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Стрелката трепна"
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "Копенхаген, пролетта на 1820 г."
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1820<small>Копенхаген</small>"
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Оерстед описва опита с компаса."
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Ампер открива силата между две жици."
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1825<small>Копенхаген</small>"
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Оерстед пръв получава алуминий."
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Опитай пак"
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Сложи компаса <i>над</i> жицата вместо под нея. Стрелката ще се отклони на другата страна. Това е кръгът на Оерстед."
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=23779"
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Ханс Кристиан Оерстед</b>Уикипедия"
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Жица, батерия и компас имаше във всеки добър физичен кабинет. Цели двайсет години почти никой не ги сложи един до друг както трябва."
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Ханс Кристиан Оерстед беше син на аптекар от малък датски остров и професор в Копенхаген. Вярваше, че силите в природата са свързани, и отдавна подозираше, че електричеството и магнетизмът са роднини. През 1820 г., по време на вечерна лекция, той пусна ток по тънка жица до компас. Стрелката помръдна леко. Публиката не се впечатли."
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Често разказват, че станало случайно. Не е съвсем така: Оерстед търсеше тази връзка. През юли той повтори опитите с по-силна батерия и забеляза нещо неочаквано. Стрелката не се насочваше към жицата, нито бягаше от нея. Заставаше <b>напреко</b>. Силата обикаляше около жицата в кръг."
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "На 21 юли 1820 г. той разпрати на учените в Европа четири страници на латински. Новината избухна. В Париж Франсоа Араго я показа пред Академията през септември. Седмица по-късно Ампер вече обясняваше как две жици с ток се привличат. До края на годината имаше галванометър (ST2). След единайсет години Фарадей откри обратното явление (MO6)."
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Телеграфът, моторът, генераторът, говорителят: всички започват от една стрелка, която трепна."
+msgstr ""
+
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Оерстед беше и приятел на Ханс Кристиан Андерсен. Според разказите казал на младия писател, че романът ще го направи прочут, но приказките ще го направят безсмъртен."
+msgstr ""
+
+#: MO9:/title[1]
+msgid "{ID} · Мотор, който сам навиваш"
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[1]
+msgid "БАТЕРИЯ 1.5 V"
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[6]
+#: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[8]
+msgid "БЕЗОПАСНА"
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[7]
+#: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[9]
+msgid "ИГЛА"
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[10]
+#: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[12]
+msgid "изстъргано"
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[11]
+msgid "цялото"
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[13]
+msgid "само отгоре"
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Намотката с ток е магнит. Големият магнит я бута и тя се завърта."
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Ако бута през цялото време, тя ще спре на половината път. Затова единият край е изстърган само наполовина."
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Половин оборот има ток и бутане. Другата половина намотката лети сама."
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "15 навивки около батерия AA са около 0.75&nbsp;m жица. При 0.5&nbsp;mm един метър е 0.09&nbsp;Ω:"
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Това е почти късо съединение. С батерията и контактите общо е например 0.5&nbsp;Ω:"
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Затова всичко загрява за секунди."
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+msgid "Една алкална батерия AA 1.5&nbsp;V"
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "1&nbsp;m лакирана жица 0.5&nbsp;mm"
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "2 големи безопасни игли"
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Плосък магнит"
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Шкурка"
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+msgid "Тиксо или дебел ластик"
+msgstr ""
+
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+msgid "Ниво 1 — без макетна платка."
+msgstr ""
+
+#: MO9:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Направи го с възрастен. Навий 15 навивки около батерията и ги свали. Остави по 4&nbsp;cm прав край от двете страни и увий всеки край веднъж около намотката."
+msgstr ""
+
+#: MO9:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Изстържи единия край целия, от всички страни."
+msgstr ""
+
+#: MO9:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Дръж намотката изправена, като колело. На другия край изстържи само горната половина."
+msgstr ""
+
+#: MO9:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Закрепи иглите за двата края на батерията с ластик. Сложи магнита отгоре."
+msgstr ""
+
+#: MO9:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
+msgid "Пъхни краищата в ушите на иглите. Бутни намотката леко. Не тръгва? Бутни я наобратно."
+msgstr ""
+
+#: MO9:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Намотката и иглите парят! Пускай за 5–10 секунди, после извади намотката. Не оставяй мотора сам."
+msgstr ""
+
+#: MO9:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Само една алкална батерия 1.5&nbsp;V. Никога акумулаторна, литиева или кутийката 3×AA."
+msgstr ""
+
+#: MO9:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[4]
+msgid "Иглите са остри. Затвори ги, преди да ги закрепиш."
+msgstr ""
+
+#: MO9:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Обърни магнита. Накъде се върти сега?"
+msgstr ""
+
+#: MO9:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Направи намотка с 10 и с 25 навивки. Коя е по-бърза?"
+msgstr ""
+
+#: MO9:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MO6</b> Динамо"
+msgstr ""
+
+#: MO9:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>ротор</b> — частта, която се върти<br>\n      <b>комутатор</b> — контактът, който включва и изключва тока при въртене"
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Монахът с мотора"
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "Аньош Йедлик и комутаторът"
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1827<small>Гьор</small>"
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Йедлик започва опитите със саморотори."
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1832<small>Лондон</small>"
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Стърджън показва мотор с комутатор."
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1861<small>Пеща</small>"
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Йедлик прави генератор, който сам засилва магнита си."
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Поука"
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Йедлик е пример защо откритията се записват и публикуват. В науката първият е този, който е показал."
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=107216"
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Електрически двигател</b>Уикипедия"
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Един от първите истински електромотори е построен от унгарски монах. Той така и не си направи труда да го обяви."
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Аньош Йедлик беше бенедиктинец и учител по физика в Гьор. Около 1827 г. той започна опити с това, което наричаше „електромагнитни саморотори“. Чудеше се на същото, което ще затрудни и теб в {ID}. Намотката се завърта към магнита, стига до него и спира. Как да я накараш да продължи?"
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Отговорът е да смениш посоката на тока точно навреме. Йедлик сложи под намотката две чашки живак, разделени наполовина. Краищата на жицата се плъзгаха в тях и на всеки половин оборот минаваха от едната половина в другата. Токът се обръщаше и привличането ставаше отблъскване. Това е <b>комутатор</b>. Във всеки играчков мотор го има и днес, само че от медни пластинки и четчици."
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "В уреда му имаше и трите части на съвременния мотор: неподвижна, въртяща се и комутатор. Той го ползваше в час, за да показва физика, и съобщи за него чак десетилетия по-късно. Затова историята на мотора се пише с други имена. Около 1861 г. построи и генератор, който сам засилва магнита си. Пак не го патентова, а няколко години по-късно същата идея донесе успех на Сименс."
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Йедлик направи и нещо, което унгарците пият до днес: през 1826 г. измисли начин да прави газирана вода."
+msgstr ""
+
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Твоят изстърган наполовина край е най-простият комутатор. Той не обръща тока, а го спира за половин оборот."
+msgstr ""

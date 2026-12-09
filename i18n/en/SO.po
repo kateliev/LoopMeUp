@@ -1,0 +1,771 @@
+# LoopMeUp, strand SO. Language: en. Source: Bulgarian (bg).
+# Written by tool/i18n.py update. Edit the msgstr lines; keep the HTML tags of msgid.
+# Copyright 2026 Vassil Kateliev. CC BY-NC-SA 4.0.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+#: SO1:/title[1]
+msgid "{ID} · Щрак и тон"
+msgstr ""
+
+#: SO1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+msgid "ГОВОРИТЕЛ"
+msgstr ""
+
+#: SO1:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "В говорителя има намотка и магнит, като в MO3. Токът дърпа мембраната и тя бута въздуха. Чуваш „щрак“."
+msgstr ""
+
+#: SO1:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Едно бутане е щрак. Много бутания едно след друго са тон."
+msgstr ""
+
+#: SO1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Най-големият ток е:"
+msgstr ""
+
+#: SO1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Ако пилата има 20 резки на сантиметър и я минаваш с 10&nbsp;cm за секунда:"
+msgstr ""
+
+#: SO1:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Ухото чува тон от около 20&nbsp;Hz нагоре."
+msgstr ""
+
+#: SO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Малък говорител 8&nbsp;Ω"
+msgstr ""
+
+#: SO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Свържи както е на схемата. Допри двете щипки и ги раздели. Чуваш ли щрак?"
+msgstr ""
+
+#: SO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Кога щрака — при допиране, при разделяне или и двата пъти?"
+msgstr ""
+
+#: SO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Закачи едната щипка за дръжката на пилата (за метала)."
+msgstr ""
+
+#: SO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Плъзгай другата щипка по резките — бавно, после бързо. Как се променя звукът?"
+msgstr ""
+
+#: SO1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Остави резистора. Без него през говорителя минава твърде много ток."
+msgstr ""
+
+#: SO1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Не дръж говорителя до ухото си."
+msgstr ""
+
+#: SO1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Сложи няколко оризови зърна в говорителя. Какво правят при щрак?"
+msgstr ""
+
+#: SO1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Смени говорителя с пиезо. По-силно ли е, или по-тихо?"
+msgstr ""
+
+#: SO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MO3</b> Електромагнитът&nbsp;· <b>EL6</b> Какво провежда?<br>"
+msgstr ""
+
+#: SO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>SO2</b> Сирената&nbsp;· <b>SO5</b> Говорител от чашка"
+msgstr ""
+
+#: SO1:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>говорител</b> — превръща тока в движение на въздуха<br>\n      <b>мембрана</b> — тънкият конус, който се движи<br>\n      <b>тон</b> — много равни трептения в секунда"
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "„Мистър Уотсън, елате!“"
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "как жицата проговори"
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1861<small>Франкфурт</small>"
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Райс показва своя „телефон“."
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Бел получава патент и предава първото изречение."
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1877<small>Бостън</small>"
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Основана е телефонната компания на Бел."
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=198616"
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Александър Бел</b>Уикипедия"
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "На 10 март 1876 г. в Бостън Томас Уотсън чу от една кутия гласа на шефа си, който беше в другата стая."
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Александър Греъм Бел беше учител на глухи деца. Майка му почти не чуваше, а годеницата му Мейбъл беше глуха от петгодишна. Той познаваше гласа като малко други хора: знаеше, че говорът е трептене на въздуха. Ако токът можеше да трепти по същия начин, жицата щеше да говори."
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "На 14 февруари 1876 г. адвокатът му подаде заявка за патент. В същия ден документи за подобен апарат подаде и Илайша Грей. Кой е бил пръв и кой какво е видял, се спори и днес. Патентът отиде при Бел. Три седмици по-късно апаратът предаде първото ясно изречение: „Мистър Уотсън, елате тук, искам да ви видя.“"
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Преди тях немският учител Филип Райс показа през 1861 г. уред, който предаваше тонове, а понякога и неясни думи. Нарече го <i>телефон</i>. Италианецът Антонио Меучи пък имаше апарат между етажите на дома си в Ню Йорк, но нямаше пари за патент."
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Слушалката на Бел е близка роднина на говорителя в твоята карта: електромагнит дърпа тънка мембрана. Най-хубавото е, че работи и обратно. Говориш срещу мембраната, тя мърда до магнита и в намотката се появява ток (MO6). Затова първите телефони имаха една и съща част за ухото и за устата."
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Бел не държеше телефон в кабинета си. Пречел му да работи."
+msgstr ""
+
+#: SO2:/title[1]
+msgid "{ID} · Сирената"
+msgstr ""
+
+#: SO2:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Това е същата верига като мигача от TI3. Сменяме само резервоара с 1000 пъти по-малък."
+msgstr ""
+
+#: SO2:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Сега той се пълни и изпразва над хиляда пъти в секунда. Окото вече не може да го види, но ухото го чува."
+msgstr ""
+
+#: SO2:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Мигачът и сирената са едно и също нещо с различна скорост."
+msgstr ""
+
+#: SO2:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Капацитетът е 1000 пъти по-малък:"
+msgstr ""
+
+#: SO2:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Значи и периодът е 1000 пъти по-малък:"
+msgstr ""
+
+#: SO2:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "За сравнение: нотата ла е 440&nbsp;Hz."
+msgstr ""
+
+#: SO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Кондензатор 10&nbsp;nF (надпис 103)"
+msgstr ""
+
+#: SO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Пиезо без собствен генератор (пасивно)"
+msgstr ""
+
+#: SO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Събери мигача от TI3 и провери, че мига. После изключи батерията."
+msgstr ""
+
+#: SO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Смени светодиода с пиезото."
+msgstr ""
+
+#: SO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Предположи: какво ще чуеш? Включи и слушай бавните щракания."
+msgstr ""
+
+#: SO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Изключи. Смени кондензатора 10&nbsp;µF с 10&nbsp;nF. Включи пак."
+msgstr ""
+
+#: SO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Кондензаторът 10&nbsp;nF няма „+“ и „−“. Може и наобратно."
+msgstr ""
+
+#: SO2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Пробвай 100&nbsp;nF (надпис 104). По-ниско ли е, или по-високо?"
+msgstr ""
+
+#: SO2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Залепи пиезото на картонена кутия. Защо е по-силно?"
+msgstr ""
+
+#: SO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TI3</b> Сърцето<br>"
+msgstr ""
+
+#: SO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>SO3</b> Копчето за тона&nbsp;· <b>SO4</b> Двугласната сирена"
+msgstr ""
+
+#: SO2:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>пиезо</b> — плочка, която се огъва от напрежение<br>\n      <b>nF</b> — нанофарад, 1000 пъти по-малко от µF<br>\n      <b>честота</b> — трептения в секунда (Hz)"
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Песента под водата"
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "откъде идват сирената и пиезото"
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1819<small>Париж</small>"
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Каняр дьо ла Тур прави сирената."
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1880<small>Париж</small>"
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Братята Кюри откриват пиезоефекта."
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1917<small>Франция</small>"
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Ланжевен търси подводници с ултразвук."
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=222778"
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Пиезоелектричен ефект</b>Уикипедия"
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Сирените от гръцките митове примамвали моряците с песен от морето. През 1819 г. един френски барон даде името им на диск с дупки."
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Шарл Каняр дьо ла Тур искаше да разбере какво точно е тонът. Направи диск с равномерни отвори и го накара да се върти над друг със същите отвори. Въздухът минаваше на тласъци: отворено, затворено, отворено. При бавно въртене се чуваха отделни духвания. При бързо те се сливаха в тон."
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Най-важното беше броячът. Той показваше колко тласъка има в секунда. Така за пръв път можеше лесно да се каже: този тон е 440 трептения. Уредът работеше и под вода и затова баронът го кръсти <b>сирена</b>. Твоят чип 555 прави същото с ток вместо с въздух."
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Другата половина на картата, пиезото, идва от Париж. През 1880 г. братята Жак и Пиер Кюри, на 24 и 21 години, откриха, че някои кристали дават напрежение, когато ги натиснеш. Нарекоха явлението по-късно пиезоелектричество, от гръцката дума за натиск. На следващата година доказаха и обратното: дадеш ли напрежение, кристалът леко се свива или разтяга."
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Първата голяма употреба беше през Първата световна война. Пол Ланжевен, ученик на Пиер, накара кварцови пластини да пращат звук във водата и да ловят ехото от подводници. Това е началото на сонара."
+msgstr ""
+
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Пиер и жена му Мария ползваха такъв кристал и за да мерят слабите токове от радиоактивните вещества. Това им помогна да открият радия."
+msgstr ""
+
+#: SO3:/title[1]
+msgid "{ID} · Копчето за тона"
+msgstr ""
+
+#: SO3:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Копчето от TI4 променяше колко бързо мига. Тук променя колко висок е тонът."
+msgstr ""
+
+#: SO3:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Бързо трептене е висок тон. Бавно трептене е нисък тон."
+msgstr ""
+
+#: SO3:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Копчето на 100&nbsp;kΩ:"
+msgstr ""
+
+#: SO3:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Копчето на 0&nbsp;Ω:"
+msgstr ""
+
+#: SO3:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Двойна честота е една октава нагоре."
+msgstr ""
+
+#: SO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Изключи батерията. Смени резистора 47&nbsp;kΩ с резистор 10&nbsp;kΩ и копчето в редица."
+msgstr ""
+
+#: SO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Включи и върти бавно. Намери най-ниския и най-високия тон."
+msgstr ""
+
+#: SO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Намери място, където пиезото е най-силно. То си има любим тон."
+msgstr ""
+
+#: SO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Опитай да изсвириш „Зайченцето бяло“."
+msgstr ""
+
+#: SO3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Най-високите тонове са неприятни. Не ги пускай за дълго."
+msgstr ""
+
+#: SO3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Остави резистора 10&nbsp;kΩ в редица с копчето."
+msgstr ""
+
+#: SO3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Залепи хартиена скала около копчето и отбележи нотите."
+msgstr ""
+
+#: SO3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Сложи бутон между краче 3 и резистора. Вече имаш инструмент."
+msgstr ""
+
+#: SO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>SO2</b> Сирената&nbsp;· <b>TI4</b> Бързо и бавно<br>"
+msgstr ""
+
+#: SO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>SO4</b> Двугласната сирена&nbsp;· <b>SE2</b> Теремин с ръка"
+msgstr ""
+
+#: SO3:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>октава</b> — два пъти по-висока честота<br>\n      <b>скала</b> — черти с числа или ноти"
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Колко високо е „ла“?"
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "спор, който продължи два века"
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1711<small>Лондон</small>"
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Шор изобретява камертона."
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1834<small>Щутгарт</small>"
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Йохан Шайблер предлага 440 трептения."
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1859<small>Париж</small>"
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Френски закон определя „ла“ на 435."
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1939<small>Лондон</small>"
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Международно съгласие за 440."
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Направи сам"
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Безплатно приложение за настройване на китара показва честотата на твоята верига. Къде е „ла“?"
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=27160"
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Херц</b>Уикипедия"
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Ако можехме да чуем оркестър от 1700 г., на много места той щеше да ни се стори фалшив. Неговото „ла“ беше по-ниско от нашето."
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Тонът е брой трептения в секунда. Но колко точно да бъдат? Дълго време всеки град решаваше сам. Църковният орган в един град свиреше „ла“ с около 400 трептения, а в друг с над 450. Пътуващият музикант трябваше да пренастройва всичко."
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "През 1711 г. Джон Шор, тръбач и лютнист в кралския двор в Лондон, направи прост уред: стоманена вилица с две рамена. Удариш ли я, тя дава винаги един и същ тон. Това е <b>камертонът</b>. На шега Шор го наричаше <i>pitch-fork</i>, което на английски значи и „вила за сено“."
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Вече имаше с какво да се сверяват, но не и съгласие. През XIX век оркестрите започнаха да се надпреварват. По-високият строй звучи по-бляскаво, затова всеки вдигаше по малко. Певците се оплакваха, че си късат гласовете. През 1859 г. Франция прие закон: „ла“ е 435. Джузепе Верди настояваше за 432."
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "През май 1939 г. делегати от няколко държави се събраха в сградата на Би Би Си в Лондон и се договориха за 440. През 1955 г. това стана международна препоръка. Много оркестри и днес свирят малко по-високо, на 442 или 443."
+msgstr ""
+
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Единицата за трептения в секунда носи името на Хайнрих Херц (RA1). 440&nbsp;Hz значи 440 трептения всяка секунда. Завърти копчето и се опитай да ги намериш."
+msgstr ""
+
+#: SO4:/title[1]
+msgid "{ID} · Двугласната сирена"
+msgstr ""
+
+#: SO4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.chip[1]
+msgid "555<br>БАВЕН"
+msgstr ""
+
+#: SO4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.chip[2]
+msgid "555<br>БЪРЗ"
+msgstr ""
+
+#: SO4:/article.sheet[1]/section.circuit[1]/div.netlist[2]
+msgid "555(TI3).3 → 100k → 555(SO2).5;&ensp;555(SO2).3 → PIEZO → −;&ensp;R и C са както в TI3 и SO2"
+msgstr ""
+
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Първият чип мига бавно, както в TI3. Вторият пищи, както в SO2."
+msgstr ""
+
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Бавният казва на бързия кога да пищи по-високо и кога по-ниско. Чуваш „ни-но, ни-но“."
+msgstr ""
+
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Едната верига управлява другата."
+msgstr ""
+
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Краче 5 определя докъде се пълни резервоарът. Обикновено това са две трети:"
+msgstr ""
+
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Бавният чип мести това ниво нагоре и надолу. По-високо ниво значи по-дълго пълнене:"
+msgstr ""
+
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
+msgid "по-голямо T → по-малка f"
+msgstr ""
+
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "2 × 555 (CMOS: TLC555 или ICM7555)"
+msgstr ""
+
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Всичко за TI3 (без светодиода)"
+msgstr ""
+
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Всичко за SO2"
+msgstr ""
+
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Резистор 100&nbsp;kΩ"
+msgstr ""
+
+#: SO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Събери мигача от TI3 в единия край на платката. Провери го със светодиод."
+msgstr ""
+
+#: SO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Събери сирената от SO2 в другия край. Провери я отделно."
+msgstr ""
+
+#: SO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Изключи батерията. Свържи краче 3 на бавния с краче 5 на бързия през резистора 100&nbsp;kΩ."
+msgstr ""
+
+#: SO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Двете вериги ползват една и съща батерия. Включи и слушай."
+msgstr ""
+
+#: SO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "На схемата липсват резисторите и кондензаторите на двата чипа. Те са както в TI3 и SO2."
+msgstr ""
+
+#: SO4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Смени 100&nbsp;kΩ с 47&nbsp;kΩ. По-голяма ли е разликата между двата тона?"
+msgstr ""
+
+#: SO4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Смени 10&nbsp;µF на бавния с 1&nbsp;µF. На какво прилича звукът?"
+msgstr ""
+
+#: SO4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>SO2</b> Сирената&nbsp;· <b>TI3</b> Сърцето<br>"
+msgstr ""
+
+#: SO4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; чип, който управлява чип, се връща в <b>BI3</b>"
+msgstr ""
+
+#: SO4:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>управлявам</b> — едната верига казва на другата какво да прави<br>\n      <b>сигнал</b> — напрежение, което носи съобщение"
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Верига командва верига"
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "Робърт Муг и синтезаторът"
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1964<small>Трумансбърг, САЩ</small>"
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Муг и Дойч правят първия си синтезатор."
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1968<small>Ню Йорк</small>"
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Уенди Карлос записва Бах."
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1970<small>Трумансбърг, САЩ</small>"
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Излиза „Минимуг“."
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=732710"
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Робърт Муг</b>Уикипедия"
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Робърт Муг от Ню Йорк сглобяваше електронни инструменти още като ученик. През 1964 г. откри как едно напрежение може да свири."
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Дотогава електронна музика се правеше бавно: композиторът записваше отделни тонове на лента, режеше я с ножица и лепеше парченцата. Минута музика отнемаше седмици."
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Муг се издържаше от комплекти за теремини (SE2), които продаваше по пощата, докато учеше физика в университета „Корнел“. През 1963 г. срещна композитора Хърбърт Дойч. Той искаше звуци, които се плъзгат, трептят и се променят. Муг си даде сметка, че с нов вид транзистори може да построи генератор, чийто тон зависи от <b>напрежение</b>."
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Тогава идва голямата стъпка. Напрежението може да дойде от клавиш. Но може да дойде и от друг генератор. Бавен генератор, включен към бърз, дава вибрато или сирена. Точно това е твоята карта: първият 555 управлява крачето 5 на втория. Муг направи много такива модули, които се свързват с кабели, и всеки може да командва всеки."
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "През 1968 г. Уенди Карлос издаде плочата „Switched-On Bach“, Бах, изсвирен изцяло на синтезатор на Муг. Инструментът свиреше само по един тон наведнъж и музиката беше записвана слой по слой. Плочата се продаде в огромен тираж и спечели три награди „Грами“."
+msgstr ""
+
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "През 1970 г. излезе „Минимуг“: без кабели, в едно куфарче. Оттам синтезаторът тръгна по концертите на целия свят."
+msgstr ""
+
+#: SO5:/title[1]
+msgid "{ID} · Говорител от чашка"
+msgstr ""
+
+#: SO5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+msgid "НАМОТКА<br>НА ЧАШАТА"
+msgstr ""
+
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Намотката е залепена за дъното на чашата, а магнитът стои до нея."
+msgstr ""
+
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Пуснеш ли ток, магнитът дърпа или бута намотката. Дъното мърда и бута въздуха."
+msgstr ""
+
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Чашата е мембраната. Така е направен всеки говорител вкъщи."
+msgstr ""
+
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "150 навивки с диаметър 3&nbsp;cm са около 14&nbsp;m жица. При 0.25&nbsp;mm един метър е 0.35&nbsp;Ω:"
+msgstr ""
+
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "С резистора токът е:"
+msgstr ""
+
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Силата при магнитно поле 0.1&nbsp;T:"
+msgstr ""
+
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
+msgid "Това е колкото тежат 6 грама."
+msgstr ""
+
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Тънка пластмасова чаша"
+msgstr ""
+
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "15&nbsp;m лакирана жица 0.25&nbsp;mm"
+msgstr ""
+
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Силен плосък магнит"
+msgstr ""
+
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+msgid "Тиксо, шкурка"
+msgstr ""
+
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[9]
+msgid "За музика: усилвател PAM8403"
+msgstr ""
+
+#: SO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Навий 150 навивки около нещо кръгло, широко 3&nbsp;cm. Свали намотката, стегни я с тиксо и изстържи краищата."
+msgstr ""
+
+#: SO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Залепи я отвън на дъното на чашата. Сложи магнита на масата и дръж чашата над него, намотката на 1–2&nbsp;mm от магнита."
+msgstr ""
+
+#: SO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Свържи както е на схемата. Допри щипките. Чуваш ли щрак?"
+msgstr ""
+
+#: SO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Закачи едната щипка за пилата и плъзгай другата по резките, както в SO1."
+msgstr ""
+
+#: SO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
+msgid "С възрастен: махни батерията, резистора и щипките. Закачи намотката за единия изход на усилвателя, пусни тиха музика и бавно усилвай."
+msgstr ""
+
+#: SO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Не закачай намотката право за телефон или за чип 555. Тя иска твърде много ток."
+msgstr ""
+
+#: SO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Двете жици отиват на „+“ и „−“ на един и същ изход на усилвателя, никога на „земя“."
+msgstr ""
+
+#: SO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[4]
+msgid "Ако намотката се затопли, намали звука."
+msgstr ""
+
+#: SO5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Смени чашата с картонена кутия, чиния или балон. Кое свири най-силно?"
+msgstr ""
+
+#: SO5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Обърни магнита. Чува ли се разлика?"
+msgstr ""
+
+#: SO5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Закачи намотката за мултиметър с обхват mV~ и почукай по чашата. Прави ли ток? Това е микрофон."
+msgstr ""
+
+#: SO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>SO1</b> Щрак и тон&nbsp;· <b>MO3</b><br>"
+msgstr ""
+
+#: SO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TR3</b> Усилвателят"
+msgstr ""
+
+#: SO5:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>мембрана</b> — тънката част, която бута въздуха<br>\n      <b>усилвател</b> — прави слабия сигнал силен"
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Намотка и хартия"
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "как се роди говорителят"
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1874<small>Берлин</small>"
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Сименс описва подвижна намотка."
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1898<small>Ливърпул</small>"
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Лодж прави „ревящия телефон“."
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1915<small>Напа, САЩ</small>"
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Йенсен и Придъм правят „Магнавокс“."
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1925<small>Скенектади, САЩ</small>"
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Чертежът на Райс и Келог."
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=191451"
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Високоговорител</b>Уикипедия"
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Почти всеки говорител, който си чувал, е направен по чертеж от 1925 г. Вътре има намотка, магнит и хартиена фуния."
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Идеята е по-стара от чертежа. Вернер фон Сименс описа през 1874 г. намотка, която се движи в кръгъл процеп на магнит. Не мислеше за звук и по онова време нямаше откъде да вземе достатъчно силен сигнал. През 1898 г. Оливър Лодж в Англия направи „ревящ телефон“ със същата намотка. Пак беше рано: нямаше усилватели."
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Затова първите радиа се слушаха със слушалки, а по-силният звук идваше от метална фуния като на грамофон. Звучеше като през нос. В Калифорния датчанинът Питър Йенсен и Едуин Придъм направиха през 1915 г. говорител с подвижна намотка и фуния. Кръстиха го „Магнавокс“, велик глас. На изпитанията на покрива се чувал на повече от километър."
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Честър Райс и Едуард Келог от „Дженерал Електрик“ искаха друго: говорителят да не добавя нищо свое. Изпробваха всичко възможно и стигнаха до леко хартиено конче, окачено толкова свободно, че да не звънти само. Статията им излезе през 1925 г. На следващата година говорителят се продаваше заедно с усилвател."
+msgstr ""
+
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Оттогава магнитите станаха по-силни, а хартията понякога е пластмаса. Принципът е същият. Намотката се бута в двете посоки, мембраната бута въздуха, въздухът бута тъпанчето ти. Чашката в {ID} е твоята хартиена фуния. Опитай различни чашки: всяка има свой глас, а Райс и Келог се бореха тъкмо с това."
+msgstr ""

@@ -5,6 +5,8 @@
 - Tooling, specs, code, comments, handles, docs: **English**.
 - Netlist identifiers: neutral English tokens.
 - BG⇄EN technical terms: keep consistent; reference https://slovored.com/polytechnical/.
+- Translations: `i18n/<lang>/`, a gettext catalog built into pages by `tool/i18n.py`. Bulgarian stays the source.
+  Rules and the English term list: `i18n/README.md`.
 
 ## IDs
 Strand prefix + number. Strands: ST EL MO TI SO TR RA SE LO BI MB. Example: EL3.

@@ -3,6 +3,7 @@
 
     python tool/preflight.py             or double-click it
     python tool/preflight.py --no-open   only write print.html and list the problems
+    python tool/preflight.py --lang en   the pages of a translation (i18n/en/), into print-en.html
 
 It reads the folders each time, so new and corrected cards are always in. A page is any
 <article class="sheet"> in an HTML file of the project. cards/<S>/<ID>/card-<ID>.html is a card;
@@ -24,8 +25,12 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_diagrams
 from cards import PAGES, REPO, STRANDS
+from i18n import SOURCE, tool_strings, translator
 
-HERE, OUT = REPO / 'tool', REPO / 'print.html'
+LANG = sys.argv[sys.argv.index('--lang') + 1] if '--lang' in sys.argv else SOURCE
+ROOT = REPO if LANG == SOURCE else REPO / 'i18n' / LANG          # where the pages of the language are
+HERE, OUT = REPO / 'tool', REPO / ('print.html' if LANG == SOURCE else f'print-{LANG}.html')
+T = translator(LANG)
 SHEET = re.compile(r'<article class="sheet\b.*?</article>', re.S)
 ID = re.compile(r'card-([A-Z]{2})(\d+)\.html')
 ORDER = [s for page in PAGES for s in page]
@@ -39,9 +44,10 @@ def read(path):
 def collect():
     """-> cards {id: text}, other documents {path: text}"""
     cards, others = {}, {}
-    for f in sorted(REPO.rglob('*.html')):
-        path = f.relative_to(REPO)
-        if f == OUT or path.parts[:2] == ('tool', 'out') or any(p.startswith(('.', '_')) or p == 'node_modules' for p in path.parts):
+    for f in sorted(ROOT.rglob('*.html')):
+        path, name = f.relative_to(REPO), f.relative_to(ROOT)
+        if f.name.startswith('print') and f.parent == REPO or name.parts[:2] == ('tool', 'out') or name.parts[0] == 'i18n' \
+                or any(p.startswith(('.', '_')) or p == 'node_modules' for p in name.parts):
             continue
         text = read(f)
         if SHEET.search(text):
@@ -49,46 +55,49 @@ def collect():
             if m:
                 cards[m[1] + m[2]] = (path, text)
             else:
-                others[path.as_posix()] = (path, text)
+                others[name.as_posix()] = (path, text)
     rank = lambda i: (ORDER.index(i[:2]) if i[:2] in ORDER else len(ORDER), i[:2], int(i[2:]))
     return {i: cards[i] for i in sorted(cards, key=rank)}, others
 
 
 def check(cards, others):
-    """-> [(card or document, what is wrong)], in Bulgarian: the panel shows it"""
+    """-> [(card or document, what is wrong)], in the language of the pages: the panel shows it"""
     bad = []
-    for folder in sorted(p for p in (REPO / 'cards').glob('*/*') if p.is_dir() and p.name not in cards):
-        bad.append((folder.name, 'папката няма карта'))
+    for folder in sorted(p for p in (ROOT / 'cards').glob('*/*') if p.is_dir() and p.name not in cards):
+        bad.append((folder.name, T('папката няма карта')))
+    known = set(cards) | {f.parent.name for f in (REPO / 'cards').glob('*/*/card-*.html')}     # a translation may not have all cards yet
     for i, (path, text) in cards.items():
         sheets = SHEET.findall(text)
         kinds = [kind(s) for s in sheets]
         if path.parent.name != i:
-            bad.append((i, f'файлът е в чужда папка: {path.parent.as_posix()}'))
+            bad.append((i, T('файлът е в чужда папка: {0}').format(path.parent.as_posix())))
         if kinds.count('card') != 2:
-            bad.append((i, f'лице и гръб са 2 страници, а тук са {kinds.count("card")}'))
+            bad.append((i, T('лице и гръб са 2 страници, а тук са {0}').format(kinds.count("card"))))
         if 'story' not in kinds:
-            bad.append((i, 'няма история'))
+            bad.append((i, T('няма история')))
         if text.count('<article') != len(sheets):
-            bad.append((i, 'има незатворена страница'))
+            bad.append((i, T('има незатворена страница')))
         wrong = {b for s in sheets for b in re.findall(r'<div class="badge">(.*?)</div>', s)} - {i}
         if wrong:
-            bad.append((i, f'в заглавието пише {", ".join(sorted(wrong))}'))
+            bad.append((i, T('в заглавието пише {0}').format(", ".join(sorted(wrong)))))
         for d in re.findall(r'<div class="diagram"[^>]*>\n<pre>(.*?)</pre>', text, flags=re.S):
-            bad += [(i, 'схема: ' + e) for e in check_diagrams.check(d)[0]]
+            bad += [(i, T('схема') + ': ' + e) for e in check_diagrams.check(d)[0]]
+        if LANG != SOURCE and re.search('[\u0400-\u04FF]', re.sub(r'<[^>]+>', ' ', ' '.join(sheets))):
+            bad.append((i, T('има непреведен текст: python tool/i18n.py status {0}').format(LANG)))
     strands = '|'.join({i[:2] for i in cards} | set(ORDER))
     for name, (path, text) in [*cards.items(), *others.items()]:
         plain = re.sub(r'<[^>]+>', ' ', ' '.join(SHEET.findall(text)))
-        for ref in sorted(set(re.findall(rf'\b(?:{strands})[1-9]\d?\b', plain)) - set(cards) - FREE):
-            bad.append((name, f'споменава {ref}, а такава карта няма'))
+        for ref in sorted(set(re.findall(rf'\b(?:{strands})[1-9]\d?\b', plain)) - known - FREE):
+            bad.append((name, T('споменава {0}, а такава карта няма').format(ref)))
         for src in re.findall(r'<img[^>]* src="([^":]+)"', text):
             if not (REPO / path.parent / src).exists():
-                bad.append((name, f'липсва картинка {src}'))
+                bad.append((name, T('липсва картинка {0}').format(src)))
     title = lambda t: re.search('<h1>(.*?)</h1>', t)[1]
     contents = others.get('cards/index.html', ('', ''))[1]
     listed = dict(re.findall(r'<span class="badge">(\w+)</span><b>(.*?)</b>', contents))
     for i, (_, text) in cards.items():
         if contents and listed.get(i) != title(text):
-            bad.append((i, 'заглавието в съдържанието е друго' if i in listed else 'няма я в съдържанието'))
+            bad.append((i, T('заглавието в съдържанието е друго') if i in listed else T('няма я в съдържанието')))
     return bad
 
 
@@ -119,13 +128,15 @@ def build(cards, others, bad):
         body += pages(name, path, text, cards, True)
     for i, (path, text) in cards.items():
         body += pages(i, path, text, cards)
-    data = dict(cards=list(cards), strands=STRANDS, documents=documents, problems=bad, made=f'{datetime.now():%d.%m.%Y, %H:%M}')
+    strands = {s: T(f'{s} · {name}') for s, name in STRANDS.items()}
+    words = {s: T(s) for s in tool_strings()}
+    data = dict(cards=list(cards), strands=strands, documents=documents, problems=bad, made=f'{datetime.now():%d.%m.%Y, %H:%M}', t=words)
     return f'''<!doctype html>
-<html lang="bg">
+<html lang="{LANG}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
-<title>Електроника · За печат</title>
+<title>{T('Електроника · За печат')}</title>
 <style>
 {css}
 {read(HERE / 'preflight.css')}

@@ -67,6 +67,7 @@ You can send `print.html` to someone as one file: they need only a browser and i
 - [`kit/`](kit/README.md): the shopping list.
 - [`font/`](font/README.md): LoopMeUp Circuit Tile, the circuit font. Type `──{lamp}──` and get a lamp.
 - [`tool/`](tool/README.md): Python scripts that write, check and print the cards.
+- [`i18n/`](i18n/README.md): translations. English has started: EL1-EL3 and the contents, in [`i18n/en/cards/`](i18n/en/cards/index.html).
 - [`docs/`](docs/curriculum-toc.md): the list of lessons, the card format and the first plans.
 - [`CONVENTIONS.md`](CONVENTIONS.md): language, IDs, card format.
 - [`HANDOUT.md`](HANDOUT.md): how to make a card.

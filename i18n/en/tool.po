@@ -1,0 +1,175 @@
+# LoopMeUp, the strings of the print tool. Language: en. Source: Bulgarian (bg).
+# Written by tool/i18n.py update. Edit the msgstr lines; keep the HTML tags of msgid.
+# Copyright 2026 Vassil Kateliev. CC BY-NC-SA 4.0.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgctxt "tool"
+msgid "папката няма карта"
+msgstr "the folder has no card"
+
+msgctxt "tool"
+msgid "файлът е в чужда папка: {0}"
+msgstr "the file is in another card’s folder: {0}"
+
+msgctxt "tool"
+msgid "лице и гръб са 2 страници, а тук са {0}"
+msgstr "front and back are 2 pages, but here there are {0}"
+
+msgctxt "tool"
+msgid "няма история"
+msgstr "no history page"
+
+msgctxt "tool"
+msgid "има незатворена страница"
+msgstr "a page is not closed"
+
+msgctxt "tool"
+msgid "в заглавието пише {0}"
+msgstr "the header says {0}"
+
+msgctxt "tool"
+msgid "схема"
+msgstr "circuit"
+
+msgctxt "tool"
+msgid "има непреведен текст: python tool/i18n.py status {0}"
+msgstr "some text is not translated: python tool/i18n.py status {0}"
+
+msgctxt "tool"
+msgid "споменава {0}, а такава карта няма"
+msgstr "mentions {0}, but there is no such card"
+
+msgctxt "tool"
+msgid "липсва картинка {0}"
+msgstr "picture missing: {0}"
+
+msgctxt "tool"
+msgid "заглавието в съдържанието е друго"
+msgstr "the title in the contents is different"
+
+msgctxt "tool"
+msgid "няма я в съдържанието"
+msgstr "not in the contents"
+
+msgctxt "tool"
+msgid "Електроника · За печат"
+msgstr "Electronics · To print"
+
+msgctxt "tool"
+msgid "За печат"
+msgstr "To print"
+
+msgctxt "tool"
+msgid "Събрано на {0}. Промениш ли карта, пусни инструмента пак."
+msgstr "Collected on {0}. If you change a card, run the tool again."
+
+msgctxt "tool"
+msgid "Какво"
+msgstr "What"
+
+msgctxt "tool"
+msgid "Карти"
+msgstr "Cards"
+
+msgctxt "tool"
+msgid "Гидове"
+msgstr "Guides"
+
+msgctxt "tool"
+msgid "Истории"
+msgstr "Stories"
+
+msgctxt "tool"
+msgid "Кои карти"
+msgstr "Which cards"
+
+msgctxt "tool"
+msgid "Подредба"
+msgstr "Order"
+
+msgctxt "tool"
+msgid "Историята е след своята карта"
+msgstr "Each story after its card"
+
+msgctxt "tool"
+msgid "Историите са накрая, като книжка"
+msgstr "All stories at the end, as a booklet"
+
+msgctxt "tool"
+msgid "Хартия"
+msgstr "Paper"
+
+msgctxt "tool"
+msgid "Двустранно"
+msgstr "Two-sided"
+
+msgctxt "tool"
+msgid "Едностранно"
+msgstr "One-sided"
+
+msgctxt "tool"
+msgid "Проверка"
+msgstr "Check"
+
+msgctxt "tool"
+msgid "Печат"
+msgstr "Print"
+
+msgctxt "tool"
+msgid "В прозореца за печат: A4, мащаб 100&nbsp;%, полета „По подразбиране“ или „Без“"
+msgstr "In the print window: A4, scale 100&nbsp;%, margins “Default” or “None”"
+
+msgctxt "tool"
+msgid ", обръщане по дългата страна"
+msgstr ", flip on the long edge"
+
+msgctxt "tool"
+msgid "празна страница: следващата започва на нов лист"
+msgstr "blank page: the next one starts on a new sheet"
+
+msgctxt "tool"
+msgid "Страници: {0} · листове: {1}"
+msgstr "Pages: {0} · sheets: {1}"
+
+msgctxt "tool"
+msgid "Нищо не е избрано."
+msgstr "Nothing is selected."
+
+msgctxt "tool"
+msgid "картата"
+msgstr "the card"
+
+msgctxt "tool"
+msgid "гидът"
+msgstr "the guide"
+
+msgctxt "tool"
+msgid "историята"
+msgstr "the story"
+
+msgctxt "tool"
+msgid "страницата"
+msgstr "the page"
+
+msgctxt "tool"
+msgid "{0} е с {1} mm по-дълга от листа"
+msgstr "{0} is {1} mm longer than the sheet"
+
+msgctxt "tool"
+msgid "{0} излиза вдясно от полето"
+msgstr "{0} goes past the right margin"
+
+msgctxt "tool"
+msgid "шрифтът {0} не се зареди. Провери интернета и отвори пак"
+msgstr "the font {0} did not load. Check the internet connection and open the page again"
+
+msgctxt "tool"
+msgid "Зареждам шрифтовете…"
+msgstr "Loading the fonts…"
+
+msgctxt "tool"
+msgid "Всичко е наред."
+msgstr "All is well."

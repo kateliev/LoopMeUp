@@ -21,4 +21,4 @@ The circuits are calculated, not yet tested on the table. Keep the warnings (`В
 change or translate a card. Do not add mains voltage.
 
 ## To work on the project
-Read `HANDOUT.md` first, then `CONVENTIONS.md`.
+Read `HANDOUT.md` first, then `CONVENTIONS.md`. To translate, read `i18n/README.md`.

@@ -1,0 +1,3501 @@
+# LoopMeUp, texts used on more than one page. Language: en. Source: Bulgarian (bg).
+# Written by tool/i18n.py update. Edit the msgstr lines; keep the HTML tags of msgid.
+# Copyright 2026 Vassil Kateliev. CC BY-NC-SA 4.0.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+#: BI1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: BI2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: BI3:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: BI4:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: BI5:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: BI6:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: BI7:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>{ID}</b>"
+msgstr ""
+
+#: BI1:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[1]/a[1]/~1
+msgid "Броене със светлини"
+msgstr "Counting with lights"
+
+#: BI1:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[1]/a[1]/span.sub[2]
+msgid "числата на компютъра"
+msgstr "the numbers of a computer"
+
+#: BI1:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: BI2:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: BI3:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: BI4:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: BI5:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: BI6:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: BI7:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: EL10:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: EL11:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: EL12:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: EL13:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: EL1:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: EL2:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: EL3:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: EL4:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: EL5:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: EL6:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: EL7:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: EL8:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: EL9:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: LO1:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: LO2:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: LO3:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: LO4:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: LO5:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: LO6:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: LO7:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: MB1:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: MB2:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: MB3:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: MB4:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: MB5:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: MO10:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: MO1:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: MO2:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: MO3:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: MO4:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: MO5:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: MO6:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: MO7:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: MO8:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: RA1:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: RA2:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: RA3:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: SE1:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: SE2:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: SE3:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: SE4:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: SE5:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: SE6:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: SO1:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: SO2:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: SO3:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: SO4:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: SO5:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: ST1:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: ST2:/article.sheet.guide[3]/section.circuit[1]/span.tag[1]
+#: ST2:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: ST3:/article.sheet.guide[3]/section.circuit[1]/span.tag[1]
+#: ST3:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: TI1:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: TI2:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: TI3:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: TI4:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: TR1:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: TR2:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: TR3:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: TR4:/article.sheet[1]/section.circuit[1]/span.tag[1]
+msgid "СХЕМА"
+msgstr "CIRCUIT"
+
+#: BI1:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: BI2:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: BI3:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: BI4:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: BI5:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: BI6:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: BI7:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: EL1:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: EL3:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: LO1:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: LO2:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: LO3:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: LO4:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: LO5:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: LO6:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: LO7:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/div.bar[1]
+#: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/div.bar[1]
+#: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/div.bar[1]
+#: MB4:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/div.bar[1]
+#: MB5:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/div.bar[1]
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: SE2:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: SO1:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: SO2:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: SO3:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: ST1:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: ST2:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: ST3:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: ST4:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: TI1:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: TI4:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[1]/div.bar[1]
+msgid "8–14<small>с думи</small>"
+msgstr "8–14<small>in words</small>"
+
+#: BI1:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: BI2:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: BI3:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: BI4:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: BI5:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: BI6:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: BI7:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: EL1:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: EL3:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: LO1:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: LO2:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: LO3:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: LO4:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: LO5:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: LO6:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: LO7:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: SE2:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: SO1:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: SO2:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: SO3:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: ST1:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: ST2:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: ST3:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: ST4:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: TI1:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: TI4:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[2]/div.bar.black[1]
+msgid "14+<small>с математика</small>"
+msgstr "14+<small>with maths</small>"
+
+#: BI1:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: BI3:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: BI5:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: BI6:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: BI7:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: EL1:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: EL3:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: LO1:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: LO2:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: LO3:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: LO4:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: LO6:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.bar.hatch[1]
+#: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.bar.hatch[1]
+#: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.bar.hatch[1]
+#: MB4:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.bar.hatch[1]
+#: MB5:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.bar.hatch[1]
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: MO9:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: SE2:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: SO1:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: SO2:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: SO3:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: ST1:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: ST2:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: ST3:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: ST4:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: TI4:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/div.bar.hatch[1]
+msgid "Части"
+msgstr "Parts"
+
+#: BI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: BI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: BI5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: BI6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: BI7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: EL1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: EL3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: LO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: LO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: LO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: LO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: LO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[2]
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: SE2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: SO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: SO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: SO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: ST2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: TI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+msgid "Кутийка 3×AA (4.5&nbsp;V) + батерии"
+msgstr "Battery box 3×AA (4.5&nbsp;V) + batteries"
+
+#: BI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: BI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: BI5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: BI6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: LO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: LO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+msgid "Макетна платка и жички"
+msgstr ""
+
+#: BI1:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: BI3:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: BI5:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: BI6:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: BI7:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: LO4:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: LO6:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: SE2:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: SO2:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: SO3:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: SO4:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: TI4:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+msgid "Ниво 2 — на макетна платка."
+msgstr ""
+
+#: BI1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: BI2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: BI3:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: BI4:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: BI5:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: BI6:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: BI7:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
+msgstr ""
+
+#: BI1:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: BI2:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: BI3:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: BI4:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: BI5:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: BI6:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: BI7:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: EL10:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: EL11:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: EL12:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: EL13:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: EL14:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: EL1:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: EL2:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: EL3:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: EL4:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: EL5:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: EL6:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: EL7:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: EL8:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: EL9:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: LO1:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: LO2:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: LO3:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: LO4:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: LO5:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: LO6:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: LO7:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: MB1:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: MB2:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: MB3:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: MB4:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: MB5:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: MO10:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: MO1:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: MO2:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: MO3:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: MO4:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: MO5:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: MO6:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: MO7:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: MO8:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: MO9:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: RA1:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: RA2:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: RA3:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: SE1:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: SE2:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: SE3:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: SE4:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: SE5:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: SE6:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: SO1:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: SO2:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: SO3:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: SO4:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: SO5:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: ST1:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: ST2:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: ST3:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: ST4:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: TI1:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: TI2:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: TI3:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: TI4:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: TR1:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: TR2:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: TR3:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+#: TR4:/article.sheet.back[2]/header[1]/div.title[2]/h1[1]
+msgid "Още по темата"
+msgstr "More on this"
+
+#: BI1:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: BI2:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: BI3:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: BI4:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: BI5:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: BI6:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: BI7:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: EL10:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: EL11:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: EL12:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: EL13:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: EL14:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: EL1:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: EL2:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: EL3:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: EL4:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: EL5:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: EL6:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: EL7:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: EL8:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: EL9:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: LO1:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: LO2:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: LO3:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: LO4:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: LO5:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: LO6:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: LO7:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: MB1:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: MB2:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: MB3:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: MB4:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: MB5:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: MO10:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: MO1:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: MO2:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: MO3:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: MO4:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: MO5:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: MO6:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: MO7:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: MO8:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: MO9:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: RA1:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: RA2:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: RA3:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: SE1:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: SE2:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: SE3:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: SE4:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: SE5:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: SE6:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: SO1:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: SO2:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: SO3:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: SO4:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: SO5:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: ST1:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: ST2:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: ST3:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: ST4:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: TI1:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: TI2:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: TI3:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: TI4:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: TR1:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: TR2:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: TR3:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+#: TR4:/article.sheet.back[2]/header[1]/div.title[2]/div.sub[2]
+msgid "задача · внимание · опити"
+msgstr "task · care · experiments"
+
+#: BI1:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: BI2:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: BI3:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: BI4:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: BI5:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: BI6:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: BI7:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: EL10:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: EL11:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: EL12:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: EL13:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: EL14:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: EL1:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: EL2:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: EL3:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: EL4:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: EL5:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: EL6:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: EL7:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: EL8:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: LO1:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: LO2:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: LO3:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: LO4:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: LO5:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: LO6:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: LO7:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: MB1:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: MB2:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: MB3:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: MB4:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: MB5:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: MO10:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: MO1:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: MO2:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: MO3:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: MO4:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: MO5:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: MO6:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: MO7:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: MO8:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: MO9:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: RA1:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: RA2:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: RA3:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: SE1:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: SE2:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: SE3:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: SE4:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: SE5:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: SE6:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: SO1:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: SO2:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: SO3:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: SO4:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: SO5:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: ST1:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: ST2:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: ST3:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: ST4:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: TI1:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: TI2:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: TI3:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: TI4:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: TR1:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: TR2:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: TR3:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+#: TR4:/article.sheet.back[2]/div.box.task[1]/div.bar.black[1]
+msgid "Задача"
+msgstr "Task"
+
+#: BI1:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: BI2:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: BI3:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: BI4:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: BI5:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: BI6:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: BI7:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: EL10:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: EL11:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: EL12:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: EL13:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: EL14:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+#: EL1:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: EL2:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+#: EL3:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: EL4:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: EL5:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: EL6:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: EL7:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: EL8:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: EL9:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: LO1:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: LO2:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: LO3:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: LO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+#: LO4:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: LO5:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: LO6:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: LO7:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: MB1:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: MB2:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: MB3:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: MB4:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: MB5:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: MO10:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: MO1:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: MO2:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: MO3:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: MO4:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: MO5:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: MO6:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: MO7:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: MO8:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: MO9:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: RA1:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: RA2:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: RA3:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: SE1:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: SE2:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: SE3:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: SE4:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: SE5:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: SE6:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: SO1:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: SO2:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: SO3:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: SO4:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: SO5:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: ST1:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: ST2:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: ST2:/article.sheet.guide[3]/div.pair[3]/div.box.care[1]/div.bar[1]
+#: ST3:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: ST3:/article.sheet.guide[3]/div.box.care[2]/div.bar[1]
+#: ST4:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: TI1:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+#: TI2:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+#: TI3:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: TI4:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+#: TR1:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: TR2:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: TR3:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+#: TR4:/article.sheet.back[2]/div.box.care[2]/div.bar[1]
+msgid "Внимавай"
+msgstr "Be careful"
+
+#: BI1:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: BI2:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: BI3:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: BI4:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: BI5:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: BI6:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: BI7:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: EL10:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: EL11:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: EL12:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: EL13:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: EL14:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: EL1:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: EL2:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: EL3:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: EL4:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: EL5:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: EL6:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: EL7:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: EL8:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: EL9:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: LO1:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: LO2:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: LO3:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: LO4:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: LO5:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: LO6:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: LO7:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: MB1:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: MB2:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: MB3:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: MB4:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: MB5:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: MO10:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: MO1:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: MO2:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: MO3:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: MO4:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: MO5:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: MO6:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: MO7:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: MO8:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: MO9:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: RA1:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: RA2:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: RA3:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: SE1:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: SE2:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: SE3:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: SE4:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: SE5:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: SE6:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: SO1:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: SO2:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: SO3:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: SO4:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: SO5:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: ST1:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: ST2:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: ST3:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: ST4:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: TI1:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: TI2:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: TI3:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: TI4:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: TR1:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: TR2:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: TR3:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+#: TR4:/article.sheet.back[2]/div.box.more[3]/div.bar.rules[1]
+msgid "Опитай още"
+msgstr "Try more"
+
+#: BI1:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: BI2:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: BI3:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: BI4:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: BI5:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: BI6:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: BI7:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: EL10:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: EL11:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: EL12:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: EL13:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: EL14:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: EL1:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: EL2:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: EL3:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: EL4:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: EL5:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: EL6:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: EL7:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: EL8:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: EL9:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: LO1:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: LO2:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: LO3:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: LO4:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: LO5:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: LO6:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: LO7:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: MB1:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: MB2:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: MB3:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: MB4:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: MB5:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: MO10:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: MO1:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: MO2:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: MO3:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: MO4:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: MO5:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: MO6:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: MO7:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: MO8:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: MO9:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: RA1:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: RA2:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: RA3:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: SE1:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: SE2:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: SE3:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: SE4:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: SE5:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: SE6:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: SO1:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: SO2:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: SO3:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: SO4:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: SO5:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: ST1:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: ST2:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: ST3:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: ST4:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: TI1:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: TI2:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: TI3:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: TI4:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: TR1:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: TR2:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: TR3:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+#: TR4:/article.sheet.back[2]/div.box.tree[4]/div.bar[1]
+msgid "В дървото"
+msgstr "In the tree"
+
+#: BI1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: BI2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: BI3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: BI4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: BI5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: BI6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: BI7:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: EL10:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: EL11:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: EL12:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: EL13:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: EL2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: EL3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: EL4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: EL5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: EL6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: EL7:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: EL8:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: EL9:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: LO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: LO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: LO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: LO4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: LO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: LO6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: LO7:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: MB1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: MB2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: MB3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: MB4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: MB5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: MO10:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: MO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: MO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: MO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: MO4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: MO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: MO6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: MO7:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: MO8:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: MO9:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: RA1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: RA2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: RA3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: SE1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: SE2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: SE3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: SE4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: SE5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: SE6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: SO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: SO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: SO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: SO4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: SO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: ST2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: ST3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: ST4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: TI1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: TI2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: TI3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: TI4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: TR1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: TR2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: TR3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: TR4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+msgid "преди&nbsp;◂"
+msgstr "before&nbsp;◂"
+
+#: BI1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: BI2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: BI3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: BI4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: BI6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: EL12:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: EL13:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: EL14:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: EL1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: EL2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: EL3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: EL4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: EL5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: EL6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: EL9:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: LO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: LO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: LO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: LO4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: LO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: LO7:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: MB1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: MB2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: MB3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: MB4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: MB5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: MO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: MO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: MO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: MO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: MO6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: MO8:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: MO9:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: RA1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: RA2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: SE1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: SE5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: SO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: SO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: SO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: ST1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[1]
+#: ST2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: ST4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: TI1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: TI2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: TI3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: TR1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: TR3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: TR4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+msgid "следва&nbsp;▸"
+msgstr "next&nbsp;▸"
+
+#: BI1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: LO7:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>BI2</b> Броячът"
+msgstr ""
+
+#: BI1:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: BI2:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: BI3:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: BI4:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: BI5:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: BI6:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: BI7:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: EL10:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: EL11:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: EL12:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: EL13:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: EL14:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: EL1:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: EL2:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: EL3:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: EL4:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: EL5:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: EL6:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: EL7:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: EL8:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: EL9:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: LO1:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: LO2:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: LO3:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: LO4:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: LO5:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: LO6:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: LO7:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: MB1:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: MB2:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: MB3:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: MB4:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: MB5:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: MO10:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: MO1:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: MO2:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: MO3:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: MO4:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: MO5:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: MO6:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: MO7:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: MO8:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: MO9:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: RA1:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: RA2:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: RA3:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: SE1:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: SE2:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: SE3:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: SE4:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: SE5:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: SE6:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: SO1:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: SO2:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: SO3:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: SO4:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: SO5:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: ST1:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: ST2:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: ST3:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: ST4:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: TI1:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: TI2:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: TI3:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: TI4:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: TR1:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: TR2:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: TR3:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+#: TR4:/article.sheet.back[2]/div.box.gloss[5]/div.bar[1]
+msgid "Речник"
+msgstr "Words"
+
+#: BI1:/article.sheet.back[2]/div.notes[6]
+#: BI2:/article.sheet.back[2]/div.notes[6]
+#: BI3:/article.sheet.back[2]/div.notes[6]
+#: BI4:/article.sheet.back[2]/div.notes[6]
+#: BI5:/article.sheet.back[2]/div.notes[6]
+#: BI6:/article.sheet.back[2]/div.notes[6]
+#: BI7:/article.sheet.back[2]/div.notes[6]
+#: EL10:/article.sheet.back[2]/div.notes[6]
+#: EL11:/article.sheet.back[2]/div.notes[6]
+#: EL12:/article.sheet.back[2]/div.notes[6]
+#: EL13:/article.sheet.back[2]/div.notes[6]
+#: EL14:/article.sheet.back[2]/div.notes[6]
+#: EL1:/article.sheet.back[2]/div.notes[6]
+#: EL2:/article.sheet.back[2]/div.notes[6]
+#: EL3:/article.sheet.back[2]/div.notes[6]
+#: EL4:/article.sheet.back[2]/div.notes[6]
+#: EL5:/article.sheet.back[2]/div.notes[6]
+#: EL6:/article.sheet.back[2]/div.notes[6]
+#: EL7:/article.sheet.back[2]/div.notes[6]
+#: EL8:/article.sheet.back[2]/div.notes[6]
+#: EL9:/article.sheet.back[2]/div.notes[6]
+#: LO1:/article.sheet.back[2]/div.notes[6]
+#: LO2:/article.sheet.back[2]/div.notes[6]
+#: LO3:/article.sheet.back[2]/div.notes[6]
+#: LO4:/article.sheet.back[2]/div.notes[6]
+#: LO5:/article.sheet.back[2]/div.notes[6]
+#: LO6:/article.sheet.back[2]/div.notes[6]
+#: LO7:/article.sheet.back[2]/div.notes[6]
+#: MB1:/article.sheet.back[2]/div.notes[6]
+#: MB2:/article.sheet.back[2]/div.notes[6]
+#: MB3:/article.sheet.back[2]/div.notes[6]
+#: MB4:/article.sheet.back[2]/div.notes[6]
+#: MB5:/article.sheet.back[2]/div.notes[6]
+#: MO10:/article.sheet.back[2]/div.notes[6]
+#: MO1:/article.sheet.back[2]/div.notes[6]
+#: MO2:/article.sheet.back[2]/div.notes[6]
+#: MO3:/article.sheet.back[2]/div.notes[6]
+#: MO4:/article.sheet.back[2]/div.notes[6]
+#: MO5:/article.sheet.back[2]/div.notes[6]
+#: MO6:/article.sheet.back[2]/div.notes[6]
+#: MO7:/article.sheet.back[2]/div.notes[6]
+#: MO8:/article.sheet.back[2]/div.notes[6]
+#: MO9:/article.sheet.back[2]/div.notes[6]
+#: RA1:/article.sheet.back[2]/div.notes[6]
+#: RA2:/article.sheet.back[2]/div.notes[6]
+#: RA3:/article.sheet.back[2]/div.notes[6]
+#: SE1:/article.sheet.back[2]/div.notes[6]
+#: SE2:/article.sheet.back[2]/div.notes[6]
+#: SE3:/article.sheet.back[2]/div.notes[6]
+#: SE4:/article.sheet.back[2]/div.notes[6]
+#: SE5:/article.sheet.back[2]/div.notes[6]
+#: SE6:/article.sheet.back[2]/div.notes[6]
+#: SO1:/article.sheet.back[2]/div.notes[6]
+#: SO2:/article.sheet.back[2]/div.notes[6]
+#: SO3:/article.sheet.back[2]/div.notes[6]
+#: SO4:/article.sheet.back[2]/div.notes[6]
+#: SO5:/article.sheet.back[2]/div.notes[6]
+#: ST1:/article.sheet.back[2]/div.notes[6]
+#: ST2:/article.sheet.back[2]/div.notes[6]
+#: ST3:/article.sheet.back[2]/div.notes[6]
+#: ST4:/article.sheet.back[2]/div.notes[6]
+#: TI1:/article.sheet.back[2]/div.notes[6]
+#: TI2:/article.sheet.back[2]/div.notes[6]
+#: TI3:/article.sheet.back[2]/div.notes[6]
+#: TI4:/article.sheet.back[2]/div.notes[6]
+#: TR1:/article.sheet.back[2]/div.notes[6]
+#: TR2:/article.sheet.back[2]/div.notes[6]
+#: TR3:/article.sheet.back[2]/div.notes[6]
+#: TR4:/article.sheet.back[2]/div.notes[6]
+msgid "Бележки"
+msgstr "Notes"
+
+#: BI1:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: BI2:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: BI3:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: BI4:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: BI5:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: BI6:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: BI7:/article.sheet.back[2]/footer[1]/~0/span[1]
+msgid "Електроника · направление BI · карта {ID}"
+msgstr ""
+
+#: BI1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: BI2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: BI3:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: BI4:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: BI5:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: BI6:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: BI7:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>BI · Двоично броене</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
+msgstr ""
+
+#: BI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: BI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: BI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: BI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: BI5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: BI7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: LO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: LO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: LO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: LO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: LO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: LO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: LO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: MB1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: MB2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: MB3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: MB4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: MB5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: ST1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: ST2:/article.sheet.story[4]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: ST3:/article.sheet.story[5]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: ST4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/div.bar.black[1]
+msgid "Кога и къде"
+msgstr "When and where"
+
+#: BI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: BI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: BI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: BI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: BI5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: BI7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: LO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: LO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: LO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: LO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: LO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: LO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: LO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: MB1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: MB2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: MB3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: MB4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: MB5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: ST1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: ST2:/article.sheet.story[4]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: ST3:/article.sheet.story[5]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: ST4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/div.bar[1]
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/div.bar[1]
+msgid "Прочети още"
+msgstr "Read more"
+
+#: BI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: BI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: BI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: BI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: BI5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: BI7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: LO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: LO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: LO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: LO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: LO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: LO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: LO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: MB1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: MB2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: MB3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: MB4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: MB5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: ST1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: ST2:/article.sheet.story[4]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: ST3:/article.sheet.story[5]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: ST4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/svg.qr[1]@aria-label
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/svg.qr[1]@aria-label
+msgid "QR код"
+msgstr "QR code"
+
+#: BI1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: BI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: BI3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: BI4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: BI5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: BI6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: BI7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: LO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: LO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: LO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: LO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: LO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: LO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: LO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: MB1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: MB2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: MB3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: MB4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: MB5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: MO10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: MO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: MO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: MO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: MO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: MO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: MO7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: MO9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: SO2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: SO3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: SO4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: SO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: ST1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: ST2:/article.sheet.story[4]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: ST3:/article.sheet.story[5]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: ST4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: TR1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: TR2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: TR3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+#: TR4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/div.bar.hatch[1]
+msgid "Историята"
+msgstr "The story"
+
+#: BI1:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: BI2:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: BI3:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: BI4:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: BI5:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: BI6:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: BI7:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: EL10:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: EL11:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: EL12:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: EL13:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: EL14:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: EL1:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: EL2:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: EL3:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: EL4:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: EL5:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: EL6:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: EL7:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: EL8:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: EL9:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: LO1:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: LO2:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: LO3:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: LO4:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: LO5:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: LO6:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: LO7:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: MB1:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: MB2:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: MB3:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: MB4:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: MB5:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: MO10:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: MO1:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: MO2:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: MO3:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: MO4:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: MO5:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: MO6:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: MO7:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: MO8:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: MO9:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: RA1:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: RA2:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: RA3:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: SE1:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: SE2:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: SE3:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: SE4:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: SE5:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: SE6:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: SO1:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: SO2:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: SO3:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: SO4:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: SO5:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: ST1:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: ST2:/article.sheet.story[4]/footer[1]/~0/span[1]
+#: ST3:/article.sheet.story[5]/footer[1]/~0/span[1]
+#: ST4:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: TI1:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: TI2:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: TI3:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: TI4:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: TR1:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: TR2:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: TR3:/article.sheet.story[3]/footer[1]/~0/span[1]
+#: TR4:/article.sheet.story[3]/footer[1]/~0/span[1]
+msgid "Електроника · карта {ID} · история"
+msgstr "Electronics · card {ID} · history"
+
+#: BI2:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[2]/a[1]/~1
+msgid "Броячът"
+msgstr "The counter"
+
+#: BI2:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[2]/a[1]/span.sub[2]
+msgid "чип 4017 брои натискания"
+msgstr "chip 4017 counts presses"
+
+#: BI2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[1]
+#: BI4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[1]
+#: EL9:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: LO3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: MB1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[4]
+#: MB4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[4]
+#: RA1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: TR1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[1]
+msgid "БУТОН"
+msgstr ""
+
+#: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Кондензатор 1&nbsp;µF (керамичен)"
+msgstr ""
+
+#: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: BI5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: LO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[4]
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+msgid "Бутон"
+msgstr ""
+
+#: BI2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+#: BI4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: LO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+#: LO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: LO6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+#: LO7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Докосни нещо метално, преди да пипнеш чипа. Искрата от пуловера може да го повреди."
+msgstr ""
+
+#: BI2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: BI3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: BI5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: LO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: LO6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Първо свържи всичко, после батерията. Ако чипът се нагрява, изключи веднага."
+msgstr ""
+
+#: BI3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[3]/a[1]/~1
+msgid "Часовник и брояч"
+msgstr "Clock and counter"
+
+#: BI3:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[3]/a[1]/span.sub[2]
+msgid "светлините тичат сами"
+msgstr "the lights run by themselves"
+
+#: BI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: BI5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Мигачът от TI3 (с 555)"
+msgstr ""
+
+#: BI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: BI5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Кондензатор 1&nbsp;µF"
+msgstr ""
+
+#: BI3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+#: SO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Провери всяка половина отделно, преди да ги свържеш."
+msgstr ""
+
+#: BI4:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[4]/a[1]/~1
+msgid "Покажи цифрата"
+msgstr "Show the digit"
+
+#: BI4:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[4]/a[1]/span.sub[2]
+msgid "чип 4026 + седемсегментен дисплей"
+msgstr "chip 4026 + seven-segment display"
+
+#: BI5:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[5]/a[1]/~1
+msgid "Игра на рефлекси"
+msgstr "Reflex game"
+
+#: BI5:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[5]/a[1]/span.sub[2]
+msgid "спри цифрата навреме"
+msgstr "stop the digit in time"
+
+#: BI5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[1]
+#: EL10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]/span[1]/span.fill[1]/~0/span[1]
+msgid "играч 1"
+msgstr ""
+
+#: BI5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[2]
+#: EL10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]/span[1]/span.fill[1]/~0/span[2]
+msgid "играч 2"
+msgstr ""
+
+#: BI5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: EL10:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: EL11:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: EL12:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[3]
+#: EL13:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[3]
+#: EL14:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: EL7:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: EL8:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: EL9:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[3]
+#: LO6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: MO10:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: MO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[3]
+#: MO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[3]
+#: MO4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: MO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[3]
+#: SE2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: SE4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: SE6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: SO4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: SO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: ST1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: ST3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: TI4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: TR1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[3]
+#: TR2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[2]
+#: TR3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[3]
+msgid "по-късно&nbsp;▸"
+msgstr ""
+
+#: BI6:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[6]/a[1]/~1
+msgid "Гласуване"
+msgstr "Voting"
+
+#: BI6:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[6]/a[1]/span.sub[2]
+msgid "два транзистора събират три бита"
+msgstr "two transistors add three bits"
+
+#: BI6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[1]
+#: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.pin[10]
+#: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.pin[14]
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[1]/b[1]
+#: LO1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: LO2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: LO4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[1]
+#: LO5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[1]
+#: LO6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[1]
+#: TR4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[1]
+msgid "А"
+msgstr ""
+
+#: BI6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[2]
+#: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.pin[12]
+#: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.pin[15]
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[2]/b[1]
+#: LO1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+#: LO2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+#: LO4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[2]
+#: LO5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[2]
+#: LO6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[2]
+#: TR4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[2]
+msgid "Б"
+msgstr ""
+
+#: BI6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[3]
+#: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.pin[13]
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[3]/b[1]
+msgid "В"
+msgstr ""
+
+#: BI6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+#: BI7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Батериите трябва да са свежи. Под 4.2&nbsp;V гласуването се обърква."
+msgstr ""
+
+#: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=11019"
+msgstr ""
+
+#: BI6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Томас Едисън</b>Уикипедия"
+msgstr ""
+
+#: BI7:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[7]/a[1]/~1
+msgid "Калкулаторът"
+msgstr "The calculator"
+
+#: BI7:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[5]/ol.toc[1]/li[7]/a[1]/span.sub[2]
+msgid "2 + 2 бита с пет транзистора"
+msgstr "2 + 2 bits with five transistors"
+
+#: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.pin[11]
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[18]/b[1]
+msgid "С"
+msgstr ""
+
+#: EL10:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: EL11:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: EL12:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: EL13:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: EL14:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: EL1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: EL2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: EL3:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: EL4:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: EL5:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: EL6:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: EL7:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: EL8:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: EL9:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>{ID}</b>"
+msgstr "Electronics&nbsp;/&nbsp;<b>EL · Electricity</b>&nbsp;/&nbsp;<b>{ID}</b>"
+
+#: EL1:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[1]/a[1]/~1
+msgid "Първа светлина"
+msgstr "First light"
+
+#: EL1:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[1]/a[1]/span.sub[2]
+msgid "батерия + крушка"
+msgstr "battery + bulb"
+
+#: EL1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: EL2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+#: EL8:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: MO10:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[8]
+#: MO3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+#: MO4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+#: MO8:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+msgid "КРУШКА"
+msgstr "BULB"
+
+#: EL10:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[5]
+#: EL11:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+#: EL12:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[5]
+#: EL1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+#: EL2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: EL3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+#: EL4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[5]
+#: EL5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[7]
+#: EL6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[5]
+#: EL7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[5]
+#: EL8:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+#: EL9:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: LO1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[5]
+#: LO2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[5]
+#: LO3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+#: MO10:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[1]
+#: MO10:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[7]
+#: MO1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: MO2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+#: MO2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[8]
+#: MO3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+#: MO4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[6]
+#: MO5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+#: MO8:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+#: SO1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+#: SO5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+#: ST2:/article.sheet.guide[3]/section.circuit[1]/div.diagram[1]/span[3]
+#: ST3:/article.sheet.guide[3]/section.circuit[1]/div.diagram[1]/span[5]
+#: TI1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[5]
+#: TI2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[6]
+msgid "БАТЕРИЯ 4.5&nbsp;V"
+msgstr "BATTERY 4.5&nbsp;V"
+
+#: EL1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Крушка с фасунга"
+msgstr "Bulb with holder"
+
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: EL1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "2 × кабелче с крокодилче"
+msgstr "2 × crocodile clip lead"
+
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: EL1:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: EL3:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: LO1:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: LO2:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: LO3:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: MO10:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: MO6:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: SO1:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: ST1:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: ST2:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: ST3:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: ST4:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+msgid "Ниво 1 — само с кабелчета, без макетна платка."
+msgstr "Level 1 — leads only, no breadboard."
+
+#: EL10:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: EL11:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: EL12:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: EL13:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: EL14:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: EL1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: EL2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: EL3:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: EL4:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: EL5:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: EL6:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: EL7:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: EL8:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: EL9:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
+msgstr "Electronics&nbsp;/&nbsp;<b>EL · Electricity</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;more"
+
+#: EL10:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: EL11:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: EL12:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: EL13:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: EL14:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: EL1:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: EL2:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: EL3:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: EL4:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: EL5:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: EL6:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: EL7:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: EL8:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: EL9:/article.sheet.back[2]/footer[1]/~0/span[1]
+msgid "Електроника · направление EL · карта {ID}"
+msgstr "Electronics · strand EL · card {ID}"
+
+#: EL10:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: EL11:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: EL12:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: EL13:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: EL14:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: EL1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: EL2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: EL3:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: EL4:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: EL5:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: EL6:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: EL7:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: EL8:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: EL9:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>EL · Електричество</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
+msgstr "Electronics&nbsp;/&nbsp;<b>EL · Electricity</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;history"
+
+#: EL10:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[10]/a[1]/~1
+msgid "Не докосвай жицата"
+msgstr "Do not touch the wire"
+
+#: EL10:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[10]/a[1]/span.sub[2]
+msgid "игра за спокойна ръка"
+msgstr "a game for a steady hand"
+
+#: EL10:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[1]
+#: EL9:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+msgid "ЗУМЕР"
+msgstr ""
+
+#: EL10:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: EL11:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+#: EL12:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: EL3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: EL4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: EL4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+#: EL5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+#: EL6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+#: EL7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+#: LO1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+#: LO2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+#: LO3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[1]
+#: MO10:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[2]
+#: MO5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: SE1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[4]
+#: SE4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[4]
+#: ST2:/article.sheet.guide[3]/section.circuit[1]/div.diagram[1]/span[2]
+#: ST3:/article.sheet.guide[3]/section.circuit[1]/div.diagram[1]/span[4]
+#: ST3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[8]
+#: TI1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+#: TI2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+msgid "СВЕТОДИОД"
+msgstr "LED"
+
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: parts:/article.sheet[1]/nav[1]/section[4]/ul.buy[1]/li[1]/~0/span[3]
+msgid "Активен зумер 3–5&nbsp;V"
+msgstr ""
+
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Светодиод и резистор 220&nbsp;Ω"
+msgstr ""
+
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[8]
+msgid "Тиксо"
+msgstr ""
+
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: LO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+msgid "7 × кабелче с крокодилче"
+msgstr ""
+
+#: EL11:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[11]/a[1]/~1
+msgid "Викторина"
+msgstr "Quiz"
+
+#: EL11:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[11]/a[1]/span.sub[2]
+msgid "табло, което знае отговорите"
+msgstr "a board that knows the answers"
+
+#: EL11:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: EL6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: SE3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[1]
+#: SO1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: SO5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+msgid "ЩИПКИ"
+msgstr ""
+
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: EL3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: SO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[8]
+#: ST2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "4 × кабелче с крокодилче"
+msgstr "4 × crocodile clip lead"
+
+#: EL11:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: EL12:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: EL7:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL6</b> Какво провежда?<br>"
+msgstr ""
+
+#: EL11:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: LO3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>LO4</b> Чипът го прави"
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+#: SO1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1876<small>Бостън</small>"
+msgstr ""
+
+#: EL12:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[12]/a[1]/~1
+msgid "Молив вместо копче"
+msgstr "A pencil for a knob"
+
+#: EL12:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[12]/a[1]/span.sub[2]
+msgid "резистор, който сам рисуваш"
+msgstr "a resistor you draw yourself"
+
+#: EL12:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: EL2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: EL3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: EL4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: EL5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: EL7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: MO10:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[6]
+#: MO1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: MO2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: MO2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[5]
+#: MO3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: MO4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[5]
+#: MO7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: MO8:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: ST3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[6]
+#: TI1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: TI2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+msgid "КЛЮЧЕ"
+msgstr "SWITCH"
+
+#: EL12:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+#: EL3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+#: EL4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+#: EL5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: EL6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: EL7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: MO5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+msgid "РЕЗИСТОР<br>220&nbsp;Ω"
+msgstr "RESISTOR<br>220&nbsp;Ω"
+
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: ST1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Ярък червен светодиод"
+msgstr ""
+
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: EL3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: LO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: LO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: LO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: ST2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Резистор 220&nbsp;Ω"
+msgstr "Resistor 220&nbsp;Ω"
+
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: EL3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Ключе"
+msgstr "Switch"
+
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: LO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[5]
+#: MO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: ST1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "5 × кабелче с крокодилче"
+msgstr ""
+
+#: EL13:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[13]/a[1]/~1
+msgid "Слънчева клетка"
+msgstr "Solar cell"
+
+#: EL13:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[13]/a[1]/span.sub[2]
+msgid "мотор без батерия"
+msgstr "a motor with no battery"
+
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: ST3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: parts:/article.sheet[1]/nav[1]/section[1]/ul.buy[1]/li[6]/~0/span[3]
+msgid "Мултиметър"
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: MO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MO1</b> Въртележката<br>"
+msgstr ""
+
+#: EL14:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[14]/a[1]/~1
+msgid "Статично електричество"
+msgstr "Static electricity"
+
+#: EL14:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[14]/a[1]/span.sub[2]
+msgid "заряд, който стои на едно място"
+msgstr "charge that stays in one place"
+
+#: EL14:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: MO9:/article.sheet[1]/section.circuit[1]/span.tag[1]
+#: ST4:/article.sheet[1]/section.circuit[1]/span.tag[1]
+msgid "КАРТИНКА"
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: EL2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: ST1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL1</b> Първа светлина<br>"
+msgstr "&nbsp; <b>EL1</b> First light<br>"
+
+#: EL2:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[2]/a[1]/~1
+msgid "Ключе и светлина"
+msgstr "Switch and light"
+
+#: EL2:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[2]/a[1]/span.sub[2]
+msgid "ключе + крушка"
+msgstr "switch + bulb"
+
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: MO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "3 × кабелче с крокодилче"
+msgstr "3 × crocodile clip lead"
+
+#: EL3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[3]/a[1]/~1
+msgid "Светлина в една посока"
+msgstr "Light one way only"
+
+#: EL3:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[3]/a[1]/span.sub[2]
+msgid "светодиод + резистор"
+msgstr "LED + resistor"
+
+#: EL3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: MO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Светодиод 5&nbsp;mm"
+msgstr "LED 5&nbsp;mm"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[1]/th[3]
+#: LO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: LO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: LO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: ST2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+msgid "Светодиод"
+msgstr "LED"
+
+#: EL4:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[4]/a[1]/~1
+msgid "Две поред"
+msgstr "Two in a row"
+
+#: EL4:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[4]/a[1]/span.sub[2]
+msgid "последователно свързване"
+msgstr "series connection"
+
+#: EL4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+#: LO1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+#: LO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Остави резистора в редицата."
+msgstr ""
+
+#: EL4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: ST2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL3</b> Светлина в една посока<br>"
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1882<small>Ню Йорк</small>"
+msgstr ""
+
+#: EL5:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[5]/a[1]/~1
+msgid "Две едно до друго"
+msgstr "Two side by side"
+
+#: EL5:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[5]/a[1]/span.sub[2]
+msgid "успоредно свързване"
+msgstr "parallel connection"
+
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "2 × резистор 220&nbsp;Ω"
+msgstr ""
+
+#: EL6:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[6]/a[1]/~1
+msgid "Какво провежда?"
+msgstr "What conducts?"
+
+#: EL6:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[6]/a[1]/span.sub[2]
+msgid "уред за изпитване"
+msgstr "a tester"
+
+#: EL6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: TI1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL5</b> Две едно до друго<br>"
+msgstr ""
+
+#: EL7:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[7]/a[1]/~1
+msgid "Затъмнителят"
+msgstr "The dimmer"
+
+#: EL7:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[7]/a[1]/span.sub[2]
+msgid "потенциометър (копчето)"
+msgstr "potentiometer (the knob)"
+
+#: EL8:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[8]/a[1]/~1
+msgid "Стълбищна лампа"
+msgstr "Staircase light"
+
+#: EL8:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[8]/a[1]/span.sub[2]
+msgid "една лампа, две ключета"
+msgstr "one lamp, two switches"
+
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: LO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+msgid "6 × кабелче с крокодилче"
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: EL9:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: MO1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: MO8:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL2</b> Ключе и светлина<br>"
+msgstr ""
+
+#: EL9:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[9]/a[1]/~1
+msgid "Телеграф с Морз"
+msgstr "Morse telegraph"
+
+#: EL9:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[2]/ol.toc[1]/li[9]/a[1]/span.sub[2]
+msgid "тайни съобщения по жица"
+msgstr "secret messages along a wire"
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[9]/b[1]
+#: LO1:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[1]/a[1]/~1
+msgid "И"
+msgstr "AND"
+
+#: ST1:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[1]/ol.toc[1]/li[1]/a[1]/~1
+msgid "Лимонова батерия"
+msgstr "Lemon battery"
+
+#: ST1:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[1]/ol.toc[1]/li[1]/a[1]/span.sub[2]
+msgid "ток от лимони, без батерия"
+msgstr "current from lemons, no battery"
+
+#: ST2:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[1]/ol.toc[1]/li[2]/a[1]/~1
+msgid "Мултиметърът"
+msgstr "The multimeter"
+
+#: ST2:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[1]/ol.toc[1]/li[2]/a[1]/span.sub[2]
+msgid "уред, който вижда тока"
+msgstr "a meter that sees the current"
+
+#: ST3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[1]/ol.toc[1]/li[3]/a[1]/~1
+msgid "Не работи! Какво сега?"
+msgstr "It does not work! Now what?"
+
+#: ST3:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[1]/ol.toc[1]/li[3]/a[1]/span.sub[2]
+msgid "пет проверки за всяка верига"
+msgstr "five checks for any circuit"
+
+#: ST4:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[1]/ol.toc[1]/li[4]/a[1]/~1
+msgid "Цветовете на резистора"
+msgstr "Resistor colours"
+
+#: ST4:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[1]/ol.toc[1]/li[4]/a[1]/span.sub[2]
+msgid "таен код от четири ивици"
+msgstr "a secret code of four bands"
+
+#: MO1:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[1]/a[1]/~1
+msgid "Въртележката"
+msgstr "The spinner"
+
+#: MO1:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[1]/a[1]/span.sub[2]
+msgid "мотор + перка"
+msgstr "motor + propeller"
+
+#: MO2:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[2]/a[1]/~1
+msgid "Напред и назад"
+msgstr "Forwards and backwards"
+
+#: MO2:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[2]/a[1]/span.sub[2]
+msgid "мотор, който сменя посоката си"
+msgstr "a motor that changes direction"
+
+#: MO3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[3]/a[1]/~1
+msgid "Електромагнитът"
+msgstr "The electromagnet"
+
+#: MO3:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[3]/a[1]/span.sub[2]
+msgid "магнит, който се изключва"
+msgstr "a magnet you can switch off"
+
+#: MO4:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[4]/a[1]/~1
+msgid "Зумерът"
+msgstr "The buzzer"
+
+#: MO4:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[4]/a[1]/span.sub[2]
+msgid "пластинка, която сама се прекъсва"
+msgstr "a strip that breaks its own circuit"
+
+#: MO5:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[5]/a[1]/~1
+msgid "Магнитното ключе"
+msgstr "The magnetic switch"
+
+#: MO5:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[5]/a[1]/span.sub[2]
+msgid "ключе без допиране"
+msgstr "a switch with no touching"
+
+#: MO6:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[6]/a[1]/~1
+msgid "Динамо"
+msgstr "Dynamo"
+
+#: MO6:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[6]/a[1]/span.sub[2]
+msgid "магнит, намотка и светлина"
+msgstr "magnet, coil and light"
+
+#: MO7:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[7]/a[1]/~1
+msgid "Моторът наобратно"
+msgstr "The motor in reverse"
+
+#: MO7:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[7]/a[1]/span.sub[2]
+msgid "един мотор прави ток за друг"
+msgstr "one motor makes current for another"
+
+#: MO8:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[8]/a[1]/~1
+msgid "Компасът и жицата"
+msgstr "The compass and the wire"
+
+#: MO8:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[8]/a[1]/span.sub[2]
+msgid "токът мести стрелката"
+msgstr "current moves the needle"
+
+#: MO9:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[9]/a[1]/~1
+msgid "Мотор, който сам навиваш"
+msgstr "A motor you wind yourself"
+
+#: MO9:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[9]/a[1]/span.sub[2]
+msgid "намотка, игли и магнит"
+msgstr "coil, needles and magnet"
+
+#: MO10:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[10]/a[1]/~1
+msgid "Реле"
+msgstr "Relay"
+
+#: MO10:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[3]/ol.toc[1]/li[10]/a[1]/span.sub[2]
+msgid "едната верига включва другата"
+msgstr "one circuit switches on the other"
+
+#: TI1:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[4]/ol.toc[1]/li[1]/a[1]/~1
+msgid "Резервоарът"
+msgstr "The tank"
+
+#: TI1:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[4]/ol.toc[1]/li[1]/a[1]/span.sub[2]
+msgid "кондензатор"
+msgstr "capacitor"
+
+#: TI2:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[4]/ol.toc[1]/li[2]/a[1]/~1
+msgid "Бавното сбогуване"
+msgstr "The slow goodbye"
+
+#: TI2:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[4]/ol.toc[1]/li[2]/a[1]/span.sub[2]
+msgid "по-голям резервоар, по-тясна тръба"
+msgstr "bigger tank, narrower pipe"
+
+#: TI3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[4]/ol.toc[1]/li[3]/a[1]/~1
+msgid "Сърцето"
+msgstr "The heart"
+
+#: TI3:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[4]/ol.toc[1]/li[3]/a[1]/span.sub[2]
+msgid "мигач с чип 555"
+msgstr "a blinker with a 555 chip"
+
+#: TI4:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[4]/ol.toc[1]/li[4]/a[1]/~1
+msgid "Бързо и бавно"
+msgstr "Fast and slow"
+
+#: TI4:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[4]/ol.toc[1]/li[4]/a[1]/span.sub[2]
+msgid "мигач с копче"
+msgstr "a blinker with a knob"
+
+#: SO1:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[5]/ol.toc[1]/li[1]/a[1]/~1
+msgid "Щрак и тон"
+msgstr "Click and tone"
+
+#: SO1:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[5]/ol.toc[1]/li[1]/a[1]/span.sub[2]
+msgid "високоговорител"
+msgstr "loudspeaker"
+
+#: SO2:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[5]/ol.toc[1]/li[2]/a[1]/~1
+msgid "Сирената"
+msgstr "The siren"
+
+#: SO2:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[5]/ol.toc[1]/li[2]/a[1]/span.sub[2]
+msgid "мигач, който се чува"
+msgstr "a blinker you can hear"
+
+#: SO3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[5]/ol.toc[1]/li[3]/a[1]/~1
+msgid "Копчето за тона"
+msgstr "The pitch knob"
+
+#: SO3:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[5]/ol.toc[1]/li[3]/a[1]/span.sub[2]
+msgid "сирена с копче"
+msgstr "a siren with a knob"
+
+#: SO4:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[5]/ol.toc[1]/li[4]/a[1]/~1
+msgid "Двугласната сирена"
+msgstr "The two-tone siren"
+
+#: SO4:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[5]/ol.toc[1]/li[4]/a[1]/span.sub[2]
+msgid "бавен чип управлява бърз"
+msgstr "a slow chip controls a fast one"
+
+#: SO5:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[1]/nav[1]/section[5]/ol.toc[1]/li[5]/a[1]/~1
+msgid "Говорител от чашка"
+msgstr "A speaker from a cup"
+
+#: SO5:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[1]/nav[1]/section[5]/ol.toc[1]/li[5]/a[1]/span.sub[2]
+msgid "намотка, магнит и пластмасова чаша"
+msgstr "coil, magnet and a plastic cup"
+
+#: TR1:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[1]/ol.toc[1]/li[1]/a[1]/~1
+msgid "Малко бутва много"
+msgstr "A little pushes a lot"
+
+#: TR1:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[1]/ol.toc[1]/li[1]/a[1]/span.sub[2]
+msgid "транзистор + мотор"
+msgstr "transistor + motor"
+
+#: TR2:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[1]/ol.toc[1]/li[2]/a[1]/~1
+msgid "Веригата, която помни"
+msgstr "The circuit that remembers"
+
+#: TR2:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[1]/ol.toc[1]/li[2]/a[1]/span.sub[2]
+msgid "два транзистора се държат един друг"
+msgstr "two transistors hold each other on"
+
+#: TR3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[1]/ol.toc[1]/li[3]/a[1]/~1
+msgid "Усилвателят"
+msgstr "The amplifier"
+
+#: TR3:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[1]/ol.toc[1]/li[3]/a[1]/span.sub[2]
+msgid "един транзистор прави тихото силно"
+msgstr "one transistor makes the quiet loud"
+
+#: TR4:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[1]/ol.toc[1]/li[4]/a[1]/~1
+msgid "Логика от транзистор"
+msgstr "Logic from a transistor"
+
+#: TR4:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[1]/ol.toc[1]/li[4]/a[1]/span.sub[2]
+msgid "НЕ-ИЛИ с един транзистор"
+msgstr "NOR with one transistor"
+
+#: RA1:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[2]/ol.toc[1]/li[1]/a[1]/~1
+msgid "Трептящ кръг"
+msgstr "Tuned circuit"
+
+#: RA1:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[2]/ol.toc[1]/li[1]/a[1]/span.sub[2]
+msgid "люлка за ток"
+msgstr "a swing for current"
+
+#: RA2:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[2]/ol.toc[1]/li[2]/a[1]/~1
+msgid "Радио без батерия"
+msgstr "Radio with no battery"
+
+#: RA2:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[2]/ol.toc[1]/li[2]/a[1]/span.sub[2]
+msgid "детекторен приемник"
+msgstr "crystal radio"
+
+#: RA3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[2]/ol.toc[1]/li[3]/a[1]/~1
+msgid "Радио с усилвател"
+msgstr "Radio with an amplifier"
+
+#: SE1:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[3]/ol.toc[1]/li[1]/a[1]/~1
+msgid "Нощната лампа"
+msgstr "The night light"
+
+#: SE1:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[3]/ol.toc[1]/li[1]/a[1]/span.sub[2]
+msgid "фоторезистор + транзистор"
+msgstr "photoresistor + transistor"
+
+#: SE2:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[3]/ol.toc[1]/li[2]/a[1]/~1
+msgid "Теремин с ръка"
+msgstr "Hand theremin"
+
+#: SE2:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[3]/ol.toc[1]/li[2]/a[1]/span.sub[2]
+msgid "сирена, която слуша сянката"
+msgstr "a siren that listens to a shadow"
+
+#: SE3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[3]/ol.toc[1]/li[3]/a[1]/~1
+msgid "Докосване и влага"
+msgstr "Touch and moisture"
+
+#: SE3:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[3]/ol.toc[1]/li[3]/a[1]/span.sub[2]
+msgid "два транзистора един след друг"
+msgstr "two transistors one after the other"
+
+#: SE4:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[3]/ol.toc[1]/li[4]/a[1]/~1
+msgid "Усещане за топло"
+msgstr "Feeling warmth"
+
+#: SE4:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[3]/ol.toc[1]/li[4]/a[1]/span.sub[2]
+msgid "термистор + транзистор"
+msgstr "thermistor + transistor"
+
+#: SE5:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[3]/ol.toc[1]/li[5]/a[1]/~1
+msgid "Три цвята правят бяло"
+msgstr "Three colours make white"
+
+#: SE5:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[3]/ol.toc[1]/li[5]/a[1]/span.sub[2]
+msgid "RGB светодиод с три копчета"
+msgstr "RGB LED with three knobs"
+
+#: SE6:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[3]/ol.toc[1]/li[6]/a[1]/~1
+msgid "Дистанционното"
+msgstr "The remote control"
+
+#: SE6:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[3]/ol.toc[1]/li[6]/a[1]/span.sub[2]
+msgid "светлина, която окото не вижда"
+msgstr "light the eye cannot see"
+
+#: LO1:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[1]/a[1]/span.sub[2]
+msgid "свети само с двете ключета"
+msgstr "lights only with both switches"
+
+#: LO2:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[2]/a[1]/~1
+msgid "ИЛИ"
+msgstr "OR"
+
+#: LO2:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[2]/a[1]/span.sub[2]
+msgid "свети с което и да е ключе"
+msgstr "lights with either switch"
+
+#: LO3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[3]/a[1]/~1
+msgid "НЕ"
+msgstr "NOT"
+
+#: LO3:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[3]/a[1]/span.sub[2]
+msgid "бутон, който гаси"
+msgstr "a button that turns it off"
+
+#: LO4:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[4]/a[1]/~1
+msgid "Чипът го прави"
+msgstr "The chip does it"
+
+#: LO4:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[4]/a[1]/span.sub[2]
+msgid "чип 4081, четири пъти „И“"
+msgstr "chip 4081, four times “AND”"
+
+#: LO5:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[5]/a[1]/~1
+msgid "Царят НЕ-И"
+msgstr "King NAND"
+
+#: LO5:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[5]/a[1]/span.sub[2]
+msgid "от един вид елемент — всички"
+msgstr "everything from one kind of gate"
+
+#: LO6:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[6]/a[1]/~1
+msgid "Различни"
+msgstr "Different"
+
+#: LO6:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[6]/a[1]/span.sub[2]
+msgid "чип 4070, изключващо ИЛИ"
+msgstr "chip 4070, exclusive OR"
+
+#: LO7:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[7]/a[1]/~1
+msgid "Клетка памет"
+msgstr "A memory cell"
+
+#: LO7:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[4]/ol.toc[1]/li[7]/a[1]/span.sub[2]
+msgid "два елемента НЕ-И помнят един бит"
+msgstr "two NAND gates remember one bit"
+
+#: MB1:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[6]/ol.toc[1]/li[1]/a[1]/~1
+msgid "Здравей, micro:bit"
+msgstr "Hello, micro:bit"
+
+#: MB1:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[6]/ol.toc[1]/li[1]/a[1]/span.sub[2]
+msgid "бутон и светодиод с код"
+msgstr "a button and an LED with code"
+
+#: MB2:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[6]/ol.toc[1]/li[2]/a[1]/~1
+msgid "То усеща"
+msgstr "It can feel"
+
+#: MB2:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[6]/ol.toc[1]/li[2]/a[1]/span.sub[2]
+msgid "датчиците вътре в micro:bit"
+msgstr "the sensors inside the micro:bit"
+
+#: MB3:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[6]/ol.toc[1]/li[3]/a[1]/~1
+msgid "Старите неща, нов шеф"
+msgstr "Old things, new boss"
+
+#: MB3:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[6]/ol.toc[1]/li[3]/a[1]/span.sub[2]
+msgid "мотор, светлина и звук под команда"
+msgstr "motor, light and sound on command"
+
+#: MB4:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[6]/ol.toc[1]/li[4]/a[1]/~1
+msgid "От блокове към Python"
+msgstr "From blocks to Python"
+
+#: MB4:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[6]/ol.toc[1]/li[4]/a[1]/span.sub[2]
+msgid "същото, но с истински текст"
+msgstr "the same, but with real text"
+
+#: MB5:/article.sheet[1]/header[1]/div.title[2]/h1[1]
+#: index:/article.sheet[2]/nav[1]/section[6]/ol.toc[1]/li[5]/a[1]/~1
+msgid "Твоят проект"
+msgstr "Your project"
+
+#: MB5:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]
+#: index:/article.sheet[2]/nav[1]/section[6]/ol.toc[1]/li[5]/a[1]/span.sub[2]
+msgid "сега ти си инженерът"
+msgstr "now you are the engineer"
+
+#: LO1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: LO2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: LO3:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: LO4:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: LO5:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: LO6:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: LO7:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>{ID}</b>"
+msgstr ""
+
+#: LO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: LO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: LO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: LO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "2 × ключе"
+msgstr ""
+
+#: LO1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: LO2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: LO3:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: LO4:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: LO5:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: LO6:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: LO7:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
+msgstr ""
+
+#: LO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[1]
+#: LO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[1]
+#: LO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[1]
+#: LO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]/span.fill[1]/~0/span[1]
+#: TR4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[1]
+msgid "А=0 Б=0"
+msgstr ""
+
+#: LO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[2]
+#: LO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[2]
+#: LO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[2]
+#: LO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]/span.fill[1]/~0/span[2]
+#: TR4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[2]
+msgid "А=1 Б=0"
+msgstr ""
+
+#: LO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[3]
+#: LO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[3]
+#: LO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[3]
+#: LO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]/span.fill[1]/~0/span[3]
+#: TR4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[3]
+msgid "А=0 Б=1"
+msgstr ""
+
+#: LO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[4]
+#: LO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[4]
+#: LO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[4]
+#: LO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]/span.fill[1]/~0/span[4]
+#: TR4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[4]
+msgid "А=1 Б=1"
+msgstr ""
+
+#: LO1:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: LO2:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: LO3:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: LO4:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: LO5:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: LO6:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: LO7:/article.sheet.back[2]/footer[1]/~0/span[1]
+msgid "Електроника · направление LO · карта {ID}"
+msgstr ""
+
+#: LO1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: LO2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: LO3:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: LO4:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: LO5:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: LO6:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: LO7:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>LO · Логика</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
+msgstr ""
+
+#: LO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+#: LO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Запиши:"
+msgstr ""
+
+#: LO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: LO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "2 × резистор 10&nbsp;kΩ"
+msgstr ""
+
+#: LO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: LO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Резистор 1&nbsp;kΩ"
+msgstr ""
+
+#: LO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: LO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+msgid "Ярък светодиод (червен)"
+msgstr ""
+
+#: LO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+#: LO6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Свържи всички свободни входове на чипа (5, 6, 8, 9, 12, 13) с „−“. Иначе той се държи странно."
+msgstr ""
+
+#: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Чип 4011 (CD4011BE)"
+msgstr ""
+
+#: LO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+#: LO7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Свържи 14 на „+“, 7 на „−“, а входовете 8, 9, 12 и 13 на „−“."
+msgstr ""
+
+#: LO6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+#: MB4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Опитай"
+msgstr ""
+
+#: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+msgid "2 × бутон"
+msgstr ""
+
+#: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "2 × резистор 1&nbsp;kΩ"
+msgstr ""
+
+#: MB1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: MB2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: MB3:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: MB4:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: MB5:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>{ID}</b>"
+msgstr ""
+
+#: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/div.bar.black[1]
+#: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/div.bar.black[1]
+#: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/div.bar.black[1]
+#: MB4:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/div.bar.black[1]
+#: MB5:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/div.bar.black[1]
+msgid "14+<small>с код</small>"
+msgstr ""
+
+#: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[1]
+#: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[1]
+#: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[1]
+#: MB4:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[1]
+msgid "micro:bit, кабел USB или батерии"
+msgstr ""
+
+#: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[2]
+#: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Светодиод (червен)"
+msgstr ""
+
+#: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[3]
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Резистор 470&nbsp;Ω"
+msgstr ""
+
+#: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[6]
+#: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Компютър с MakeCode"
+msgstr ""
+
+#: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.tier1[2]
+#: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.tier1[2]
+#: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.tier1[2]
+#: MB4:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.tier1[2]
+msgid "Ниво 3 — micro:bit и кабелчета."
+msgstr ""
+
+#: MB1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: MB2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: MB3:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: MB4:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: MB5:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
+msgstr ""
+
+#: MB1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+#: MB3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+#: MB4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: MB5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "На крачетата на micro:bit — само 3&nbsp;V. Никога не закачай кутийката 4.5&nbsp;V на краче 0, 1, 2 или 3V."
+msgstr ""
+
+#: MB1:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: MB2:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: MB3:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: MB4:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: MB5:/article.sheet.back[2]/footer[1]/~0/span[1]
+msgid "Електроника · направление MB · карта {ID}"
+msgstr ""
+
+#: MB1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: MB2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: MB3:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: MB4:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: MB5:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
+msgstr ""
+
+#: MB3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[3]
+#: RA1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[5]
+#: SE2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[6]
+#: SO2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[6]
+#: SO3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[6]
+#: SO4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[4]
+msgid "ПИЕЗО"
+msgstr ""
+
+#: MB3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[4]
+#: SE2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[2]
+msgid "ФОТО"
+msgstr ""
+
+#: MB3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[7]
+#: MO1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+#: MO2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+#: MO2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[6]
+#: MO7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: TR1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[3]
+msgid "МОТОР"
+msgstr ""
+
+#: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[5]
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Пасивно пиезо"
+msgstr ""
+
+#: MO10:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: MO1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: MO2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: MO3:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: MO4:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: MO5:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: MO6:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: MO7:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: MO8:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: MO9:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>{ID}</b>"
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: MO1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: MO2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: MO3:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: MO4:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: MO5:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: MO6:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: MO7:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: MO8:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: MO9:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
+msgstr ""
+
+#: MO1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+#: MO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Пръстите, косата и очите — далече от перката."
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: MO1:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: MO2:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: MO3:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: MO4:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: MO5:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: MO6:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: MO7:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: MO8:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: MO9:/article.sheet.back[2]/footer[1]/~0/span[1]
+msgid "Електроника · направление MO · карта {ID}"
+msgstr ""
+
+#: MO10:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: MO1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: MO2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: MO3:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: MO4:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: MO5:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: MO6:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: MO7:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: MO8:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: MO9:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>MO · Движение и магнетизъм</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+#: MO7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+#: MO8:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Включвай за по няколко секунди."
+msgstr ""
+
+#: MO10:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: MO6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MO3</b> Електромагнитът&nbsp;· <b>MO5</b><br>"
+msgstr ""
+
+#: MO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Мотор с мека перка"
+msgstr ""
+
+#: MO2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: MO4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: MO5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MO3</b> Електромагнитът<br>"
+msgstr ""
+
+#: MO3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[3]
+#: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[4]
+#: RA2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[2]
+msgid "НАМОТКА"
+msgstr ""
+
+#: MO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Крушка с фасунга (около 0.3&nbsp;A)"
+msgstr ""
+
+#: MO3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+#: MO8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1820<small>Париж</small>"
+msgstr ""
+
+#: MO4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[3]
+#: MO9:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[5]
+msgid "МАГНИТ"
+msgstr ""
+
+#: MO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: SO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Резистор 100&nbsp;Ω"
+msgstr ""
+
+#: MO8:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: parts:/article.sheet[1]/nav[1]/section[3]/ul.buy[1]/li[8]/~0/span[3]
+msgid "Компас"
+msgstr ""
+
+#: MO9:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: SO5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Не слагай магнити в устата! Глътнати магнити са много опасни — веднага на 112."
+msgstr ""
+
+#: MO9:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: TR1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MO1</b> Въртележката&nbsp;· <b>MO3</b> Електромагнитът<br>"
+msgstr ""
+
+#: RA1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: RA2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: RA3:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>RA · Радио</b>&nbsp;/&nbsp;<b>{ID}</b>"
+msgstr ""
+
+#: RA1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: RA2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: RA3:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>RA · Радио</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
+msgstr ""
+
+#: RA1:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: RA2:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: RA3:/article.sheet.back[2]/footer[1]/~0/span[1]
+msgid "Електроника · направление RA · карта {ID}"
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: RA2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: RA3:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>RA · Радио</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[1]
+#: RA3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[1]
+msgid "АНТЕНА"
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[4]
+#: TR1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[4]
+msgid "ДИОД"
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[6]
+#: TR3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[7]
+msgid "СЛУШАЛКА"
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[7]
+#: RA3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[8]
+msgid "ЗЕМЯ"
+msgstr ""
+
+#: RA2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+#: RA3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "<b>Никога при буря!</b> Свали антената, ако чуеш гръмотевици."
+msgstr ""
+
+#: RA2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+#: RA3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Антената стои далече от електрически жици и никога не минава над тях. Опъва я възрастен."
+msgstr ""
+
+#: RA2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: RA3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Земята е метален кол във влажна пръст. Никога контакт, нито газова тръба."
+msgstr ""
+
+#: SE1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: SE2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: SE3:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: SE4:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: SE5:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: SE6:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>{ID}</b>"
+msgstr ""
+
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Транзистор BC547 (NPN)"
+msgstr ""
+
+#: SE1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: SE2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: SE3:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: SE4:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: SE5:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: SE6:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
+msgstr ""
+
+#: SE1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+#: SE3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: SE4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+#: TR1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: TR2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+#: TR3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: TR4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Провери крачетата на транзистора в листа му (E, B, C). При различните видове са подредени различно."
+msgstr ""
+
+#: SE1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+#: SE2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: SE4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: SE6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+#: TR2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: TR4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Първо свържи всичко, после батерията. Ако нещо се нагрява, изключи веднага."
+msgstr ""
+
+#: SE1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: TR2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+#: TR3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TR1</b> Малко бутва много<br>"
+msgstr ""
+
+#: SE1:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: SE2:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: SE3:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: SE4:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: SE5:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: SE6:/article.sheet.back[2]/footer[1]/~0/span[1]
+msgid "Електроника · направление SE · карта {ID}"
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: SE2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: SE3:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: SE4:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: SE5:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: SE6:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
+msgstr ""
+
+#: SE2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: SO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Сирената от SO2"
+msgstr ""
+
+#: SE2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: SO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: SO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+#: TI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Жички"
+msgstr ""
+
+#: SE2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+#: SO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Не дръж пиезото до ухото си."
+msgstr ""
+
+#: SE3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[4]
+#: SE6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[2]
+#: TI3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[6]
+#: TI4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[6]
+msgid "СВЕТО-<br>ДИОД"
+msgstr ""
+
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "2 × Транзистор BC547 (NPN)"
+msgstr ""
+
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[5]/~0/span[3]
+msgid "Термистор NTC 10&nbsp;kΩ"
+msgstr ""
+
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[6]/~0/span[3]
+msgid "Потенциометър 10&nbsp;kΩ"
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[6]/~0/span[3]
+msgid "RGB светодиод, общ катод, матов"
+msgstr ""
+
+#: SO1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: SO2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: SO3:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: SO4:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: SO5:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>SO · Звук</b>&nbsp;/&nbsp;<b>{ID}</b>"
+msgstr ""
+
+#: SO1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+#: SO5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+msgid "РЕЗИСТОР<br>100&nbsp;Ω"
+msgstr ""
+
+#: SO1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: SO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+#: parts:/article.sheet[1]/nav[1]/section[5]/ul.buy[1]/li[5]/~0/span[3]
+msgid "Метална пила"
+msgstr ""
+
+#: SO1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: SO2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: SO3:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: SO4:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: SO5:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>SO · Звук</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
+msgstr ""
+
+#: SO1:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: SO2:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: SO3:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: SO4:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: SO5:/article.sheet.back[2]/footer[1]/~0/span[1]
+msgid "Електроника · направление SO · карта {ID}"
+msgstr ""
+
+#: SO1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: SO2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: SO3:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: SO4:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: SO5:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>SO · Звук</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
+msgstr ""
+
+#: SO2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: TI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Мигачът от TI3"
+msgstr ""
+
+#: SO2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: SO4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+#: TI3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+#: TI4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Първо свържи всичко, после батерията. Обърнат чип се нагрява — изключи веднага."
+msgstr ""
+
+#: SO3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[7]
+#: TI4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[7]
+msgid "КОПЧЕ<br>100&nbsp;kΩ"
+msgstr ""
+
+#: SO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: TI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+#: parts:/article.sheet[2]/nav[1]/section[1]/ul.buy[1]/li[6]/~0/span[3]
+msgid "Потенциометър 100&nbsp;kΩ"
+msgstr ""
+
+#: SO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: TI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Още един резистор 10&nbsp;kΩ"
+msgstr ""
+
+#: ST1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: ST2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: ST3:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: ST4:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>{ID}</b>"
+msgstr ""
+
+#: ST1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: ST2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: ST3:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: ST4:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
+msgstr ""
+
+#: ST1:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: ST2:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: ST3:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: ST4:/article.sheet.back[2]/footer[1]/~0/span[1]
+msgid "Електроника · направление ST · карта {ID}"
+msgstr ""
+
+#: ST1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: ST2:/article.sheet.story[4]/header[1]/div.title[2]/div.crumb[1]
+#: ST3:/article.sheet.story[5]/header[1]/div.title[2]/div.crumb[1]
+#: ST4:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
+msgstr ""
+
+#: ST2:/article.sheet.guide[3]/header[1]/div.title[2]/div.crumb[1]
+#: ST3:/article.sheet.guide[3]/header[1]/div.title[2]/div.crumb[1]
+#: ST3:/article.sheet.guide[4]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>ST · Първи стъпки</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;гид"
+msgstr ""
+
+#: ST2:/article.sheet.guide[3]/footer[1]/~0/span[1]
+#: ST3:/article.sheet.guide[3]/footer[1]/~0/span[1]
+#: ST3:/article.sheet.guide[4]/footer[1]/~0/span[1]
+msgid "Електроника · карта {ID} · гид"
+msgstr ""
+
+#: TI1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: TI2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: TI3:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: TI4:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>TI · Време и заряд</b>&nbsp;/&nbsp;<b>{ID}</b>"
+msgstr ""
+
+#: TI1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+#: TI2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+msgid "РЕЗИСТОР<br>1&nbsp;kΩ"
+msgstr ""
+
+#: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[7]/~0/span[3]
+msgid "Кондензатор 1000&nbsp;µF, 10&nbsp;V или повече"
+msgstr ""
+
+#: TI1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: TI2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: TI3:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: TI4:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>TI · Време и заряд</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
+msgstr ""
+
+#: TI1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+#: TI2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Кондензаторът има посока. Дългото краче е „+“. Обърнат, той може да се повреди и да се пръсне."
+msgstr ""
+
+#: TI1:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: TI2:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: TI3:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: TI4:/article.sheet.back[2]/footer[1]/~0/span[1]
+msgid "Електроника · направление TI · карта {ID}"
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: TI2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: TI3:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: TI4:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>TI · Време и заряд</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
+msgstr ""
+
+#: TR1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: TR2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: TR3:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+#: TR4:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>TR · Транзистор</b>&nbsp;/&nbsp;<b>{ID}</b>"
+msgstr ""
+
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[2]/~0/span[3]
+msgid "Транзистор TIP120"
+msgstr ""
+
+#: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+#: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[3]/~0/span[3]
+msgid "Диод 1N4001"
+msgstr ""
+
+#: TR1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: TR2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: TR3:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+#: TR4:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>TR · Транзистор</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
+msgstr ""
+
+#: TR1:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: TR2:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: TR3:/article.sheet.back[2]/footer[1]/~0/span[1]
+#: TR4:/article.sheet.back[2]/footer[1]/~0/span[1]
+msgid "Електроника · направление TR · карта {ID}"
+msgstr ""
+
+#: TR1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: TR2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: TR3:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+#: TR4:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
+msgid "Електроника&nbsp;/&nbsp;<b>TR · Транзистор</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
+msgstr ""
+
+#: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+#: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Транзистор BC547B (NPN)"
+msgstr ""

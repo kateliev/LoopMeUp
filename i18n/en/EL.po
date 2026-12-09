@@ -1,0 +1,2531 @@
+# LoopMeUp, strand EL. Language: en. Source: Bulgarian (bg).
+# Written by tool/i18n.py update. Edit the msgstr lines; keep the HTML tags of msgid.
+# Copyright 2026 Vassil Kateliev. CC BY-NC-SA 4.0.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+#: EL1:/title[1]
+msgid "{ID} · Първа светлина"
+msgstr "{ID} · First light"
+
+#: EL1:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Токът е като вода в тръба: излиза от „+“, минава през крушката и се връща в „−“."
+msgstr "Current is like water in a pipe: it leaves “+”, goes through the bulb and comes back to “−”."
+
+#: EL1:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Той тече само когато пътят е затворена примка. Прекъснеш ли примката някъде, водата спира навсякъде и крушката угасва."
+msgstr "It flows only when the path is a closed loop. Break the loop anywhere and the water stops everywhere, and the bulb goes out."
+
+#: EL1:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Проследи схемата с пръст: тръгни от „+“ и виж дали ще се върнеш в „−“."
+msgstr "Follow the circuit with your finger: start at “+” and see if you come back to “−”."
+
+#: EL1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Три батерии по 1.5&nbsp;V една след друга дават:"
+msgstr "Three batteries of 1.5&nbsp;V, one after the other, give:"
+
+#: EL1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "На цокъла на крушката пише за какво е направена, например 4.5&nbsp;V&nbsp;/&nbsp;0.3&nbsp;A. Тогава:"
+msgstr "The base of the bulb says what it is made for, for example 4.5&nbsp;V&nbsp;/&nbsp;0.3&nbsp;A. Then:"
+
+#: EL1:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "R е съпротивлението на крушката, докато свети. P е нейната мощност."
+msgstr "R is the resistance of the bulb while it is lit. P is its power."
+
+#: EL1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Закачи едно кабелче от „+“ към крушката."
+msgstr "Clip one lead from “+” to the bulb."
+
+#: EL1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Преди да закачиш второто — предположи: ще светне ли вече? Защо?"
+msgstr "Before you clip the second one, guess: will it light already? Why?"
+
+#: EL1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Закачи второто кабелче от крушката обратно към „−“. Светва!"
+msgstr "Clip the second lead from the bulb back to “−”. It lights!"
+
+#: EL1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Разкачи единия край. Какво става? Закачи го пак на друго място на същото краче — пак ли свети?"
+msgstr "Unclip one end. What happens? Clip it again at another place on the same leg. Does it still light?"
+
+#: EL1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Не свързвай „+“ право към „−“ без нищо между тях — това е късо съединение и кабелчетата се нагряват."
+msgstr "Do not connect “+” straight to “−” with nothing between them. That is a short circuit, and the leads get hot."
+
+#: EL1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Добави трето кабелче някъде в примката. Има ли значение колко жички има, или важи само примката да е затворена?"
+msgstr "Add a third lead somewhere in the loop. Does it matter how many wires there are, or only that the loop is closed?"
+
+#: EL1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Размени двете кабелчета при батерията. Крушката свети ли и наобратно?"
+msgstr "Swap the two leads at the battery. Does the bulb light the other way round too?"
+
+#: EL1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL2</b> Ключе и светлина"
+msgstr "&nbsp; <b>EL2</b> Switch and light"
+
+#: EL1:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>верига</b> — пътят на тока; свети само затворена<br>\n      <b>ток</b> — „водата“, която обикаля (I)<br>\n      <b>напрежение</b> — напорът на батерията (U)<br>\n      <b>късо съединение</b> — „+“ право към „−“"
+msgstr "<b>circuit</b> — the path of the current; it works only when closed<br>\n      <b>current</b> — the “water” that goes round (I)<br>\n      <b>voltage</b> — the push of the battery (U)<br>\n      <b>short circuit</b> — “+” straight to “−”"
+
+#: EL1:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Кой измисли крушката?"
+msgstr "Who invented the light bulb?"
+
+#: EL1:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "Едисън, Суон и много други"
+msgstr "Edison, Swan and many others"
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1802<small>Лондон</small>"
+msgstr "1802<small>London</small>"
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Дейви нажежава платина с ток."
+msgstr "Davy makes platinum glow with current."
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1879<small>Нюкасъл</small>"
+msgstr "1879<small>Newcastle</small>"
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Суон показва лампата си пред публика."
+msgstr "Swan shows his lamp to an audience."
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1879<small>Менло Парк, САЩ</small>"
+msgstr "1879<small>Menlo Park, USA</small>"
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Крушката на Едисън свети 13 часа и половина."
+msgstr "Edison’s bulb burns for thirteen and a half hours."
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1881<small>Лондон</small>"
+msgstr "1881<small>London</small>"
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Театър „Савой“ е осветен изцяло с крушките на Суон."
+msgstr "The Savoy Theatre is lit entirely by Swan’s bulbs."
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[5]
+msgid "1904<small>Будапеща</small>"
+msgstr "1904<small>Budapest</small>"
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[5]
+msgid "Юст и Ханаман патентоват волфрамова жичка."
+msgstr "Just and Hanaman patent the tungsten filament."
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=116376"
+msgstr "https://en.wikipedia.org/wiki/Incandescent_light_bulb"
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Лампа с нажежаема жичка</b>Уикипедия"
+msgstr "<b>Incandescent light bulb</b>Wikipedia"
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Ако попиташ кой е изобретил крушката, ще чуеш „Едисън“. Истината е по-интересна: той не беше първият, но направи така, че да светне цял град."
+msgstr "Ask who invented the light bulb and you will hear “Edison”. The truth is more interesting: he was not the first, but he made a whole city light up."
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Че нажежена жица свети, се знаеше от началото на XIX век. Хъмфри Дейви го показа в Лондон още през 1802 г. Проблемът беше друг: жицата изгаряше бързо. Десетки изобретатели опитаха с платина, с въглен, със стъклени балони без въздух. Няма ли кислород, нищо не може да гори. Но помпите от онова време оставяха твърде много въздух вътре."
+msgstr "That a hot wire glows was known from the start of the 19th century. Humphry Davy showed it in London as early as 1802. The problem was something else: the wire burnt out quickly. Dozens of inventors tried platinum, carbon, glass bulbs with no air inside. With no oxygen, nothing can burn. But the pumps of the time left too much air inside."
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "В Нюкасъл химикът Джоузеф Суон работеше по крушката от 1850 г. Когато се появиха по-добри вакуумни помпи, той се върна към нея и на 3 февруари 1879 г. показа светеща лампа пред над 700 души."
+msgstr "In Newcastle the chemist Joseph Swan had worked on the bulb since 1850. When better vacuum pumps came, he went back to it, and on 3 February 1879 he showed a lamp that glowed to more than 700 people."
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "В Менло Парк, край Ню Йорк, Томас Едисън беше събрал нещо ново: лаборатория, в която механици, стъклар и математик работеха заедно. На 22 октомври 1879 г. тяхна крушка с овъглен памучен конец издържа 13 часа и половина. После изпробваха хиляди растителни влакна. Бамбук от Япония светеше над 1200 часа."
+msgstr "At Menlo Park, near New York, Thomas Edison had put together something new: a laboratory where mechanics, a glassblower and a mathematician worked together. On 22 October 1879 their bulb with a carbonised cotton thread lasted thirteen and a half hours. Then they tried thousands of plant fibres. Bamboo from Japan glowed for more than 1200 hours."
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Едисън и Суон можеха да се съдят с години. Вместо това през 1883 г. основаха обща фирма в Англия. Голямата заслуга на Едисън не е самата жичка. Екипът му направи и всичко останало: генератор, кабели, ключове, фасунги, електромери. Крушка без електроцентрала е просто стъклена топка."
+msgstr "Edison and Swan could have fought in court for years. Instead, in 1883 they started a company together in England. Edison’s great achievement is not the filament itself. His team also made everything else: generators, cables, switches, holders, electricity meters. A bulb without a power station is just a glass ball."
+
+#: EL1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Бамбукът отдавна го няма. Жичката в твоята крушка е от волфрам, металът с най-високата точка на топене: 3422&nbsp;°C. Патентът за волфрамова жичка е от 1904 г., на Шандор Юст и Франьо Ханаман, а лампите тръгнаха от Будапеща."
+msgstr "The bamboo is long gone. The filament in your bulb is tungsten, the metal with the highest melting point: 3422&nbsp;°C. The patent for the tungsten filament is from 1904, by Sándor Just and Franjo Hanaman, and the lamps started out from Budapest."
+
+#: EL10:/title[1]
+msgid "{ID} · Не докосвай жицата"
+msgstr ""
+
+#: EL10:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+msgid "ХАЛКА<br>И ЖИЦА"
+msgstr ""
+
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Халката и кривата жица са двете половини на едно ключе."
+msgstr ""
+
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Докоснат ли се, мостът се спуска. Зумерът писка и светодиодът светва."
+msgstr ""
+
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Целта е да минеш от единия край до другия, без мостът да се спусне."
+msgstr ""
+
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Двата клона са успоредни (EL5). Всеки получава 4.5&nbsp;V, а токовете се събират:"
+msgstr ""
+
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
+msgid "зумер: например 30 mA"
+msgstr ""
+
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
+msgid "общо: 11 + 30 = 41 mA"
+msgstr ""
+
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Докато не докосваш, токът е 0. Затова играта не хаби батериите."
+msgstr ""
+
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "1&nbsp;m твърда гола жица (1.5–2&nbsp;mm)"
+msgstr ""
+
+#: EL10:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Дъсчица или кутия от обувки"
+msgstr ""
+
+#: EL10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Огъни две трети от жицата като змия с планини и долини. От останалата направи халка около 3&nbsp;cm с дръжка."
+msgstr ""
+
+#: EL10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Нанижи халката на змията. После закрепи двата края на змията за кутията."
+msgstr ""
+
+#: EL10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Увий тиксо около двата края. Там халката почива, без да писка."
+msgstr ""
+
+#: EL10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Свържи както е на схемата: едното кабелче е на халката, другото е на змията. Дръжката увий с тиксо."
+msgstr ""
+
+#: EL10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]/span[1]
+msgid "Играйте по три пъти. Брой всяко писукане:"
+msgstr ""
+
+#: EL10:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]/span[1]/span.fill[1]/~0/span[3]
+msgid "играч 3"
+msgstr ""
+
+#: EL10:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Краищата на жицата са остри. Завий ги и ги увий с тиксо. Пази очите."
+msgstr ""
+
+#: EL10:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Само с нашата батерия."
+msgstr ""
+
+#: EL10:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Провери, че „+“ и „−“ на зумера и светодиода са правилно."
+msgstr ""
+
+#: EL10:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Направи халката по-малка. Колко по-трудно е?"
+msgstr ""
+
+#: EL10:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Махни зумера и играйте тихо, само със светлината."
+msgstr ""
+
+#: EL10:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Добави паметта от TR2: едно докосване и лампичката остава да свети."
+msgstr ""
+
+#: EL10:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL5</b> Две едно до друго&nbsp;· <b>EL9</b><br>"
+msgstr ""
+
+#: EL10:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TR2</b> Веригата, която помни&nbsp;· <b>BI5</b> Игра на рефлекси"
+msgstr ""
+
+#: EL10:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>успоредно</b> — два пътя един до друг<br>\n      <b>контакт</b> — място, където два метала се допират"
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Петстотин долара"
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "студентът, който продаде играта си"
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1964<small>Илинойс, САЩ</small>"
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Спинело продава правата за 500 долара."
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1965<small>САЩ</small>"
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Излиза „Операция“."
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "2014<small>САЩ</small>"
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Фенове плащат лечението на изобретателя."
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Запомни"
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Имаш ли добра идея, запиши я с дата и попитай възрастен, преди да я продадеш."
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://en.wikipedia.org/?curid=802231"
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Operation (game)</b>Уикипедия, на английски"
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Джон Спинело получи петстотин долара за играта, която измисли като студент. На други тя донесе милиони."
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "В началото на 60-те години Спинело учеше индустриален дизайн в Университета на Илинойс. Той взе метална кутия, направи в нея отвори и улеи и я свърза с батерия и звънец. Играчът държи метална пръчка и я вкарва в отворите. Допре ли ръба, веригата се затваря и звънецът изревава."
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Това е твоята карта, само с друга форма. Кутията е кривата жица, а пръчката е халката."
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Спинело показа кутията на Марвин Глас, прочут създател на играчки от Чикаго. Глас опита, стресна се от звука и веднага поиска играта. Даде 500 долара и обеща работа след дипломирането. Работа така и не последва."
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "По-късно кутията се превърна в пациент на операционна маса. Метална пинсета, дупки с пластмасови костички, а при допир зумер и червен нос, който светва. През 1965 г. компанията „Милтън Брадли“ пусна играта с името „Операция“ и тя се продава и до днес."
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "През 2014 г. на Спинело му трябваше скъпа зъбна операция, а парите не стигаха. Фенове на играта събраха сумата в интернет. Той не се оплакваше от старата сделка. Казваше, че предпочита да мисли колко хора е зарадвал."
+msgstr ""
+
+#: EL10:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[7]
+msgid "Играта с халка и крива жица също е стара, но няма известен автор. От десетилетия я има по панаири и училищни празници. Всеки я прави по свой начин, от тел, батерия и звънец. Сега и ти."
+msgstr ""
+
+#: EL11:/title[1]
+msgid "{ID} · Викторина"
+msgstr ""
+
+#: EL11:/article.sheet[1]/section.circuit[1]/div.netlist[3]
+msgid "BAT.+ → R(220Ω) → LED → PROBE1 … въпрос → скрита жица → отговор … PROBE2 → BAT.−"
+msgstr ""
+
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Отгоре е уредът от EL6. Отдолу е таблото. Пунктирът са жиците, скрити отзад."
+msgstr ""
+
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Всеки въпрос има тайна жица до своя отговор."
+msgstr ""
+
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Допреш ли правилната двойка, жицата затваря моста и светва. Грешната двойка няма път."
+msgstr ""
+
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "При 3 въпроса и 3 отговора можеш да свържеш жиците по:"
+msgstr ""
+
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
+msgid "3 × 2 × 1 = 6 начина"
+msgstr ""
+
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "При 6 въпроса:"
+msgstr ""
+
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Колко е шансът да познаеш един въпрос наслуки?"
+msgstr ""
+
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Картон"
+msgstr ""
+
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "12 метални сплит-щифта или кламера"
+msgstr ""
+
+#: EL11:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "6 изолирани жички"
+msgstr ""
+
+#: EL11:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Напиши 6 въпроса отляво и 6 отговора отдясно, но разбъркани."
+msgstr ""
+
+#: EL11:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "До всеки въпрос и отговор забоди по един щифт през картона."
+msgstr ""
+
+#: EL11:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Отзад свържи всеки въпрос с верния отговор с изолирана жичка. Голи са само краищата ѝ."
+msgstr ""
+
+#: EL11:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Допри двете щипки една до друга. Светва ли? Сега провери всички двойки."
+msgstr ""
+
+#: EL11:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
+msgid "Дай таблото на някого. Едната щипка е на въпроса, другата на отговора."
+msgstr ""
+
+#: EL11:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Жиците отзад се кръстосват. Трябва да са изолирани, иначе таблото ще лъже."
+msgstr ""
+
+#: EL11:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Не махай резистора."
+msgstr ""
+
+#: EL11:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Щифтовете са остри отзад. Залепи втори картон."
+msgstr ""
+
+#: EL11:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Добави активен зумер успоредно на резистора и светодиода. Верният отговор писука."
+msgstr ""
+
+#: EL11:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Как ще направиш въпрос с два верни отговора?"
+msgstr ""
+
+#: EL11:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Направи таблото със сменяеми листове. Защо играчът скоро ще запомни местата?"
+msgstr ""
+
+#: EL11:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>изолация</b> — пластмасата около жицата, която спира тока<br>\n      <b>щифт</b> — метално карфиче с две крачета"
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Гласът на таблото"
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "когато хора съединяваха жиците"
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Бел патентова телефона."
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1878<small>Ню Хейвън</small>"
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Първата търговска централа, с 21 абонати."
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1878<small>Бостън</small>"
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Ема Нът става първата телефонистка."
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1892<small>Ла Порт, САЩ</small>"
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Първата автоматична централа."
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Откъде са 4950?"
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Всеки от 100 абонати има жица до 99 други: 100 × 99. Всяка жица е броена два пъти, затова делим на 2."
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=57591"
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Телефонна централа</b>Уикипедия"
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Преди телефонът да се научи да избира сам, от другата страна на жицата седеше човек и питаше: „Номерът, моля?“"
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Първите телефони се свързваха направо един с друг. Искаш ли да говориш с десет души, трябват ти десет жици. За сто абонати, всеки с всеки, са нужни 4950. Решението е таблото: всички жици отиват на едно място, а там някой съединява двете, които трябват."
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "На 28 януари 1878 г. Джордж Кой отвори в Ню Хейвън, САЩ, първата търговска телефонна централа. Имаше 21 абонати. Според разказите таблото било сглобено от каретни болтове и тел от дамски турнюри."
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Отначало операторите бяха момчета. Много от тях бяха груби с клиентите и си правеха шеги. На 1 септември 1878 г. в Бостън назначиха първата жена, Ема Нът. Няколко часа след нея започна и сестра ѝ Стела. Скоро професията стана почти изцяло женска. Плащаха на Ема 10 долара на месец за 54 часа седмично."
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Началото на края на таблото сложи погребален агент. Алмън Строуджър, така поне разказват, подозирал, че телефонистката, съпруга на негов конкурент, прехвърля клиентите му към мъжа си. Той реши да премахне посредника и през 1891 г. патентова автоматична централа: електромагнити местят контакт стъпка по стъпка според номера. Първата заработи в Ла Порт, Индиана, през 1892 г., с около 75 абонати."
+msgstr ""
+
+#: EL11:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Твоята викторина е малко табло. Въпросите и отговорите са абонатите, а жиците отзад знаят кой с кого трябва да говори."
+msgstr ""
+
+#: EL12:/title[1]
+msgid "{ID} · Молив вместо копче"
+msgstr ""
+
+#: EL12:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[4]
+msgid "ЧЕРТА<br>С МОЛИВ"
+msgstr ""
+
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Графитът в молива пропуска ток, но трудно. Чертата ти е тясна тръба върху хартия."
+msgstr ""
+
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Дълга черта значи дълга тясна тръба и слаба светлина. Къса черта значи ярка светлина."
+msgstr ""
+
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Плъзгаш щипката и правиш това, което прави копчето в EL7."
+msgstr ""
+
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Съпротивлението расте с дължината и намалява с ширината:"
+msgstr ""
+
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
+msgid "R ~ дължина / ширина"
+msgstr ""
+
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Ако 1&nbsp;cm от твоята черта е 2&nbsp;kΩ:"
+msgstr ""
+
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Измери твоята черта с мултиметър. При всеки молив числото е различно."
+msgstr ""
+
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Мек молив (6B или по-мек)"
+msgstr ""
+
+#: EL12:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Лист хартия"
+msgstr ""
+
+#: EL12:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Начертай лента, дълга 10&nbsp;cm и широка 1&nbsp;cm. Мини я много пъти и натискай силно. Трябва да лъщи."
+msgstr ""
+
+#: EL12:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Закачи едната щипка за края на лентата. Металът трябва да опира в графита."
+msgstr ""
+
+#: EL12:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Предположи: къде ще свети най-ярко? Затвори ключето и плъзгай другата щипка по лентата."
+msgstr ""
+
+#: EL12:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Много слабо? Мини лентата още веднъж и загаси лампата в стаята."
+msgstr ""
+
+#: EL12:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Остави резистора 220&nbsp;Ω. Когато щипките се доближат или допрат, само той пази светодиода."
+msgstr ""
+
+#: EL12:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Графитът цапа. Измий си ръцете."
+msgstr ""
+
+#: EL12:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Начертай тънка и дебела лента с една и съща дължина. Коя свети по-ярко?"
+msgstr ""
+
+#: EL12:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Изтрий с гума малко парче в средата. Какво стана? Поправи го с молива."
+msgstr ""
+
+#: EL12:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Подостри молив от двете страни и закачи щипките за графита. Колко свети?"
+msgstr ""
+
+#: EL12:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL7</b> Затъмнителят<br>"
+msgstr ""
+
+#: EL12:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; чертата може да свири в <b>SO3</b>"
+msgstr ""
+
+#: EL12:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>графит</b> — черният материал в молива, вид въглерод<br>\n      <b>6B</b> — много мек молив с много графит"
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "От овцете до Нобел"
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "какво още има в молива"
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1565<small>Бороудейл, Англия</small>"
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Намерен е чист графит."
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1795<small>Париж</small>"
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Конте смесва графит с глина."
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "2004<small>Манчестър</small>"
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Тиксо отделя един слой атоми."
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "2010<small>Стокхолм</small>"
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Нобелова награда за графена."
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Две награди"
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Гейм има и „Иг Нобел“, наградата за смешна наука. Получи я през 2000 г., задето накара жаба да лети с магнит."
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=127033"
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Графен</b>Уикипедия"
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Графитът от молива ти е белязал овце, помагал е да се леят гюллета и е спечелил Нобелова награда с помощта на тиксо."
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Около 1565 г. в Бороудейл, Северна Англия, беше намерено голямо находище на чист, твърд графит. Разказват, че първи го използвали овчарите, за да бележат стадата си. Хората го мислеха за вид олово. Затова на английски графитът в молива още се нарича <i>lead</i>, олово, макар че олово в него няма."
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Скоро графитът стана важен за армията. С него мажеха калъпите за гюллета, за да излизат по-гладки. Мината се пазеше от въоръжени мъже."
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "През 1790-те години Франция воюваше с Англия и остана без добър графит. Никола-Жак Конте, художник, офицер и изобретател, получи задачата да намери заместител. Той смеси графит на прах с глина и изпече пръчиците в пещ. Повече глина дава по-твърд и светъл молив, повече графит по-мек и черен. Патентът е от 1795 г. и моливите се правят така и днес. Затова за {ID} мекият молив е по-добър: глината не провежда ток, а графитът провежда."
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Графитът е направен от листове въглерод, дебели по един атом. Те се плъзгат един по друг и затова моливът оставя следа. През 2004 г. в Манчестър Андре Гейм и Константин Новосьолов залепиха тиксо върху парче графит и го отлепиха. После пак и пак, докато остана един-единствен слой. Това е графен. По-здрав е от стомана, провежда отлично и почти не се вижда."
+msgstr ""
+
+#: EL12:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "През 2010 г. двамата получиха Нобелова награда. Може би и в твоята черта има някоя люспа графен."
+msgstr ""
+
+#: EL13:/title[1]
+msgid "{ID} · Слънчева клетка"
+msgstr ""
+
+#: EL13:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[1]
+msgid "СОЛАРЕН МОТОР"
+msgstr ""
+
+#: EL13:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+msgid "СЛЪНЧЕВА КЛЕТКА 2&nbsp;V"
+msgstr ""
+
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Слънчевата клетка е помпа, която светлината задвижва."
+msgstr ""
+
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Повече светлина значи повече ток. Сложиш ли ръка отгоре, помпата спира."
+msgstr ""
+
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Обикновеният мотор е твърде жаден за малка клетка. Затова ползваме мотор, който пие малко."
+msgstr ""
+
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "На силно слънце клетка 2&nbsp;V, 150&nbsp;mA дава най-много:"
+msgstr ""
+
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Соларният мотор се върти с около 20–30&nbsp;mA. Обикновеният взима 200&nbsp;mA и повече:"
+msgstr ""
+
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "В облачен ден светлината е например 10 пъти по-малко:"
+msgstr ""
+
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+msgid "Слънчева клетка 2&nbsp;V, поне 150&nbsp;mA"
+msgstr ""
+
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Соларен мотор (например RF-300, тръгва под 1&nbsp;V)"
+msgstr ""
+
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Лек картонен диск"
+msgstr ""
+
+#: EL13:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Слънце"
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Нарисувай спирала на картонения диск и го сложи на оста на мотора."
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Свържи както е на схемата и излез на слънце. Не тръгва ли? Бутни диска леко с пръст."
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Предположи: какво ще стане, ако закриеш половината клетка? Пробвай."
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span[1]
+msgid "Измери напрежението на клетката без мотора и запиши:"
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span[1]/span.fill[1]/~0/span[1]
+msgid "на слънце"
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span[1]/span.fill[1]/~0/span[2]
+msgid "на сянка"
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span[1]/span.fill[1]/~0/span[3]
+msgid "под лампа"
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Не гледай към слънцето, дори за малко!"
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Не събирай слънцето с лупа или огледало върху клетката. Може да се запали или да се пръсне."
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Клетката е крехка. Не я огъвай. На слънце се нагрява."
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Наклони клетката. При какъв ъгъл моторът е най-бърз?"
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Размени двете кабелчета. Какво прави дискът?"
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Свържи две клетки в редица, после успоредно. Кога е по-бързо?"
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MO7</b> Моторът наобратно<br>"
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>SE1</b> Нощната лампа"
+msgstr ""
+
+#: EL13:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>слънчева клетка</b> — превръща светлината в ток<br>\n      <b>соларен мотор</b> — мотор, който тръгва с малко ток"
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Виенското колело"
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "как светлината стана ток"
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1839<small>Париж</small>"
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Бекерел получава ток от светлина."
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1883<small>Ню Йорк</small>"
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Клетка от селен и злато."
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1905<small>Берн</small>"
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Айнщайн обяснява фотоефекта."
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1954<small>Мъри Хил, САЩ</small>"
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Силициева клетка върти виенско колело."
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[5]
+msgid "1958<small>Орбита</small>"
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[5]
+msgid "„Вангард 1“ лети със слънчеви клетки."
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=605754"
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Фотоволтаична клетка</b>Уикипедия"
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "На 25 април 1954 г. лабораториите „Бел“ показаха нещо като играчка: малко виенско колело, което се въртеше от светлина."
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Че светлината може да направи ток, забеляза Едмон Бекерел още през 1839 г. Беше на 19 години и работеше в лабораторията на баща си в Париж. Токът беше нищожен. През 1883 г. американецът Чарлз Фритс покри селен с тънък слой злато. Клетката му превръщаше в ток само около един процент от светлината. Никой не разбираше откъде идва и този един процент."
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Ключът към обяснението даде през 1905 г. Алберт Айнщайн, тогава чиновник в патентното бюро в Берн. Светлината се държи като поток от частици, които днес наричаме фотони. Един фотон може да избие един електрон от мястото му. За това, а не за теорията на относителността, Айнщайн получи Нобеловата награда."
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "В „Бел“ Дарил Чапин търсеше източник на ток за телефонни линии в горещи и влажни места, където батериите се разваляха. Колегите му Калвин Фулър и Джералд Пиърсън умееха да добавят точни примеси в силиция (EL3). Тримата направиха клетка с около 6 процента полза. Беше ужасно скъпа."
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Намери се клиент, за когото цената не беше най-важна: космосът. На 17 март 1958 г. излетя „Вангард 1“, спътник с размер на грейпфрут и шест слънчеви клетки. Предавателят с батерия замлъкна още същата година. Слънчевият работи до 1964 г. Спътникът още обикаля Земята и е най-старият изкуствен предмет в орбита."
+msgstr ""
+
+#: EL13:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Днешните панели превръщат в ток над 20 процента от светлината."
+msgstr ""
+
+#: EL14:/title[1]
+msgid "{ID} · Статично електричество"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[1]
+msgid "БАЛОН"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[2]
+msgid "ХАРТИЙКИ"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[3]
+msgid "„−“ и „+“"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[4]
+msgid "се привличат"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[5]
+msgid "„−“ и „−“"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.circuit[1]/div.art[1]/svg[1]/text[6]
+msgid "се отблъскват"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.circuit[1]/div.netlist[2]
+msgid "триене → балонът става „−“ → привлича хартийките"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Във всяко нещо има малки частици „+“ и „−“. Обикновено са по равно и нищо не се усеща."
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Търкаш балона в косата и той ѝ взима от „минусите“. Сега има повече и дърпа „плюсовете“ в хартийките."
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Това е вода, която стои в кофа. Искрата е моментът, в който кофата се излива."
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Искра от 1&nbsp;mm във въздуха иска около 3000&nbsp;V. Защо не е опасна? Защото зарядът е съвсем малък:"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "За човек C ≈ 100&nbsp;pF:"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Батерия AA има около 10&nbsp;000&nbsp;J. Но на чипа му стигат и няколкостотин волта, за да се повреди."
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+msgid "Балон"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Чиста суха коса или вълнен пуловер"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Малки хартийки"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Празна кутийка от напитка"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Конец"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+msgid "Втори балон"
+msgstr ""
+
+#: EL14:/article.sheet[1]/section.cols[2]/div.box[3]/div.tier1[2]
+msgid "Без верига и без батерия."
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Накъсай хартийки, по-малки от нокът. Надуй балона и го завържи."
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Търкай балона в косата си и брой до 20. Предположи: от колко сантиметра ще скочат хартийките?"
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Доближи го бавно отгоре. После го допри до стената и го пусни."
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Сложи кутийката легнала на масата. Доближи балона, без да я пипаш. Накъде тръгва?"
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]/span[1]
+msgid "Нарисувай какво стана:"
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]/span[1]/span.fill[1]/~0/span[1]
+msgid "хартийки"
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]/span[1]/span.fill[1]/~0/span[2]
+msgid "стена"
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]/span[1]/span.fill[1]/~0/span[3]
+msgid "кутийка"
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Балонът не се слага в устата. Парче от пукнат балон може да задави малко дете."
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Никога не прави искри до бензин, газ или спрей."
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Дръж балона далече от чиповете и micro:bit. Искрата ги поврежда."
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Завържи два балона на конци, натъркай и двата и ги доближи. Защо бягат един от друг?"
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Натъркай балона и го доближи до тънка струйка вода от чешмата."
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Пробвай в дъждовен ден. Защо е по-трудно?"
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TI1</b> Резервоарът&nbsp;· пази чиповете в <b>LO4</b>"
+msgstr ""
+
+#: EL14:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>заряд</b> — излишък от „+“ или „−“<br>\n      <b>статично</b> — което стои на едно място<br>\n      <b>електрон</b> — малката частица с „−“"
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Кехлибар и мълния"
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "две хиляди години до едно хвърчило"
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "600 пр. Хр.<small>Милет</small>"
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Талес и натритият кехлибар."
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1600<small>Лондон</small>"
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Гилбърт нарича силата „електрическа“."
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1663<small>Магдебург</small>"
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Герике върти топка от сяра."
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1752<small>Филаделфия</small>"
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Опитът на Франклин с хвърчилото."
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[5]
+msgid "1753<small>Санкт Петербург</small>"
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[5]
+msgid "Мълния убива Рихман."
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Никога не пускай хвърчило при буря. Франклин имаше късмет: мълнията не удари неговото."
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=57860"
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Бенджамин Франклин</b>Уикипедия"
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Думата „електричество“ идва от кехлибара. На старогръцки той е <i>електрон</i>."
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Около 600 г. пр.&nbsp;Хр. Талес от Милет, град на брега на Егейско море, знаел, че натритият кехлибар привлича леки предмети. Поне така пишат по-късните автори. През следващите две хиляди години почти никой не попита защо."
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Попита Уилям Гилбърт, лекар в Лондон. През 1600 г. той издаде книга за магнитите и отдели в нея място на кехлибара. Направи лека стрелка, която се върти на връх, и с нея провери много материали. Оказа се, че стъклото и сярата също привличат. Нарече ги „електрически“, тоест като кехлибара. После Ото фон Герике, кмет на Магдебург, направи топка от сяра, която се върти и се търка с ръка."
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Искрата прилича на мълния. Бенджамин Франклин, печатар от Филаделфия, предложи как да се провери: висок железен прът, който да привлече заряд от облака. През май 1752 г. французинът Далибар опита това в Марли-ла-Вил край Париж и получи искри. През юни, по думите му, Франклин пусна хвърчило в буреносно небе и изтегли искра от ключ, вързан за канапа. Мълнията не просто прилича на електричество. Тя <i>е</i> електричество."
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "От това излезе нещо полезно: гръмоотводът, който Франклин не пожела да патентова. Но и нещо страшно. През август 1753 г. в Санкт Петербург физикът Георг Рихман повтори опита с пръта по време на буря. Мълнията го уби на място."
+msgstr ""
+
+#: EL14:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Балонът ти прави същото като кехлибара на Талес. При буря обаче се стои вътре."
+msgstr ""
+
+#: EL2:/title[1]
+msgid "{ID} · Ключе и светлина"
+msgstr "{ID} · Switch and light"
+
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Ключето е като подвижен мост в примката."
+msgstr "The switch is like a drawbridge in the loop."
+
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Мостът е спуснат — водата тече и крушката свети. Мостът е вдигнат — примката е прекъсната и няма светлина."
+msgstr "The bridge is down: the water flows and the bulb lights. The bridge is up: the loop is broken and there is no light."
+
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "На схемата мостът е вдигнат. Свети ли крушката сега?"
+msgstr "In the circuit the bridge is up. Is the bulb lit now?"
+
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Отворено ключе: примката е прекъсната и няма ток."
+msgstr "Open switch: the loop is broken and there is no current."
+
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Без ток крушката не получава напрежение. Цялото напрежение е върху отвореното ключе:"
+msgstr "With no current the bulb gets no voltage. All the voltage is across the open switch:"
+
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
+msgid "U<sub>ключе</sub> = 4.5 V"
+msgstr "U<sub>switch</sub> = 4.5 V"
+
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Затворено ключе: съпротивлението му е почти 0&nbsp;Ω и цялото напрежение отива върху крушката."
+msgstr "Closed switch: its resistance is almost 0&nbsp;Ω, and all the voltage goes to the bulb."
+
+#: EL2:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
+msgid "U<sub>ключе</sub> ≈ 0 V"
+msgstr "U<sub>switch</sub> ≈ 0 V"
+
+#: EL2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Свържи както е на схемата. Пали и гаси."
+msgstr "Connect it as in the circuit. Switch on and off."
+
+#: EL2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Предположи: ако преместиш ключето от другата страна на крушката, пак ли ще работи?"
+msgstr "Guess: if you move the switch to the other side of the bulb, will it still work?"
+
+#: EL2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Премести го и пробвай. Защо мястото на ключето в примката няма значение?"
+msgstr "Move it and try. Why does the place of the switch in the loop not matter?"
+
+#: EL2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Отворено ключе не значи „счупено“ — мостът просто е вдигнат."
+msgstr "An open switch does not mean “broken”. The bridge is just up."
+
+#: EL2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Не свързвай само ключето между „+“ и „−“. Затвориш ли го, става късо съединение."
+msgstr "Do not connect only the switch between “+” and “−”. When you close it, you get a short circuit."
+
+#: EL2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Добави второ ключе в примката. Сега и двете трябва да са затворени, за да свети. (Тихичко: това е „И“ — ще го срещнем пак като LO1.)"
+msgstr "Add a second switch in the loop. Now both must be closed for the light to come on. (Quietly: this is “AND”. We will meet it again as LO1.)"
+
+#: EL2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL3</b> Светлина в една посока&nbsp;·&nbsp;<b>EL8</b>&nbsp;· <b>EL9</b>&nbsp;·&nbsp;по-късно <b>LO1</b>"
+msgstr "&nbsp; <b>EL3</b> Light one way only&nbsp;·&nbsp;<b>EL8</b>&nbsp;· <b>EL9</b>&nbsp;·&nbsp;later <b>LO1</b>"
+
+#: EL2:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>ключе</b> — мост, който затваря или отваря веригата<br>\n      <b>отворена верига</b> — мостът е вдигнат, ток няма<br>\n      <b>затворена верига</b> — мостът е спуснат, токът тече"
+msgstr "<b>switch</b> — a bridge that closes or opens the circuit<br>\n      <b>open circuit</b> — the bridge is up, no current<br>\n      <b>closed circuit</b> — the bridge is down, the current flows"
+
+#: EL2:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Ключът, който бърза"
+msgstr "The switch in a hurry"
+
+#: EL2:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "защо щракването е изобретение"
+msgstr "why the click is an invention"
+
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1808<small>Лондон</small>"
+msgstr "1808<small>London</small>"
+
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Хъмфри Дейви показва електрическа дъга с огромна батерия."
+msgstr "Humphry Davy shows an electric arc with a huge battery."
+
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1884<small>Нюкасъл</small>"
+msgstr "1884<small>Newcastle</small>"
+
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Холмс измисля ключа с бързо прекъсване."
+msgstr "Holmes invents the quick-break switch."
+
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1916<small>САЩ</small>"
+msgstr "1916<small>USA</small>"
+
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Нютон патентова ключа с лостче."
+msgstr "Newton patents the toggle switch."
+
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Ключовете на стената работят с 230&nbsp;V. Тази история се чете, не се проверява с отвертка."
+msgstr "The switches on the wall work with 230&nbsp;V. This story is for reading, not for checking with a screwdriver."
+
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=57433"
+msgstr "https://en.wikipedia.org/wiki/Electric_arc"
+
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Електрическа дъга</b>Уикипедия"
+msgstr "<b>Electric arc</b>Wikipedia"
+
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Чуваш ли как щраква ключът на стената? Този звук е на повече от 140 години и пази къщата ти от пожар."
+msgstr "Do you hear the click of the switch on the wall? That sound is more than 140 years old, and it keeps your house from catching fire."
+
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Първите хора с електрическо осветление не знаеха как да го ползват. В американски хотели имаше табелки: стаята е с електрическа лампа, не се опитвайте да я палите с кибрит, просто завъртете ключа до вратата."
+msgstr "The first people with electric light did not know how to use it. American hotels had signs: this room has an electric lamp; do not try to light it with a match, just turn the switch by the door."
+
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Ключовете обаче наистина бяха проблем. Когато бавно разделиш два контакта, през които тече ток, той не спира веднага. Прескача през тънкия слой въздух и се получава дъга: малка мълния, гореща няколко хиляди градуса. В нашите вериги с 4.5&nbsp;V тя е незабележима. При 100&nbsp;V и повече дъгата стапя метала, а може и да запали пожар."
+msgstr "But switches really were a problem. When you slowly pull apart two contacts that carry a current, the current does not stop at once. It jumps through the thin layer of air, and you get an arc: a small bolt of lightning, several thousand degrees hot. In our circuits with 4.5&nbsp;V you cannot see it. At 100&nbsp;V and more, the arc melts the metal, and it can even start a fire."
+
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Решение намери Джон Хенри Холмс, инженер от Нюкасъл, градът на Суон (EL1). През 1884 г. той сложи в ключа пружина. Натискаш бавно и пружината се опъва. Стигне ли определена точка, тя сама отхвърля контакта настрани с голяма скорост. Дъгата няма време да се разгори. Колкото и да е плах пръстът, контактът винаги бърза. Щракането е звукът на този скок."
+msgstr "The answer came from John Henry Holmes, an engineer from Newcastle, the town of Swan (EL1). In 1884 he put a spring in the switch. You press slowly and the spring stretches. When it reaches a certain point, it throws the contact aside by itself, very fast. The arc has no time to grow. However timid the finger, the contact is always in a hurry. The click is the sound of that jump."
+
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Първите ключове се въртяха като кранче. Лостчето, което се вдига и сваля, дойде през 1916 г. от американеца Уилям Нютон. Формата се смени много пъти, но в ключовете вкъщи още има пружина, която прави същото."
+msgstr "The first switches turned like a tap. The lever that goes up and down came in 1916 from the American William Newton. The shape changed many times, but the switches at home still have a spring that does the same thing."
+
+#: EL2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Инженерите и днес се борят с дъгата. В електрическите подстанции контактите се разделят във вакуум или в специален газ, защото там дъгата може да е дълга метри."
+msgstr "Engineers still fight the arc today. In electrical substations the contacts come apart in a vacuum or in a special gas, because there the arc can be metres long."
+
+#: EL3:/title[1]
+msgid "{ID} · Светлина в една посока"
+msgstr "{ID} · Light one way only"
+
+#: EL3:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Светодиодът свети само в едната посока. Токът е като вода: тръгва от „+“, обикаля примката и се връща в „−“."
+msgstr "The LED lights only one way round. Current is like water: it leaves “+”, goes round the loop and comes back to “−”."
+
+#: EL3:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Светодиодът е портичка, която пуска водата само в едната посока — обърнеш ли го, става тъмно."
+msgstr "The LED is a little gate that lets the water through in one direction only. Turn it round and it goes dark."
+
+#: EL3:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Резисторът е тясна тръба: не дава да мине твърде много вода наведнъж, иначе светодиодът ще изгори."
+msgstr "The resistor is a narrow pipe: it does not let too much water through at once. Without it the LED burns out."
+
+#: EL3:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Батерията дава 4.5&nbsp;V. Светодиодът пада около 2&nbsp;V върху себе си (право напрежение U<sub>LED</sub>&nbsp;≈&nbsp;2&nbsp;V). Останалото е върху резистора:"
+msgstr "The battery gives 4.5&nbsp;V. The LED takes about 2&nbsp;V for itself (forward voltage U<sub>LED</sub>&nbsp;≈&nbsp;2&nbsp;V). The rest is across the resistor:"
+
+#: EL3:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
+msgid "I = U / R  (закон на Ом)"
+msgstr "I = U / R  (Ohm’s law)"
+
+#: EL3:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "11&nbsp;mA е безопасно за обикновен светодиод (10–20&nbsp;mA). По-голям резистор → по-малък ток → по-слаба светлина."
+msgstr "11&nbsp;mA is safe for an ordinary LED (10–20&nbsp;mA). Larger resistor → smaller current → dimmer light."
+
+#: EL3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Свържи както е на схемата — светодиодът светва."
+msgstr "Connect it as in the circuit. The LED lights up."
+
+#: EL3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Преди да натиснеш ключето — предположи: ще светне ли? Защо?"
+msgstr "Before you press the switch, guess: will it light? Why?"
+
+#: EL3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Обърни светодиода (размени крачетата). Тъмно! Върни го."
+msgstr "Turn the LED round (swap its legs). Dark! Put it back."
+
+#: EL3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Запомни: дългото краче е „+“ (анод); плоската страна / късото краче е „−“ (катод)."
+msgstr "Remember: the long leg is “+” (anode); the flat side / short leg is “−” (cathode)."
+
+#: EL3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Никога светодиод без резистора му — твърде много ток и изгаря."
+msgstr "Never use an LED without its resistor: too much current, and it burns out."
+
+#: EL3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Светодиодът работи само правилно ориентиран."
+msgstr "The LED works only the right way round."
+
+#: EL3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Не свързвай „+“ право към „−“ — това е късо съединение."
+msgstr "Do not connect “+” straight to “−”. That is a short circuit."
+
+#: EL3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Прехвърли за кратко кабелче през резистора (прескочи го) — светодиодът става рязко по-ярък; спри веднага. Затова е тръбата."
+msgstr "For a moment, put a lead across the resistor (skip it). The LED gets much brighter; stop at once. That is why the pipe is there."
+
+#: EL3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Смени светодиода с друг цвят — пада ли същото напрежение? (червен ≈ 1.8 V, син/бял ≈ 3 V)"
+msgstr "Use an LED of another colour. Does it take the same voltage? (red ≈ 1.8 V, blue/white ≈ 3 V)"
+
+#: EL3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Сложи две кабелчета на едно краче — пречи ли на светенето?"
+msgstr "Put two leads on one leg. Does it stop the light?"
+
+#: EL3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[4]
+msgid "Махни ключето и виж дали можеш да направиш същото с EL2."
+msgstr "Take the switch away and see if you can do the same as in EL2."
+
+#: EL3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; Електроника / EL / <b>EL2</b> · Ключе и светлина<br>"
+msgstr "&nbsp; Electronics / EL / <b>EL2</b> · Switch and light<br>"
+
+#: EL3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL4</b> Две поред&nbsp;·&nbsp;<b>EL5</b> Две едно до друго&nbsp;·&nbsp;<b>EL6</b> Какво провежда?&nbsp;·&nbsp;<b>EL7</b> Затъмнителят<br>"
+msgstr "&nbsp; <b>EL4</b> Two in a row&nbsp;·&nbsp;<b>EL5</b> Two side by side&nbsp;·&nbsp;<b>EL6</b> What conducts?&nbsp;·&nbsp;<b>EL7</b> The dimmer<br>"
+
+#: EL3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/span.k[3]
+msgid "не работи?"
+msgstr "not working?"
+
+#: EL3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>ST3</b>&nbsp;· <b>ST4</b> Цветовете на резистора"
+msgstr "&nbsp; <b>ST3</b>&nbsp;· <b>ST4</b> Resistor colours"
+
+#: EL3:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>анод</b> — дългото „+“ краче на светодиода<br>\n      <b>катод</b> — късото „−“ краче (плоската страна)<br>\n      <b>полярност</b> — има значение коя посока<br>\n      <b>съпротивление</b> — колко „тясна“ е тръбата (Ω)<br>\n      <b>закон на Ом</b> — I = U / R"
+msgstr "<b>anode</b> — the long “+” leg of the LED<br>\n      <b>cathode</b> — the short “−” leg (flat side)<br>\n      <b>polarity</b> — the direction matters<br>\n      <b>resistance</b> — how “narrow” the pipe is (Ω)<br>\n      <b>Ohm’s law</b> — I = U / R"
+
+#: EL3:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Камъкът, който светеше"
+msgstr "The stone that glowed"
+
+#: EL3:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "полупроводникът срещу нажежената жичка"
+msgstr "the semiconductor against the glowing filament"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1874<small>Лайпциг</small>"
+msgstr "1874<small>Leipzig</small>"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Фердинанд Браун открива, че кристал пуска ток по-лесно в едната посока."
+msgstr "Ferdinand Braun finds that a crystal lets current through more easily one way."
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1907<small>Ню Йорк</small>"
+msgstr "1907<small>New York</small>"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Списание печата бележката на Раунд."
+msgstr "A magazine prints Round’s note."
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1927<small>Нижни Новгород</small>"
+msgstr "1927<small>Nizhny Novgorod</small>"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Лосев описва светещия диод."
+msgstr "Losev describes the glowing diode."
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1962<small>Сиракюз, САЩ</small>"
+msgstr "1962<small>Syracuse, USA</small>"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Холоняк прави червен светодиод."
+msgstr "Holonyak makes a red LED."
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=101272"
+msgstr "https://en.wikipedia.org/wiki/Light-emitting_diode"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Светодиод</b>Уикипедия"
+msgstr "<b>Light-emitting diode</b>Wikipedia"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "През 1907 г. Хенри Раунд съобщи, че допрял две жици до едно камъче и то светнало в жълто. Никой не знаеше защо."
+msgstr "In 1907 Henry Round reported that he touched two wires to a small stone and it glowed yellow. Nobody knew why."
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Раунд работеше за Маркони и търсеше кристали за радиоприемници. Камъчето беше карборунд, материалът на шкурката. Той описа видяното в кратка бележка и продължи нататък."
+msgstr "Round worked for Marconi and was looking for crystals for radio receivers. The stone was carborundum, the material of sandpaper. He described what he saw in a short note and moved on."
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "През 20-те години Олег Лосев, техник от радиолабораторията в Нижни Новгород, видя същото. Той обаче не го подмина. Провери, че камъчето свети, без да се нагрява, и разбра, че това не е нажежаване. Лосев умря от глад в обсадения Ленинград през 1942 г., на 38 години, и работата му беше забравена."
+msgstr "In the 1920s Oleg Losev, a technician at the radio laboratory in Nizhny Novgorod, saw the same thing. But he did not pass it by. He checked that the stone glowed without getting hot, and understood that this was not glowing from heat. Losev starved to death in besieged Leningrad in 1942, aged 38, and his work was forgotten."
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Тайната е в <b>полупроводника</b>. Медта винаги провежда. Стъклото почти никога. Силицият и подобните му са между тях и човек може да ги настрои с нищожни примеси. Един примес дава излишни електрони (тип n). Друг оставя празни места за електрони, „дупки“ (тип p). Срещнат ли се двата вида в един кристал, получаваш диод: врата, която се отваря само в едната посока."
+msgstr "The secret is in the <b>semiconductor</b>. Copper always conducts. Glass almost never does. Silicon and its relatives are in between, and you can tune them with tiny traces of other substances. One kind gives extra electrons (type n). Another leaves empty places for electrons, “holes” (type p). Put the two kinds together in one crystal and you get a diode: a gate that opens in one direction only."
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Когато токът мине през вратата, електроните падат в дупките и губят енергия. В подходящ кристал тя излиза като светлина. Колкото по-голямо е падането, толкова по-близо до синьото е цветът."
+msgstr "When the current goes through the gate, electrons fall into the holes and lose energy. In the right crystal it comes out as light. The bigger the fall, the closer the colour is to blue."
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[1]/th[2]
+msgid "Крушка"
+msgstr "Bulb"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[2]/td[1]
+msgid "Вътре"
+msgstr "Inside"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[2]/td[2]
+msgid "метална жичка"
+msgstr "a metal filament"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[2]/td[3]
+msgid "кристал полупроводник"
+msgstr "a semiconductor crystal"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[3]/td[1]
+msgid "Свети, защото"
+msgstr "Glows because"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[3]/td[2]
+msgid "жичката е нажежена"
+msgstr "the filament is red-hot"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[3]/td[3]
+msgid "електрони падат в дупки"
+msgstr "electrons fall into holes"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[4]/td[1]
+msgid "Посока"
+msgstr "Direction"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[4]/td[2]
+msgid "все едно"
+msgstr "does not matter"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[4]/td[3]
+msgid "само една"
+msgstr "one only"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[5]/td[1]
+msgid "Става светлина"
+msgstr "Turns into light"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[5]/td[2]
+msgid "около 5&nbsp;% от енергията"
+msgstr "about 5&nbsp;% of the energy"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[5]/td[3]
+msgid "30–50&nbsp;% при добрите"
+msgstr "30–50&nbsp;% in good ones"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[6]/td[1]
+msgid "Живот"
+msgstr "Life"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[6]/td[2]
+msgid "1000 часа"
+msgstr "1000 hours"
+
+#: EL3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/table.ifs[1]/tr[6]/td[3]
+msgid "десетки хиляди"
+msgstr "tens of thousands"
+
+#: EL4:/title[1]
+msgid "{ID} · Две поред"
+msgstr ""
+
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Двата светодиода са в една редица. Пътят е само един, затова една и съща вода минава и през двата."
+msgstr ""
+
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Те си поделят напора на батерията. Затова всеки свети по-слабо, отколкото един сам."
+msgstr ""
+
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Прекъснеш ли редицата където и да е, угасват и двата."
+msgstr ""
+
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Токът е един и същ навсякъде в редицата. Напреженията се събират. Всеки червен светодиод взима около 2&nbsp;V:"
+msgstr ""
+
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "При един светодиод (EL3) токът беше около 11&nbsp;mA."
+msgstr ""
+
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "За три светодиода трябват около 6&nbsp;V:"
+msgstr ""
+
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
+msgid "Батерията няма толкова напор."
+msgstr ""
+
+#: EL4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "2 × светодиод 5&nbsp;mm (червени)"
+msgstr ""
+
+#: EL4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Свържи EL3 с един светодиод. Запомни колко ярко свети."
+msgstr ""
+
+#: EL4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Предположи: ако добавиш втори в редицата, какво ще стане?"
+msgstr ""
+
+#: EL4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Добави втория по същата посока. Двата светят, но по-слабо."
+msgstr ""
+
+#: EL4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Разкачи единия. Какво става с другия? Защо?"
+msgstr ""
+
+#: EL4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
+msgid "Добави трети в редицата. Свети ли още нещо?"
+msgstr ""
+
+#: EL4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Всички светодиоди в редицата гледат в една посока: дългото краче (анодът) към „+“."
+msgstr ""
+
+#: EL4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Обърни само единия светодиод. Какво става с другия?"
+msgstr ""
+
+#: EL4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Смени единия с друг цвят. Син или бял иска около 3&nbsp;V. Стига ли напорът за двата?"
+msgstr ""
+
+#: EL4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL5</b> Две едно до друго&nbsp;·&nbsp;„последователно“ се връща в <b>LO1</b> („И“)"
+msgstr ""
+
+#: EL4:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>последователно</b> — в една редица, с един път<br>\n      <b>напрежение</b> — напорът; в редицата се поделя"
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Елхата на мистър Джонсън"
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "една редица лампички и една изгоряла"
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Джонсън показва елха с 80 крушки."
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1895<small>Вашингтон</small>"
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Електрическа елха в Белия дом."
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1903<small>САЩ</small>"
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Продават се готови гирлянди с крушки."
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Сметката днес"
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Мрежата у нас е 230&nbsp;V. Колко лампички по 2.3&nbsp;V трябва да има в една редица? Сметни го, но не го свързвай."
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=266658"
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Последователни и успоредни електрически вериги</b>Уикипедия"
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "През декември 1882 г. в дом близо до Пето авеню в Ню Йорк светна първата електрическа елха. Осемдесет крушки: червени, бели и сини."
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Домакинът Едуард Джонсън беше съдружник на Едисън. Дотогава елхите се украсяваха с истински свещи, а пожарите не бяха рядкост. Джонсън поръча крушки с размер на орех, свърза ги на ръка и постави дървото на въртяща се поставка. Нюйоркските вестници решиха, че е реклама, и не писаха нищо. За елхата разказа репортер на вестник от Детройт."
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Години наред такава украса беше само за богати: нужен беше електротехник, а често и собствен генератор. Когато токът влезе в домовете, производителите трябваше да решат една задача. Мрежата в Америка дава около 120 волта, а малката крушка издържаше 15. Отговорът е в твоята карта: свържи осем крушки една след друга и те ще си поделят напора. Осем по 15 прави 120."
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Евтино и просто, но с един недостатък. Изгори ли една крушка, пътят се прекъсва и угасват всички. Поколения бащи и майки са прекарвали вечерта преди Коледа, като са сменяли крушките една по една, докато намерят виновната."
+msgstr ""
+
+#: EL4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "По-късните малки лампички имат хитрост. Под жичката е навито тънко проводниче с изолация. Докато крушката е здрава, то не прави нищо. Изгори ли жичката, цялото напрежение на редицата се стоварва върху това място, изолацията се пробива и проводничето затваря пътя. Останалите светят, но всяка получава малко повече от преди. Затова изгорялата трябва да се смени скоро."
+msgstr ""
+
+#: EL5:/title[1]
+msgid "{ID} · Две едно до друго"
+msgstr ""
+
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "В точка A примката се разделя на два пътя. В точка B те пак се събират."
+msgstr ""
+
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Всеки клон получава пълния напор на батерията. Затова и двата светодиода са ярки."
+msgstr ""
+
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Но двата клона заедно пият повече вода и батерията се изтощава по-бързо."
+msgstr ""
+
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[1]/p[4]
+msgid "Точката на схемата значи: „тук жичките са свързани“."
+msgstr ""
+
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Напрежението между A и B е едно и също за двата клона. Във всеки клон:"
+msgstr ""
+
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Токовете се събират:"
+msgstr ""
+
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Батерии AA с 2000&nbsp;mAh стигат приблизително за:"
+msgstr ""
+
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
+msgid "2000 / 23 ≈ 87 часа"
+msgstr ""
+
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
+msgid "С един клон е два пъти по-дълго."
+msgstr ""
+
+#: EL5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "2 × светодиод 5&nbsp;mm"
+msgstr ""
+
+#: EL5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Направи двата клона: във всеки има резистор и светодиод."
+msgstr ""
+
+#: EL5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Закачи началата на двата клона на едно и също краче на ключето. Това е възел&nbsp;A."
+msgstr ""
+
+#: EL5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Закачи краищата им на „−“ на батерията. Това е възел&nbsp;B. Затвори ключето — и двата са ярки."
+msgstr ""
+
+#: EL5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Предположи: ако разкачиш единия клон, ще угасне ли другият? Пробвай."
+msgstr ""
+
+#: EL5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
+msgid "Сравни яркостта с редицата от EL4."
+msgstr ""
+
+#: EL5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Всеки клон си иска собствен резистор."
+msgstr ""
+
+#: EL5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Не допирай възел A до възел B — това е късо съединение."
+msgstr ""
+
+#: EL5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Добави трети клон. Колко ярки клона издържа батерията, преди да започне да отслабва? Първо предположи."
+msgstr ""
+
+#: EL5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Къде да сложиш второ ключе, за да гаси само единия светодиод?"
+msgstr ""
+
+#: EL5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL4</b> Две поред<br>"
+msgstr ""
+
+#: EL5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL6</b> Какво провежда?&nbsp;·&nbsp;<b>EL7</b> Затъмнителят&nbsp;·&nbsp;<b>EL10</b>&nbsp;·&nbsp;„успоредно“ се връща в <b>LO2</b> („ИЛИ“)"
+msgstr ""
+
+#: EL5:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>успоредно</b> — едно до друго, с отделни пътища<br>\n      <b>възел</b> — място, където жичките се събират<br>\n      <b>клон</b> — един от пътищата"
+msgstr ""
+
+#: EL5:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Улица Пърл"
+msgstr ""
+
+#: EL5:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "централата, която освети квартал"
+msgstr ""
+
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1878<small>Париж</small>"
+msgstr ""
+
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Дъгови лампи осветяват авеню „Опера“."
+msgstr ""
+
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Тръгва централата на Пърл Стрийт."
+msgstr ""
+
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1890<small>Ню Йорк</small>"
+msgstr ""
+
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Централата изгаря. Оцелява един генератор."
+msgstr ""
+
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1900<small>Панчарево</small>"
+msgstr ""
+
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Водна централа дава ток на София."
+msgstr ""
+
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "В три следобед на 4 септември 1882 г. Едисън пусна тока в една банка на Уолстрийт. Лампите светнаха и нищо не избухна."
+msgstr ""
+
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Токът идваше от съседна улица, Пърл Стрийт. Там, в стара сграда, парни машини въртяха генератори по 27 тона, наречени „Джъмбо“, на името на прочут цирков слон. Медните кабели бяха заровени под паважа. В началото имаше 82 клиенти и 400 лампи. След две години лампите бяха над десет хиляди."
+msgstr ""
+
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Преди Едисън по улиците вече имаше електрически лампи, но дъгови: ослепителни, бръмчащи, обикновено свързани <b>последователно</b>. Дългата редица искаше хиляди волтове. Палеха се и се гасяха всички заедно. За площад ставаше. За дом не."
+msgstr ""
+
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Едисън искаше всеки да гаси своята лампа, без да пита съседа. Това е възможно, когато всяка лампа има свой собствен път, тоест при <b>успоредно</b> свързване. Но тогава токовете се събират и кабелите трябва да са дебели. Критиците смятаха, че ще е нужна толкова мед, че идеята е безсмислена."
+msgstr ""
+
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Изходът беше в закона на Ом. Ако жичката на крушката има голямо съпротивление, всяка лампа пие малко ток и кабелът може да е по-тънък. Затова в лабораторията търсеха не каква да е жичка, а много тънка и дълга."
+msgstr ""
+
+#: EL5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "София последва на 1 ноември 1900 г., когато водната централа край Панчарево даде ток на града. И днес всички контакти у дома са свързани като в твоята карта: успоредно."
+msgstr ""
+
+#: EL6:/title[1]
+msgid "{ID} · Какво провежда?"
+msgstr ""
+
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "В примката има дупка. Светодиодът свети само ако нещо между щипките пропусне тока."
+msgstr ""
+
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Едни материали пускат водата да мине. Те са проводници. Други я спират. Те са изолатори."
+msgstr ""
+
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Дупката е вдигнат мост. Предметът, който изпитваш, решава дали мостът ще се спусне."
+msgstr ""
+
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Предметът между щипките има съпротивление R<sub>x</sub>. То се събира с резистора:"
+msgstr ""
+
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Монета: R<sub>x</sub> ≈ 0&nbsp;Ω"
+msgstr ""
+
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
+msgid "I ≈ 11 mA — ярко"
+msgstr ""
+
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Пръст: R<sub>x</sub> е например 100&nbsp;000&nbsp;Ω"
+msgstr ""
+
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
+msgid "I ≈ 0.025 mA — тъмно"
+msgstr ""
+
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
+msgid "Значи „тъмно“ невинаги е „никакъв ток“. Понякога токът е твърде малък, за да го видиш."
+msgstr ""
+
+#: EL6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Предмети за изпитване"
+msgstr ""
+
+#: EL6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Свържи както е на схемата. Допри двете щипки една до друга — светва ли? Значи уредът работи."
+msgstr ""
+
+#: EL6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Събери предмети: монета, ключ, молив (дървото и графита), мокра гъба, пластмаса, хартия. Изпитай и пръста си."
+msgstr ""
+
+#: EL6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "За всеки предмет първо предположи: ще светне ли?"
+msgstr ""
+
+#: EL6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Допри щипките до предмета. Подреди всичко на две купчинки: „свети“ и „тъмно“."
+msgstr ""
+
+#: EL6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Изпитвай така само с малката батерия. Никога не пъхай нищо в контакт!"
+msgstr ""
+
+#: EL6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Не махай резистора — при допрени щипки той пази светодиода."
+msgstr ""
+
+#: EL6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Солена вода провежда ли по-добре от обикновена?"
+msgstr ""
+
+#: EL6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Премести щипките по-далече една от друга върху графита. Светодиодът отслабва ли? (По-дълга тръба = повече съпротивление.)"
+msgstr ""
+
+#: EL6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL12</b> Молив вместо копче&nbsp;· <b>EL7</b>&nbsp;· <b>EL11</b>"
+msgstr ""
+
+#: EL6:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>проводник</b> — пропуска тока (метал, графит)<br>\n      <b>изолатор</b> — спира тока (пластмаса, дърво)<br>\n      <b>съпротивление</b> — колко „тясна“ е тръбата (Ω)"
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Коприненият конец"
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "как откриха проводниците"
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1729<small>Лондон</small>"
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Хартийка полита към корковата тапа."
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1729<small>Отърдън, Кент</small>"
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Скъсан конец разкрива изолаторите."
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1730<small>Лондон</small>"
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Опитът с „летящото момче“."
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1731<small>Лондон</small>"
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Грей получава първия медал „Копли“."
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Твоят уред"
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "В {ID} правиш опита на Грей: сменяш материала и гледаш минава ли. Той нямаше светодиод, а хартийки."
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=171831"
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Изолатор</b>Уикипедия"
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Стивън Грей беше бояджия на платове и живееше в дом за обеднели мъже. На 62 години откри, че електричеството може да пътува."
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "В началото на XVIII век хората умееха да наелектризират стъклена тръба, като я търкат. Тя привличаше хартийки и перца. Една вечер в лондонския дом „Чартърхаус“ Грей забеляза, че хартийките летят и към корковата тапа на тръбата. А тапата никой не беше търкал. Силата беше преминала в нея."
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Той заби в тапата пръчка, на пръчката сложи топка от слонова кост. Топката привличаше. Завърза я за канап и я спусна от високо. Пак привличаше. Колко далеч можеше да стигне?"
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "През лятото на 1729 г. Грей отиде в Кент при приятеля си Гранвил Уилър, който имаше голяма къща. Опънаха канапа по галерията и го окачиха на тънки копринени конци. Работеше. После един конец се скъса. Смениха го с тънка месингова тел, за да е по-здраво, и опитът спря да работи."
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Телта беше тънка като коприната. Значи не дебелината имаше значение, а <b>материалът</b>. Коприната спираше електричеството в канапа, а месингът го изпускаше в стената. Така, благодарение на скъсан конец, светът се раздели на проводници и изолатори. Скоро канапът в градината беше дълъг 240 метра."
+msgstr ""
+
+#: EL6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "На следващата година Грей окачи на копринени шнурове момче и го наелектризира. Хартийките политаха към ръцете му. Опитът с „летящото момче“ обиколи Европа, а Грей получи първия медал „Копли“ на Кралското дружество. Умря беден през 1736 г."
+msgstr ""
+
+#: EL7:/title[1]
+msgid "{ID} · Затъмнителят"
+msgstr ""
+
+#: EL7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
+msgid "КОПЧЕ"
+msgstr ""
+
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Потенциометърът е тръба, която можеш да притискаш с копче."
+msgstr ""
+
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Завърташ натам — тръбата е широко отворена и светодиодът е ярък. Завърташ обратно — почти е затворена и той едва мъждука."
+msgstr ""
+
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "На схемата копчето е правоъгълник като резистора, но със стрелка. Стрелката значи: „това се променя“."
+msgstr ""
+
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Копчето и резисторът са в една редица, затова съпротивленията се събират:"
+msgstr ""
+
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
+msgid "I = 2.5 V / (220 + R<sub>копче</sub>)"
+msgstr ""
+
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Копче 10&nbsp;kΩ, завъртяно до 0&nbsp;Ω:"
+msgstr ""
+
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Завъртяно докрай, до 10&nbsp;000&nbsp;Ω:"
+msgstr ""
+
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
+msgid "Токът става около 46 пъти по-малък. При 0&nbsp;Ω светодиода го пази само резисторът."
+msgstr ""
+
+#: EL7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Потенциометър (например 10&nbsp;kΩ)"
+msgstr ""
+
+#: EL7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Копчето има три крачета. Закачи едно кабелче на средното и едно на някое от крайните. Третото остава свободно."
+msgstr ""
+
+#: EL7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Свържи всичко както е на схемата и затвори ключето."
+msgstr ""
+
+#: EL7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Върти бавно. Гледай как светодиодът плавно се усилва и отслабва."
+msgstr ""
+
+#: EL7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Намери мястото, където едва-едва мъждука."
+msgstr ""
+
+#: EL7:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Остави и резистора 220&nbsp;Ω. Копчето може да се завърти чак до нула, а резисторът пак пази светодиода."
+msgstr ""
+
+#: EL7:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Премести кабелчето от едното крайно краче на другото. Какво се промени, когато въртиш?"
+msgstr ""
+
+#: EL7:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Можеш ли с копчето да накараш двата успоредни светодиода от EL5 да отслабват заедно?"
+msgstr ""
+
+#: EL7:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; копчето се връща в <b>TI4</b> (ритъм) и <b>SO3</b> (височина на тона)"
+msgstr ""
+
+#: EL7:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>потенциометър</b> — резистор с копче<br>\n      <b>плъзгач</b> — средното краче на копчето<br>\n      <b>kΩ</b> — килоом, 1000&nbsp;Ω"
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Копчето и вечерята"
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "как затъмняването влезе у дома"
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1841<small>Берлин</small>"
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Погендорф описва потенциометъра."
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1843<small>Лондон</small>"
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Уитстън представя реостата."
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1959<small>Ню Йорк</small>"
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Спайра изобретява домашния затъмнител."
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1961<small>Куперсбърг, САЩ</small>"
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Основана е фирмата „Лутрон“."
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Две имена"
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "<b>Потенциометър</b> с три крачета дели напрежение. <b>Реостат</b> с две крачета само стеснява пътя. В {ID} ползваш копчето като реостат."
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=436127"
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Потенциометър</b>Уикипедия"
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "През 1959 г. млад физик реши, че светлината у дома трябва да може да става приглушена. Построи уреда на маса за пинг-понг."
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Самото плъзгащо се съпротивление е много по-старо. През 1841 г. в Берлин Йохан Погендорф описа начин да измерва напрежение, като мести контакт по дълга жица. Оттам идва думата потенциометър: уред, който мери потенциал. Две години по-късно Чарлз Уитстън в Лондон описа своя реостат, навита жица с подвижен контакт. С него настройваше тока в опитите си."
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Театрите първи поискаха да намаляват електрическата светлина. Техните затъмнители заемаха цели стени: редици от навита жица и хора, които дърпат лостове. Излишната енергия ставаше на топлина. Колкото по-тъмна беше сцената, толкова по-горещо беше зад нея. За хола това не ставаше."
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Джоел Спайра от Ню Йорк знаеше за нов полупроводников елемент, който може да включва тока много бързо. Вместо да притиска тръбата, той започна да я отваря и затваря по сто и двайсет пъти в секунда. Отворена ли е само част от времето, лампата свети по-слабо. Окото не забелязва прекъсването, а на топлина не отива почти нищо."
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Спайра подаде патент на 15 юли 1959 г. и през 1961 г. с жена си Рут основа фирмата „Лутрон“. Уредът се събираше в стената, на мястото на обикновен ключ."
+msgstr ""
+
+#: EL7:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Много светодиодни лампи и екрани и днес се затъмняват с бързо мигане. Същото може и micro:bit от направление MB."
+msgstr ""
+
+#: EL8:/title[1]
+msgid "{ID} · Стълбищна лампа"
+msgstr ""
+
+#: EL8:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[1]
+msgid "ДОЛУ"
+msgstr ""
+
+#: EL8:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[2]
+msgid "ГОРЕ"
+msgstr ""
+
+#: EL8:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[5]
+msgid "ДВЕ ЖИЦИ МЕЖДУ ЕТАЖИТЕ"
+msgstr ""
+
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Светваш лампата долу, качваш се и я гасиш горе. Как става това?"
+msgstr ""
+
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Всяко ключе е стрелка на железопътна линия. То винаги води към едната от двете жици."
+msgstr ""
+
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Ако двете стрелки сочат една и съща жица, пътят е цял. Ако сочат различни, е прекъснат."
+msgstr ""
+
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Нагоре е 1, надолу е 0:"
+msgstr ""
+
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
+msgid "0 и 0 → свети"
+msgstr ""
+
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
+msgid "1 и 0 → тъмно"
+msgstr ""
+
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
+msgid "0 и 1 → тъмно"
+msgstr ""
+
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[4]
+msgid "1 и 1 → свети"
+msgstr ""
+
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Свети, когато са еднакви. Щракнеш ли което и да е ключе, лампата се сменя."
+msgstr ""
+
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "В LO6 чипът прави обратното: свети, когато са различни."
+msgstr ""
+
+#: EL8:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "2 × превключвател (3 крачета)"
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Вземи два превключвателя с три крачета. Средното е общото."
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Свържи средното краче на първия с „+“, а средното на втория с крушката."
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Свържи крайните крачета с две жици. Другият край на крушката отива на „−“."
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "На схемата и двете ключета са нагоре. Предположи: свети ли?"
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]/span[1]
+msgid "Провери и запиши „свети“ или „тъмно“:"
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]/span[1]/span.fill[1]/~0/span[1]
+msgid "долу 0 горе 0"
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]/span[1]/span.fill[1]/~0/span[2]
+msgid "долу 1 горе 0"
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]/span[1]/span.fill[1]/~0/span[3]
+msgid "долу 0 горе 1"
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]/span[1]/span.fill[1]/~0/span[4]
+msgid "долу 1 горе 1"
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Само с нашата батерия! Ключетата на стената са с 230&nbsp;V и убиват. Не ги отваряй."
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "На средните крачета са „+“ и крушката. Не закачай „−“ на ключетата."
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Размени двете жици само при едното ключе. Кога свети сега? Това е „различни“ от LO6."
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Опъни дълги жици и сложи ключетата в двата края на стаята."
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>LO6</b> Различни&nbsp;· същите ключета са в <b>BI6</b>"
+msgstr ""
+
+#: EL8:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>превключвател</b> — ключе, което избира един от два пътя<br>\n      <b>общо краче</b> — средното, от което тръгват двата пътя"
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Къщата на водопада"
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "дом, в който светлината сменя стаята"
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1878<small>Крагсайд</small>"
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Дъгова лампа, захранена от вода."
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1880<small>Крагсайд</small>"
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Крушките на Суон светят в дома."
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1884<small>Крагсайд</small>"
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Гостува бъдещият крал Едуард VII. Посрещат го десет хиляди лампички."
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://en.wikipedia.org/?curid=343082"
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Cragside</b>Уикипедия, на английски"
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "В една от най-модерните къщи на XIX век лампата се гасеше, като вдигнеш вазата, върху която стои."
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Къщата се казва Крагсайд и е построена сред скали в Нортъмбърланд, Северна Англия. Собственикът Уилям Армстронг беше забогатял от хидравлични кранове и оръдия. Водата го привличаше от дете. Затова направи изкуствени езера над къщата и накара водата да работи: тя движеше асансьор, въртеше шиша в кухнята и задвижваше генератор."
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "През 1878 г. генераторът захрани една дъгова лампа в картинната галерия. Такава лампа бръмчи и заслепява. Но Армстронг познаваше Джоузеф Суон от Нюкасъл (EL1). През 1880 г. в Крагсайд светнаха Суонови крушки. Това е един от първите домове в света, осветени с крушки, и то с вода вместо с въглища."
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Готови ключове нямаше откъде да се купят. В библиотеката Армстронг сложи лампите върху медни вази с емайл. Самата ваза беше част от веригата, а под нея имаше чашка с живак за контакт. Вдигнеш ли вазата, светлината угасва. Върнеш ли я, светва. Днес никой не би държал открит живак вкъщи: парите му са отровни."
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Генераторът не стигаше за всички лампи наведнъж. Когато в трапезарията вече нямаше нужда от светлина, токът ѝ се <b>прехвърляше</b> към осем лампи в друга стая. Едно място угасва, друго светва. Точно това прави и твоето двупосочно ключе: не просто прекъсва, а избира между два пътя."
+msgstr ""
+
+#: EL8:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Сложи две такива ключета едно срещу друго и получаваш стълбищната лампа. Крагсайд днес е музей и пак прави ток от вода."
+msgstr ""
+
+#: EL9:/title[1]
+msgid "{ID} · Телеграф с Морз"
+msgstr ""
+
+#: EL9:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[4]
+msgid "ДЪЛГИ ЖИЦИ ДО ДРУГАТА СТАЯ"
+msgstr ""
+
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Преди телефона хората са писали с ток. Къс натиск е точка, дълъг натиск е тире."
+msgstr ""
+
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Всяка буква е малка мелодия от точки и тирета."
+msgstr ""
+
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Ти пускаш водата тук, а зумерът я чува в другата стая. Жицата може да е много дълга."
+msgstr ""
+
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Точката трае 1 единица, а тирето 3. Паузата в буквата е 1, между буквите е 3, между думите е 7."
+msgstr ""
+
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "За СОС (без края):"
+msgstr ""
+
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "При точка от 0.2&nbsp;s:"
+msgstr ""
+
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
+msgid "20&nbsp;m тънка жица (отиване и връщане) са около 2&nbsp;Ω. При 30&nbsp;mA се губят само:"
+msgstr ""
+
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Активен зумер 3–5&nbsp;V (със свой генератор)"
+msgstr ""
+
+#: EL9:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "2 дълги жици (по 5–10&nbsp;m)"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Свържи както е на схемата. Плюсът на зумера е към бутона."
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Натисни кратко, после дълго. Чува ли се разликата?"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Научете първо С и О. Изпрати СОС, после името си. Другият записва точки и тирета и търси буквите."
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[4]/b[1]
+msgid "Г"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[5]/b[1]
+msgid "Д"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[6]/b[1]
+msgid "Е"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[7]/b[1]
+msgid "Ж"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[8]/b[1]
+msgid "З"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[10]/b[1]
+msgid "Й"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[11]/b[1]
+msgid "К"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[12]/b[1]
+msgid "Л"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[13]/b[1]
+msgid "М"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[14]/b[1]
+msgid "Н"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[15]/b[1]
+msgid "О"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[16]/b[1]
+msgid "П"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[17]/b[1]
+msgid "Р"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[19]/b[1]
+msgid "Т"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[20]/b[1]
+msgid "У"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[21]/b[1]
+msgid "Ф"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[22]/b[1]
+msgid "Х"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[23]/b[1]
+msgid "Ц"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[24]/b[1]
+msgid "Ч"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[25]/b[1]
+msgid "Ш"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[26]/b[1]
+msgid "Щ"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[27]/b[1]
+msgid "Ъ"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[28]/b[1]
+msgid "Ь"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[29]/b[1]
+msgid "Ю"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.task[1]/div.tab[2]/~0/span[30]/b[1]
+msgid "Я"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Зумерът не се дърпа и не се лепи до ухото. Силен е."
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Жиците по пода спъват. Опъни ги до стената и ги прибери след играта."
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Обърнат зумер мълчи. Размени двете му крачета."
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Сложи светодиод с резистор 220&nbsp;Ω успоредно на зумера. Предавай със светлина."
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Направете втори бутон при другия играч. Може ли да отговаря? Къде ще го свържеш?"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL10</b> Не докосвай жицата<br>"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MO4</b> Зумерът"
+msgstr ""
+
+#: EL9:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>телеграф</b> — писане на разстояние<br>\n      <b>активен зумер</b> — свири сам, щом получи ток"
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Писмото, което закъсня"
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "Морз, Вейл и азбуката от точки"
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1832<small>Атлантическият океан</small>"
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "На борда на „Съли“ Морз скицира телеграф."
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1844<small>Вашингтон – Балтимор</small>"
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Първото съобщение по новата линия."
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1848<small>Хамбург</small>"
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Герке опростява кода."
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1865<small>Париж</small>"
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Кодът става международен."
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[5]
+msgid "1906<small>Берлин</small>"
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[5]
+msgid "SOS е приет за сигнал за помощ."
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=108421"
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Морзова азбука</b>Уикипедия"
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "През февруари 1825 г. художникът Самюъл Морз работеше във Вашингтон. Писмото за жена му пътува дни. Когато той се прибра, тя вече беше погребана."
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Седем години по-късно, на кораба от Европа за Ню Йорк, пътник му разказа за електромагнитите. Морз се запита: щом токът минава по жицата за миг, защо да не пренася думи?"
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Той беше художник, а не инженер. Професорът Ленард Гейл и откритията на Джоузеф Хенри му помогнаха с далечината, а младият Алфред Вейл построи апаратите. На 24 май 1844 г. от Вашингтон до Балтимор, на около 60 километра, мина прочутото първо съобщение по новата линия: „Какво стори Бог!“, цитат от Библията."
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Азбуката е красива сметка. Честите букви трябва да са къси, а редките могат да са дълги. Но кои са честите? Според разказите Вейл отишъл в печатница и преброил оловните букви в касите. Печатарят държи най-много от тези, които му трябват най-често. На английски това е E и тя получи една точка."
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Днешният код не е точно техният. През 1848 г. Фридрих Герке от Хамбург го опрости за линията до Куксхафен. От неговия вариант идва повечето от международния код, приет през 1865 г. Българската морзова азбука използва същите знаци: Б е като B, Г е като G, а Ж получи знака на V."
+msgstr ""
+
+#: EL9:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Корабите се отказаха от морза чак в края на XX век. На 31 януари 1997 г. френският флот се сбогува с него със съобщение до всички: това е последният ни вик преди вечното ни мълчание."
+msgstr ""

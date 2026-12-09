@@ -1,0 +1,955 @@
+# LoopMeUp, strand SE. Language: en. Source: Bulgarian (bg).
+# Written by tool/i18n.py update. Edit the msgstr lines; keep the HTML tags of msgid.
+# Copyright 2026 Vassil Kateliev. CC BY-NC-SA 4.0.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+#: SE1:/title[1]
+msgid "{ID} · Нощната лампа"
+msgstr ""
+
+#: SE1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[2]
+msgid "ФОТО-<br>РЕЗИСТОР"
+msgstr ""
+
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Фоторезисторът е тръба, която светлината отваря. На светло водата минава през него и не стига до транзистора."
+msgstr ""
+
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "На тъмно тръбата се стеснява. Водата тръгва към базата и кранът се отваря."
+msgstr ""
+
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Така лампата светва сама, когато се стъмни."
+msgstr ""
+
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Двата резистора си делят 4.5&nbsp;V. На светло фоторезисторът е например 3&nbsp;kΩ:"
+msgstr ""
+
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
+msgid "U ≈ 0.27 V → тъмно"
+msgstr ""
+
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "На тъмно е над 100&nbsp;kΩ. Базата стига 0.7&nbsp;V и транзисторът се отваря."
+msgstr ""
+
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Фоторезистор (например GL5528)"
+msgstr ""
+
+#: SE1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Резистори 47&nbsp;kΩ и 220&nbsp;Ω"
+msgstr ""
+
+#: SE1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Свържи светодиода с резистора 220&nbsp;Ω към колектора, а емитера към „−“."
+msgstr ""
+
+#: SE1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Свържи резистора 47&nbsp;kΩ от „+“ към базата."
+msgstr ""
+
+#: SE1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Свържи фоторезистора от базата към „−“. Включи."
+msgstr ""
+
+#: SE1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Закрий фоторезистора с ръка. Какво става? Сега го освети с фенерче."
+msgstr ""
+
+#: SE1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Не насочвай собствения светодиод към фоторезистора. Защо?"
+msgstr ""
+
+#: SE1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Смени 47&nbsp;kΩ с копче 100&nbsp;kΩ и резистор 10&nbsp;kΩ в редица. Нагласи кога да светва."
+msgstr ""
+
+#: SE1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Размени местата на фоторезистора и резистора 47&nbsp;kΩ. Какво прави лампата сега?"
+msgstr ""
+
+#: SE1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>SE2</b> Теремин с ръка&nbsp;· <b>SE4</b> Усещане за топло"
+msgstr ""
+
+#: SE1:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>фоторезистор</b> — съпротивлението му пада на светло<br>\n      <b>датчик</b> — част, която усеща света<br>\n      <b>делител</b> — два резистора, които си поделят напрежението"
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Кабелът и пръчките селен"
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "как откриха сетиво от метал"
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1817<small>Стокхолм</small>"
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Берцелиус открива селена."
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1873<small>Лондон</small>"
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Смит съобщава, че селенът усеща светлина."
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1880<small>Вашингтон</small>"
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Бел и Тейнтър говорят по слънчев лъч."
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=170394"
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Селен</b>Уикипедия"
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "През 1873 г. едно измерване на подводен кабел все излизаше различно. Виновна се оказа светлината."
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Уилоуби Смит отговаряше за изпитанията на телеграфните кабели под Атлантика. Докато корабът ги полага, някой на брега трябва непрекъснато да проверява дали са здрави. За това Смит търсеше материал с много голямо съпротивление. Избра селен, елемент, открит през 1817 г. и наречен на Луната."
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Пръчките селен обаче се държаха странно. Ту пропускаха повече ток, ту по-малко. Помощникът му Джоузеф Мей и той забелязаха, че зависи дали капакът на кутията е отворен. Смит провери внимателно: сянка от ръка беше достатъчна. На 4 февруари 1873 г. той писа за това в Лондон. За пръв път електрическа верига можеше да „види“."
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Александър Бел веднага си представи телефон без жица. Гласът трепти тънко огледало, огледалото трепти слънчев лъч, а в другия край селен превръща трептенето в ток. На 3 юни 1880 г. помощникът му Чарлз Тейнтър говори от покрив във Вашингтон, а Бел чу думите на 213 метра разстояние. Нарече го фотофон и до края на живота си го смяташе за най-голямото си изобретение, по-голямо и от телефона. Пречеха му само облаците."
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Сто години по-късно идеята се върна. Интернет минава през океаните по стъклени влакна, като мигаща светлина."
+msgstr ""
+
+#: SE1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Твоят фоторезистор обикновено е от кадмиев сулфид. Светлината освобождава електрони в него и те пренасят тока."
+msgstr ""
+
+#: SE2:/title[1]
+msgid "{ID} · Теремин с ръка"
+msgstr ""
+
+#: SE2:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "В SO3 въртеше копче. Тук копчето е сянката на ръката ти."
+msgstr ""
+
+#: SE2:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Повече светлина значи по-широка тръба, по-бързо пълнене и по-висок тон."
+msgstr ""
+
+#: SE2:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Свириш, без да докосваш нищо."
+msgstr ""
+
+#: SE2:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "В светла стая фоторезисторът е например 8&nbsp;kΩ:"
+msgstr ""
+
+#: SE2:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Под сянка е например 50&nbsp;kΩ:"
+msgstr ""
+
+#: SE2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Фоторезистор"
+msgstr ""
+
+#: SE2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Кондензатор 47&nbsp;nF (надпис 473)"
+msgstr ""
+
+#: SE2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Събери сирената от SO2. Провери, че пищи, и изключи батерията."
+msgstr ""
+
+#: SE2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Смени резистора 47&nbsp;kΩ с фоторезистора, а 10&nbsp;nF с 47&nbsp;nF."
+msgstr ""
+
+#: SE2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Сложи веригата под лампа и включи."
+msgstr ""
+
+#: SE2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Движи ръката си нагоре и надолу над фоторезистора. Намери три различни тона."
+msgstr ""
+
+#: SE2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Не гледай право в силна лампа."
+msgstr ""
+
+#: SE2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Навий черна хартия като тръбичка около фоторезистора. По-лесно ли се свири?"
+msgstr ""
+
+#: SE2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Насочи го към екран или лампа. Чуваш ли бръмчене? Някои лампи трептят."
+msgstr ""
+
+#: SE2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>SO3</b> Копчето за тона&nbsp;· <b>SE1</b> Нощната лампа<br>"
+msgstr ""
+
+#: SE2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; фоторезисторът се връща в <b>MB3</b>"
+msgstr ""
+
+#: SE2:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>теремин</b> — инструмент, на който се свири без докосване"
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Инструментът без допир"
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "Лев Термен и неговият шпионски живот"
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1920<small>Петроград</small>"
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Термен открива инструмента."
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1928<small>Ню Йорк</small>"
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Получава американски патент."
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1945<small>Москва</small>"
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Гербът с микрофона влиза в посолството."
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1991<small>САЩ</small>"
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Термен се връща за кратко на 95 години."
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=732594"
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Теремин</b>Уикипедия"
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "През 1920 г. млад физик в Петроград мереше газове с електронен уред. Уредът започна да свири, щом той приближи ръка."
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Лев Термен беше и виолончелист. Вместо да поправи уреда, той започна да търси мелодии. Тялото ни е проводник, а ръка до антена образува с нея кондензатор. Приближиш ли я, капацитетът се променя и заедно с него тонът. Едната антена управлява височината, другата силата. Ленин покани Термен в Кремъл и сам опита да свири."
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "През 1927 г. Термен тръгна из Европа, после стигна Ню Йорк. Залите бяха пълни. Фирмата RCA пусна инструмента на пазара през 1929 г., точно когато борсата се срина. А и се оказа, че да свириш във въздуха, без клавиши и прагчета, е много трудно. Истинска виртуозка стана цигуларката Клара Рокмор."
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "През 1938 г. Термен внезапно се върна в СССР. Скоро го арестуваха и изпратиха в лагер на Колима, а после в тайна лаборатория за затворници. Там направи подслушвателно устройство без батерия и без жици. То беше скрито в дървен герб, който съветски ученици подариха на американския посланик през 1945 г. Гербът вися в кабинета му седем години."
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "На Запад смятаха Термен за мъртъв. През 1991 г., на 95 години, той отново посети Америка и се срещна с Клара Рокмор."
+msgstr ""
+
+#: SE2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Твоята верига е друга: ловиш светлина, а не капацитет. Но жестът е същият. Ръка във въздуха и тон, който я следва."
+msgstr ""
+
+#: SE3:/title[1]
+msgid "{ID} · Докосване и влага"
+msgstr ""
+
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "В EL6 пръстът ти беше „тъмно“. Токът през него е твърде малък за светодиод."
+msgstr ""
+
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Първият транзистор го усилва. Вторият усилва усиленото."
+msgstr ""
+
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Сега дори струйката през пръста ти пали светодиода."
+msgstr ""
+
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Пръстът е например 500&nbsp;kΩ. Двата прехода взимат около 1.4&nbsp;V:"
+msgstr ""
+
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Всеки транзистор усилва около 100 пъти:"
+msgstr ""
+
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
+msgid "100 × 100 = 10 000 пъти"
+msgstr ""
+
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Това е повече от достатъчно. Резисторът 220&nbsp;Ω спира тока до около 7&nbsp;mA."
+msgstr ""
+
+#: SE3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Резистори 10&nbsp;kΩ и 220&nbsp;Ω"
+msgstr ""
+
+#: SE3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Свържи двата транзистора: емитерът на първия отива в базата на втория."
+msgstr ""
+
+#: SE3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Свържи двата колектора заедно, към светодиода и резистора 220&nbsp;Ω."
+msgstr ""
+
+#: SE3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Закачи двете щипки: едната на „+“, другата през 10&nbsp;kΩ на базата на първия."
+msgstr ""
+
+#: SE3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Докосни двете щипки с един пръст. После с мокър пръст. Каква е разликата?"
+msgstr ""
+
+#: SE3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Само с малката батерия. Никога не пипай така контакт или уред, включен в контакт!"
+msgstr ""
+
+#: SE3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Не махай резистора 10&nbsp;kΩ. Той пази транзисторите, ако щипките се допрат."
+msgstr ""
+
+#: SE3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Забий двете щипки в саксия. Суха ли е пръстта, или мокра?"
+msgstr ""
+
+#: SE3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Хванете се за ръце с още един човек и затворете примката заедно."
+msgstr ""
+
+#: SE3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL6</b> Какво провежда?&nbsp;· <b>TR1</b> Малко бутва много"
+msgstr ""
+
+#: SE3:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>усилвам</b> — правя малкия ток голям<br>\n      <b>µA</b> — микроампер, една милионна от ампера"
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Два в един"
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "Дарлингтън и екранът, който усеща пръст"
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1953<small>САЩ</small>"
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Патентът на Дарлингтън."
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1965<small>Малвърн, Англия</small>"
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Джонсън описва сензорен екран."
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1973<small>ЦЕРН</small>"
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Сензорни екрани управляват ускорител."
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=193990"
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Сензорен екран</b>Уикипедия"
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "През 1953 г. Сидни Дарлингтън свърза два транзистора така, че да изглеждат като един. Цялата идея се събира в едно изречение."
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Дарлингтън беше математик в лабораториите „Бел“. Транзисторът беше на пет години, а екземплярите бяха малко и се раздаваха с разрешение. Разказват, че той взел няколко за уикенда, за да си поиграе вкъщи."
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Един транзистор усилва тока, да речем, сто пъти. Какво става, ако усиленото влезе в базата на втори? Сто пъти по сто е десет хиляди. Дарлингтън забеляза, че двата могат да се направят в едно парче кристал и отвън да имат пак само три извода. Искаше да запише в патента „два или повече“ транзистора. Адвокатите оставиха само два. По-късно казваше, че ако бяха го послушали, щеше да получава процент от всеки чип на света."
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Твоят TIP120 от TR1 е точно такава двойка в общ корпус. А в {ID} я сглобяваш сам и тя усеща нищожния ток през пръста ти."
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Екраните също се научиха да усещат пръсти. Ерик Джонсън, инженер в радарния институт в Малвърн, Англия, описа през 1965 г. екран, по който диспечерите на полети да посочват с ръка. През 1973 г. в ЦЕРН край Женева заработиха прозрачни сензорни екрани на Бент Стумпе и Франк Бек. С тях управляваха ускорител на частици."
+msgstr ""
+
+#: SE3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Телефонът ти не мери ток през кожата, а малката промяна в заряда, когато пръстът приближи. Затова с обикновена ръкавица не работи. Роднина му е тереминът от SE2."
+msgstr ""
+
+#: SE4:/title[1]
+msgid "{ID} · Усещане за топло"
+msgstr ""
+
+#: SE4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[1]
+msgid "ТЕРМИСТОР<br>10&nbsp;kΩ"
+msgstr ""
+
+#: SE4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[2]
+msgid "КОПЧЕ<br>10&nbsp;kΩ"
+msgstr ""
+
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Термисторът е тръба, която топлото отваря."
+msgstr ""
+
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Хванеш ли го с пръсти, той се стопля и пуска повече вода към базата. Кранът се отваря и светодиодът светва."
+msgstr ""
+
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "С копчето казваш колко топло е „топло“."
+msgstr ""
+
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "При 25&nbsp;°C термисторът е 10&nbsp;kΩ, а при 33&nbsp;°C — около 7&nbsp;kΩ. Ако копчето е на 1.5&nbsp;kΩ:"
+msgstr ""
+
+#: SE4:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Границата е около 0.7&nbsp;V. Първото е „тъмно“, второто — „свети“."
+msgstr ""
+
+#: SE4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Вземи нощната лампа от SE1. Сложи термистора на мястото на 47&nbsp;kΩ и копчето на мястото на фоторезистора."
+msgstr ""
+
+#: SE4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Включи и върти копчето, докато светодиодът едва угасне."
+msgstr ""
+
+#: SE4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Хвани термистора с два пръста и брой. До колко стигаш, докато светне?"
+msgstr ""
+
+#: SE4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Пусни го и духни. За колко време угасва?"
+msgstr ""
+
+#: SE4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Не грей термистора с огън, запалка или котлон. Пръстите стигат."
+msgstr ""
+
+#: SE4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Допри го до чаша с топъл чай отвън, после до студена бутилка."
+msgstr ""
+
+#: SE4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Как ще направиш лампа, която светва, когато стане студено?"
+msgstr ""
+
+#: SE4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>SE1</b> Нощната лампа&nbsp;· <b>EL7</b> Затъмнителят<br>"
+msgstr ""
+
+#: SE4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; micro:bit има свой термометър: <b>MB2</b>"
+msgstr ""
+
+#: SE4:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>термистор (NTC)</b> — съпротивлението му пада, когато се стопли<br>\n      <b>праг</b> — границата между „тъмно“ и „свети“"
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Наопаки на метала"
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "Фарадей среща първия полупроводник"
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1742<small>Упсала</small>"
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Целзий предлага скала със сто градуса."
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1833<small>Лондон</small>"
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Фарадей описва сребърния сулфид."
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1930<small>Ню Йорк</small>"
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Рубен прави практичен термистор."
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Името"
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "NTC значи „отрицателен температурен коефициент“: топлото нагоре, съпротивлението надолу."
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=45275"
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Температура</b>Уикипедия"
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Всички знаеха, че нагретият метал провежда по-лошо. През 1833 г. Фарадей попадна на вещество, което правеше обратното."
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "То беше сребърен сулфид, черният налеп по старите лъжици. Студен, почти не пропускаше ток. Затоплен с лампа, провеждаше все по-добре. Фарадей записа, че не познава друго тяло, което да се държи така, и го остави като загадка. Без да знае, беше описал първия <b>полупроводник</b>."
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Обяснението дойде след сто години. В метала има много свободни електрони. Топлината само разклаща атомите и им пречи. В полупроводника почти всички електрони са заети. Топлината освобождава още и още от тях и токът расте."
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "През 1930 г. Самюъл Рубен, самоук изобретател от Ню Йорк, превърна това в част, която може да се продава: <b>термистор</b>. Рубен има над сто изобретения. От работата му върху малки батерии по-късно се роди марката „Дюрасел“."
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "А градусите? Даниел Фаренхайт направи през 1714 г. точен живачен термометър. Андерс Целзий от Упсала предложи през 1742 г. сто деления между кипенето и замръзването на водата. Само че наопаки: при него водата кипеше на 0 и замръзваше на 100. Обърнаха скалата скоро след смъртта му."
+msgstr ""
+
+#: SE4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Днес термисторът е може би най-разпространеното електронно сетиво. Има го в електронния термометър, хладилника, климатика, в батерията на телефона и в нагревателя на 3D принтера."
+msgstr ""
+
+#: SE5:/title[1]
+msgid "{ID} · Три цвята правят бяло"
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[7]
+msgid "ЧЕРВЕНО"
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[8]
+msgid "ЗЕЛЕНО"
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[9]
+msgid "СИНЬО"
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[10]
+msgid "ЕДИН СВЕТОДИОД"
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.circuit[1]/div.netlist[2]
+msgid "+ → POT(10k) → 220Ω → LED.R / LED.G / LED.B (три пъти); общ катод → −"
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "В този светодиод има три малки: червен, зелен и син. Имат общо краче за „−“."
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Всяко копче е кран за един цвят. Окото ти смесва светлината."
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Екранът на телефона прави същото с милиони малки точки."
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Червеното взима около 2&nbsp;V, зеленото и синьото около 3&nbsp;V:"
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
+msgid "червено: 2.5 / 220 ≈ 11 mA"
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
+msgid "синьо:   1.5 / 220 ≈ 7 mA"
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Копчето на 10&nbsp;kΩ почти гаси:"
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Ако всеки цвят има 256 степени, както на екрана:"
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[4]
+msgid "256³ = 16 777 216 цвята"
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "3 × потенциометър 10&nbsp;kΩ"
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "3 × резистор 220&nbsp;Ω"
+msgstr ""
+
+#: SE5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Топче за пинг-понг или бяла хартия"
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Най-дългото краче е общият „−“. Свържи го с „−“ на батерията."
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Направи първо само червеното: копче, резистор, краче. Провери. После добави другите две."
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Сложи топчето или хартия над светодиода, за да се смесят цветовете."
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span[1]
+msgid "Предположи, после провери какво правят заедно:"
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span[1]/span.fill[1]/~0/span[1]
+msgid "червено + зелено"
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span[1]/span.fill[1]/~0/span[2]
+msgid "зелено + синьо"
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span[1]/span.fill[1]/~0/span[3]
+msgid "синьо + червено"
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
+msgid "Пусни и трите. Нагласи копчетата, докато стане бяло."
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Всеки цвят има свой резистор. Един общ не стига."
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Не гледай отблизо в светодиода, когато свети силно."
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Има и светодиоди с общ „+“. Ако нищо не свети, провери кой е твоят."
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[4]
+msgid "С уморени батерии синьото и зеленото отслабват първи."
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Освети ръката си. Сянката цветна ли е?"
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Направи оранжево, лилаво и розово. Запиши къде са копчетата."
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Смеси същите цветове с боички. Защо не става бяло?"
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL5</b> Две едно до друго&nbsp;· <b>EL7</b> Затъмнителят<br>"
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>SE6</b> Дистанционното"
+msgstr ""
+
+#: SE5:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>RGB</b> — red, green, blue: червено, зелено, синьо<br>\n      <b>общ катод</b> — едно краче „−“ за трите цвята"
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Карираната панделка"
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "Максуел и синьото, което закъсня"
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1861<small>Лондон</small>"
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Максуел показва цветна снимка."
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1962<small>САЩ</small>"
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Червеният светодиод на Холоняк (EL3)."
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1993<small>Токушима</small>"
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Ярък син светодиод."
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "2014<small>Стокхолм</small>"
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Нобелова награда за синята светлина."
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=128434"
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>RGB цветови модел</b>Уикипедия"
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "На 17 май 1861 г. в Лондон публиката видя първата цветна снимка: карирана шотландска панделка. На самите плаки нямаше нито един цвят."
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Джеймс Кларк Максуел знаеше, че окото има три вида приемници. Ако може да се залъжат и трите, значи три цвята стигат за всички. По негова идея фотографът Томас Сътън снима панделката три пъти: през червен, зелен и син филтър. Получиха се три черно-бели плаки. После три прожектора ги осветиха през същите филтри върху един екран и цветовете се появиха."
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Опитът успя отчасти по щастлива случайност. Тогавашните плаки не усещаха червено. Сто години по-късно се разбра, че червеният плат отразявал и ултравиолетова светлина, която минала през червения филтър."
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Всеки екран днес работи така. Погледни телевизор с лупа: само червени, зелени и сини точици."
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Със светодиоди обаче това дълго беше невъзможно. Червени имаше от 1962 г., зелени скоро след тях. Синьо, достатъчно ярко, не се получаваше. Големите компании се отказаха от материала галиев нитрид. Исаму Акасаки и Хироши Амано в Нагоя не се отказаха. Шуджи Накамура, инженер в малка фирма в Токушима, продължи, макар че ръководството го искаше спрян, и през 1993 г. показа ярък син светодиод."
+msgstr ""
+
+#: SE5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Синьото отвори пътя и към бялото: син светодиод с жълто покритие. Тримата получиха Нобелова награда през 2014 г. За изобретението си Накамура първоначално получи от фирмата около 200 долара."
+msgstr ""
+
+#: SE6:/title[1]
+msgid "{ID} · Дистанционното"
+msgstr ""
+
+#: SE6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[3]
+msgid "ПРИЕМНИК<br>38&nbsp;kHz"
+msgstr ""
+
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Дистанционното има светодиод, който свети с невидим цвят. Нарича се инфрачервен."
+msgstr ""
+
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Натискаш бутон и той мига много бързо, като телеграф. Всеки бутон има свой код."
+msgstr ""
+
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Приемникът вижда мигането и дърпа водата през твоя светодиод. Така невидимото става видимо."
+msgstr ""
+
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Светлината мига 38&nbsp;000 пъти в секунда. Едно мигане трае:"
+msgstr ""
+
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Приемникът пуска само този ритъм. Затова слънцето и лампите не го лъжат лесно."
+msgstr ""
+
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Когато вижда код, краче 1 пада почти до 0&nbsp;V:"
+msgstr ""
+
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
+msgid "Приемникът търпи до 5&nbsp;mA. Затова резисторът е 1&nbsp;kΩ, а не 220&nbsp;Ω."
+msgstr ""
+
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Дистанционно"
+msgstr ""
+
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Телефон с камера"
+msgstr ""
+
+#: SE6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Приемник TSOP38238 (или TSOP4838)"
+msgstr ""
+
+#: SE6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Насочи дистанционното към камерата на телефона и натисни бутон. Виждаш ли светлинка на екрана? Ако не, пробвай с предната камера."
+msgstr ""
+
+#: SE6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Погледни дистанционното само с очи. Вижда ли се нещо?"
+msgstr ""
+
+#: SE6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Провери крачетата в листа на приемника. При TSOP38238 с лице към теб отляво надясно са: 1 изход, 2 „−“, 3 „+“."
+msgstr ""
+
+#: SE6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Свържи както е на схемата и включи. Насочи дистанционното към приемника и натисни."
+msgstr ""
+
+#: SE6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
+msgid "Предположи: ще работи ли през хартия? През ръка? Отразено от стената? Пробвай."
+msgstr ""
+
+#: SE6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Обърнат приемник изгаря. При другите видове крачетата са подредени различно. Виж листа му."
+msgstr ""
+
+#: SE6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Не сменяй резистора 1&nbsp;kΩ с по-малък."
+msgstr ""
+
+#: SE6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "От колко метра работи? Измери."
+msgstr ""
+
+#: SE6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Еднакво ли мига светодиодът при различните бутони? А ако държиш бутона?"
+msgstr ""
+
+#: SE6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Не работи ли дистанционното у вас? Вече знаеш как да го провериш."
+msgstr ""
+
+#: SE6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>EL9</b> Телеграф с Морз&nbsp;· <b>SE5</b><br>"
+msgstr ""
+
+#: SE6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>MB2</b> То усеща"
+msgstr ""
+
+#: SE6:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>инфрачервено</b> — светлина „под червеното“, невидима за окото<br>\n      <b>приемник</b> — част, която чака сигнал<br>\n      <b>38&nbsp;kHz</b> — 38 000 мигания в секунда"
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Отвъд червеното"
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "от термометъра на Хершел до дивана"
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1800<small>Слау, Англия</small>"
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Хершел открива невидимата светлина."
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1898<small>Ню Йорк</small>"
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Никола Тесла управлява лодка по радио."
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1955<small>Чикаго</small>"
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Дистанционно с лъч светлина."
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1956<small>Чикаго</small>"
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Дистанционно с ултразвук."
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=35416"
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Инфрачервено излъчване</b>Уикипедия"
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "През 1800 г. астроном остави термометър на празно място до дъгата. Точно там се оказа най-горещо."
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Уилям Хершел беше музикант от Хановер, който в Англия се зае със звездите и през 1781 г. откри планетата Уран. Докато гледаше Слънцето през цветни стъкла, забеляза, че някои от тях греят повече. Реши да провери кой цвят носи топлината. Разложи слънчев лъч с призма и премести термометър от виолетовото към червеното. Температурата растеше. После, за сравнение, сложи термометъра <i>след</i> червеното, където няма нищо. Тя беше най-висока. Значи там имаше светлина, която не виждаме."
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Дистанционното се появи заради мързела и рекламите. През 1955 г. Юджийн Поли от американската фирма „Зенит“ направи фенерче, с което се свети в ъглите на телевизора. Слънцето също сменяше каналите. Година по-късно Робърт Адлер предложи звук: в дистанционното имаше алуминиеви пръчици и чукче. Те звъняха толкова високо, че ухото не чува, а телевизорът чува. Батерия не трябваше. Понякога обаче канала сменяше и връзка ключове."
+msgstr ""
+
+#: SE6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Към 1980 г. победи инфрачервеният светодиод. Светлината му не минава през стени, така че не пречиш на съседа. За да не го объркат слънцето и лампите, той мига 38&nbsp;000 пъти в секунда, а приемникът слуша само за този ритъм. Върху ритъма са наредени къси и дълги паузи: код, който много прилича на Морзовия (EL9)."
+msgstr ""

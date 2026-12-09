@@ -68,6 +68,16 @@ Vassil has not decided yet if they print with the cards or become a separate boo
 `python tool/preflight.py` reads the folders and writes `print.html` (not in git). Any HTML file with
 `<article class="sheet">` pages is found by itself. `--no-open` only lists the problems: run it before a commit.
 
+## Translations
+`i18n/README.md` explains it. In short: `tool/i18n.py` cuts each Bulgarian page into texts and keeps them in
+`i18n/<lang>/*.po`, one entry per Bulgarian text for all pages. The translated pages are built from it.
+- Correct a translation in the `.po` file, then `python tool/i18n.py build en`. Never in `i18n/en/cards/`.
+- After you change a Bulgarian card, run `python tool/i18n.py update en`. Changed texts become fuzzy and
+  show in Bulgarian until somebody checks them.
+- To translate a card: `sheet en EL4 > file`, write the translations in the file, `fill en file`.
+- State on 2026-12-09: English has EL1, EL2, EL3, the contents and the print tool.
+  Next: ST1-ST4 and the rest of EL, then `kit/parts.html`.
+
 ## Text style
 (For the card pages. The history pages have their own style, above.)
 Short sentences, "ти", the water model (battery = push, resistor = narrow pipe, switch = bridge).

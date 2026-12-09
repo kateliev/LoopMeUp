@@ -18,6 +18,6 @@
 #report li{border:var(--thin);padding:1mm 2mm}
 #report a{color:inherit;font-weight:800}
 .blank{display:grid;place-items:center}
-.blank::before{content:"празна страница: следващата започва на нов лист";font-weight:800}
+.blank::before{content:attr(data-note);font-weight:800}
 @media (max-width:215mm){#panel{margin:0}#panel .strand{grid-template-columns:1fr}}
 @media print{#panel,.blank::before{display:none}}

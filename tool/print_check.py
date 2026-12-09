@@ -2,6 +2,7 @@
 """Prints cards to PDF with headless Edge and checks them: one page for each sheet, all ink inside the margins.
 
     python tool/print_check.py EL1 TI3        or no names = all cards, the contents and the parts list
+    python tool/print_check.py --lang en EL3  the pages of a translation (i18n/en/); files named en-EL3.pdf
 
 PDFs and PNGs (all pages side by side) go to tool/out/ (not in git). Look at the PNGs:
 the check does not see a label that sits on a wire. Needs pypdfium2 and Pillow, and internet for the fonts.
@@ -14,15 +15,19 @@ import pypdfium2
 from PIL import Image, ImageOps
 
 HERE = Path(__file__).resolve().parent
-CARDS, OUT = HERE.parent / 'cards', HERE / 'out'
+args = sys.argv[1:]
+LANG = args.pop(args.index('--lang') + 1) if '--lang' in args else None
+args = [a for a in args if a != '--lang']
+ROOT = HERE.parent / 'i18n' / LANG if LANG else HERE.parent       # where the pages of the language are
+CARDS, OUT = ROOT / 'cards', HERE / 'out'
 EDGE = r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'
 
 OUT.mkdir(exist_ok=True)
-names = sys.argv[1:] or [p.parent.name for p in sorted(CARDS.glob('*/*/card-*.html'))] + ['index', 'parts']
+names = args or [p.parent.name for p in sorted(CARDS.glob('*/*/card-*.html'))] + [n for n, f in (('index', 'cards/index.html'), ('parts', 'kit/parts.html')) if (ROOT / f).exists()]
 bad = 0
 for name in names:
-    page = CARDS / 'index.html' if name == 'index' else HERE.parent / 'kit/parts.html' if name == 'parts' else CARDS / name[:2] / name / f'card-{name}.html'
-    pdf = OUT / f'{name}.pdf'
+    page = CARDS / 'index.html' if name == 'index' else ROOT / 'kit/parts.html' if name == 'parts' else CARDS / name[:2] / name / f'card-{name}.html'
+    pdf = OUT / f'{LANG + "-" if LANG else ""}{name}.pdf'
     pdf.unlink(missing_ok=True)
     for attempt in range(3):            # Edge sometimes exits without writing the file
         subprocess.run([EDGE, '--headless=new', '--disable-gpu', f'--user-data-dir={OUT / "edge"}', '--virtual-time-budget=8000',
@@ -46,7 +51,7 @@ for name in names:
     for image in images:
         both.paste(image, (x, 0))
         x += image.width + 12
-    both.save(OUT / f'{name}.png')
+    both.save(OUT / f'{LANG + "-" if LANG else ""}{name}.png')
     bad += bool(notes)
     print(name, '; '.join(notes) or 'ok')
 sys.exit(bool(bad))

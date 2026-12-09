@@ -34,3 +34,4 @@ tool/out/
 
 # The document that tool/preflight.py writes
 /print.html
+/print-*.html

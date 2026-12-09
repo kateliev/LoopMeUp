@@ -1,0 +1,515 @@
+# LoopMeUp, strand RA. Language: en. Source: Bulgarian (bg).
+# Written by tool/i18n.py update. Edit the msgstr lines; keep the HTML tags of msgid.
+# Copyright 2026 Vassil Kateliev. CC BY-NC-SA 4.0.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+#: RA1:/title[1]
+msgid "{ID} · Трептящ кръг"
+msgstr ""
+
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Намотката и кондензаторът са като люлка. Натискаш бутона — дърпаш люлката. Пускаш го — тя тръгва сама."
+msgstr ""
+
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Токът се люлее: от намотката в кондензатора и обратно, хиляди пъти в секунда."
+msgstr ""
+
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Чуваш кратко „дзън“. Люлката бързо спира, защото жицата я бави."
+msgstr ""
+
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Честотата на люлката:"
+msgstr ""
+
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Пиезото също е малък кондензатор, затова чуваш малко по-ниско."
+msgstr ""
+
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "4 пъти по-голям C значи 2 пъти по-ниска f."
+msgstr ""
+
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Дросел (намотка) 100&nbsp;mH"
+msgstr ""
+
+#: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Кондензатори 100&nbsp;nF и 1&nbsp;µF, без полярност, поне 50&nbsp;V"
+msgstr ""
+
+#: RA1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Свържи намотката, кондензатора и пиезото успоредно."
+msgstr ""
+
+#: RA1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Свържи бутона и резистора към „+“."
+msgstr ""
+
+#: RA1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Натисни и пусни. Кога звъни — при натискане или при пускане?"
+msgstr ""
+
+#: RA1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Махни кондензатора. После сложи 1&nbsp;µF. Кое е най-високо и кое най-ниско?"
+msgstr ""
+
+#: RA1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Не пипай оголените крачета, докато пускаш бутона. Напрежението за миг е по-голямо от това на батерията."
+msgstr ""
+
+#: RA1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Не дръж бутона натиснат дълго."
+msgstr ""
+
+#: RA1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Не слагай намотка от трансформатор. Тя може да те удари."
+msgstr ""
+
+#: RA1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Запиши звука с телефон и го виж с програма за вълни. Виждаш ли как затихва?"
+msgstr ""
+
+#: RA1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Люлка, която някой бута навреме, не спира. Коя част би могла да бута? (Виж TR3.)"
+msgstr ""
+
+#: RA1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TI1</b> Резервоарът&nbsp;· <b>MO3</b> Електромагнитът<br>"
+msgstr ""
+
+#: RA1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>RA2</b> Радио без батерия"
+msgstr ""
+
+#: RA1:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>трептящ кръг</b> — намотка и кондензатор заедно<br>\n      <b>резонанс</b> — бутане точно навреме<br>\n      <b>mH</b> — милихенри; колко „тежка“ е намотката"
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "„Никаква полза“"
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "Херц хваща вълните"
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1865<small>Лондон</small>"
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Максуел предсказва електромагнитните вълни."
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1886<small>Карлсруе</small>"
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Херц започва опитите с искри."
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1888<small>Карлсруе</small>"
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Доказва, че вълните съществуват."
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1930<small>Осло</small>"
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Единицата за честота получава името херц."
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=102791"
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Хайнрих Херц</b>Уикипедия"
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Попитали Хайнрих Херц за какво ще послужат вълните, които е открил. „Предполагам, за нищо“, отговорил той."
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "През 60-те години на XIX век шотландецът Джеймс Кларк Максуел събра всичко известно за електричеството и магнетизма в няколко уравнения. От тях излизаше нещо странно: трептящият ток трябва да изпраща вълни, които летят със скоростта на светлината. А самата светлина е такава вълна. Максуел умря през 1879 г. и никой не беше виждал неговите вълни."
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Херц, млад професор в Карлсруе, се зае с това през 1886 г. Предавателят му беше две метални топки на косъм една от друга, с дълги пръти встрани. Щом между тях прескочеше искра, зарядът се люлееше напред-назад милиони пъти в секунда. Металът беше едновременно кондензатор и намотка: <b>трептящ кръг</b>, като твоя, но много по-бърз."
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Приемникът беше просто кръг от тел с мъничка пролука. В тъмната зала Херц стоеше с часове и гледаше през лупа. Когато предавателят искреше, в пролуката също прескачаше искрица, дълга стотна от милиметъра. Нямаше жица между тях."
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Той измери дължината на вълните, отрази ги от метален лист, пречупи ги с призма от смола, тежка над половин тон. Държаха се точно като светлината. Максуел беше прав."
+msgstr ""
+
+#: RA1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Херц умря на 1 януари 1894 г., на 36 години. Година по-късно други вече предаваха сигнали с неговите вълни. Днес името му стои на всяко радио: kHz, MHz."
+msgstr ""
+
+#: RA2:/title[1]
+msgid "{ID} · Радио без батерия"
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[3]
+msgid "ПРОМЕНЛИВ<br>КОНДЕНЗАТОР"
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Антената лови всички радиовълни наведнъж. Трептящият кръг е люлка, която се люлее само на една честота. Тя избира станцията."
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Диодът пуска само едната половина от люлеенето. Остава гласът."
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Няма батерия! Радиото работи с енергията на самата вълна."
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Намотка с 80 навивки е около 270&nbsp;µH. С 280&nbsp;pF общо:"
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Там е „Хоризонт“ от Видин: 576&nbsp;kHz."
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "С 8 навивки (около 4&nbsp;µH) и 170&nbsp;pF:"
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[2]/p[4]
+msgid "Там са късите вълни от Костинброд."
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[1]
+msgid "Картонена тръбичка 4.5&nbsp;cm"
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "15&nbsp;m лакирана жица 0.3&nbsp;mm"
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Променлив кондензатор от радио (до около 270&nbsp;pF)"
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Германиев диод 1N34A, Д9 или Шотки BAT85"
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
+msgid "Резистор 47&nbsp;kΩ"
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+msgid "Кристална слушалка"
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+msgid "10–20&nbsp;m жица за антена"
+msgstr ""
+
+#: RA2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[8]
+msgid "Метален кол"
+msgstr ""
+
+#: RA2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Навий 80 навивки плътно една до друга. Изстържи краищата."
+msgstr ""
+
+#: RA2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Свържи всичко. Опъни антената и забий земята."
+msgstr ""
+
+#: RA2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Първо провери радиото: включи мотора от MO1 на метър от него. Чуваш ли пращене? Това са искрите в мотора."
+msgstr ""
+
+#: RA2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Върти кондензатора бавно, на тихо място. Вечер се чуват и далечни станции."
+msgstr ""
+
+#: RA2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
+msgid "Около София? Навий втора намотка с 8 навивки и пробвай след 21 часа."
+msgstr ""
+
+#: RA2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Не чуваш нищо, освен мотора? Удължи антената и подобри земята. Далече от предавател може да трябва RA3."
+msgstr ""
+
+#: RA2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Закачи антената в средата на намотката вместо в края. По-ясно ли е?"
+msgstr ""
+
+#: RA2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[3]
+msgid "Честотите се менят. Виж ги на predavatel.com, „Справочник“."
+msgstr ""
+
+#: RA2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>RA1</b> Трептящ кръг&nbsp;· <b>EL3</b><br>"
+msgstr ""
+
+#: RA2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>RA3</b> Радио с усилвател"
+msgstr ""
+
+#: RA2:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>антена</b> — жица, която лови вълните<br>\n      <b>детектор</b> — диодът, който отделя гласа<br>\n      <b>настройка</b> — избираш на коя честота да се люлее кръгът"
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Кой изобрети радиото?"
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "Попов, Маркони и камъчето"
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1895<small>Санкт Петербург</small>"
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Попов показва приемника си."
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1895<small>Понтекио, Италия</small>"
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Маркони предава отвъд хълма."
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1901<small>Нюфаундленд</small>"
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Маркони съобщава за сигнал през океана."
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1906<small>САЩ</small>"
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Пикард патентова кристален детектор."
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[5]
+msgid "1944<small>Анцио</small>"
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[5]
+msgid "Окопни радиа от ножче и молив."
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=215512"
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
+msgid "<b>Детекторен радиоприемник</b>Уикипедия"
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "В Русия ще ти кажат Попов. В Италия Маркони. В Индия ще споменат Бос. И тримата са част от отговора."
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "На 7 май 1895 г. в Санкт Петербург Александър Попов показа уред, който звънва, когато усети електрически вълни. С антена той долавяше мълнии на километри и служеше за предупреждение при буря."
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Същото лято край Болоня двайсет и една годишният Гулиелмо Маркони правеше опити в имението на баща си. Той вдигна антената високо, другия край зарови в земята и сигналът мина отвъд хълма. Брат му стоеше там с пушка и стреля във въздуха: чу се. Италия не прояви интерес и Маркони замина за Лондон, където през 1896 г. подаде патент. На 12 декември 1901 г. в Нюфаундленд той съобщи, че е чул през океана три точки, буквата S. Някои историци се съмняват, но скоро връзката наистина заработи."
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Това беше радио само за морзова азбука. За глас трябваше друг приемник. Джагадиш Чандра Бос от Калкута откри, че някои кристали усещат вълните. Американецът Грийнлийф Пикард изпробва хиляди комбинации от минерали и жички и през 1906 г. патентова детектор със силиций. Той не искаше батерия. Милиони хора слушаха първите станции с камъче галенит и тънка жичка, която местиш, докато чуеш глас. Твоят диод е същото камъче, но вече настроено."
+msgstr ""
+
+#: RA2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "През 1944 г. войници край Анцио, Италия, правеха такива радиа в окопите от бръснарско ножче, графит от молив и безопасна игла."
+msgstr ""
+
+#: RA3:/title[1]
+msgid "{ID} · Радио с усилвател"
+msgstr ""
+
+#: RA3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[7]
+msgid "СЛУШ."
+msgstr ""
+
+#: RA3:/article.sheet[1]/section.circuit[1]/div.netlist[2]
+msgid "RA2 без слушалката;&ensp;B → 100nF → Q.B;&ensp;+ → 4.7k → Q.C;&ensp;Q.C → 1M → Q.B;&ensp;Q.C → 100nF → EARPHONE → −;&ensp;Q.E, GND → −"
+msgstr ""
+
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Радиото от RA2 шепне, защото има само енергията на вълната."
+msgstr ""
+
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Усилвателят от TR3 взима този шепот и го повтаря със сила от батерията."
+msgstr ""
+
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Две познати вериги, свързани заедно, правят нещо ново."
+msgstr ""
+
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Всяко радио има същите стъпки:"
+msgstr ""
+
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
+msgid "лови → избира → отделя → усилва"
+msgstr ""
+
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Батерията дава съвсем малко:"
+msgstr ""
+
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
+msgid "2000 / 0.5 = 4000 часа"
+msgstr ""
+
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Това е над 5 месеца без изключване."
+msgstr ""
+
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "Радиото от RA2"
+msgstr ""
+
+#: RA3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Усилвателят от TR3 (без пиезото)"
+msgstr ""
+
+#: RA3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Провери RA2 с мотора, както там. После провери TR3 с драскане."
+msgstr ""
+
+#: RA3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Махни слушалката от RA2 и пиезото от TR3."
+msgstr ""
+
+#: RA3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Свържи изхода на диода с входа на усилвателя през 100&nbsp;nF. Свържи земята с „−“."
+msgstr ""
+
+#: RA3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Сложи слушалката на изхода на усилвателя. Включи и търси станции."
+msgstr ""
+
+#: RA3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Колко къса може да стане антената, преди станцията да изчезне?"
+msgstr ""
+
+#: RA3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Добави втори усилвател след първия. Помага ли, или само шуми повече?"
+msgstr ""
+
+#: RA3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>RA2</b> Радио без батерия&nbsp;· <b>TR3</b> Усилвателят"
+msgstr ""
+
+#: RA3:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>приемник</b> — радио, което слуша<br>\n      <b>предавател</b> — радио, което говори"
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Радио в джоба"
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "от скрина до четири транзистора"
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1900<small>Коб Айлънд, САЩ</small>"
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Фесенден предава глас без жица."
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1930<small>София</small>"
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Тръгва „Родно радио“."
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1954<small>САЩ</small>"
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Първото транзисторно радио на пазара."
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
+msgid "1955<small>Токио</small>"
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
+msgid "Бъдещата „Сони“ пуска модел TR-55."
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Твоето радио"
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "В {ID} има един транзистор и един диод. „Риджънси“ беше с четири, защото трябваше да задвижи и говорител."
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=109884"
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Българско национално радио</b>Уикипедия"
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "През 1950 г. радиото беше мебел. Четири години по-късно се побираше в джоба."
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Гласът тръгна по въздуха на 23 декември 1900 г., когато канадецът Реджиналд Фесенден каза на помощника си на миля разстояние: „Едно, две, три, четири. При вас вали ли сняг?“ Редовни програми за всички се появиха около 1920 г. Апаратите бяха с електронни лампи, тежаха колкото дете и семейството сядаше около тях вечер."
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "В България първите предавания са от 1929 г., дело на група инженери ентусиасти. През май 1930 г. започнаха редовните емисии на „Родно радио“. На 25 януари 1935 г. с указ на цар Борис III радиото стана държавно."
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Транзисторът (TR1) беше чудесен, но скъп и никой не бързаше да го купува. Фирмата „Тексас Инструментс“ реши да покаже за какво става. Първият ѝ модел радио имаше осем транзистора. За да свалят цената, инженерите махаха един по един, докато останаха четири. Всеки вършеше повече от една работа."
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "На 18 октомври 1954 г. беше обявено „Риджънси TR-1“. Струваше 49.95 долара, с батерия, която издържаше около 20 часа. Продадоха се около сто хиляди. Следващата година малка фирма в Токио пусна свое транзисторно радио и скоро се прекръсти на „Сони“."
+msgstr ""
+
+#: RA3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Най-много се промени не техниката, а слушането. За пръв път младите можеха да чуват своята музика без родителите си. Рокендролът дойде точно навреме."
+msgstr ""

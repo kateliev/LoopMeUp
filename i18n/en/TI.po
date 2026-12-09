@@ -1,0 +1,571 @@
+# LoopMeUp, strand TI. Language: en. Source: Bulgarian (bg).
+# Written by tool/i18n.py update. Edit the msgstr lines; keep the HTML tags of msgid.
+# Copyright 2026 Vassil Kateliev. CC BY-NC-SA 4.0.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+#: TI1:/title[1]
+msgid "{ID} · Резервоарът"
+msgstr ""
+
+#: TI1:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Кондензаторът е малък резервоар. Докато ключето е затворено, той се пълни."
+msgstr ""
+
+#: TI1:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Отвориш ли ключето, батерията вече не помага. Но резервоарът се изпразва през светодиода."
+msgstr ""
+
+#: TI1:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Затова светодиодът не угасва изведнъж, а бавно."
+msgstr ""
+
+#: TI1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Времето зависи от съпротивлението и от капацитета:"
+msgstr ""
+
+#: TI1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "След 1&nbsp;s токът пада до около 37&nbsp;% от началния:"
+msgstr ""
+
+#: TI1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Намери „−“ на кондензатора: ивицата отстрани и късото краче."
+msgstr ""
+
+#: TI1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Свържи както е на схемата. Провери посоката и затвори ключето за 2 секунди."
+msgstr ""
+
+#: TI1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Предположи: какво ще стане, като отвориш ключето?"
+msgstr ""
+
+#: TI1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Отвори го и брой на глас. До колко стигаш, докато угасне съвсем?"
+msgstr ""
+
+#: TI1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "Не свързвай двете крачета на пълен кондензатор накъсо."
+msgstr ""
+
+#: TI1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Махни кондензатора и пробвай пак. Каква е разликата?"
+msgstr ""
+
+#: TI1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Затвори и отвори ключето съвсем бързо. Успява ли резервоарът да се напълни?"
+msgstr ""
+
+#: TI1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TI2</b> Бавното сбогуване&nbsp;· <b>TI3</b> Сърцето"
+msgstr ""
+
+#: TI1:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>кондензатор</b> — резервоар за заряд<br>\n      <b>капацитет</b> — колко голям е резервоарът (C, във фаради)<br>\n      <b>µF</b> — микрофарад, една милионна от фарада"
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Ударът от Лайден"
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "бутилка, пълна с електричество"
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1745<small>Камин, Померания</small>"
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Фон Клайст получава удар от шишенце."
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1746<small>Лайден</small>"
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Мушенбрук описва стъкленицата."
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1746<small>Париж</small>"
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Ноле пуска разряд през верига от хора."
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Този опит днес не се повтаря. Голям зареден кондензатор може да убие. Твоите са с 4.5&nbsp;V и са безопасни."
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=304745"
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Лайденска стъкленица</b>Уикипедия"
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "„Не бих повторил това и за цялото кралство Франция“, пише професорът, след като докоснал една стъкленица с вода."
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "През 1745 г. електричеството беше модерна забава: стъклени глобуси се въртяха, а от тях прескачаха искри. Само че искрата изчезваше веднага. Можеше ли да се запази в нещо, като вода в бутилка?"
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Евалд фон Клайст, духовник в Померания, опита буквално това. На 11 октомври 1745 г. той пъхна пирон в шишенце с течност и го допря до машината. После докосна пирона и го удари толкова силно, че ръката му изтръпна. Няколко месеца по-късно същото се случи в Лайден, Нидерландия, в лабораторията на Питер ван Мушенбрук. Неговият опис обиколи Европа и стъкленицата получи името на града."
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Отначало мислеха, че електричеството е във водата. Всъщност водата и ръката отвън са два проводника, а стъклото между тях е изолатор. Това е <b>кондензатор</b>. Скоро водата и ръката бяха заменени с метално фолио отвътре и отвън. Твоят кондензатор е същото, но фолиото е навито на руло, а изолаторът е хиляди пъти по-тънък."
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "В Париж абат Жан-Антоан Ноле превърна откритието в зрелище. Пред крал Луи XV той подреди 180 войници, хванати за ръце, и пусна разряда през всички. Подскочиха заедно. После повтори опита с около двеста монаси. Искаше да измери колко бързо се движи електричеството. Отговорът му беше: твърде бързо, за да се види."
+msgstr ""
+
+#: TI1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Името <i>батерия</i> също идва оттук. Бенджамин Франклин нарече така редица свързани стъкленици, по подобие на редица оръдия."
+msgstr ""
+
+#: TI2:/title[1]
+msgid "{ID} · Бавното сбогуване"
+msgstr ""
+
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Два резервоара един до друг са като един двойно по-голям."
+msgstr ""
+
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "По-голям резервоар се изпразва по-бавно. По-тясна тръба (по-голям резистор) също го бави."
+msgstr ""
+
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Така правим време: с резервоар и тръба."
+msgstr ""
+
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Успоредни кондензатори се събират:"
+msgstr ""
+
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "С резистор 2&nbsp;kΩ вместо 1&nbsp;kΩ:"
+msgstr ""
+
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "По-бавно, но и по-слабо: токът е наполовина."
+msgstr ""
+
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "2 × кондензатор 1000&nbsp;µF"
+msgstr ""
+
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
+msgid "9 × кабелче с крокодилче"
+msgstr ""
+
+#: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[7]
+msgid "Часовник със секунди"
+msgstr ""
+
+#: TI2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Започни с един кондензатор, както в TI1. Измери за колко секунди угасва."
+msgstr ""
+
+#: TI2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Предположи: колко ще е с два? Добави втория успоредно и измери."
+msgstr ""
+
+#: TI2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Сложи втория резистор в редица с първия. Измери пак."
+msgstr ""
+
+#: TI2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Запиши трите времена:"
+msgstr ""
+
+#: TI2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[1]
+msgid "1 кондензатор"
+msgstr ""
+
+#: TI2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[2]
+msgid "2 кондензатора"
+msgstr ""
+
+#: TI2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]/span.fill[1]/~0/span[3]
+msgid "+ резистор"
+msgstr ""
+
+#: TI2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
+msgid "И двата кондензатора гледат в една посока: „+“ при „+“."
+msgstr ""
+
+#: TI2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Какво става, ако сложиш двата кондензатора в редица вместо един до друг? По-дълго ли е, или по-кратко?"
+msgstr ""
+
+#: TI2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TI1</b> Резервоарът<br>"
+msgstr ""
+
+#: TI2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TI3</b> Сърцето"
+msgstr ""
+
+#: TI2:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>τ (тау)</b> — времето R × C<br>\n      <b>успоредно</b> — един до друг; резервоарите се събират"
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Човекът, който спря времето"
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "Едгертън и бързото изпразване"
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1931<small>Кеймбридж, САЩ</small>"
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Едгертън прави електронен стробоскоп."
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1957<small>Кеймбридж, САЩ</small>"
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Снимката „Коронка от капка мляко“."
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1964<small>Кеймбридж, САЩ</small>"
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Куршум минава през ябълка."
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Не разглобявай светкавица от фотоапарат. Кондензаторът в нея е с около 300&nbsp;V и удря силно дори без батерия."
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://en.wikipedia.org/?curid=14466"
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Harold Eugene Edgerton</b>Уикипедия, на английски"
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "Ти се учиш да изпразваш кондензатора бавно. Харолд Едгертън се прочу, като го изпразваше за милионни от секундата."
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "През 1931 г. той пишеше докторат в Масачузетския технологичен институт, край Бостън. Изучаваше големи електромотори. Как да видиш какво става с нещо, което се върти хиляда и осемстотин пъти в минута? Едгертън забеляза, че ако го осветява с кратки проблясъци в същия ритъм, моторът изглежда неподвижен."
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "За проблясъка му трябваше резервоар. Кондензаторът се пълни полека, през резистор, точно както в твоята карта. После се изпразва наведнъж през тръба с газ. Събраното за част от секундата излиза за милионна част от нея. За този миг светлината е по-силна от хиляди крушки."
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "С тази лампа той снима неща, които никой не беше виждал: криле на колибри, куршум, който минава през ябълка, коронката от капки, когато мляко падне в чиния. Над коронката работи повече от двайсет години, докато я получи съвършена през 1957 г. „Не ме изкарвайте художник“, казваше той. „Аз съм инженер. Интересуват ме само фактите.“"
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "По-късно направи светкавици за морските дълбини и работи с Жак-Ив Кусто. Екипажът му измисли прякор: Папа Флаш."
+msgstr ""
+
+#: TI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Светкавицата на фотоапарата и сърдечният дефибрилатор работят по същия начин: бавно пълнене, бързо изпразване. Времето и в двата случая е R × C. Голям резистор дава дълго време. Почти никакъв резистор дава миг."
+msgstr ""
+
+#: TI3:/title[1]
+msgid "{ID} · Сърцето"
+msgstr ""
+
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Чипът 555 гледа резервоара. Напълни ли се, чипът го изпразва. Изпразни ли се, пак го пълни."
+msgstr ""
+
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Докато резервоарът се пълни, светодиодът свети. Докато се изпразва, е тъмно."
+msgstr ""
+
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[1]/p[3]
+msgid "Никой не натиска нищо. Веригата мига сама."
+msgstr ""
+
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Едно мигане трае:"
+msgstr ""
+
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Удари в минута:"
+msgstr ""
+
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Почти като сърце."
+msgstr ""
+
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
+msgid "555 (CMOS: TLC555 или ICM7555)"
+msgstr ""
+
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
+msgid "Резистори 10&nbsp;kΩ, 47&nbsp;kΩ, 470&nbsp;Ω"
+msgstr ""
+
+#: TI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
+msgid "Кондензатор 10&nbsp;µF"
+msgstr ""
+
+#: TI3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Сложи чипа през средата на платката. Намери краче 1."
+msgstr ""
+
+#: TI3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "Свържи крачета 8 и 4 с „+“, а краче 1 с „−“."
+msgstr ""
+
+#: TI3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Свържи двата резистора и кондензатора: крачета 7, 6 и 2. Крачета 6 и 2 са заедно."
+msgstr ""
+
+#: TI3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Свържи резистора 470&nbsp;Ω и светодиода на краче 3. Провери всичко още веднъж и включи батерията."
+msgstr ""
+
+#: TI3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
+msgid "Преброй миганията за една минута. Сравни ги с твоя пулс."
+msgstr ""
+
+#: TI3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Вдлъбнатината на чипа показва началото. Краче 1 е вляво от нея, после се брои обратно на часовника."
+msgstr ""
+
+#: TI3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
+msgid "Кондензаторът е с „+“ към крачета 6 и 2."
+msgstr ""
+
+#: TI3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Смени 10&nbsp;µF с 1&nbsp;µF. Какво виждаш?"
+msgstr ""
+
+#: TI3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Докосни горната част на чипа с пръст. Хладен ли е? Така трябва."
+msgstr ""
+
+#: TI3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TI1</b> Резервоарът&nbsp;· <b>MO4</b> Зумерът<br>"
+msgstr ""
+
+#: TI3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TI4</b> Бързо и бавно&nbsp;· <b>SO2</b> Сирената"
+msgstr ""
+
+#: TI3:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>чип</b> — много малки части в една кутийка<br>\n      <b>555</b> — чип, който мери време<br>\n      <b>макетна платка</b> — дупките в един къс ред са свързани"
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Чип, нарисуван на ръка"
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "Ханс Камензинд и таймерът 555"
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1971<small>Сънивейл, САЩ</small>"
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Камензинд чертае 555."
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1972<small>Сънивейл, САЩ</small>"
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "„Сигнетикс“ пуска чипа на пазара."
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
+msgid "Две трети"
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Резервоарът се смята за пълен при ⅔ от напрежението на батерията и за празен при ⅓. Затова мигането почти не зависи от батерията."
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=726404"
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Таймер 555</b>Уикипедия"
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "През 1971 г. инженер без постоянна работа нае стая сред китайски ресторанти в Калифорния. Там начерта най-продавания чип в света."
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Ханс Камензинд беше швейцарец, дошъл в Америка на младини. Работеше във фирма „Сигнетикс“, но напусна, за да пише книга. После предложи на бившия си работодател сделка: да му платят половин заплата и да му заемат уреди, а той ще направи универсален таймер. Инженерите във фирмата възразиха, че всеки може да го сглоби от готови части. Търговският директор Арт Фюри обаче каза да."
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "Първата схема мина проверката и имаше девет извода. Малко след това Камензинд се сети как да замени една сложна част с обикновен резистор. Изводите станаха осем и чипът влезе в най-малкия и евтин корпус. Понякога най-добрата част е тази, която махнеш."
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "После трябваше да се направят шаблоните. Камензинд изряза ръчно, с нож върху пластмасово фолио, рисунката на всеки от двайсетината транзистора. Отне му седмици. Накрая фолиото беше намалено стотици пъти и пренесено върху силиций."
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "Чипът излезе през 1972 г. за 75 цента. Оттогава влиза в играчки, аларми, спътници. И през XXI век по някои оценки се правят над милиард годишно."
+msgstr ""
+
+#: TI3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
+msgid "Разказват, че името 555 идва от трите резистора по 5 килоома вътре. Камензинд го отричаше: Фюри просто харесвал числото. Но трите резистора наистина са там. Те делят напрежението на три и казват на чипа кога резервоарът е „пълен“ и кога „празен“."
+msgstr ""
+
+#: TI4:/title[1]
+msgid "{ID} · Бързо и бавно"
+msgstr ""
+
+#: TI4:/article.sheet[1]/section.cols[2]/div.box[1]/p[1]
+msgid "Веригата е същата като в TI3. Само тръбата вече има кранче."
+msgstr ""
+
+#: TI4:/article.sheet[1]/section.cols[2]/div.box[1]/p[2]
+msgid "Отвориш ли го, резервоарът се пълни бързо и мига бързо. Притвориш ли го, мига бавно."
+msgstr ""
+
+#: TI4:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
+msgid "Копчето на 0&nbsp;Ω (R₂ = 10&nbsp;kΩ):"
+msgstr ""
+
+#: TI4:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
+msgid "Копчето на 100&nbsp;kΩ (R₂ = 110&nbsp;kΩ):"
+msgstr ""
+
+#: TI4:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
+msgid "Разликата е около 8 пъти."
+msgstr ""
+
+#: TI4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
+msgid "Изключи батерията. Махни резистора 47&nbsp;kΩ от TI3."
+msgstr ""
+
+#: TI4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
+msgid "На негово място сложи резистор 10&nbsp;kΩ и копчето в редица. Ползвай средното и едно крайно краче."
+msgstr ""
+
+#: TI4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
+msgid "Включи и върти. Намери най-бавното и най-бързото мигане."
+msgstr ""
+
+#: TI4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
+msgid "Нагласи го да мига точно веднъж в секунда. Как ще провериш?"
+msgstr ""
+
+#: TI4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
+msgid "Остави резистора 10&nbsp;kΩ. Без него копчето може да стигне до нула и чипът да спре да мига."
+msgstr ""
+
+#: TI4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
+msgid "Нагласи мигането според любимата си песен."
+msgstr ""
+
+#: TI4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
+msgid "Сложи кондензатор 1&nbsp;µF. Има ли място на копчето, където вече не виждаш мигане?"
+msgstr ""
+
+#: TI4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; <b>TI3</b> Сърцето&nbsp;· <b>EL7</b> Затъмнителят<br>"
+msgstr ""
+
+#: TI4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
+msgid "&nbsp; същото копче сменя тона в <b>SO3</b>"
+msgstr ""
+
+#: TI4:/article.sheet.back[2]/div.box.gloss[5]/div[2]
+msgid "<b>период</b> — времето за едно мигане (T)<br>\n      <b>темп</b> — колко бързо е ритъмът"
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
+msgid "Метроном за сърце"
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
+msgid "копчето, което спасява живот"
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
+msgid "1957<small>Минеаполис</small>"
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
+msgid "Бакен прави стимулатор с батерия."
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
+msgid "1958<small>Солна, Швеция</small>"
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
+msgid "Първият стимулатор, поставен в тялото."
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
+msgid "1960<small>Бъфало, САЩ</small>"
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
+msgid "Стимулаторът на Уилсън Грейтбач влиза в употреба."
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
+msgid "Нашите вериги са за светодиоди. Никога не ги свързвай към тяло."
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
+msgid "https://bg.wikipedia.org/?curid=626555"
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
+msgid "<b>Пейсмейкър</b>Уикипедия"
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
+msgid "През 1957 г. Ърл Бакен взе от списание схема за музикален метроном. След четири седмици тя караше да бие детско сърце."
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
+msgid "Сърцето има собствен мигач: група клетки, които дават слаб електрически удар около веднъж в секунда. При някои болести и след някои операции сигналът не стига до мускула. Лекарите вече знаеха, че могат да помогнат с ток отвън. Но апаратите бяха големи колкото нощно шкафче и се включваха в контакта."
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
+msgid "На 31 октомври 1957 г. в Минеаполис токът спря за часове. Едно от децата, чието сърце зависеше от такъв апарат, почина. Хирургът Уолтън Лилехай попита Бакен, който поправяше болничната техника в един гараж, може ли да направи нещо с батерия."
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
+msgid "Бакен си спомни за статия в „Популярна електроника“. Метрономът там беше с два транзистора, кондензатор и копче за темпото. Същото като твоята верига: копчето решава колко бързо се пълни резервоарът. Той изхвърли говорителя, изведе две жички и сложи всичко в кутийка с размер на няколко тестета карти. На другия ден след изпитанията Бакен видя уреда си свързан към дете."
+msgstr ""
+
+#: TI4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
+msgid "На 8 октомври 1958 г. в Швеция поставиха първия стимулатор изцяло в тялото. Пациентът Арне Ларшон беше на 43 години. Апаратът работи само няколко часа и бе сменен с резервния. През живота си Ларшон смени 26 стимулатора. Умря през 2001 г., на 86 години, надживял и конструктора, и хирурга."
+msgstr ""
