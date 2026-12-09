@@ -1683,7 +1683,7 @@ msgstr "two transistors add three bits"
 #: LO6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[1]
 #: TR4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[1]
 msgid "А"
-msgstr ""
+msgstr "A"
 
 #: BI6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[2]
 #: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.pin[12]
@@ -1696,7 +1696,7 @@ msgstr ""
 #: LO6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[2]
 #: TR4:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[2]
 msgid "Б"
-msgstr ""
+msgstr "B"
 
 #: BI6:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[3]
 #: BI7:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.pin[13]
@@ -2785,7 +2785,7 @@ msgstr ""
 #: LO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "2 × ключе"
-msgstr ""
+msgstr "2 × switch"
 
 #: LO1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: LO2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
@@ -2803,7 +2803,7 @@ msgstr ""
 #: LO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]/span.fill[1]/~0/span[1]
 #: TR4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[1]
 msgid "А=0 Б=0"
-msgstr ""
+msgstr "A=0 B=0"
 
 #: LO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[2]
 #: LO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[2]
@@ -2811,7 +2811,7 @@ msgstr ""
 #: LO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]/span.fill[1]/~0/span[2]
 #: TR4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[2]
 msgid "А=1 Б=0"
-msgstr ""
+msgstr "A=1 B=0"
 
 #: LO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[3]
 #: LO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[3]
@@ -2819,7 +2819,7 @@ msgstr ""
 #: LO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]/span.fill[1]/~0/span[3]
 #: TR4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[3]
 msgid "А=0 Б=1"
-msgstr ""
+msgstr "A=0 B=1"
 
 #: LO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[4]
 #: LO2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[4]
@@ -2827,7 +2827,7 @@ msgstr ""
 #: LO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]/span.fill[1]/~0/span[4]
 #: TR4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]/span.fill[1]/~0/span[4]
 msgid "А=1 Б=1"
-msgstr ""
+msgstr "A=1 B=1"
 
 #: LO1:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: LO2:/article.sheet.back[2]/footer[1]/~0/span[1]
@@ -2861,7 +2861,7 @@ msgstr ""
 #: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "2 × резистор 10&nbsp;kΩ"
-msgstr ""
+msgstr "2 × resistor 10&nbsp;kΩ"
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
@@ -2901,7 +2901,7 @@ msgstr ""
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "2 × бутон"
-msgstr ""
+msgstr "2 × push button"
 
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 #: TI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
@@ -2940,7 +2940,7 @@ msgstr "LED (red)"
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[3]
 #: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Резистор 470&nbsp;Ω"
-msgstr ""
+msgstr "Resistor 470&nbsp;Ω"
 
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[6]
 #: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[2]
@@ -2997,7 +2997,7 @@ msgstr "PIEZO"
 #: MB3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[4]
 #: SE2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[2]
 msgid "ФОТО"
-msgstr ""
+msgstr "PHOTO"
 
 #: MB3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[7]
 #: MO1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span[2]
@@ -3011,7 +3011,7 @@ msgstr "MOTOR"
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[5]
 #: RA1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Пасивно пиезо"
-msgstr ""
+msgstr "Passive piezo"
 
 #: MO10:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: MO1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
@@ -3138,60 +3138,60 @@ msgstr "&nbsp; <b>MO1</b> The spinner&nbsp;· <b>MO3</b> The electromagnet<br>"
 #: RA2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: RA3:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>RA · Радио</b>&nbsp;/&nbsp;<b>{ID}</b>"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>RA · Radio</b>&nbsp;/&nbsp;<b>{ID}</b>"
 
 #: RA1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: RA2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: RA3:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>RA · Радио</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>RA · Radio</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;more"
 
 #: RA1:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: RA2:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: RA3:/article.sheet.back[2]/footer[1]/~0/span[1]
 msgid "Електроника · направление RA · карта {ID}"
-msgstr ""
+msgstr "Electronics · strand RA · card {ID}"
 
 #: RA1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: RA2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: RA3:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>RA · Радио</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>RA · Radio</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;history"
 
 #: RA2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[1]
 #: RA3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[1]
 msgid "АНТЕНА"
-msgstr ""
+msgstr "AERIAL"
 
 #: RA2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[4]
 #: TR1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[4]
 msgid "ДИОД"
-msgstr ""
+msgstr "DIODE"
 
 #: RA2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[6]
 #: TR3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[7]
 msgid "СЛУШАЛКА"
-msgstr ""
+msgstr "EARPIECE"
 
 #: RA2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[7]
 #: RA3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[8]
 msgid "ЗЕМЯ"
-msgstr ""
+msgstr "EARTH"
 
 #: RA2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 #: RA3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "<b>Никога при буря!</b> Свали антената, ако чуеш гръмотевици."
-msgstr ""
+msgstr "<b>Never in a storm!</b> Take the aerial down if you hear thunder."
 
 #: RA2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: RA3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Антената стои далече от електрически жици и никога не минава над тях. Опъва я възрастен."
-msgstr ""
+msgstr "The aerial stays far from power lines and never passes over them. An adult puts it up."
 
 #: RA2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: RA3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Земята е метален кол във влажна пръст. Никога контакт, нито газова тръба."
-msgstr ""
+msgstr "The earth is a metal stake in damp soil. Never a socket, and never a gas pipe."
 
 #: SE1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: SE2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
@@ -3200,12 +3200,12 @@ msgstr ""
 #: SE5:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: SE6:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>{ID}</b>"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>SE · Senses</b>&nbsp;/&nbsp;<b>{ID}</b>"
 
 #: SE1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: SE4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Транзистор BC547 (NPN)"
-msgstr ""
+msgstr "Transistor BC547 (NPN)"
 
 #: SE1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: SE2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
@@ -3214,7 +3214,7 @@ msgstr ""
 #: SE5:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: SE6:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>SE · Senses</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;more"
 
 #: SE1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 #: SE3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
@@ -3224,7 +3224,7 @@ msgstr ""
 #: TR3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: TR4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Провери крачетата на транзистора в листа му (E, B, C). При различните видове са подредени различно."
-msgstr ""
+msgstr "Check the legs of the transistor in its data sheet (E, B, C). Different types have them in a different order."
 
 #: SE1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 #: SE2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
@@ -3233,13 +3233,13 @@ msgstr ""
 #: TR2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: TR4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Първо свържи всичко, после батерията. Ако нещо се нагрява, изключи веднага."
-msgstr ""
+msgstr "Connect everything first, then the battery. If anything gets hot, disconnect at once."
 
 #: SE1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: TR2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 #: TR3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>TR1</b> Малко бутва много<br>"
-msgstr ""
+msgstr "&nbsp; <b>TR1</b> A little pushes a lot<br>"
 
 #: SE1:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: SE2:/article.sheet.back[2]/footer[1]/~0/span[1]
@@ -3248,7 +3248,7 @@ msgstr ""
 #: SE5:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: SE6:/article.sheet.back[2]/footer[1]/~0/span[1]
 msgid "Електроника · направление SE · карта {ID}"
-msgstr ""
+msgstr "Electronics · strand SE · card {ID}"
 
 #: SE1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: SE2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
@@ -3257,7 +3257,7 @@ msgstr ""
 #: SE5:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: SE6:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>SE · Сетива</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>SE · Senses</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;history"
 
 #: SE2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: SO3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
@@ -3286,22 +3286,22 @@ msgstr "LED"
 #: SE3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: TR2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "2 × Транзистор BC547 (NPN)"
-msgstr ""
+msgstr "2 × transistor BC547 (NPN)"
 
 #: SE4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[5]/~0/span[3]
 msgid "Термистор NTC 10&nbsp;kΩ"
-msgstr ""
+msgstr "Thermistor NTC 10&nbsp;kΩ"
 
 #: SE4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: parts:/article.sheet[1]/nav[1]/section[2]/ul.buy[1]/li[6]/~0/span[3]
 msgid "Потенциометър 10&nbsp;kΩ"
-msgstr ""
+msgstr "Potentiometer 10&nbsp;kΩ"
 
 #: SE5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[6]/~0/span[3]
 msgid "RGB светодиод, общ катод, матов"
-msgstr ""
+msgstr "RGB LED, common cathode, diffused"
 
 #: SO1:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: SO2:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
@@ -3462,40 +3462,40 @@ msgstr "Electronics&nbsp;/&nbsp;<b>TI · Time and charge</b>&nbsp;/&nbsp;<b>{ID}
 #: TR3:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: TR4:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>TR · Транзистор</b>&nbsp;/&nbsp;<b>{ID}</b>"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>TR · The transistor</b>&nbsp;/&nbsp;<b>{ID}</b>"
 
 #: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[2]/~0/span[3]
 msgid "Транзистор TIP120"
-msgstr ""
+msgstr "Transistor TIP120"
 
 #: TR1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 #: parts:/article.sheet[2]/nav[1]/section[2]/ul.buy[1]/li[3]/~0/span[3]
 msgid "Диод 1N4001"
-msgstr ""
+msgstr "Diode 1N4001"
 
 #: TR1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: TR2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: TR3:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: TR4:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>TR · Транзистор</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>TR · The transistor</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;more"
 
 #: TR1:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: TR2:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: TR3:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: TR4:/article.sheet.back[2]/footer[1]/~0/span[1]
 msgid "Електроника · направление TR · карта {ID}"
-msgstr ""
+msgstr "Electronics · strand TR · card {ID}"
 
 #: TR1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: TR2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: TR3:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: TR4:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>TR · Транзистор</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>TR · The transistor</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;history"
 
 #: TR3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 #: TR4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Транзистор BC547B (NPN)"
-msgstr ""
+msgstr "Transistor BC547B (NPN)"
