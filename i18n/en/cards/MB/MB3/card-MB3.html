@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/MB/MB3/card-MB3.html (sha1 71aed92974f3). Correct the text in the catalog, not here. -->
+<meta charset="utf-8">
+<title>MB3 · Old things, new boss</title>
+<link rel="stylesheet" href="../../../../../cards/circuit-font.css">
+<link rel="stylesheet" href="../../../../../cards/card.css">
+</head>
+<body>
+
+<!-- ===================== FRONT ===================== -->
+<article class="sheet">
+  <header>
+    <div class="badge">MB3</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>MB3</b></div>
+      <h1>Old things, new boss</h1>
+      <div class="sub">motor, light and sound on command</div>
+    </div>
+  </header>
+
+  <section class="circuit">
+    <span class="tag">CIRCUIT</span>
+<div class="diagram" style="--tile:32pt">
+<pre>     {chip_tl}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_tr}
+     {chip_v}         {chip_v}
+     {chip_bl}{pin_bottom}{chip_h}{pin_bottom}{chip_h}{pin_bottom}{chip_h}{pin_bottom}{chip_h}{pin_bottom}{chip_br}
+┌─┬┐  │ │ │ {light_sensor_v} │
+│ {motor_v}{diode_up}  │ │ │ │ │
+{battery_plus_up} ├┘  {resistor_v} │ └─┤ │
+│ {npn_left}───┘ {piezo_v}   {resistor_v} │
+└─┴─────┴───┴─┘</pre>
+<span class="chip" style="--r:1.9;--c:11">micro:bit</span>
+<span class="e" style="--r:6;--c:7">1k</span>
+<span class="e" style="--r:7;--c:9.1">PIEZO</span>
+<span class="e" style="--r:4;--c:13.35">PHOTO</span>
+<span class="e" style="--r:7;--c:13">10k</span>
+<span class="in" style="--r:7.45;--c:4.1">TIP120</span>
+<span class="in" style="--r:3.4;--c:2.2">MOTOR</span>
+<span class="pin" style="--r:2.58;--c:7">0</span>
+<span class="pin" style="--r:2.58;--c:9">1</span>
+<span class="pin" style="--r:2.58;--c:11">2</span>
+<span class="pin" style="--r:2.58;--c:13">3V</span>
+<span class="pin" style="--r:2.58;--c:15">GND</span>
+</div>
+    <div class="netlist">P0 → 1k → Q.B;&ensp;BAT.+ → MOTOR → Q.C;&ensp;Q.E → BAT.−, GND;&ensp;P1 → PIEZO → GND;&ensp;3V → LDR → P2 → 10k → GND</div>
+  </section>
+
+  <section class="cols code-wide">
+    <div class="box">
+      <div class="bar">8–14<small>in words</small></div>
+      <p>The micro:bit is clever but weak. The motor wants a lot of current, so the code only pushes the transistor from TR1.</p>
+      <p>The motor has its own battery. The two “−” are connected together, so that they understand each other.</p>
+      <p>The photoresistor tells the code how light it is. The piezo speaks.</p>
+    </div>
+
+    <div class="box">
+      <div class="bar black">14+<small>with code</small></div>
+      <p>A fan that stops in the dark:</p>
+      <pre class="code">forever
+  light ← analog read pin P2
+  if light &gt; 500
+    digital write pin P0 to 1
+  else
+    digital write pin P0 to 0
+    play tone 440 Hz on P1</pre>
+      <p>Pin 2 gives a number from 0 to 1023:</p>
+      <span class="eq">1023 = 2¹⁰ − 1</span>
+    </div>
+
+    <div class="box">
+      <div class="bar hatch"><span>Parts</span></div>
+      <ul class="parts">
+        <li>micro:bit, USB cable or batteries</li>
+        <li>Battery box 3×AA (4.5&nbsp;V) + batteries</li>
+        <li>The circuit from TR1: TIP120, motor, diode 1N4001, 1&nbsp;kΩ</li>
+        <li>Photoresistor and 10&nbsp;kΩ resistor</li>
+        <li>Passive piezo</li>
+        <li>Breadboard, jumper wires and crocodile-to-pin leads</li>
+      </ul>
+      <div class="tier1">Level 3 — micro:bit and leads.</div>
+    </div>
+  </section>
+</article>
+
+<!-- ===================== BACK ===================== -->
+<article class="sheet back">
+  <header>
+    <div class="badge">MB3</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>MB3</b>&nbsp;/&nbsp;more</div>
+      <h1>More on this</h1>
+      <div class="sub">task · care · experiments</div>
+    </div>
+  </header>
+
+  <div class="box task">
+    <div class="bar black">Task</div>
+    <ol>
+      <li>Take the circuit from TR1. Remove the button and clip the 1&nbsp;kΩ resistor to pin 0.</li>
+      <li>Connect “−” of the battery box to GND. “+” of the box goes only to the motor and the diode.</li>
+      <li>Clip the photoresistor between 3V and pin 2, and 10&nbsp;kΩ between pin 2 and GND. The piezo goes between pin 1 and GND.</li>
+      <li>Check everything once more. First send the code, then switch on the battery box.</li>
+    </ol>
+  </div>
+
+  <div class="box care">
+    <div class="bar">Be careful</div>
+    <ul>
+      <li>Only 3&nbsp;V on the pins of the micro:bit. Never clip the 4.5&nbsp;V battery box to pin 0, 1, 2 or 3V.</li>
+      <li>Do not take out the diode. It protects the transistor and the micro:bit.</li>
+      <li>Fingers and hair away from the propeller.</li>
+    </ul>
+  </div>
+
+  <div class="box more">
+    <div class="bar rules"><span>Try more</span></div>
+    <ul>
+      <li>Make the motor turn faster when it is lighter. Look for “analog write”.</li>
+      <li>Play a melody from MakeCode instead of one tone. On a v2, switch off the built-in speaker.</li>
+    </ul>
+  </div>
+
+  <div class="box tree">
+    <div class="bar">In the tree</div>
+    <div class="treelinks">
+      <span class="k">before&nbsp;◂</span>&nbsp; <b>TR1</b> A little pushes a lot&nbsp;· <b>SE1</b>&nbsp;· <b>SO2</b><br>
+      <span class="k">next&nbsp;▸</span>&nbsp; <b>MB4</b> From blocks to Python
+    </div>
+  </div>
+
+  <div class="box gloss">
+    <div class="bar">Words</div>
+    <div>
+      <b>common ground</b> — the two “−” are connected together<br>
+      <b>analog</b> — a number in between, not only 0 or 1
+    </div>
+  </div>
+
+  <div class="notes">Notes</div>
+
+  <footer>
+    <span>Electronics · strand MB · card MB3</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+
+<!-- STORY -->
+<article class="sheet story" style="--s:12.8pt">
+  <header>
+    <div class="badge">MB3</div>
+    <div class="title">
+      <div class="crumb">Electronics&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>MB3</b>&nbsp;/&nbsp;history</div>
+      <h1>The tortoises of Bristol</h1>
+      <div class="sub">robots with two nerve cells</div>
+    </div>
+  </header>
+
+  <section class="tale">
+    <div class="side">
+      <div class="box">
+        <div class="bar black">When and where</div>
+        <dl>
+          <dt>1949<small>Bristol</small></dt><dd>Elmer and Elsie roam round the house.</dd>
+          <dt>1951<small>London</small></dt><dd>The robots are shown to the public.</dd>
+          <dt>1969<small>USA</small></dt><dd>The turtle of the Logo language.</dd>
+        </dl>
+      </div>
+      <div class="box aside">
+        <div class="bar rules"><span>Challenge</span></div>
+        <p>Write Elsie’s four rules as code with “if”. How many lines did it take?</p>
+      </div>
+      <div class="box read">
+        <div class="bar">Read more</div>
+        <a href="https://en.wikipedia.org/wiki/William_Grey_Walter"><svg class="qr" viewBox="0 0 33 33" shape-rendering="crispEdges" role="img" aria-label="QR code"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM12 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM21 0h1v1h-1zM23 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM29 0h1v1h-1zM30 0h1v1h-1zM31 0h1v1h-1zM32 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM15 1h1v1h-1zM16 1h1v1h-1zM18 1h1v1h-1zM21 1h1v1h-1zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM12 2h1v1h-1zM14 2h1v1h-1zM15 2h1v1h-1zM19 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM29 2h1v1h-1zM30 2h1v1h-1zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM23 3h1v1h-1zM24 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM20 4h1v1h-1zM23 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM17 5h1v1h-1zM19 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM14 7h1v1h-1zM16 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM21 7h1v1h-1zM22 7h1v1h-1zM23 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM14 8h1v1h-1zM17 8h1v1h-1zM19 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM26 8h1v1h-1zM27 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM0 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM23 9h1v1h-1zM26 9h1v1h-1zM27 9h1v1h-1zM29 9h1v1h-1zM30 9h1v1h-1zM32 9h1v1h-1zM0 10h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM25 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM0 11h1v1h-1zM1 11h1v1h-1zM3 11h1v1h-1zM5 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM17 11h1v1h-1zM18 11h1v1h-1zM21 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM26 11h1v1h-1zM28 11h1v1h-1zM29 11h1v1h-1zM30 11h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM12 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM20 12h1v1h-1zM22 12h1v1h-1zM25 12h1v1h-1zM27 12h1v1h-1zM29 12h1v1h-1zM31 12h1v1h-1zM32 12h1v1h-1zM3 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM18 13h1v1h-1zM22 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM29 13h1v1h-1zM31 13h1v1h-1zM32 13h1v1h-1zM6 14h1v1h-1zM7 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM18 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM28 14h1v1h-1zM30 14h1v1h-1zM31 14h1v1h-1zM3 15h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM10 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM18 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM28 15h1v1h-1zM29 15h1v1h-1zM30 15h1v1h-1zM0 16h1v1h-1zM2 16h1v1h-1zM3 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM10 16h1v1h-1zM12 16h1v1h-1zM15 16h1v1h-1zM17 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM32 16h1v1h-1zM2 17h1v1h-1zM4 17h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM14 17h1v1h-1zM16 17h1v1h-1zM18 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM23 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM29 17h1v1h-1zM30 17h1v1h-1zM32 17h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM10 18h1v1h-1zM12 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM0 19h1v1h-1zM1 19h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM12 19h1v1h-1zM15 19h1v1h-1zM21 19h1v1h-1zM23 19h1v1h-1zM26 19h1v1h-1zM27 19h1v1h-1zM28 19h1v1h-1zM29 19h1v1h-1zM30 19h1v1h-1zM31 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM25 20h1v1h-1zM29 20h1v1h-1zM32 20h1v1h-1zM0 21h1v1h-1zM1 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM10 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM16 21h1v1h-1zM20 21h1v1h-1zM21 21h1v1h-1zM26 21h1v1h-1zM32 21h1v1h-1zM0 22h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM7 22h1v1h-1zM8 22h1v1h-1zM11 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM17 22h1v1h-1zM19 22h1v1h-1zM21 22h1v1h-1zM25 22h1v1h-1zM29 22h1v1h-1zM30 22h1v1h-1zM31 22h1v1h-1zM0 23h1v1h-1zM3 23h1v1h-1zM4 23h1v1h-1zM8 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM28 23h1v1h-1zM29 23h1v1h-1zM30 23h1v1h-1zM31 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM7 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM13 24h1v1h-1zM14 24h1v1h-1zM17 24h1v1h-1zM18 24h1v1h-1zM19 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM8 25h1v1h-1zM11 25h1v1h-1zM13 25h1v1h-1zM16 25h1v1h-1zM17 25h1v1h-1zM18 25h1v1h-1zM19 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM30 25h1v1h-1zM32 25h1v1h-1zM0 26h1v1h-1zM1 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM12 26h1v1h-1zM15 26h1v1h-1zM16 26h1v1h-1zM17 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM30 26h1v1h-1zM31 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM16 27h1v1h-1zM17 27h1v1h-1zM18 27h1v1h-1zM20 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM29 27h1v1h-1zM30 27h1v1h-1zM31 27h1v1h-1zM32 27h1v1h-1zM0 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM9 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM15 28h1v1h-1zM16 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM29 28h1v1h-1zM31 28h1v1h-1zM0 29h1v1h-1zM2 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM6 29h1v1h-1zM8 29h1v1h-1zM13 29h1v1h-1zM14 29h1v1h-1zM15 29h1v1h-1zM17 29h1v1h-1zM18 29h1v1h-1zM21 29h1v1h-1zM22 29h1v1h-1zM25 29h1v1h-1zM28 29h1v1h-1zM30 29h1v1h-1zM31 29h1v1h-1zM32 29h1v1h-1zM0 30h1v1h-1zM2 30h1v1h-1zM3 30h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM8 30h1v1h-1zM9 30h1v1h-1zM12 30h1v1h-1zM15 30h1v1h-1zM16 30h1v1h-1zM17 30h1v1h-1zM21 30h1v1h-1zM22 30h1v1h-1zM23 30h1v1h-1zM26 30h1v1h-1zM27 30h1v1h-1zM29 30h1v1h-1zM30 30h1v1h-1zM0 31h1v1h-1zM6 31h1v1h-1zM9 31h1v1h-1zM13 31h1v1h-1zM15 31h1v1h-1zM19 31h1v1h-1zM21 31h1v1h-1zM22 31h1v1h-1zM23 31h1v1h-1zM25 31h1v1h-1zM28 31h1v1h-1zM29 31h1v1h-1zM30 31h1v1h-1zM0 32h1v1h-1zM1 32h1v1h-1zM2 32h1v1h-1zM3 32h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM8 32h1v1h-1zM9 32h1v1h-1zM11 32h1v1h-1zM12 32h1v1h-1zM15 32h1v1h-1zM16 32h1v1h-1zM17 32h1v1h-1zM22 32h1v1h-1zM23 32h1v1h-1zM24 32h1v1h-1zM25 32h1v1h-1zM27 32h1v1h-1zM31 32h1v1h-1z"/></svg><b>William Grey Walter</b>Wikipedia<span class="url">en.wikipedia.org/<wbr>wiki/<wbr>William_Grey_Walter</span></a>
+      </div>
+    </div>
+    <div class="box text">
+      <div class="bar hatch"><span>The story</span></div>
+      <p class="lead">In 1949, in a scientist’s home in Bristol, Elmer and Elsie crawled about. They had two tubes each instead of a brain, and they found the power by themselves.</p>
+      <p>William Grey Walter studied the brain with machines that record its electrical waves. He wondered how many nerve cells it takes for something to seem alive. Billions? Or is what matters how they are connected?</p>
+      <p>To find out, he built a robot with three wheels, two motors, a photocell, a touch sensor and two vacuum tubes. On top he put a clear shell, and so everyone called them tortoises. The parts were old: army surplus and gears from alarm clocks.</p>
+      <p>The rules were simple. No light: wander round and search. Weak light: go towards it. Too strong: turn away. If you bump into something: push and turn. From this came behaviour that nobody had written into them. The tortoises went round furniture. When the battery got weak, the bright lamp in their hutch no longer scared them, and they went in to recharge. In front of a mirror, a robot with a little lamp on its nose began to flicker and “dance” in front of its reflection.</p>
+      <p>In 1951 the public saw them at the Festival of Britain in London. Twenty years later Seymour Papert in America gave children a turtle that draws on command in the Logo language. That is where the turtle you draw with in Python comes from.</p>
+      <p>A motor, a photoresistor, sound and a few rules: in MB3 you have everything Elsie had. And a lot more memory.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>Electronics · card MB3 · history</span>
+    <span>v0.1 · Vassil Kateliev · CC&nbsp;BY-NC-SA&nbsp;4.0</span>
+  </footer>
+</article>
+<!-- /STORY -->
+
+</body>
+</html>

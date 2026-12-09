@@ -2914,7 +2914,7 @@ msgstr "2 × resistor 1&nbsp;kΩ"
 #: MB4:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 #: MB5:/article.sheet[1]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>{ID}</b>"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>{ID}</b>"
 
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/div.bar.black[1]
 #: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/div.bar.black[1]
@@ -2922,14 +2922,14 @@ msgstr ""
 #: MB4:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/div.bar.black[1]
 #: MB5:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/div.bar.black[1]
 msgid "14+<small>с код</small>"
-msgstr ""
+msgstr "14+<small>with code</small>"
 
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[1]
 #: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[1]
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[1]
 #: MB4:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[1]
 msgid "micro:bit, кабел USB или батерии"
-msgstr ""
+msgstr "micro:bit, USB cable or batteries"
 
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[2]
 #: TI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
@@ -2945,14 +2945,14 @@ msgstr "Resistor 470&nbsp;Ω"
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[6]
 #: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Компютър с MakeCode"
-msgstr ""
+msgstr "Computer with MakeCode"
 
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.tier1[2]
 #: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.tier1[2]
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.tier1[2]
 #: MB4:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.tier1[2]
 msgid "Ниво 3 — micro:bit и кабелчета."
-msgstr ""
+msgstr "Level 3 — micro:bit and leads."
 
 #: MB1:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: MB2:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
@@ -2960,14 +2960,14 @@ msgstr ""
 #: MB4:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 #: MB5:/article.sheet.back[2]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;още"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;more"
 
 #: MB1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 #: MB3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 #: MB4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 #: MB5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "На крачетата на micro:bit — само 3&nbsp;V. Никога не закачай кутийката 4.5&nbsp;V на краче 0, 1, 2 или 3V."
-msgstr ""
+msgstr "Only 3&nbsp;V on the pins of the micro:bit. Never clip the 4.5&nbsp;V battery box to pin 0, 1, 2 or 3V."
 
 #: MB1:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: MB2:/article.sheet.back[2]/footer[1]/~0/span[1]
@@ -2975,7 +2975,7 @@ msgstr ""
 #: MB4:/article.sheet.back[2]/footer[1]/~0/span[1]
 #: MB5:/article.sheet.back[2]/footer[1]/~0/span[1]
 msgid "Електроника · направление MB · карта {ID}"
-msgstr ""
+msgstr "Electronics · strand MB · card {ID}"
 
 #: MB1:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: MB2:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
@@ -2983,7 +2983,7 @@ msgstr ""
 #: MB4:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 #: MB5:/article.sheet.story[3]/header[1]/div.title[2]/div.crumb[1]
 msgid "Електроника&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;история"
-msgstr ""
+msgstr "Electronics&nbsp;/&nbsp;<b>MB · micro:bit</b>&nbsp;/&nbsp;<b>{ID}</b>&nbsp;/&nbsp;history"
 
 #: MB3:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.e[3]
 #: RA1:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.w[5]

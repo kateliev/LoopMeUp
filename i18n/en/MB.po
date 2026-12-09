@@ -8,107 +8,107 @@ msgstr ""
 
 #: MB1:/title[1]
 msgid "{ID} · Здравей, micro:bit"
-msgstr ""
+msgstr "{ID} · Hello, micro:bit"
 
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/p[1]
 msgid "micro:bit е малък компютър. Досега жичките решаваха какво да стане. Сега решаваш ти, с код."
-msgstr ""
+msgstr "The micro:bit is a small computer. Until now the wires decided what happens. Now you decide, with code."
 
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/p[2]
 msgid "Краче 0 е кран, който кодът отваря и затваря. Краче 1 е ухо, което слуша бутона."
-msgstr ""
+msgstr "Pin 0 is a tap that the code opens and closes. Pin 1 is an ear that listens to the button."
 
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/p[3]
 msgid "Щипките са същите като в EL1."
-msgstr ""
+msgstr "The clips are the same as in EL1."
 
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/p[1]
 msgid "Код с блокове (MakeCode):"
-msgstr ""
+msgstr "Code with blocks (MakeCode):"
 
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/pre.code[1]
 msgid "при стартиране\n  покажи икона ♥\n\nзавинаги\n  ако краче P1 е натиснато\n    запиши цифрово P0 ← 1\n  иначе\n    запиши цифрово P0 ← 0"
-msgstr ""
+msgstr "on start\n  show icon ♥\n\nforever\n  if pin P1 is pressed\n    digital write pin P0 to 1\n  else\n    digital write pin P0 to 0"
 
 #: MB1:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/p[2]
 msgid "Токът през светодиода:"
-msgstr ""
+msgstr "The current through the LED:"
 
 #: MB1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Отвори makecode.microbit.org и направи нов проект. Покажи сърце на екранчето и го прати на micro:bit."
-msgstr ""
+msgstr "Open makecode.microbit.org and make a new project. Show a heart on the little screen and send it to the micro:bit."
 
 #: MB1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Закачи резистора и светодиода между 0 и GND. Закачи бутона между 1 и GND."
-msgstr ""
+msgstr "Clip the resistor and the LED between 0 and GND. Clip the button between 1 and GND."
 
 #: MB1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Сглоби кода и го прати. Натисни бутона."
-msgstr ""
+msgstr "Put the code together and send it. Press the button."
 
 #: MB1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Обърни го: да свети, когато НЕ натискаш. Трябва ли да пипаш жичките?"
-msgstr ""
+msgstr "Turn it round: it should light when you do NOT press. Do you have to touch the wires?"
 
 #: MB1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Не свързвай 3V право с GND — това е късо съединение."
-msgstr ""
+msgstr "Do not connect 3V straight to GND. That is a short circuit."
 
 #: MB1:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Закачай щипките, докато micro:bit е изключен."
-msgstr ""
+msgstr "Attach the clips while the micro:bit is switched off."
 
 #: MB1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Накарай светодиода да мига като в TI3. Колко блока ти трябват?"
-msgstr ""
+msgstr "Make the LED blink as in TI3. How many blocks do you need?"
 
 #: MB1:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Нека бутонът сменя: едно натискане — свети, второ — гасне. Това е паметта от LO7."
-msgstr ""
+msgstr "Let the button toggle: one press, on; a second press, off. That is the memory from LO7."
 
 #: MB1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>EL3</b> Светлина в една посока&nbsp;· <b>LO3</b> НЕ<br>"
-msgstr ""
+msgstr "&nbsp; <b>EL3</b> Light one way only&nbsp;· <b>LO3</b> NOT<br>"
 
 #: MB1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MB2</b> То усеща&nbsp;· <b>MB3</b> Старите неща, нов шеф"
-msgstr ""
+msgstr "&nbsp; <b>MB2</b> It can feel&nbsp;· <b>MB3</b> Old things, new boss"
 
 #: MB1:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>програма (код)</b> — списък с команди за компютъра<br>\n      <b>GND</b> — краче „−“ на micro:bit<br>\n      <b>завинаги</b> — повтаряй без край"
-msgstr ""
+msgstr "<b>program (code)</b> — a list of commands for the computer<br>\n      <b>GND</b> — the “−” pin of the micro:bit<br>\n      <b>forever</b> — repeat without end"
 
 #: MB1:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Компютър за всяко дете"
-msgstr ""
+msgstr "A computer for every child"
 
 #: MB1:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "от Би Би Си с любов, два пъти"
-msgstr ""
+msgstr "from the BBC with love, twice"
 
 #: MB1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1981<small>Кеймбридж</small>"
-msgstr ""
+msgstr "1981<small>Cambridge</small>"
 
 #: MB1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Излиза „Би Би Си Микро“."
-msgstr ""
+msgstr "The BBC Micro comes out."
 
 #: MB1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1985<small>Кеймбридж</small>"
-msgstr ""
+msgstr "1985<small>Cambridge</small>"
 
 #: MB1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Заработва първият процесор ARM."
-msgstr ""
+msgstr "The first ARM processor works."
 
 #: MB1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "2016<small>Великобритания</small>"
-msgstr ""
+msgstr "2016<small>United Kingdom</small>"
 
 #: MB1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Милион ученици получават micro:bit."
-msgstr ""
+msgstr "A million pupils get a micro:bit."
 
 #: MB1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://en.wikipedia.org/?curid=45653634"
@@ -116,611 +116,611 @@ msgstr ""
 
 #: MB1:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Micro Bit</b>Уикипедия, на английски"
-msgstr ""
+msgstr "<b>Micro Bit</b>Wikipedia"
 
 #: MB1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "През 1981 г. една телевизия реши, че цяла страна трябва да се научи да програмира. През 2016 г. го направи отново."
-msgstr ""
+msgstr "In 1981 a television company decided that a whole country should learn to program. In 2016 it did it again."
 
 #: MB1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "В края на 70-те години Би Би Си показа филм за чиповете, които ще променят работата на всички. Зрителите се стреснаха. Телевизията реши да направи учебни предавания, а за тях трябваше компютър, който хората да си купят."
-msgstr ""
+msgstr "At the end of the 1970s the BBC showed a film about the chips that would change everyone’s work. The viewers took fright. The BBC decided to make educational programmes, and for them it needed a computer people could buy."
 
 #: MB1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Малката фирма „Ейкорн“ от Кеймбридж каза, че има почти готов модел. Нямаше. Екипът, сред които Софи Уилсън и Стив Фърбър, го сглоби за по-малко от седмица. Според разказите заработил часове преди срещата. Би Би Си очакваше да се продадат около 12 хиляди. Продадоха се над милион и половина. Имаше ги в повечето британски училища."
-msgstr ""
+msgstr "The small company Acorn from Cambridge said it had a model almost ready. It did not. The team, among them Sophie Wilson and Steve Furber, put it together in less than a week. According to the stories, it started working hours before the meeting. The BBC expected to sell about 12 thousand. More than one and a half million were sold. Most British schools had them."
 
 #: MB1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "После Уилсън и Фърбър нарисуваха собствен процесор, с малък екип и много прост. За да го проверят, го симулираха на същия Би Би Си компютър. Първият чип дойде на 26 април 1985 г. и заработи веднага. Нарекоха го <b>ARM</b>. Днес роднините му са в почти всеки телефон на света."
-msgstr ""
+msgstr "Then Wilson and Furber designed their own processor, with a small team, and very simple. To check it, they simulated it on the same BBC computer. The first chip arrived on 26 April 1985 and worked straight away. They called it <b>ARM</b>. Today its relatives are in almost every phone in the world."
 
 #: MB1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Към 2012 г. Би Би Си забеляза, че децата умеят да ползват компютри, но не и да ги командват. Отговорът беше micro:bit: платка с размер на половин банкова карта. През 2016 г. около един милион броя бяха раздадени безплатно на единайсет- и дванайсетгодишните ученици."
-msgstr ""
+msgstr "By 2012 the BBC noticed that children could use computers, but not command them. The answer was the micro:bit: a board half the size of a bank card. In 2016 about one million were given away free to pupils aged eleven and twelve."
 
 #: MB1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Кръгът се затваря: в сърцето на твоя micro:bit има процесор ARM, правнук на онзи от Кеймбридж."
-msgstr ""
+msgstr "The circle closes: at the heart of your micro:bit there is an ARM processor, a great-grandchild of the one from Cambridge."
 
 #: MB2:/title[1]
 msgid "{ID} · То усеща"
-msgstr ""
+msgstr "{ID} · It can feel"
 
 #: MB2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[2]
 msgid "наклон · светлина · температура"
-msgstr ""
+msgstr "tilt · light · temperature"
 
 #: MB2:/article.sheet[1]/section.circuit[1]/div.netlist[2]
 msgid "Без жички: всички датчици са вътре"
-msgstr ""
+msgstr "No wires: all the sensors are inside"
 
 #: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/p[1]
 msgid "micro:bit вече има сетива: за наклон, светлина и топлина. Правил си ги сам в направление SE."
-msgstr ""
+msgstr "The micro:bit already has senses: for tilt, light and heat. You made them yourself in strand SE."
 
 #: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/p[2]
 msgid "Датчикът дава число. Кодът пита: „Голямо ли е?“ и решава какво да покаже."
-msgstr ""
+msgstr "A sensor gives a number. The code asks: “Is it big?” and decides what to show."
 
 #: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/p[1]
 msgid "Нощна лампа с код:"
-msgstr ""
+msgstr "A night light with code:"
 
 #: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/pre.code[1]
 msgid "завинаги\n  ако ниво на светлината &lt; 50\n    покажи икона ♥\n  иначе\n    изчисти екрана"
-msgstr ""
+msgstr "forever\n  if light level &lt; 50\n    show icon ♥\n  else\n    clear screen"
 
 #: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/p[2]
 msgid "Светлината е число от 0 до 255. Защо 255?"
-msgstr ""
+msgstr "Light is a number from 0 to 255. Why 255?"
 
 #: MB2:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/p[3]
 msgid "Това е най-голямото число в един байт (LO7)."
-msgstr ""
+msgstr "It is the largest number in one byte (LO7)."
 
 #: MB2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Покажи на екранчето числото от „ниво на светлината“. Закрий го с ръка и гледай."
-msgstr ""
+msgstr "Show the number from “light level” on the little screen. Cover it with your hand and watch."
 
 #: MB2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Направи нощната лампа. Намери свое число вместо 50."
-msgstr ""
+msgstr "Make the night light. Find your own number instead of 50."
 
 #: MB2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Добави: ако го разклатиш, да покаже случайно число от 1 до 6. Имаш зар."
-msgstr ""
+msgstr "Add: if you shake it, it shows a random number from 1 to 6. You have a dice."
 
 #: MB2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Покажи температурата. Сравни я с термометър."
-msgstr ""
+msgstr "Show the temperature. Compare it with a thermometer."
 
 #: MB2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Термометърът мери самия чип. Затова показва малко повече от стаята."
-msgstr ""
+msgstr "The thermometer measures the chip itself. So it shows a little more than the room."
 
 #: MB2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Разклащай без кабела USB, за да не го скъсаш."
-msgstr ""
+msgstr "Shake it without the USB cable, so that you do not break it."
 
 #: MB2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Направи либела: точка, която се търкаля според наклона."
-msgstr ""
+msgstr "Make a spirit level: a dot that rolls with the tilt."
 
 #: MB2:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Направи аларма за чекмедже: какво се променя, когато го отвориш?"
-msgstr ""
+msgstr "Make an alarm for a drawer: what changes when you open it?"
 
 #: MB2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MB1</b> Здравей, micro:bit&nbsp;· <b>SE1</b> Нощната лампа<br>"
-msgstr ""
+msgstr "&nbsp; <b>MB1</b> Hello, micro:bit&nbsp;· <b>SE1</b> The night light<br>"
 
 #: MB2:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MB3</b> Старите неща, нов шеф"
-msgstr ""
+msgstr "&nbsp; <b>MB3</b> Old things, new boss"
 
 #: MB2:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>датчик</b> — превръща света в число<br>\n      <b>условие</b> — „ако… иначе…“ в кода"
-msgstr ""
+msgstr "<b>sensor</b> — turns the world into a number<br>\n      <b>condition</b> — “if… else…” in the code"
 
 #: MB2:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Тежест на пружинка"
-msgstr ""
+msgstr "A weight on a spring"
 
 #: MB2:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "как чипът разбра къде е долу"
-msgstr ""
+msgstr "how the chip found out which way is down"
 
 #: MB2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1982<small>Сан Хосе, САЩ</small>"
-msgstr ""
+msgstr "1982<small>San Jose, USA</small>"
 
 #: MB2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Питърсън описва механика от силиций."
-msgstr ""
+msgstr "Petersen describes mechanics made of silicon."
 
 #: MB2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "90-те<small>САЩ</small>"
-msgstr ""
+msgstr "1990s<small>USA</small>"
 
 #: MB2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Чип усеща удара и пуска въздушната възглавница."
-msgstr ""
+msgstr "A chip senses the crash and fires the airbag."
 
 #: MB2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "2006<small>Япония</small>"
-msgstr ""
+msgstr "2006<small>Japan</small>"
 
 #: MB2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Играчите махат с ръце пред „Уий“."
-msgstr ""
+msgstr "Players wave their arms in front of the Wii."
 
 #: MB2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=780338"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/MEMS"
 
 #: MB2:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>Микроелектромеханични системи</b>Уикипедия"
-msgstr ""
+msgstr "<b>MEMS</b>Wikipedia"
 
 #: MB2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "В твоя micro:bit има тежест, окачена на пружини. Тя е от силиций и е по-малка от песъчинка."
-msgstr ""
+msgstr "Inside your micro:bit there is a weight hung on springs. It is made of silicon and is smaller than a grain of sand."
 
 #: MB2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Датчикът за наклон се нарича акселерометър: мери ускорение. Представи си топка, окачена на ластици в кутия. Наклониш ли кутията, топката увисва на една страна. Дръпнеш ли я рязко, топката изостава. По това колко се е преместила, разбираш какво е станало."
-msgstr ""
+msgstr "The tilt sensor is called an accelerometer: it measures acceleration. Imagine a ball hung on rubber bands in a box. Tilt the box and the ball sags to one side. Jerk it and the ball lags behind. From how far it has moved, you can tell what happened."
 
 #: MB2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Първите такива уреди, от 20-те години на XX век, тежаха колкото книга и мереха мостове и самолети. После, през 70-те години, инженерите се сетиха, че методите за правене на чипове могат да правят и движещи се части. Изрязваш в силиция мостчета, пружинки и гребенчета с киселина вместо с пила. През 1982 г. Кърт Питърсън от IBM описа в прочута статия силиция като материал за механика."
-msgstr ""
+msgstr "The first such instruments, from the 1920s, weighed as much as a book and measured bridges and aircraft. Then, in the 1970s, engineers realised that the methods for making chips could also make moving parts. You cut little bridges, springs and combs into the silicon with acid instead of a file. In 1982 Kurt Petersen of IBM described silicon as a material for mechanics in a famous article."
 
 #: MB2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Купувачът се намери в колите. Въздушната възглавница трябва да се надуе за около три стотни от секундата, но само при истински удар. Старите датчици бяха топче, хванато от магнит, или пружина, и трябваха няколко на кола. През 90-те години „Аналог Девайсис“ започна да продава чип с мъничка тежест и електроника, събрани в едно. Две гребенчета се доближават и раздалечават, капацитетът между тях се променя и чипът го мери."
-msgstr ""
+msgstr "The buyer turned out to be the car. An airbag must inflate in about three hundredths of a second, but only in a real crash. The old sensors were a ball held by a magnet, or a spring, and a car needed several of them. In the 1990s Analog Devices began selling a chip with a tiny weight and the electronics together in one. Two combs move closer and further apart, the capacitance between them changes, and the chip measures it."
 
 #: MB2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Милионите коли свалиха цената. През 2006 г. игровата конзола „Уий“ даде акселерометър в ръката на играча, а на следващата година айфонът завъртя екрана си сам. Крачкомерът, защитата при падане и твоят micro:bit ползват същото."
-msgstr ""
+msgstr "Millions of cars brought the price down. In 2006 the Wii games console put an accelerometer in the player’s hand, and the next year the iPhone turned its screen round by itself. The step counter, drop protection and your micro:bit use the same thing."
 
 #: MB3:/title[1]
 msgid "{ID} · Старите неща, нов шеф"
-msgstr ""
+msgstr "{ID} · Old things, new boss"
 
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/p[1]
 msgid "micro:bit е умен, но слаб. Моторът иска много ток, затова кодът бута само транзистора от TR1."
-msgstr ""
+msgstr "The micro:bit is clever but weak. The motor wants a lot of current, so the code only pushes the transistor from TR1."
 
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/p[2]
 msgid "Моторът си има своя батерия. Двата „−“ са свързани заедно, за да се разбират."
-msgstr ""
+msgstr "The motor has its own battery. The two “−” are connected together, so that they understand each other."
 
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/p[3]
 msgid "Фоторезисторът казва на кода колко е светло. Пиезото говори."
-msgstr ""
+msgstr "The photoresistor tells the code how light it is. The piezo speaks."
 
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/p[1]
 msgid "Вентилатор, който спира на тъмно:"
-msgstr ""
+msgstr "A fan that stops in the dark:"
 
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/pre.code[1]
 msgid "завинаги\n  св ← прочети аналогово P2\n  ако св &gt; 500\n    запиши цифрово P0 ← 1\n  иначе\n    запиши цифрово P0 ← 0\n    пусни тон 440 Hz на P1"
-msgstr ""
+msgstr "forever\n  light ← analog read pin P2\n  if light &gt; 500\n    digital write pin P0 to 1\n  else\n    digital write pin P0 to 0\n    play tone 440 Hz on P1"
 
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/p[2]
 msgid "Краче 2 дава число от 0 до 1023:"
-msgstr ""
+msgstr "Pin 2 gives a number from 0 to 1023:"
 
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Веригата от TR1: TIP120, мотор, диод 1N4001, 1&nbsp;kΩ"
-msgstr ""
+msgstr "The circuit from TR1: TIP120, motor, diode 1N4001, 1&nbsp;kΩ"
 
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Фоторезистор и резистор 10&nbsp;kΩ"
-msgstr ""
+msgstr "Photoresistor and 10&nbsp;kΩ resistor"
 
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "Платка, жички и кабелчета щипка–жичка"
-msgstr ""
+msgstr "Breadboard, jumper wires and crocodile-to-pin leads"
 
 #: MB3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Вземи веригата от TR1. Махни бутона и закачи резистора 1&nbsp;kΩ на краче 0."
-msgstr ""
+msgstr "Take the circuit from TR1. Remove the button and clip the 1&nbsp;kΩ resistor to pin 0."
 
 #: MB3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Свържи „−“ на кутийката с GND. „+“ на кутийката отива само към мотора и диода."
-msgstr ""
+msgstr "Connect “−” of the battery box to GND. “+” of the box goes only to the motor and the diode."
 
 #: MB3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Закачи фоторезистора между 3V и краче 2, а 10&nbsp;kΩ между краче 2 и GND. Пиезото е между краче 1 и GND."
-msgstr ""
+msgstr "Clip the photoresistor between 3V and pin 2, and 10&nbsp;kΩ between pin 2 and GND. The piezo goes between pin 1 and GND."
 
 #: MB3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Провери всичко още веднъж. Първо прати кода, после включи кутийката."
-msgstr ""
+msgstr "Check everything once more. First send the code, then switch on the battery box."
 
 #: MB3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Не махай диода. Той пази транзистора и micro:bit."
-msgstr ""
+msgstr "Do not take out the diode. It protects the transistor and the micro:bit."
 
 #: MB3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Пръстите и косата — далече от перката."
-msgstr ""
+msgstr "Fingers and hair away from the propeller."
 
 #: MB3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Нека моторът се върти по-бързо, когато е по-светло. Потърси „запиши аналогово“."
-msgstr ""
+msgstr "Make the motor turn faster when it is lighter. Look for “analog write”."
 
 #: MB3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Пусни мелодия от MakeCode вместо един тон. На v2 изключи вградения говорител."
-msgstr ""
+msgstr "Play a melody from MakeCode instead of one tone. On a v2, switch off the built-in speaker."
 
 #: MB3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>TR1</b> Малко бутва много&nbsp;· <b>SE1</b>&nbsp;· <b>SO2</b><br>"
-msgstr ""
+msgstr "&nbsp; <b>TR1</b> A little pushes a lot&nbsp;· <b>SE1</b>&nbsp;· <b>SO2</b><br>"
 
 #: MB3:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MB4</b> От блокове към Python"
-msgstr ""
+msgstr "&nbsp; <b>MB4</b> From blocks to Python"
 
 #: MB3:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>обща маса</b> — двата „−“ са свързани заедно<br>\n      <b>аналогово</b> — число по средата, не само 0 или 1"
-msgstr ""
+msgstr "<b>common ground</b> — the two “−” are connected together<br>\n      <b>analog</b> — a number in between, not only 0 or 1"
 
 #: MB3:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Костенурките от Бристол"
-msgstr ""
+msgstr "The tortoises of Bristol"
 
 #: MB3:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "роботи с две нервни клетки"
-msgstr ""
+msgstr "robots with two nerve cells"
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1949<small>Бристол</small>"
-msgstr ""
+msgstr "1949<small>Bristol</small>"
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Елмър и Елси обикалят из къщата."
-msgstr ""
+msgstr "Elmer and Elsie roam round the house."
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1951<small>Лондон</small>"
-msgstr ""
+msgstr "1951<small>London</small>"
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Роботите са показани пред публика."
-msgstr ""
+msgstr "The robots are shown to the public."
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "1969<small>САЩ</small>"
-msgstr ""
+msgstr "1969<small>USA</small>"
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Костенурката на езика Лого."
-msgstr ""
+msgstr "The turtle of the Logo language."
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/div.bar.rules[1]
 msgid "Предизвикателство"
-msgstr ""
+msgstr "Challenge"
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "Запиши четирите правила на Елси като код с „ако“. Колко реда излязоха?"
-msgstr ""
+msgstr "Write Elsie’s four rules as code with “if”. How many lines did it take?"
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=65163"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/William_Grey_Walter"
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Робот</b>Уикипедия"
-msgstr ""
+msgstr "<b>William Grey Walter</b>Wikipedia"
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "През 1949 г. в дома на един учен в Бристол пълзяха Елмър и Елси. Имаха по две лампи вместо мозък и сами намираха тока."
-msgstr ""
+msgstr "In 1949, in a scientist’s home in Bristol, Elmer and Elsie crawled about. They had two tubes each instead of a brain, and they found the power by themselves."
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Уилям Грей Уолтър изучаваше мозъка с апарати, които записват електрическите му вълни. Чудеше се колко нервни клетки са нужни, за да изглежда нещо живо. Милиарди? Или важното е как са свързани?"
-msgstr ""
+msgstr "William Grey Walter studied the brain with machines that record its electrical waves. He wondered how many nerve cells it takes for something to seem alive. Billions? Or is what matters how they are connected?"
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "За да провери, построи робот с три колела, два мотора, фотоклетка, датчик за допир и две електронни лампи. Отгоре сложи прозрачна черупка и затова всички ги наричаха костенурки. Частите бяха стари: военни излишъци и зъбни колела от будилници."
-msgstr ""
+msgstr "To find out, he built a robot with three wheels, two motors, a photocell, a touch sensor and two vacuum tubes. On top he put a clear shell, and so everyone called them tortoises. The parts were old: army surplus and gears from alarm clocks."
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Правилата бяха прости. Няма светлина: обикаляй и търси. Слаба светлина: върви към нея. Твърде силна: обърни се. Удариш ли се: бутай и завивай. От това излезе поведение, което никой не беше записвал в тях. Костенурките заобикаляха мебели. Щом батерията отслабнеше, ярката лампа в колибката им вече не ги плашеше и те влизаха да се заредят. Пред огледало робот с лампичка на носа започваше да трепка и да „танцува“ пред образа си."
-msgstr ""
+msgstr "The rules were simple. No light: wander round and search. Weak light: go towards it. Too strong: turn away. If you bump into something: push and turn. From this came behaviour that nobody had written into them. The tortoises went round furniture. When the battery got weak, the bright lamp in their hutch no longer scared them, and they went in to recharge. In front of a mirror, a robot with a little lamp on its nose began to flicker and “dance” in front of its reflection."
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "През 1951 г. публиката ги видя на Фестивала на Великобритания в Лондон. Двайсет години по-късно Сиймор Папърт в Америка даде на децата костенурка, която рисува по команди на езика Лого. Оттам идва и костенурката, с която се рисува в Python."
-msgstr ""
+msgstr "In 1951 the public saw them at the Festival of Britain in London. Twenty years later Seymour Papert in America gave children a turtle that draws on command in the Logo language. That is where the turtle you draw with in Python comes from."
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Мотор, фоторезистор, звук и няколко правила: в {ID} имаш всичко, което имаше Елси. И доста повече памет."
-msgstr ""
+msgstr "A motor, a photoresistor, sound and a few rules: in {ID} you have everything Elsie had. And a lot more memory."
 
 #: MB4:/title[1]
 msgid "{ID} · От блокове към Python"
-msgstr ""
+msgstr "{ID} · From blocks to Python"
 
 #: MB4:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/p[1]
 msgid "Жичките са същите като в MB1. Сменяме само езика."
-msgstr ""
+msgstr "The wires are the same as in MB1. We only change the language."
 
 #: MB4:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/p[2]
 msgid "В Python няма блокове, а думи. Отстъпът отляво казва кое в кое е."
-msgstr ""
+msgstr "Python has no blocks, but words. The indent on the left says what is inside what."
 
 #: MB4:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/p[3]
 msgid "Това е езикът, с който работят и възрастните програмисти."
-msgstr ""
+msgstr "It is the language grown-up programmers work with too."
 
 #: MB4:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/p[1]
 msgid "while True  е „завинаги“,  if  е „ако“,  else  е „иначе“."
-msgstr ""
+msgstr "while True  is “forever”,  if  is “if”,  else  is “else”."
 
 #: MB4:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Веригата от MB1"
-msgstr ""
+msgstr "The circuit from MB1"
 
 #: MB4:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Компютър с интернет"
-msgstr ""
+msgstr "Computer with internet"
 
 #: MB4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Закачи веригата от MB1."
-msgstr ""
+msgstr "Connect the circuit from MB1."
 
 #: MB4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Отвори python.microbit.org и препиши програмата. Внимавай с отстъпите и двоеточията."
-msgstr ""
+msgstr "Open python.microbit.org and copy the program. Be careful with the indents and the colons."
 
 #: MB4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Прати я и натисни бутона. Ако се появи грешка, прочети кой ред показва."
-msgstr ""
+msgstr "Send it and press the button. If an error appears, read which line it shows."
 
 #: MB4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Смени сърцето с Image.DUCK. После накарай светодиода да мига със sleep(500)."
-msgstr ""
+msgstr "Change the heart for Image.DUCK. Then make the LED blink with sleep(500)."
 
 #: MB4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Главните и малките букви имат значение: True, не true."
-msgstr ""
+msgstr "Capital and small letters matter: True, not true."
 
 #: MB4:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Отстъпът е четири интервала."
-msgstr ""
+msgstr "The indent is four spaces."
 
 #: MB4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Преработи зара от MB2. Търси: import random и random.randint(1, 6)."
-msgstr ""
+msgstr "Rewrite the dice from MB2. Look for: import random and random.randint(1, 6)."
 
 #: MB4:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Напиши програма, която брои двоично на четири светодиода, като BI1. Стигат ли крачетата?"
-msgstr ""
+msgstr "Write a program that counts in binary on four LEDs, like BI1. Are there enough pins?"
 
 #: MB4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MB1</b> Здравей, micro:bit<br>"
-msgstr ""
+msgstr "&nbsp; <b>MB1</b> Hello, micro:bit<br>"
 
 #: MB4:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; <b>MB5</b> Твоят проект"
-msgstr ""
+msgstr "&nbsp; <b>MB5</b> Your project"
 
 #: MB4:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>Python</b> — език за програмиране с думи<br>\n      <b>отстъп</b> — празното място в началото на реда<br>\n      <b>грешка (bug)</b> — място, където кодът не прави каквото искаш"
-msgstr ""
+msgstr "<b>Python</b> — a programming language with words<br>\n      <b>indent</b> — the empty space at the start of the line<br>\n      <b>bug</b> — a place where the code does not do what you want"
 
 #: MB4:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Коледният проект"
-msgstr ""
+msgstr "The Christmas project"
 
 #: MB4:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "защо езикът носи име на комици"
-msgstr ""
+msgstr "why the language is named after comedians"
 
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "1989<small>Амстердам</small>"
-msgstr ""
+msgstr "1989<small>Amsterdam</small>"
 
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Ван Росум започва Python през коледната почивка."
-msgstr ""
+msgstr "Van Rossum starts Python over the Christmas holiday."
 
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "1991<small>Амстердам</small>"
-msgstr ""
+msgstr "1991<small>Amsterdam</small>"
 
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Езикът е пуснат свободно."
-msgstr ""
+msgstr "The language is released freely."
 
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "2013<small>Кеймбридж</small>"
-msgstr ""
+msgstr "2013<small>Cambridge</small>"
 
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "MicroPython за малки чипове."
-msgstr ""
+msgstr "MicroPython for small chips."
 
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.aside[2]/p[1]
 msgid "Напиши <i>import this</i> в Python на компютър. Ще видиш деветнайсет правила за добър код."
-msgstr ""
+msgstr "Type <i>import this</i> into Python on a computer. You will see nineteen rules for good code."
 
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]@href
 msgid "https://bg.wikipedia.org/?curid=3577"
-msgstr ""
+msgstr "https://en.wikipedia.org/wiki/Python_(programming_language)"
 
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[3]/a[1]/~1
 msgid "<b>Python</b>Уикипедия"
-msgstr ""
+msgstr "<b>Python</b>Wikipedia"
 
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "По Коледа на 1989 г. офисът на Гуидо ван Росум в Амстердам беше затворен. Той имаше домашен компютър и нищо за вършене."
-msgstr ""
+msgstr "At Christmas 1989 Guido van Rossum’s office in Amsterdam was closed. He had a home computer and nothing to do."
 
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Ван Росум работеше в холандски институт по математика и информатика. Преди това беше участвал в създаването на ABC, език за начинаещи. ABC беше красив, но затворен: правиш само това, което авторите са предвидили. Никой извън института почти не го ползваше."
-msgstr ""
+msgstr "Van Rossum worked at a Dutch institute for mathematics and computer science. Before that he had helped to create ABC, a language for beginners. ABC was beautiful, but closed: you could do only what its authors had planned. Hardly anyone outside the institute used it."
 
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Той реши да вземе хубавото и да остави останалото. От ABC дойде и най-особеното: вместо скоби и знаци кое в кое влиза се показва с <b>отстъп</b>. Програмистите и без това подреждат кода си така, за да го четат. Защо да не е правило? Мисълта беше, че кодът се чете много по-често, отколкото се пише."
-msgstr ""
+msgstr "He decided to take the good parts and leave the rest. The most unusual feature came from ABC too: instead of brackets and signs, what goes inside what is shown with an <b>indent</b>. Programmers lay out their code like this anyway, so they can read it. Why not make it a rule? The thought was that code is read much more often than it is written."
 
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "За име му трябваше нещо кратко и малко загадъчно. Четеше сценарии на „Летящият цирк на Монти Пайтън“, британски комедиен сериал. Змиите дойдоха по-късно, на кориците на книгите. През февруари 1991 г. ван Росум пусна Python свободно в мрежата."
-msgstr ""
+msgstr "For a name he needed something short and a little mysterious. He was reading the scripts of <i>Monty Python’s Flying Circus</i>, a British comedy series. The snakes came later, on the covers of the books. In February 1991 van Rossum released Python freely on the internet."
 
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Хората започнаха да пращат поправки и добавки. Той решаваше кое да влезе и общността на шега го кръсти „великодушен пожизнен диктатор“. През 2018 г. сам се отказа от титлата."
-msgstr ""
+msgstr "People began to send fixes and additions. He decided what went in, and as a joke the community named him “Benevolent Dictator for Life”. In 2018 he gave up the title himself."
 
 #: MB4:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Днес Python е сред най-използваните езици в света. С него през 2019 г. учени сглобиха първата снимка на черна дупка. Филмовите ефекти и изкуственият интелект също разчитат на него. Вариантът в твоя micro:bit се нарича MicroPython. Направи го Деймиън Джордж от Кеймбридж през 2013 г."
-msgstr ""
+msgstr "Today Python is among the most used languages in the world. In 2019 scientists used it to put together the first image of a black hole. Film effects and artificial intelligence rely on it too. The version in your micro:bit is called MicroPython. Damien George of Cambridge made it in 2013."
 
 #: MB5:/title[1]
 msgid "{ID} · Твоят проект"
-msgstr ""
+msgstr "{ID} · Your project"
 
 #: MB5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[1]
 msgid "НАРИСУВАЙ ТУК"
-msgstr ""
+msgstr "DRAW HERE"
 
 #: MB5:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[2]
 msgid "твоята схема"
-msgstr ""
+msgstr "your circuit"
 
 #: MB5:/article.sheet[1]/section.circuit[1]/div.netlist[2]
 msgid "Напиши тук твоето свързване: ______________________________"
-msgstr ""
+msgstr "Write your connections here: ______________________________"
 
 #: MB5:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/p[1]
 msgid "Няма готова схема. Има само твоята идея."
-msgstr ""
+msgstr "There is no ready-made circuit. There is only your idea."
 
 #: MB5:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/p[2]
 msgid "Вземи части, които познаваш: датчик, който усеща. Код, който решава. Нещо, което свети, свири или се върти."
-msgstr ""
+msgstr "Take parts you know: a sensor that senses. Code that decides. Something that lights, plays or turns."
 
 #: MB5:/article.sheet[1]/section.cols.code-wide[2]/div.box[1]/p[3]
 msgid "Започни с най-малкото, което работи. После добавяй по едно."
-msgstr ""
+msgstr "Start with the smallest thing that works. Then add one thing at a time."
 
 #: MB5:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/p[1]
 msgid "Пример: играта от BI5, но с код."
-msgstr ""
+msgstr "Example: the game from BI5, but with code."
 
 #: MB5:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/p[2]
 msgid "Числото е времето ти в милисекунди."
-msgstr ""
+msgstr "The number is your time in milliseconds."
 
 #: MB5:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[1]
 msgid "Твоят списък:"
-msgstr ""
+msgstr "Your list:"
 
 #: MB5:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/div.tier1[2]
 msgid "Всичко, което имаш."
-msgstr ""
+msgstr "Everything you have."
 
 #: MB5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Измисли: какво усеща, какво решава и какво прави?"
-msgstr ""
+msgstr "Think it up: what does it sense, what does it decide, and what does it do?"
 
 #: MB5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]/span.fill[1]/~0/span[1]
 msgid "усеща"
-msgstr ""
+msgstr "senses"
 
 #: MB5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]/span.fill[1]/~0/span[2]
 msgid "решава"
-msgstr ""
+msgstr "decides"
 
 #: MB5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]/span.fill[1]/~0/span[3]
 msgid "прави"
-msgstr ""
+msgstr "does"
 
 #: MB5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Нарисувай схемата отпред. Кои карти ще ти помогнат?"
-msgstr ""
+msgstr "Draw the circuit on the front. Which cards will help you?"
 
 #: MB5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[3]
 msgid "Направи първо най-малката част, която работи. Провери я."
-msgstr ""
+msgstr "First make the smallest part that works. Check it."
 
 #: MB5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[4]
 msgid "Добави следващата. Пак провери. Не работи? Върни се една крачка."
-msgstr ""
+msgstr "Add the next one. Check again. Does it not work? Go back one step."
 
 #: MB5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[5]
 msgid "Покажи го на някого и го остави да опита сам."
-msgstr ""
+msgstr "Show it to someone and let them try it themselves."
 
 #: MB5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "Нищо не се свързва с контакт. Само батерии и USB."
-msgstr ""
+msgstr "Nothing is connected to a wall socket. Only batteries and USB."
 
 #: MB5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Мотор, крушка и говорител — винаги през транзистор."
-msgstr ""
+msgstr "A motor, a bulb or a loudspeaker: always through a transistor."
 
 #: MB5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Идеи: аларма за стая, поливане по датчик, музикална ръкавица, светофар, броячка на стъпки."
-msgstr ""
+msgstr "Ideas: a room alarm, watering by sensor, a musical glove, traffic lights, a step counter."
 
 #: MB5:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Направи карта за своя проект, като тези. Дай ѝ номер MB6."
-msgstr ""
+msgstr "Make a card for your project, like these. Give it the number MB6."
 
 #: MB5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; всички карти<br>"
-msgstr ""
+msgstr "&nbsp; all the cards<br>"
 
 #: MB5:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
 msgid "&nbsp; каквото измислиш"
-msgstr ""
+msgstr "&nbsp; whatever you think up"
 
 #: MB5:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>прототип</b> — първият опит, който работи някак<br>\n      <b>инженер</b> — човек, който измисля, пробва и поправя"
-msgstr ""
+msgstr "<b>prototype</b> — the first try that works somehow<br>\n      <b>engineer</b> — a person who thinks up, tries out and fixes"
 
 #: MB5:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Момчето и вятърът"
-msgstr ""
+msgstr "The boy and the wind"
 
 #: MB5:/article.sheet.story[3]/header[1]/div.title[2]/div.sub[2]
 msgid "проект без магазин, без пари и без учител"
-msgstr ""
+msgstr "a project with no shop, no money and no teacher"
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[1]
 msgid "2001<small>Малави</small>"
-msgstr ""
+msgstr "2001<small>Malawi</small>"
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[1]
 msgid "Уилям напуска училище заради глада."
-msgstr ""
+msgstr "William leaves school because of the famine."
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[2]
 msgid "2002<small>Уимбе, Малави</small>"
-msgstr ""
+msgstr "2002<small>Wimbe, Malawi</small>"
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[2]
 msgid "Вятърната му турбина пали крушка."
-msgstr ""
+msgstr "His wind turbine lights a bulb."
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[3]
 msgid "2007<small>Аруша, Танзания</small>"
-msgstr ""
+msgstr "2007<small>Arusha, Tanzania</small>"
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[3]
 msgid "Разказва историята си пред света."
-msgstr ""
+msgstr "He tells his story to the world."
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dt[4]
 msgid "2014<small>Дартмут, САЩ</small>"
-msgstr ""
+msgstr "2014<small>Dartmouth, USA</small>"
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box[1]/dl[1]/dd[4]
 msgid "Завършва университет."
-msgstr ""
+msgstr "He graduates from university."
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]@href
 msgid "https://en.wikipedia.org/?curid=14681659"
@@ -728,32 +728,32 @@ msgstr ""
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.side[1]/div.box.read[2]/a[1]/~1
 msgid "<b>William Kamkwamba</b>Уикипедия, на английски"
-msgstr ""
+msgstr "<b>William Kamkwamba</b>Wikipedia"
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "През 2001 г. в Малави имаше глад. Четиринайсетгодишният Уилям Камкуамба напусна училище, защото нямаше с какво да плати таксата."
-msgstr ""
+msgstr "In 2001 there was a famine in Malawi. Fourteen-year-old William Kamkwamba left school because there was nothing to pay the fees with."
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Семейството му отглеждаше царевица в село край Касунгу. Реколтата беше пропаднала и ядяха по веднъж на ден. За да не изостане, Уилям ходеше в малката библиотека, подарена на местното училище. Английският му беше слаб. Гледаше картинките и търсеше думите под тях."
-msgstr ""
+msgstr "His family grew maize in a village near Kasungu. The harvest had failed and they ate once a day. So as not to fall behind, William went to the small library donated to the local school. His English was poor. He looked at the pictures and looked up the words under them."
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "В учебник по физика, „Използване на енергията“, видя снимка на вятърни турбини. Никъде не пишеше, че трябва да си инженер, за да направиш такава. Щом някой я е построил, значи може."
-msgstr ""
+msgstr "In a physics textbook, <i>Using Energy</i>, he saw a photo of wind turbines. Nowhere did it say that you had to be an engineer to make one. If somebody had built one, then it could be done."
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Тръгна по сметищата. Намери перка от тракторен вентилатор, амортисьор, рамка от счупен велосипед. Лопатките направи от пластмасови тръби, разтопени над огън и сплескани. Ток даваше динамо от велосипед (MO6). Кулата беше от дървета. Хората от селото го мислеха за луд."
-msgstr ""
+msgstr "He went round the scrapyards. He found the fan blade of a tractor, a shock absorber, the frame of a broken bicycle. He made the blades from plastic pipes, melted over a fire and flattened. A bicycle dynamo gave the current (MO6). The tower was made of tree trunks. People in the village thought he was mad."
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Един ден се събраха да гледат как се качва горе. Вятърът завъртя перките, а крушката в ръката му премигна и светна. Скоро в дома му имаше четири лампи, ключове от стари джапанки и радио. Съседите идваха да си зареждат телефоните. Следващите вятърни машини помпаха вода за нивите."
-msgstr ""
+msgstr "One day they gathered to watch him climb up. The wind turned the blades, and the bulb in his hand flickered and lit. Soon his home had four lamps, switches made from old flip-flops, and a radio. The neighbours came to charge their phones. The next wind machines pumped water for the fields."
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[6]
 msgid "Журналисти писаха за него, а през 2007 г. той говори на конференция в Танзания. После завърши университета „Дартмут“ в САЩ. По книгата му има филм от 2019 г."
-msgstr ""
+msgstr "Journalists wrote about him, and in 2007 he spoke at a conference in Tanzania. Then he graduated from Dartmouth College in the USA. There is a 2019 film of his book."
 
 #: MB5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[7]
 msgid "На празната схема отпред няма верен отговор. Камкуамба също започна с картинка и боклуци. Какво ще направиш ти?"
-msgstr ""
+msgstr "There is no right answer for the empty circuit on the front. Kamkwamba also started with a picture and some junk. What will you make?"
