@@ -1,16 +1,15 @@
 # Tool
 
-- `cards.py`: writes new cards (HTML, source text, contents page) from short Python calls.
-- `stories.py`: adds the history page and the guide pages to a card. Needs `reportlab` for the QR codes.
-- `check_diagrams.py`: checks that all wires of every diagram meet, and lists the connections.
-- `preflight.py`: collects all printable pages into one document, `print.html`, checks them and opens it.
-  A panel at the top chooses the cards, the order and one- or two-sided paper. Needs only Python.
-  `preflight.css` and `preflight.js` are its panel.
-- `print_check.py`: prints the cards, the contents and the parts list to PDF. Checks page count and margins.
-  Needs Microsoft Edge on Windows, `pypdfium2` and `Pillow`.
-- `sim_adder.py`: circuit simulation of the BI6/BI7 calculator.
-- `i18n.py`: translations. Cuts the Bulgarian pages into texts, keeps them in a catalog per language
-  (`i18n/<lang>/*.po`) and builds the translated pages from it. See `/i18n/README.md`.
-  `preflight.py --lang en` and `print_check.py --lang en` work on the translated pages.
+- `cards.py`: scaffolds new cards (HTML, draft markdown and contents rows) from concise Python definitions.
+- `stories.py`: appends history and troubleshooting guide pages to a card. Requires `reportlab` to generate SVG QR codes.
+- `check_diagrams.py`: verifies that every wire in every circuit diagram connects cleanly, and prints the resulting net connections.
+- `preflight.py`: bundles all printable pages into a single HTML file (`print.html` or `print-en.html`), runs structural checks and opens it in the browser.
+  An interactive bar at the top selects strands/cards, story ordering and one- or two-sided pagination. Uses only the Python standard library;
+  `preflight.css` and `preflight.js` implement the browser UI.
+- `print_check.py`: renders cards, contents and the shopping list to PDF via headless Microsoft Edge, then checks page counts and A4 margins (`pypdfium2` + `Pillow`).
+- `sim_adder.py`: electrical simulation verifying the five-transistor BI6/BI7 binary adder.
+- `i18n.py`: translation pipeline. Extracts Bulgarian strings into gettext catalogues (`i18n/<lang>/*.po`)
+  and builds translated HTML pages from them. See `/i18n/README.md`.
+  Both `preflight.py --lang en` and `print_check.py --lang en` check the built English pages.
 
-How they work together: `/HANDOUT.md`.
+End-to-end authoring workflow: `/HANDOUT.md`.

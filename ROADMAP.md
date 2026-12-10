@@ -1,17 +1,18 @@
 # Roadmap
 
-State on 2026-12-07. The first plan, from June 2026, is in the git history of this file.
+State on 2026-12-10. The original plan from June 2026 is preserved in the git history of this file.
 
 ## Done
-- The card format: A4, black and white, front and back (`docs/card-spec.md`).
-- The circuit font, with every symbol that the cards use (`font/`).
-- 69 cards in 11 strands (`cards/`).
-- Tools that write a card, check its wires and check its print (`tool/`).
-- The shopping list in three levels (`kit/parts.html`).
+- The card format: A4, black and white, front and back, plus history and guide pages (`docs/card-spec.md`).
+- The circuit font, covering every schematic symbol used across the cards (`font/`).
+- 69 cards across 11 strands in Bulgarian (`cards/`), reviewed for technical accuracy and A4 print fit.
+- Complete British English edition (`i18n/en/`), reviewed for fluency and verified with `preflight.py --lang en` and `print_check.py --lang en`.
+- Build, wiring-check, translation, preflight and print-check tooling (`tool/`).
+- The three-level shopping list in Bulgarian and English (`kit/parts.html`, `i18n/en/kit/parts.html`).
 
 ## Next
-1. Build every circuit on the table and correct the cards. Start with the uncertain ones: `HANDOUT.md`, "Known risks".
-2. Proofread the Bulgarian text.
+1. Build and bench-test every circuit on the table, adjusting component values or notes where needed (starting with the uncertain circuits listed under "Known risks" in `HANDOUT.md`).
+2. Final author review of the Bulgarian and English text.
 
 ## Later, if wanted
 - Shops and prices for the parts.

@@ -1,20 +1,20 @@
 # Translations
 
-The cards are written in Bulgarian. That text is the source. Each other language has a folder here:
+The cards are authored in Bulgarian (`cards/` and `kit/` are the source of truth). Every other language lives in its own folder under `i18n/`:
 
 ```
 i18n/en/
-  common.po        texts used on more than one page ("Внимавай", the footers, the card titles...)
-  ST.po EL.po ...  texts used on one card only, by strand
-  documents.po     the contents and the parts list
-  tool.po          the panel of the print tool
-  cards/...        the translated pages, BUILT from the catalog: do not correct them by hand
+  common.po        strings shared by more than one page ("Внимавай", footers, card titles...)
+  ST.po EL.po ...  strings unique to one strand
+  documents.po     table of contents and shopping list
+  tool.po          print-tool control bar and messages
+  cards/...        generated HTML pages — BUILT from the catalogue, never edit by hand
   kit/...
 ```
 
-The `.po` files are the **text database** of the language (gettext format). Open them in any text editor
-or in [Poedit](https://poedit.net/). Each entry is one piece of a page: a paragraph, a list item, a label,
-a table cell. The Bulgarian is `msgid`, the translation is `msgstr`:
+The `.po` files form the **gettext catalogue** for that language. Open them in any UTF-8 text editor
+or in [Poedit](https://poedit.net/). Each entry corresponds to one translatable element on a page — a paragraph, list item, diagram label or
+table cell — with the Bulgarian source in `msgid` and the translation in `msgstr`:
 
 ```
 #: EL3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
@@ -22,11 +22,11 @@ msgid "Никога светодиод без резистора му — твъ
 msgstr "Never use an LED without its resistor: too much current, and it burns out."
 ```
 
-- The same Bulgarian text is one entry for all pages. Correct "Be careful" once, and all 69 cards change.
-- `{ID}` stands for the ID of the card, so the footer "card {ID}" is one entry for each strand.
-- Keep the HTML tags of the `msgid` (`<b>`, `<br>`, `<sub>`, `&nbsp;`) in the `msgstr`.
-- For the link of "Read more", write the Wikipedia address in the language. The QR code is made again from it.
-- A translation for one page only: the same entry with `msgctxt "EL3"`.
+- Identical Bulgarian strings share a single entry across all pages: refine "Be careful" once and all 69 cards update together.
+- `{ID}` is a placeholder for the card code, so the footer "card {ID}" needs only one entry per strand.
+- Preserve inline HTML tags and entities from `msgid` (`<b>`, `<br>`, `<sub>`, `&nbsp;`) in `msgstr`.
+- For "Read more" URLs, supply the target-language Wikipedia URL; `build` regenerates the SVG QR code automatically.
+- Page-specific overrides use `msgctxt "<PAGE_ID>"` (for example `msgctxt "EL3"`).
 
 ## Commands
 Run them in the main folder. They need Python 3; `build` needs `reportlab` for the QR codes.
@@ -95,16 +95,16 @@ The styles and the circuit font are shared: the pages link to `cards/card.css` a
 - Diagram tokens (`{lamp}`) and the netlist (`BAT.+ → SW`) are not translated.
 
 ## English (en)
-British spelling (colour, metre, aluminium). Units with a no-break space: `4.5&nbsp;V`.
-Complete since 2026-12-09, not yet proofread by a native speaker.
+British spelling (`colour`, `metre`, `aluminium`, `enamelled`, `analogue`, `earpiece`, `aerial`, `earth`, `maths`). Units take a no-break space: `4.5&nbsp;V`.
+Complete since 2026-12-09; reviewed for British English fluency and print-checked across all 71 pages (`print_check.py --lang en`) on 2026-12-10.
 
-Adapted on purpose, not word for word:
-- RA2: the stations near Sofia and predavatel.com became instructions that work anywhere.
-- SO3: the Bulgarian children's song became “Twinkle, Twinkle, Little Star”.
-- EL9: the Morse table keeps the Bulgarian order (the codes are in the page, not in the catalog).
-  Each Bulgarian letter maps to the Latin letter with the same code, for EL9 only (`msgctxt "EL9"`).
-- MB1–MB3: the code blocks use the English names of the MakeCode blocks.
-- Some “Read more” links point to a closer English article (for example Reed switch instead of Bell Labs).
+Adapted deliberately rather than translated word for word:
+- RA2: Sofia-area MW stations and `predavatel.com` are replaced with region-independent instructions.
+- SO3: the Bulgarian children's song becomes “Twinkle, Twinkle, Little Star”.
+- EL9: the Morse table keeps the Bulgarian row order (the dot/dash patterns live in the HTML template, not the catalogue),
+  mapping each Cyrillic letter to the Latin letter with the same Morse code via `msgctxt "EL9"`.
+- MB1–MB3: code blocks use the official English MakeCode block names.
+- Several “Read more” QR links point to a more specific English Wikipedia article (for example *Reed switch* rather than *Bell Labs*).
 
 | Bulgarian | English |
 | --- | --- |
@@ -121,10 +121,18 @@ Adapted on purpose, not word for word:
 | крушка (с фасунга) | bulb (with holder) |
 | светодиод | LED |
 | кабелче с крокодилче | crocodile clip lead |
-| кутийка 3×AA | battery box 3×AA |
-| макетна платка | breadboard |
+| кутийка 3×AA | 3×AA battery box |
+| макетна платка · гнездо | breadboard · socket / hole |
+| справочен лист | datasheet |
 | напрежение · ток · съпротивление | voltage · current · resistance |
-| късо съединение | short circuit |
+| пад на напрежение (в права посока) | (forward) voltage drop |
+| вътрешно съпротивление | internal resistance |
+| късо съединение · предпазител (бушон) | short circuit · fuse |
 | последователно · успоредно | in series · in parallel |
-| намотка · кондензатор · потенциометър | coil · capacitor · potentiometer |
+| делител на напрежение | voltage divider |
+| намотка · навивки · ампернавивки | coil · turns · ampere-turns |
+| кондензатор · времеконстанта | capacitor · time constant |
+| потенциометър · пиезоплочка | potentiometer · piezo disc |
+| отпушен · запушен (транзистор) | on / conducting · cut off / off |
+| таблица на истинност · тригер | truth table · flip-flop / latch |
 | И · ИЛИ · НЕ · НЕ-И · НЕ-ИЛИ | AND · OR · NOT · NAND · NOR |

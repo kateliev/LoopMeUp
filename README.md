@@ -1,43 +1,43 @@
 # LoopMeUp: Electronics for Kids
 
-69 printable electronics cards for a child of 8 and up and a parent, in **English** and **Bulgarian**.
-They start with a battery and a lamp. They end with a calculator made of five transistors and a micro:bit project.
+69 printable electronics cards for children aged 8 and up (with a parent), in **English** and **Bulgarian**.
+They begin with a battery and a bulb, and build up to a five-transistor binary calculator and a micro:bit project.
 
 ![The front of cards EL3, ST4 and BI6 in English](docs/img/cards-en.png)
 
-Each card is one A4 sheet, and one more page tells the history behind it. The front has the circuit, an explanation in simple words for ages 8-14,
-the mathematics for 14+, and the parts. The back has the steps, the dangers, more experiments and a glossary.
-The circuits are typed as text, in a font made for this project.
+Each card fills one double-sided A4 sheet, followed by a separate history page. The front shows the circuit diagram, a plain-language explanation for ages 8–14,
+the maths for ages 14+, and the parts list. The back sets out the step-by-step build, safety warnings, further experiments and a glossary.
+Every circuit diagram is typeset as plain text in a custom font designed for this project.
 
 ## Use the cards
-1. Download the repository and open the contents in a browser:
-   [`i18n/en/cards/index.html`](i18n/en/cards/index.html) in English, [`cards/index.html`](cards/index.html) in Bulgarian.
-2. Print one card from its own page, or many at once with the [print tool](#print-the-cards).
-3. Buy the parts: [`i18n/en/kit/parts.html`](i18n/en/kit/parts.html) (English) or [`kit/parts.html`](kit/parts.html) (Bulgarian)
-   lists them for all cards, in three levels.
+1. Download the repository and open the table of contents in your browser:
+   [`i18n/en/cards/index.html`](i18n/en/cards/index.html) in English, or [`cards/index.html`](cards/index.html) in Bulgarian.
+2. Print a single card directly from its page, or combine several at once with the [print tool](#print-the-cards).
+3. Gather the components: [`i18n/en/kit/parts.html`](i18n/en/kit/parts.html) (English) or [`kit/parts.html`](kit/parts.html) (Bulgarian)
+   lists everything needed across all 69 cards, grouped into three levels.
 
-**An adult must build each circuit first.** The cards are calculated, not yet tested on the table.
+**An adult must build and check each circuit first.** The circuits are calculated, not yet bench-tested on the table.
 
 ## Print the cards
-`tool/preflight.py` collects all pages from the folders into one document, checks them and opens it in
-the browser. You need [Python 3](https://www.python.org/downloads/), with no extra packages, and an
-internet connection (the text fonts come from Google).
+`tool/preflight.py` gathers all printable pages into a single HTML document, checks them and opens the result in
+your browser. You need [Python 3](https://www.python.org/downloads/) (standard library only, no extra packages) and an
+internet connection so the text fonts can load from Google Fonts.
 
-1. In the main folder, run `python tool/preflight.py --lang en` for the English cards, or `python tool/preflight.py`
-   for the Bulgarian cards. You can also double-click the file: it makes the Bulgarian document.
-2. Choose in the panel at the top of the page:
+1. From the repository root, run `python tool/preflight.py --lang en` for the English cards, or `python tool/preflight.py`
+   for the Bulgarian cards (double-clicking the script builds the Bulgarian document).
+2. Use the bar at the top of the page to choose:
    - **What**: contents, parts list, cards, guides, stories.
-   - **Which cards**: a whole strand, or single cards.
-   - **Order**: each story after its card, or all stories at the end as a book.
-   - **Paper**: two-sided or one-sided. For two-sided paper the tool adds blank pages, so that each card starts on a new sheet.
-3. Read **Check**. It must say "All is well." If not, it names the card and the problem:
-   a page that is too long, a font that did not load, a broken circuit, a missing page.
-4. Press **Print**. In the print window set A4, scale 100 %, margins "Default" or "None".
-   For two-sided paper, flip on the long edge.
-5. Print one card first. If it looks right, print the rest.
+   - **Which cards**: an entire strand, or individual cards.
+   - **Order**: each story right after its card, or all stories collected at the end as a separate booklet.
+   - **Paper**: two-sided or one-sided. In two-sided mode, blank backing pages are inserted automatically so every card starts on a fresh sheet.
+3. Read **Check**: it should say "All is well." Otherwise it names the offending card and what went wrong
+   (an overflowing page, an unloaded font, a disconnected wire or a missing page).
+4. Click **Print**. In your browser's print dialogue, select **A4**, scale **100 %**, and margins **Default** or **None**.
+   For two-sided printing, choose **Flip on long edge**.
+5. Print one test card first; once it looks right, print the rest.
 
-The document is `print-en.html` (English) or `print.html` (Bulgarian) in the main folder. Run the tool again after
-you change a card. You can send the document to someone as one file: they need only a browser and internet.
+The generated file is saved in the root folder as `print-en.html` (English) or `print.html` (Bulgarian). Re-run the tool whenever
+you edit a card. You can share that single HTML file with anyone — all they need is a browser and an internet connection.
 
 ## На български
 69 карти по електроника за печат на A4 с домашен черно-бял принтер. Отвори [`cards/index.html`](cards/index.html).
@@ -64,23 +64,21 @@ you change a card. You can send the document to someone as one file: they need o
 | BI | 7 | Binary and counting |
 | MB | 5 | micro:bit |
 
-- All 69 cards are built, and all pass the diagram check and the print check.
-- The circuit of BI6 and BI7 was also simulated.
-- The English translation is complete: all 69 cards, the stories, the guides, the contents and the parts list.
-  The print check of the English pages is not done yet.
-- Next: build the circuits on the table, and proofread the Bulgarian and the English text. See [`ROADMAP.md`](ROADMAP.md).
+- All 69 Bulgarian cards, stories, guides, contents and shopping list are built, reviewed for technical terminology, and pass both the diagram check and the A4 print check.
+- The transistor adder circuits on BI6 and BI7 have also been verified in simulation (`tool/sim_adder.py`).
+- The English edition is complete across all 69 cards, stories, guides, contents, shopping list and print tool, reviewed for British English fluency and verified with `preflight.py --lang en` and `print_check.py --lang en`.
+- Next: build and bench-test every circuit on the table, followed by final author sign-off on the text. See [`ROADMAP.md`](ROADMAP.md).
 
 ## Map
-- [`cards/`](cards/README.md): the cards, one folder per strand.
-- [`kit/`](kit/README.md): the shopping list.
-- [`font/`](font/README.md): LoopMeUp Circuit Tile, the circuit font. Type `──{lamp}──` and get a lamp.
-- [`tool/`](tool/README.md): Python scripts that write, check and print the cards.
-- [`i18n/`](i18n/README.md): translations. All texts of a language are in one catalog, so you can correct them
-  in one place. **English** is complete. To add a language, read [`i18n/README.md`](i18n/README.md).
-- [`docs/`](docs/curriculum-toc.md): the list of lessons, the card format and the first plans.
-- [`CONVENTIONS.md`](CONVENTIONS.md): language, IDs, card format.
-- [`HANDOUT.md`](HANDOUT.md): how to make a card.
-- [`AGENTS.md`](AGENTS.md): AI agents read this first.
+- [`cards/`](cards/README.md): the Bulgarian source cards, one folder per strand.
+- [`kit/`](kit/README.md): the master shopping list.
+- [`font/`](font/README.md): LoopMeUp Circuit Tile, the circuit font — type `──{lamp}──` to get a bulb symbol.
+- [`tool/`](tool/README.md): Python scripts that generate, check, translate and print the cards.
+- [`i18n/`](i18n/README.md): gettext translation catalogues. Every string for a language lives in `.po` files so terminology stays consistent in one place. **English** is complete. To add another language, see [`i18n/README.md`](i18n/README.md).
+- [`docs/`](docs/curriculum-toc.md): curriculum outline, card specification and early design notes.
+- [`CONVENTIONS.md`](CONVENTIONS.md): language rules, card IDs and layout conventions.
+- [`HANDOUT.md`](HANDOUT.md): maintainer notes on authoring and checking cards.
+- [`AGENTS.md`](AGENTS.md): rules for AI agents (read first).
 
 ## License
 Copyright 2026 Vassil Kateliev. Free for noncommercial use:

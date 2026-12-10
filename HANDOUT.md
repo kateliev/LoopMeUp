@@ -1,6 +1,6 @@
 # Handout for the next agent
 
-State on 2026-12-07. Read this first, then `CONVENTIONS.md`, `docs/card-spec.md` and `font/encoding.md`.
+State on 2026-12-10. Read this first, then `CONVENTIONS.md`, `docs/card-spec.md` and `font/encoding.md`.
 
 ## The project
 Electronics cards in Bulgarian for a child (8+), printed on A4 with a home black-and-white laser.
@@ -69,18 +69,17 @@ Vassil has not decided yet if they print with the cards or become a separate boo
 `<article class="sheet">` pages is found by itself. `--no-open` only lists the problems: run it before a commit.
 
 ## Translations
-`i18n/README.md` explains it. In short: `tool/i18n.py` cuts each Bulgarian page into texts and keeps them in
-`i18n/<lang>/*.po`, one entry per Bulgarian text for all pages. The translated pages are built from it.
-- Correct a translation in the `.po` file, then `python tool/i18n.py build en`. Never in `i18n/en/cards/`.
-- After you change a Bulgarian card, run `python tool/i18n.py update en`. Changed texts become fuzzy and
-  show in Bulgarian until somebody checks them.
-- To translate a card: `sheet en EL4 > file`, write the translations in the file, `fill en file`.
-- To read or correct in a spreadsheet: `export en EL4.csv EL4` (Bulgarian and English side by side), then `import en EL4.csv`.
-- State on 2026-12-09: English is complete: all 69 cards with their stories and guides, the contents,
-  the parts list and the print tool. Nobody has proofread it yet, and it was not print-checked
-  (Edge did not run): look at `python tool/print_check.py --lang en` before printing.
-- Translations are adapted where the Bulgarian only works in Bulgaria: RA2 (local stations, predavatel.com),
-  SO3 (the song). EL9 keeps the Bulgarian Morse table: each letter maps to the Latin letter with the same code.
+`i18n/README.md` explains the workflow in full. In short: `tool/i18n.py` extracts every translatable string from the Bulgarian HTML into
+`i18n/<lang>/*.po` (one gettext entry per unique Bulgarian string), and builds the translated HTML pages from those catalogues.
+- Edit translations in `i18n/en/*.po`, then run `python tool/i18n.py build en`. Never edit generated files under `i18n/en/cards/` or `i18n/en/kit/` by hand.
+- After changing any Bulgarian HTML file, run `python tool/i18n.py update en`. Modified strings are marked `#, fuzzy` and
+  fall back to Bulgarian in the built output until checked and unfuzzied.
+- To translate a card quickly: `sheet en EL4 > file`, replace the Bulgarian lines with translations, then `fill en file`.
+- To review or edit in a spreadsheet: `export en EL4.csv EL4` (Bulgarian and English side by side), then `import en EL4.csv`.
+- State on 2026-12-10: English is complete across all 69 cards (with stories and guides), the contents,
+  the shopping list and the print tool. Both Bulgarian technical terminology and British English fluency have been reviewed across all 11 strands, and all 71 pages pass `preflight.py` and `print_check.py` in both languages (`--lang en` for English).
+- Translations are adapted culturally where literal Bulgarian references would not travel: RA2 (local MW stations and `predavatel.com` become region-independent instructions),
+  SO3 (the Bulgarian children's song becomes “Twinkle, Twinkle, Little Star”). EL9 keeps the Bulgarian Morse table order, mapping each Cyrillic letter to the Latin letter that shares the same Morse code.
 
 ## Text style
 (For the card pages. The history pages have their own style, above.)
@@ -108,6 +107,6 @@ Tokens are lowercase words in braces, in `rlig`. Letters a-z and figures show th
 - Least certain: MO3 (weak magnet with the lamp in the loop), MO4 (may not buzz), MO6 (needs fast
   spinning), SO4, RA2 (needs a station nearby; the motor test always gives it something to hear).
 - New and uncertain: ST1 (dim, needs a dark room), EL12 (depends on the pencil), MO9 (needs patience), EL13 (needs real sun).
-- Vassil has not yet read all the Bulgarian text.
+- Vassil has not yet given final author sign-off on all the Bulgarian and English text.
 - The optional TI3b (two-transistor blinker) in `docs/curriculum-toc.md` was never made.
 - Old local branches are all merged and can be deleted.
