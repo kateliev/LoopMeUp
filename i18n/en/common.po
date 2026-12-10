@@ -2730,7 +2730,7 @@ msgstr "a button and an LED with code"
 
 #: MB2:/article.sheet[1]/header[1]/div.title[2]/h1[1]
 #: index:/article.sheet[2]/nav[1]/section[6]/ol.toc[1]/li[2]/a[1]/~1
-msgid "То усеща"
+msgid "Той усеща"
 msgstr "It can feel"
 
 #: MB2:/article.sheet[1]/header[1]/div.title[2]/div.sub[2]

@@ -883,7 +883,7 @@ msgid "&nbsp; <b>EL9</b> Телеграф с Морз&nbsp;· <b>SE5</b><br>"
 msgstr "&nbsp; <b>EL9</b> Morse telegraph&nbsp;· <b>SE5</b><br>"
 
 #: SE6:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
-msgid "&nbsp; <b>MB2</b> То усеща"
+msgid "&nbsp; <b>MB2</b> Той усеща"
 msgstr "&nbsp; <b>MB2</b> It can feel"
 
 #: SE6:/article.sheet.back[2]/div.box.gloss[5]/div[2]

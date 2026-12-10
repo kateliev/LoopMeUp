@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/MB/MB3/card-MB3.html (sha1 71aed92974f3). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/MB/MB3/card-MB3.html (sha1 b8d3e457b96e). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>MB3 · Old things, new boss</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -65,7 +65,7 @@
   else
     digital write pin P0 to 0
     play tone 440 Hz on P1</pre>
-      <p>Pin 2 gives a number from 0 to 1023:</p>
+      <p>Analogue pin P2 reads 0 to 1023:</p>
       <span class="eq">1023 = 2¹⁰ − 1</span>
     </div>
 
@@ -74,7 +74,7 @@
       <ul class="parts">
         <li>micro:bit, USB cable or batteries</li>
         <li>3×AA battery box (4.5&nbsp;V) + batteries</li>
-        <li>The circuit from TR1: TIP120, motor, diode 1N4001, 1&nbsp;kΩ</li>
+        <li>TR1 circuit: TIP120, motor, 1N4001, 1&nbsp;kΩ</li>
         <li>Photoresistor and 10&nbsp;kΩ resistor</li>
         <li>Passive piezo disc</li>
         <li>Breadboard, jumper wires and crocodile-to-pin leads</li>
@@ -133,8 +133,8 @@
   <div class="box gloss">
     <div class="bar">Glossary</div>
     <div>
-      <b>common ground</b> — the two “−” are connected together<br>
-      <b>analog</b> — a number in between, not only 0 or 1
+      <b>common ground</b> — connecting both “−” terminals together<br>
+      <b>analogue</b> — any value along a continuous scale, not just 0 or 1
     </div>
   </div>
 
@@ -178,9 +178,9 @@
     </div>
     <div class="box text">
       <div class="bar hatch"><span>The story</span></div>
-      <p class="lead">In 1949, in a scientist’s home in Bristol, Elmer and Elsie crawled about. They had two tubes each instead of a brain, and they found the power by themselves.</p>
+      <p class="lead">In 1949, two small machines named Elmer and Elsie trundled round a scientist’s home in Bristol. Each had just two valves for a brain — yet found its own way back to the charger.</p>
       <p>William Grey Walter studied the brain with machines that record its electrical waves. He wondered how many nerve cells it takes for something to seem alive. Billions? Or is what matters how they are connected?</p>
-      <p>To find out, he built a robot with three wheels, two motors, a photocell, a touch sensor and two vacuum tubes. On top he put a clear shell, and so everyone called them tortoises. The parts were old: army surplus and gears from alarm clocks.</p>
+      <p>To find out, he built a three-wheeled robot with two motors, a photocell, a touch contact and two miniature valves. A clear dome on top earned them the nickname “tortoises”. Their parts came from war-surplus stores and old alarm-clock gears.</p>
       <p>The rules were simple. No light: wander round and search. Weak light: go towards it. Too strong: turn away. If you bump into something: push and turn. From this came behaviour that nobody had written into them. The tortoises went round furniture. When the battery got weak, the bright lamp in their hutch no longer scared them, and they went in to recharge. In front of a mirror, a robot with a little lamp on its nose began to flicker and “dance” in front of its reflection.</p>
       <p>In 1951 the public saw them at the Festival of Britain in London. Twenty years later Seymour Papert in America gave children a turtle that draws on command in the Logo language. That is where the turtle you draw with in Python comes from.</p>
       <p>A motor, a photoresistor, sound and a few rules: in MB3 you have everything Elsie had. And a lot more memory.</p>

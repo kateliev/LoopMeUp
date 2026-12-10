@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/BI/BI6/card-BI6.html (sha1 39f8cc28c22d). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/BI/BI6/card-BI6.html (sha1 5efb0b0c7781). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>BI6 · Voting</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -61,10 +61,10 @@
 
     <div class="box">
       <div class="bar black">14+<small>with maths</small></div>
-      <p>T1 opens with at least two votes:</p>
-      <span class="eq">1 vote:  0.46 V → closed</span>
-      <span class="eq">2 votes: 0.92 V → open</span>
-      <p>T2 counts the votes plus 2 “bonus” when T1 is closed. It needs at least 3:</p>
+      <p>T1 turns on when there are at least two votes:</p>
+      <span class="eq">1 vote:  0.46 V → cut off</span>
+      <span class="eq">2 votes: 0.92 V → on</span>
+      <p>T2 sums the votes plus a 2-vote “bonus” whenever T1 is cut off, needing at least 3 to turn on:</p>
       <span class="eq">1 vote:  1 + 2 = 3 → lit</span>
       <span class="eq">2 votes: 2 + 0 = 2 → dark</span>
       <span class="eq">3 votes: 3 + 0 = 3 → lit</span>
@@ -74,10 +74,10 @@
       <div class="bar hatch"><span>Parts</span></div>
       <ul class="parts">
         <li>3×AA battery box (4.5&nbsp;V) + batteries</li>
-        <li>2 × transistor BC547B (NPN)</li>
-        <li>3 × changeover switch (3 legs)</li>
+        <li>2 × BC547B transistors (NPN)</li>
+        <li>3 × 3-pin changeover switches</li>
         <li>Resistors: 6 × 10k, 2 × 470&nbsp;Ω, 1k, 1.5k, 4.7k, 22k</li>
-        <li>2 × red LED</li>
+        <li>2 × red LEDs</li>
         <li>Breadboard and jumper wires</li>
       </ul>
       <div class="tier1">Level 2 — on a breadboard.</div>
@@ -111,7 +111,7 @@
     <ul>
       <li>Use fresh batteries: below 4.2&nbsp;V the voting circuit becomes unreliable.</li>
       <li>Use red LEDs. Other colours need more voltage, and the second question does not work.</li>
-      <li>A changeover switch is always on “+” or on “−”, never in the air.</li>
+      <li>Each changeover switch connects to either “+” or “−” — never leave an input floating.</li>
     </ul>
   </div>
 

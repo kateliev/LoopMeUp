@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/LO/LO6/card-LO6.html (sha1 9c08d613af5e). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/LO/LO6/card-LO6.html (sha1 341e31626652). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>LO6 · Different</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -65,7 +65,7 @@
       <div class="bar hatch"><span>Parts</span></div>
       <ul class="parts">
         <li>3×AA battery box (4.5&nbsp;V) + batteries</li>
-        <li>Chip 4070 (CD4070BE)</li>
+        <li>4070 chip (CD4070BE)</li>
         <li>2 × switches</li>
         <li>2 × 10&nbsp;kΩ resistors</li>
         <li>1&nbsp;kΩ resistor</li>
@@ -91,7 +91,7 @@
   <div class="box task">
     <div class="bar black">Task</div>
     <ol>
-      <li>Take the circuit from LO4. Disconnect the battery and change the chip for a 4070. The pins are the same.</li>
+      <li>Start from the LO4 circuit. Disconnect the battery and swap the chip for a 4070 — the pinout is identical.</li>
       <li>Guess the four answers. Then check and fill in:<span class="fill"><span>A=0 B=0</span><span>A=1 B=0</span><span>A=0 B=1</span><span>A=1 B=1</span></span></li>
       <li>Leave A closed and click only B. What does the chip do with B now?</li>
     </ol>
@@ -139,7 +139,7 @@
 </article>
 
 <!-- STORY -->
-<article class="sheet story" style="--s:12.3pt">
+<article class="sheet story" style="--s:12.4pt">
   <header>
     <div class="badge">LO6</div>
     <div class="title">
@@ -171,7 +171,7 @@
     <div class="box text">
       <div class="bar hatch"><span>The story</span></div>
       <p class="lead">There is only one cipher that has been proved no computer will ever break. It is made with the gate on your card.</p>
-      <p>In 1917 Gilbert Vernam, an engineer at the American telephone company AT&amp;T, had to hide the messages of the teleprinter. The teleprinter sent each letter as five holes or no-holes on a tape: five bits. Vernam added a second tape, a key, and made relays compare the two. If they are the same, out comes 0. If they are different, out comes 1. That is <b>exclusive OR</b>.</p>
+      <p>In 1917 Gilbert Vernam, an engineer at the American telephone company AT&amp;T, had to keep teleprinter messages secret. A teleprinter sent each letter as five punched or unpunched positions on a paper tape: five bits. Vernam added a second tape as a key and had relays compare the two. Same gives 0; different gives 1. That is <b>exclusive OR</b>.</p>
       <p>The beauty is in the way back. Apply the same key a second time and you get the original message. Try it: 1 with key 1 gives 0. Then 0 with key 1 gives 1 again. One and the same machine locks and unlocks.</p>
       <p>Captain Joseph Mauborgne of the army noticed the main thing: if the key is completely random, as long as the message and used only once, there is no way to guess anything. Every possible text is equally likely. In the 1940s Claude Shannon (LO2) proved it with mathematics. The idea of a one-time key itself had been described by the banker Frank Miller as early as 1882, but it was forgotten.</p>
       <p>After the Cuban Missile Crisis, when the world only just avoided nuclear war, Moscow and Washington set up a direct line. It opened on 30 August 1963. It was not a red telephone, but a teleprinter. It was protected by exactly this cipher, with one-time tapes carried by the embassies.</p>

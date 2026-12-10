@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/BI/BI7/card-BI7.html (sha1 9d0611526d41). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/BI/BI7/card-BI7.html (sha1 146e16a8d79e). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>BI7 · The calculator</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -61,7 +61,7 @@
       <div class="bar black">14+<small>with maths</small></div>
       <p>Example: 3 + 1</p>
       <span class="eq">  11₂<br>+ 01₂<br>────<br> 100₂ = 4</span>
-      <p>T5 is a “NOT”. When T1 opens, it sends a 1 to the second half.</p>
+      <p>T5 acts as an inverter (“NOT”): when T1 turns on, T5 sends a carry of 1 into the second stage.</p>
       <p>The lights are worth 1, 2 and 4:</p>
       <span class="eq">3 + 3 = 110₂ = 4 + 2 = 6</span>
     </div>
@@ -72,7 +72,7 @@
         <li>3×AA battery box (4.5&nbsp;V) + batteries</li>
         <li>2 × the adder from BI6</li>
         <li>5 × BC547B in all</li>
-        <li>4 × changeover switch with three legs</li>
+        <li>4 × 3-pin changeover switches</li>
         <li>One more 10&nbsp;kΩ and 1&nbsp;kΩ for T5</li>
         <li>Large breadboard and jumper wires</li>
       </ul>
@@ -131,8 +131,8 @@
   <div class="box gloss">
     <div class="bar">Glossary</div>
     <div>
-      <b>two-digit number</b> — two binary digits: from 0 to 3<br>
-      <b>“carry one”</b> — the carry to the next place
+      <b>two-bit number</b> — two binary digits, representing 0 to 3<br>
+      <b>“carry one”</b> — passing a carry into the next bit position
     </div>
   </div>
 

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Built by tool/i18n.py from i18n/en/*.po and cards/BI/BI2/card-BI2.html (sha1 83cd235b5308). Correct the text in the catalog, not here. -->
+<!-- Built by tool/i18n.py from i18n/en/*.po and cards/BI/BI2/card-BI2.html (sha1 78841e79414e). Correct the text in the catalog, not here. -->
 <meta charset="utf-8">
 <title>BI2 · The counter</title>
 <link rel="stylesheet" href="../../../../../cards/circuit-font.css">
@@ -69,7 +69,7 @@
       <p>The smoothing lasts about:</p>
       <span class="eq">R × C = 10 000 × 0.000001</span>
       <span class="eq">0.01 s = 10 ms</span>
-      <p>Pin 10 is the fifth output. It presses “reset” (15), and the counter has:</p>
+      <p>Pin 10 is the fifth output (Q4). Tied to “reset” (pin 15), it limits the counter to:</p>
       <span class="eq">4 states: 0, 1, 2, 3</span>
       <p>For 10 states, connect 15 to “−”.</p>
     </div>
@@ -78,9 +78,9 @@
       <div class="bar hatch"><span>Parts</span></div>
       <ul class="parts">
         <li>3×AA battery box (4.5&nbsp;V) + batteries</li>
-        <li>Chip 4017 (CD4017BE)</li>
-        <li>4 × bright LED</li>
-        <li>Resistors 10&nbsp;kΩ and 1&nbsp;kΩ</li>
+        <li>4017 chip (CD4017BE)</li>
+        <li>4 × bright LEDs</li>
+        <li>10&nbsp;kΩ and 1&nbsp;kΩ resistors</li>
         <li>1&nbsp;µF ceramic capacitor</li>
         <li>Push button</li>
         <li>Breadboard and jumper wires</li>
@@ -154,7 +154,7 @@
 </article>
 
 <!-- STORY -->
-<article class="sheet story" style="--s:12.7pt">
+<article class="sheet story" style="--s:12.5pt">
   <header>
     <div class="badge">BI2</div>
     <div class="title">
@@ -183,9 +183,9 @@
       <div class="bar hatch"><span>The story</span></div>
       <p class="lead">Before there were counters, a person did the counting in laboratories. They sat in the dark and counted tiny flashes until their eyes gave up.</p>
       <p>Ernest Rutherford studied the particles that fly out of radioactive substances. When such a particle hits a screen of zinc sulphide, a faint flash appears. Hans Geiger and the student Ernest Marsden spent hundreds of hours with a microscope in Manchester. You count for a minute, then rest. In exactly this way, in 1909, they saw that some particles bounced back from gold foil. From this Rutherford understood that the atom has a nucleus.</p>
-      <p>But Geiger hated counting. As early as 1908 he and Rutherford made a tube that gives an electric pulse for each particle. In 1928, by then in Kiel, he improved it with his student Walther Müller. That is the Geiger counter that clicks.</p>
-      <p>A new problem appeared. The pulses came faster than the mechanical counter could turn. At the Cavendish Laboratory in Cambridge, the Welshman Eric Wynn-Williams found a way out. He made a circuit that lets through only every second pulse. He connected several one after the other: every second, every fourth, every eighth. The mechanism now had time, and little lamps showed the remainder in binary. He described it in 1932.</p>
-      <p>That is how electronics first began to count. Your 4017 divides too: connected all the way, it gives one signal for every ten pulses. That is how a clock makes minutes out of seconds.</p>
+      <p>Geiger, however, hated counting by eye. As early as 1908 he and Rutherford built a tube that produced an electrical pulse for each particle. In 1928, by then in Kiel, he perfected it with his student Walther Müller — the clicking Geiger counter.</p>
+      <p>That raised a new problem: the pulses arrived faster than any mechanical counter could turn. At the Cavendish Laboratory in Cambridge, the Welsh physicist C. E. Wynn-Williams found the answer. He built a valve circuit that passed on only every second pulse, then chained several stages together: every second, every fourth, every eighth. Now the mechanical dial could keep up, while small indicator lamps showed the remainder in binary. He published the design in 1932.</p>
+      <p>That was how electronics first learnt to count. Your 4017 divides too: wired for all ten steps, it outputs one carry pulse for every ten input pulses — the exact way a digital clock turns seconds into minutes.</p>
     </div>
   </section>
 

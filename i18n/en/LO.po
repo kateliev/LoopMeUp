@@ -32,7 +32,7 @@ msgstr "“AND” is like multiplication."
 
 #: LO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Свържи както е на схемата."
-msgstr "Connect it as in the circuit."
+msgstr "Wire up the circuit as shown."
 
 #: LO1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Пробвай четирите възможности. Преди всяка предположи."
@@ -271,8 +271,8 @@ msgid "Свети, когато <b>НЕ</b> натискаш."
 msgstr "It lights when you do <b>NOT</b> press."
 
 #: LO3:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "„НЕ“ обръща:"
-msgstr "“NOT” turns it round:"
+msgid "Логическото „НЕ“ обръща стойността:"
+msgstr "Logical “NOT” inverts the value:"
 
 #: LO3:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
 msgid "Y = НЕ A"
@@ -291,8 +291,8 @@ msgid "При натиснат бутон целият ток минава пр�
 msgstr "With the button pressed, all the current goes through it:"
 
 #: LO3:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
-msgid "Затова батерията работи и когато е тъмно."
-msgstr "So the battery works even when it is dark."
+msgid "Затова батерията се разрежда и когато светодиодът не свети."
+msgstr "So the battery still drains even while the LED is dark."
 
 #: LO3:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Свържи резистора и светодиода. Свети."
@@ -316,7 +316,7 @@ msgstr "pressed"
 
 #: LO3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
 msgid "<b>Резисторът е задължителен.</b> Без него натиснатият бутон прави късо съединение."
-msgstr "<b>The resistor is a must.</b> Without it the pressed button makes a short circuit."
+msgstr "<b>Never leave out the resistor.</b> Without it, pressing the button short-circuits the battery."
 
 #: LO3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Не дръж бутона натиснат дълго. Изразходваш батерията."
@@ -324,7 +324,7 @@ msgstr "Do not keep the button pressed for long. You use up the battery."
 
 #: LO3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Сложи две ключета в редица вместо бутона. Получи се „НЕ-И“. Кога е тъмно?"
-msgstr "Put two switches in a row instead of the button. That makes “NAND”. When is it dark?"
+msgstr "Wire two switches in series in place of the button. That makes “NAND”. When does it go dark?"
 
 #: LO3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[2]
 msgid "Къде вкъщи нещо светва, когато НЕ натискаш? Виж хладилника."
@@ -423,20 +423,20 @@ msgid "Резисторите 10&nbsp;kΩ казват на чипа „0“, д
 msgstr "The 10&nbsp;kΩ resistors tell the chip “0” while the switch is open."
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "За чипа напрежението е дума:"
-msgstr "For the chip, a voltage is a word:"
+msgid "Чипът разчита логически нива на напрежението:"
+msgstr "The chip reads voltages as logic levels:"
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Затворено ключе хаби съвсем малко ток през 10&nbsp;kΩ:"
 msgstr "A closed switch wastes very little current through 10&nbsp;kΩ:"
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
-msgid "Изходът на чипа е слаб. Затова светодиодът е с 1&nbsp;kΩ и свети по-слабо."
-msgstr "The output of the chip is weak. That is why the LED has 1&nbsp;kΩ and is dimmer."
+msgid "Изходният ток на чипа е малък, затова светодиодът е с 1&nbsp;kΩ и свети по-слабо."
+msgstr "The chip’s output current is small, so we use a 1&nbsp;kΩ resistor and the LED glows more gently."
 
 #: LO4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Чип 4081 (CD4081BE)"
-msgstr "Chip 4081 (CD4081BE)"
+msgstr "4081 chip (CD4081BE)"
 
 #: LO4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Сложи чипа през средата на платката. Краче 14 отива на „+“, краче 7 на „−“."
@@ -472,7 +472,7 @@ msgstr "&nbsp; <b>LO5</b> King NAND&nbsp;· <b>LO6</b> Different"
 
 #: LO4:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>логически елемент</b> — прави едно просто „И“, „ИЛИ“ или „НЕ“<br>\n      <b>вход и изход</b> — въпросът и отговорът на чипа"
-msgstr "<b>logic gate</b> — does one simple “AND”, “OR” or “NOT”<br>\n      <b>input and output</b> — the question and the answer of the chip"
+msgstr "<b>logic gate</b> — performs one basic operation: “AND”, “OR” or “NOT”<br>\n      <b>input and output</b> — the question going into the chip and the answer coming out"
 
 #: LO4:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Лятото на Килби"
@@ -563,8 +563,8 @@ msgid "„НЕ-И“, а после „НЕ“ — и пак имаш „И“. 
 msgstr "“NAND”, and then “NOT”, and you have “AND” again. A whole computer can be made from this one gate."
 
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "Черта значи „НЕ“. Двете обръщания се махат:"
-msgstr "A bar means “NOT”. The two turn-rounds cancel out:"
+msgid "Двойното отрицание („НЕ“ два пъти) се съкращава:"
+msgstr "Double negation (“NOT” twice) cancels out:"
 
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
 msgid "НЕ (НЕ (A · B)) = A · B"
@@ -579,8 +579,8 @@ msgid "A + B = НЕ (НЕ A · НЕ B)"
 msgstr "A + B = NOT (NOT A · NOT B)"
 
 #: LO5:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
-msgid "Това е правило на Де Морган. Провери го с таблица."
-msgstr "That is De Morgan’s rule. Check it with a table."
+msgid "Това е закон на Де Морган. Провери го с таблица на истинност."
+msgstr "That is De Morgan’s law. Check it with a truth table."
 
 #: LO5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Направи само първия елемент: ключетата на 1 и 2, светодиодът с 1&nbsp;kΩ на 3. Кога е тъмно?"
@@ -675,8 +675,8 @@ msgid "Около 1880 г. Чарлс Пърс доказа, че цялата �
 msgstr "Around 1880 Charles Peirce proved that all of logic can be built from one single word. He did not publish it."
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
-msgid "Пърс беше американски философ, математик и мерач. Работеше за службата, която измерваше земното притегляне с махала, и изписа десетки хиляди страници, повечето неиздадени. В една от тях той показа, че „И“, „ИЛИ“ и „НЕ“ са излишен лукс. Стига едно действие: „нито едното, нито другото“. Или пък близнакът му: „не и двете“."
-msgstr "Peirce was an American philosopher, mathematician and surveyor. He worked for the service that measured the Earth’s gravity with pendulums, and he filled tens of thousands of pages, most of them never published. On one of them he showed that “AND”, “OR” and “NOT” are an unnecessary luxury. One operation is enough: “neither one nor the other”. Or its twin: “not both”."
+msgid "Пърс беше американски философ, математик и геодезист. Работеше за службата, която измерваше земното притегляне с махала, и изписа десетки хиляди страници, повечето неиздадени. В една от тях той показа, че „И“, „ИЛИ“ и „НЕ“ са излишен лукс. Стига едно действие: „нито едното, нито другото“. Или пък близнакът му: „не и двете“."
+msgstr "Peirce was an American philosopher, mathematician and geodesist. Working for the Coast and Geodetic Survey, he measured the Earth’s gravity with pendulums and filled tens of thousands of pages, most of them never published. On one of them he showed that “AND”, “OR” and “NOT” are an unnecessary luxury. A single operation is enough: “neither one nor the other” — or its twin, “not both”."
 
 #: LO5:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Малко по-късно, през 1886 г., той писа на бивш свой студент, че логическите действия могат да се правят с електрически ключове, и нарисува как. Това е петдесет години преди Шанън (LO2). И това писмо остана незабелязано."
@@ -720,11 +720,11 @@ msgstr "That is exactly how two binary digits are added. The carry is “AND”:
 
 #: LO6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Чип 4070 (CD4070BE)"
-msgstr "Chip 4070 (CD4070BE)"
+msgstr "4070 chip (CD4070BE)"
 
 #: LO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Вземи веригата от LO4. Изключи батерията и смени чипа с 4070. Крачетата са същите."
-msgstr "Take the circuit from LO4. Disconnect the battery and change the chip for a 4070. The pins are the same."
+msgstr "Start from the LO4 circuit. Disconnect the battery and swap the chip for a 4070 — the pinout is identical."
 
 #: LO6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Предположи четирите отговора. После провери и попълни:"
@@ -803,8 +803,8 @@ msgid "Има само един шифър, за който е доказано,
 msgstr "There is only one cipher that has been proved no computer will ever break. It is made with the gate on your card."
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
-msgid "През 1917 г. Гилбърт Вернам, инженер в американската телефонна компания AT&amp;T, трябваше да скрие съобщенията на телетипа. Телетипът пращаше всяка буква като пет дупки или не-дупки върху лента: пет бита. Вернам добави втора лента, ключ, и накара релетата да сравняват двете. Еднакви ли са, излиза 0. Различни ли са, излиза 1. Това е <b>изключващо ИЛИ</b>."
-msgstr "In 1917 Gilbert Vernam, an engineer at the American telephone company AT&amp;T, had to hide the messages of the teleprinter. The teleprinter sent each letter as five holes or no-holes on a tape: five bits. Vernam added a second tape, a key, and made relays compare the two. If they are the same, out comes 0. If they are different, out comes 1. That is <b>exclusive OR</b>."
+msgid "През 1917 г. Гилбърт Вернам, инженер в американската телефонна компания AT&amp;T, трябваше да скрие съобщенията на телетипа. Телетипът пращаше всяка буква като пет позиции (пробито или непробито) върху хартиена лента: пет бита. Вернам добави втора лента, ключ, и накара релетата да сравняват двете. Еднакви ли са, излиза 0. Различни ли са, излиза 1. Това е <b>изключващо ИЛИ</b>."
+msgstr "In 1917 Gilbert Vernam, an engineer at the American telephone company AT&amp;T, had to keep teleprinter messages secret. A teleprinter sent each letter as five punched or unpunched positions on a paper tape: five bits. Vernam added a second tape as a key and had relays compare the two. Same gives 0; different gives 1. That is <b>exclusive OR</b>."
 
 #: LO6:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "Красотата е в обратния път. Приложиш ли същия ключ втори път, получаваш началното съобщение. Опитай: 1 с ключ 1 дава 0. После 0 с ключ 1 дава пак 1. Една и съща машина заключва и отключва."
@@ -860,7 +860,7 @@ msgstr "1 000 000 × 8 = 8 million"
 
 #: LO7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[6]
 msgid "2 × ярък светодиод"
-msgstr "2 × bright LED"
+msgstr "2 × bright LEDs"
 
 #: LO7:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[2]
 msgid "Сложи резисторите 10&nbsp;kΩ от „+“ към крачета 1 и 6. Бутоните са от тях към „−“."
@@ -895,8 +895,8 @@ msgid "&nbsp; <b>TR2</b> Веригата, която помни&nbsp;· <b>LO5<
 msgstr "&nbsp; <b>TR2</b> The circuit that remembers&nbsp;· <b>LO5</b> King NAND<br>"
 
 #: LO7:/article.sheet.back[2]/div.box.gloss[5]/div[2]
-msgid "<b>бит</b> — 0 или 1<br>\n      <b>байт</b> — осем бита<br>\n      <b>Q</b> — името на изхода, който помни"
-msgstr "<b>bit</b> — 0 or 1<br>\n      <b>byte</b> — eight bits<br>\n      <b>Q</b> — the name of the output that remembers"
+msgid "<b>бит</b> — 0 или 1<br>\n      <b>байт</b> — осем бита<br>\n      <b>Q и НЕ Q</b> — прекият и обратният изход на клетката (тригера)"
+msgstr "<b>bit</b> — 0 or 1<br>\n      <b>byte</b> — eight bits<br>\n      <b>Q and NOT Q</b> — the normal and inverted outputs of the latch (flip-flop)"
 
 #: LO7:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Бебето от Манчестър"

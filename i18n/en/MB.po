@@ -71,7 +71,7 @@ msgid "&nbsp; <b>EL3</b> Светлина в една посока&nbsp;· <b>LO
 msgstr "&nbsp; <b>EL3</b> Light one way only&nbsp;· <b>LO3</b> NOT<br>"
 
 #: MB1:/article.sheet.back[2]/div.box.tree[4]/div.treelinks[2]/~1
-msgid "&nbsp; <b>MB2</b> То усеща&nbsp;· <b>MB3</b> Старите неща, нов шеф"
+msgid "&nbsp; <b>MB2</b> Той усеща&nbsp;· <b>MB3</b> Старите неща, нов шеф"
 msgstr "&nbsp; <b>MB2</b> It can feel&nbsp;· <b>MB3</b> Old things, new boss"
 
 #: MB1:/article.sheet.back[2]/div.box.gloss[5]/div[2]
@@ -143,7 +143,7 @@ msgid "Кръгът се затваря: в сърцето на твоя micro:b
 msgstr "The circle closes: at the heart of your micro:bit there is an ARM processor, a great-grandchild of the one from Cambridge."
 
 #: MB2:/title[1]
-msgid "{ID} · То усеща"
+msgid "{ID} · Той усеща"
 msgstr "{ID} · It can feel"
 
 #: MB2:/article.sheet[1]/section.circuit[1]/div.diagram[1]/span.in[2]
@@ -195,8 +195,8 @@ msgid "Покажи температурата. Сравни я с термом�
 msgstr "Show the temperature. Compare it with a thermometer."
 
 #: MB2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
-msgid "Термометърът мери самия чип. Затова показва малко повече от стаята."
-msgstr "The thermometer measures the chip itself. So it shows a little more than the room."
+msgid "Термометърът мери самия процесор, затова отчита малко по-висока температура от стайната."
+msgstr "The thermometer measures the processor chip itself, so it reads slightly warmer than the room."
 
 #: MB2:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Разклащай без кабела USB, за да не го скъсаш."
@@ -307,12 +307,12 @@ msgid "завинаги\n  св ← прочети аналогово P2\n  ак
 msgstr "forever\n  light ← analog read pin P2\n  if light &gt; 500\n    digital write pin P0 to 1\n  else\n    digital write pin P0 to 0\n    play tone 440 Hz on P1"
 
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[2]/p[2]
-msgid "Краче 2 дава число от 0 до 1023:"
-msgstr "Pin 2 gives a number from 0 to 1023:"
+msgid "Аналоговият вход P2 дава число от 0 до 1023:"
+msgstr "Analogue pin P2 reads 0 to 1023:"
 
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Веригата от TR1: TIP120, мотор, диод 1N4001, 1&nbsp;kΩ"
-msgstr "The circuit from TR1: TIP120, motor, diode 1N4001, 1&nbsp;kΩ"
+msgstr "TR1 circuit: TIP120, motor, 1N4001, 1&nbsp;kΩ"
 
 #: MB3:/article.sheet[1]/section.cols.code-wide[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Фоторезистор и резистор 10&nbsp;kΩ"
@@ -364,7 +364,7 @@ msgstr "&nbsp; <b>MB4</b> From blocks to Python"
 
 #: MB3:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>обща маса</b> — двата „−“ са свързани заедно<br>\n      <b>аналогово</b> — число по средата, не само 0 или 1"
-msgstr "<b>common ground</b> — the two “−” are connected together<br>\n      <b>analog</b> — a number in between, not only 0 or 1"
+msgstr "<b>common ground</b> — connecting both “−” terminals together<br>\n      <b>analogue</b> — any value along a continuous scale, not just 0 or 1"
 
 #: MB3:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Костенурките от Бристол"
@@ -416,7 +416,7 @@ msgstr "<b>William Grey Walter</b>Wikipedia"
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p.lead[1]
 msgid "През 1949 г. в дома на един учен в Бристол пълзяха Елмър и Елси. Имаха по две лампи вместо мозък и сами намираха тока."
-msgstr "In 1949, in a scientist’s home in Bristol, Elmer and Elsie crawled about. They had two tubes each instead of a brain, and they found the power by themselves."
+msgstr "In 1949, two small machines named Elmer and Elsie trundled round a scientist’s home in Bristol. Each had just two valves for a brain — yet found its own way back to the charger."
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[2]
 msgid "Уилям Грей Уолтър изучаваше мозъка с апарати, които записват електрическите му вълни. Чудеше се колко нервни клетки са нужни, за да изглежда нещо живо. Милиарди? Или важното е как са свързани?"
@@ -424,7 +424,7 @@ msgstr "William Grey Walter studied the brain with machines that record its elec
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
 msgid "За да провери, построи робот с три колела, два мотора, фотоклетка, датчик за допир и две електронни лампи. Отгоре сложи прозрачна черупка и затова всички ги наричаха костенурки. Частите бяха стари: военни излишъци и зъбни колела от будилници."
-msgstr "To find out, he built a robot with three wheels, two motors, a photocell, a touch sensor and two vacuum tubes. On top he put a clear shell, and so everyone called them tortoises. The parts were old: army surplus and gears from alarm clocks."
+msgstr "To find out, he built a three-wheeled robot with two motors, a photocell, a touch contact and two miniature valves. A clear dome on top earned them the nickname “tortoises”. Their parts came from war-surplus stores and old alarm-clock gears."
 
 #: MB3:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
 msgid "Правилата бяха прости. Няма светлина: обикаляй и търси. Слаба светлина: върви към нея. Твърде силна: обърни се. Удариш ли се: бутай и завивай. От това излезе поведение, което никой не беше записвал в тях. Костенурките заобикаляха мебели. Щом батерията отслабнеше, ярката лампа в колибката им вече не ги плашеше и те влизаха да се заредят. Пред огледало робот с лампичка на носа започваше да трепка и да „танцува“ пред образа си."

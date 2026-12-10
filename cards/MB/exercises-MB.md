@@ -59,7 +59,7 @@
 
 ---
 
-## MB2 · То усеща (по избор)
+## MB2 · Той усеща (по избор)
 
 ```
 {chip_tl}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_h}{chip_tr}

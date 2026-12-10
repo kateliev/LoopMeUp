@@ -27,8 +27,8 @@ msgid "С четири лампички можеш да покажеш всяк�
 msgstr "With four lights you can show every number from 0 to 15."
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "Всяко място е два пъти по-голямо от съседното отдясно:"
-msgstr "Each place is twice as big as its neighbour on the right:"
+msgid "Всеки разряд има два пъти по-голяма стойност от съседния отдясно:"
+msgstr "Each bit position is worth twice as much as its neighbour on the right:"
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "С n лампички има:"
@@ -40,15 +40,15 @@ msgstr "2ⁿ possibilities"
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "4 × светодиод"
-msgstr "4 × LED"
+msgstr "4 × LEDs"
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "4 × резистор 220&nbsp;Ω"
-msgstr "4 × resistor 220&nbsp;Ω"
+msgstr "4 × 220&nbsp;Ω resistors"
 
 #: BI1:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "4 × ключе"
-msgstr "4 × switch"
+msgstr "4 × switches"
 
 #: BI1:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Направи четири еднакви клона: ключе, резистор, светодиод."
@@ -152,7 +152,7 @@ msgstr "Others had been here too. Long before, the Indian Pingala described rhyt
 
 #: BI1:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
 msgid "Двеста години двоичните числа бяха любопитна играчка. После дойдоха релетата и лампите. За тях е трудно да различат десет различни напрежения, но е лесно да кажат има ток или няма ток."
-msgstr "For two hundred years binary numbers were a curious toy. Then came relays and tubes. For them it is hard to tell ten different voltages apart, but easy to say whether there is current or not."
+msgstr "For two hundred years binary numbers remained a mathematical curiosity. Then came relays and thermionic valves. Telling ten voltage levels apart reliably is hard; telling “current” from “no current” is easy."
 
 #: BI2:/title[1]
 msgid "{ID} · Броячът"
@@ -175,8 +175,8 @@ msgid "Изглаждането трае около:"
 msgstr "The smoothing lasts about:"
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
-msgid "Краче 10 е петият изход. То натиска „нулиране“ (15) и броячът има:"
-msgstr "Pin 10 is the fifth output. It presses “reset” (15), and the counter has:"
+msgid "Краче 10 е петият изход (Q4). Свързан с „нулиране“ (15), той ограничава брояча до:"
+msgstr "Pin 10 is the fifth output (Q4). Tied to “reset” (pin 15), it limits the counter to:"
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
 msgid "4 състояния: 0, 1, 2, 3"
@@ -188,15 +188,15 @@ msgstr "For 10 states, connect 15 to “−”."
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Чип 4017 (CD4017BE)"
-msgstr "Chip 4017 (CD4017BE)"
+msgstr "4017 chip (CD4017BE)"
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "4 × ярък светодиод"
-msgstr "4 × bright LED"
+msgstr "4 × bright LEDs"
 
 #: BI2:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Резистори 10&nbsp;kΩ и 1&nbsp;kΩ"
-msgstr "Resistors 10&nbsp;kΩ and 1&nbsp;kΩ"
+msgstr "10&nbsp;kΩ and 1&nbsp;kΩ resistors"
 
 #: BI2:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Свържи 16 на „+“, а 8 и 13 на „−“. Свържи 10 с 15."
@@ -287,16 +287,16 @@ msgid "Ърнест Ръдърфорд изучаваше частиците, к
 msgstr "Ernest Rutherford studied the particles that fly out of radioactive substances. When such a particle hits a screen of zinc sulphide, a faint flash appears. Hans Geiger and the student Ernest Marsden spent hundreds of hours with a microscope in Manchester. You count for a minute, then rest. In exactly this way, in 1909, they saw that some particles bounced back from gold foil. From this Rutherford understood that the atom has a nucleus."
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[3]
-msgid "Гайгер обаче мразеше броенето. Още през 1908 г. с Ръдърфорд направиха тръба, която дава електрически удар за всяка частица. През 1928 г., вече в Кил, с ученика си Валтер Мюлер я усъвършенства. Това е Гайгеровият брояч, който щрака."
-msgstr "But Geiger hated counting. As early as 1908 he and Rutherford made a tube that gives an electric pulse for each particle. In 1928, by then in Kiel, he improved it with his student Walther Müller. That is the Geiger counter that clicks."
+msgid "Гайгер обаче мразеше броенето. Още през 1908 г. с Ръдърфорд направиха тръба, която дава електрически импулс за всяка частица. През 1928 г., вече в Кил, с ученика си Валтер Мюлер я усъвършенства. Това е Гайгеровият брояч, който щрака."
+msgstr "Geiger, however, hated counting by eye. As early as 1908 he and Rutherford built a tube that produced an electrical pulse for each particle. In 1928, by then in Kiel, he perfected it with his student Walther Müller — the clicking Geiger counter."
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[4]
-msgid "Появи се нов проблем. Ударите идваха по-бързо, отколкото механичният брояч можеше да се завърти. В лабораторията „Кавендиш“ в Кеймбридж уелсецът Ерик Уин-Уилямс намери изход. Той направи верига, която пропуска само всеки втори удар. Свърза няколко една след друга: всеки втори, всеки четвърти, всеки осми. Механизмът вече имаше време, а лампичките показваха остатъка в двоичен вид. Описа го през 1932 г."
-msgstr "A new problem appeared. The pulses came faster than the mechanical counter could turn. At the Cavendish Laboratory in Cambridge, the Welshman Eric Wynn-Williams found a way out. He made a circuit that lets through only every second pulse. He connected several one after the other: every second, every fourth, every eighth. The mechanism now had time, and little lamps showed the remainder in binary. He described it in 1932."
+msgid "Появи се нов проблем. Импулсите идваха по-бързо, отколкото механичният брояч можеше да се завърти. В лабораторията „Кавендиш“ в Кеймбридж уелсецът Ерик Уин-Уилямс намери изход. Той направи верига, която пропуска само всеки втори импулс. Свърза няколко една след друга: всеки втори, всеки четвърти, всеки осми. Механизмът вече имаше време, а лампичките показваха остатъка в двоичен вид. Описа го през 1932 г."
+msgstr "That raised a new problem: the pulses arrived faster than any mechanical counter could turn. At the Cavendish Laboratory in Cambridge, the Welsh physicist C. E. Wynn-Williams found the answer. He built a valve circuit that passed on only every second pulse, then chained several stages together: every second, every fourth, every eighth. Now the mechanical dial could keep up, while small indicator lamps showed the remainder in binary. He published the design in 1932."
 
 #: BI2:/article.sheet.story[3]/section.tale[1]/div.box.text[2]/p[5]
-msgid "Така електрониката за пръв път започна да брои. Твоят 4017 също дели: свързан докрай, той дава един сигнал на всеки десет удара. Така часовникът прави от секундите минути."
-msgstr "That is how electronics first began to count. Your 4017 divides too: connected all the way, it gives one signal for every ten pulses. That is how a clock makes minutes out of seconds."
+msgid "Така електрониката за пръв път започна да брои. Твоят 4017 също дели: свързан докрай, той дава един сигнал на всеки десет импулса. Така часовникът прави от секундите минути."
+msgstr "That was how electronics first learnt to count. Your 4017 divides too: wired for all ten steps, it outputs one carry pulse for every ten input pulses — the exact way a digital clock turns seconds into minutes."
 
 #: BI3:/title[1]
 msgid "{ID} · Часовник и брояч"
@@ -319,16 +319,16 @@ msgid "Така работи всеки компютър: часовник ти�
 msgstr "That is how every computer works: a clock ticks and the counter moves on."
 
 #: BI3:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "Мигачът от TI3 има период 0.73&nbsp;s. Една обиколка е 4 удара:"
-msgstr "The blinker from TI3 has a period of 0.73&nbsp;s. One round is 4 beats:"
+msgid "Мигачът от TI3 има период 0.73&nbsp;s. Един пълен цикъл е 4 такта:"
+msgstr "The TI3 blinker has a period of 0.73&nbsp;s. One full cycle takes 4 clock pulses:"
 
 #: BI3:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "С кондензатор 1&nbsp;µF вместо 10&nbsp;µF е 10 пъти по-бързо:"
 msgstr "With a 1&nbsp;µF capacitor instead of 10&nbsp;µF it is 10 times faster:"
 
 #: BI3:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
-msgid "Процесорът в телефона прави милиарди удари в секунда."
-msgstr "The processor in a phone makes billions of beats a second."
+msgid "Процесорът в телефона работи с милиарди тактове в секунда (GHz)."
+msgstr "A phone processor runs at billions of clock cycles per second (GHz)."
 
 #: BI3:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "Броячът от BI2 (без бутона)"
@@ -351,8 +351,8 @@ msgid "Включи. Смени 10&nbsp;µF с 1&nbsp;µF. Колко бързо
 msgstr "Switch on. Change 10&nbsp;µF for 1&nbsp;µF. How fast does it run now?"
 
 #: BI3:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
-msgid "На схемата липсват резисторите и кондензаторът на 555. Те са както в TI3."
-msgstr "The circuit does not show the resistors and the capacitor of the 555. They are as in TI3."
+msgid "На схемата не са показани резисторите и кондензаторът към 555. Те са както в TI3."
+msgstr "The diagram omits the resistors and capacitor around the 555 — wire them as in TI3."
 
 #: BI3:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Подреди светодиодите в кръг. Направи „колело на късмета“."
@@ -459,28 +459,28 @@ msgid "За 1 светят само b и c. За 8 светят всичките
 msgstr "For 1 only b and c are lit. For 8 all seven are lit. With seven lights there are:"
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
-msgid "2⁷ = 128 рисунки"
-msgstr "2⁷ = 128 pictures"
+msgid "2⁷ = 128 комбинации"
+msgstr "2⁷ = 128 combinations"
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
 msgid "Чипът ползва само 10 от тях."
 msgstr "The chip uses only 10 of them."
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
-msgid "При 9 → 0 краче 5 дава сигнал за следващия чип. Така се правят десетици."
-msgstr "At 9 → 0, pin 5 gives a signal to the next chip. That is how tens are made."
+msgid "При 9 → 0 извод 5 подава пренос към следващия чип (за десетици)."
+msgstr "At 9 → 0, pin 5 sends a carry pulse to the next chip (tens)."
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "Чип 4026 (CD4026BE)"
-msgstr "Chip 4026 (CD4026BE)"
+msgstr "4026 chip (CD4026BE)"
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
-msgid "Дисплей с общ катод (например 5611AS)"
-msgstr "Common-cathode display (for example 5611AS)"
+msgid "7-сегментен дисплей с общ катод (5611AS)"
+msgstr "7-segment display, common cathode (5611AS)"
 
 #: BI4:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Резистор 10&nbsp;kΩ"
-msgstr "Resistor 10&nbsp;kΩ"
+msgstr "10&nbsp;kΩ resistor"
 
 #: BI4:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Намери крачетата на дисплея в справочния му лист. При 5611AS: a=7, b=6, c=4, d=2, e=1, f=9, g=10, K=3 и 8."
@@ -652,7 +652,7 @@ msgstr "The display from BI4"
 
 #: BI5:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Резистори 68&nbsp;kΩ и 10&nbsp;kΩ"
-msgstr "Resistors 68&nbsp;kΩ and 10&nbsp;kΩ"
+msgstr "68&nbsp;kΩ and 10&nbsp;kΩ resistors"
 
 #: BI5:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Вземи BI4. Махни бутона, резистора и кондензатора от краче 1."
@@ -671,8 +671,8 @@ msgid "Играйте по 10 опита. Запишете точките:"
 msgstr "Play 10 tries each. Write down the points:"
 
 #: BI5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[1]
-msgid "На схемата липсват резисторите и кондензаторът на 555."
-msgstr "The circuit does not show the resistors and the capacitor of the 555."
+msgid "На схемата не са показани резисторите и кондензаторът към 555."
+msgstr "The diagram omits the timing resistors and capacitor on the 555."
 
 #: BI5:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[2]
 msgid "Дъгичката значи: жичките не се допират."
@@ -791,20 +791,20 @@ msgid "Вторият пита: „Остана ли един без двойк�
 msgstr "The second asks: “Is one left without a pair?” If yes, the light for 1 comes on. Add up the lights and you have the answer."
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[2]/p[1]
-msgid "Т1 се отваря при поне два гласа:"
-msgstr "T1 opens with at least two votes:"
+msgid "Т1 се отпушва при поне два гласа:"
+msgstr "T1 turns on when there are at least two votes:"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[1]
-msgid "1 глас:  0.46 V → затворен"
-msgstr "1 vote:  0.46 V → closed"
+msgid "1 глас:  0.46 V → запушен"
+msgstr "1 vote:  0.46 V → cut off"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[2]
-msgid "2 гласа: 0.92 V → отворен"
-msgstr "2 votes: 0.92 V → open"
+msgid "2 гласа: 0.92 V → отпушен"
+msgstr "2 votes: 0.92 V → on"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
-msgid "Т2 брои гласовете плюс 2 „бонус“, когато Т1 е затворен. Трябват му поне 3:"
-msgstr "T2 counts the votes plus 2 “bonus” when T1 is closed. It needs at least 3:"
+msgid "Т2 брои гласовете плюс 2 „бонус“, когато Т1 е запушен. Трябват му поне 3:"
+msgstr "T2 sums the votes plus a 2-vote “bonus” whenever T1 is cut off, needing at least 3 to turn on:"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[2]/span.eq[3]
 msgid "1 глас: 1 + 2 = 3 → свети"
@@ -820,11 +820,11 @@ msgstr "3 votes: 3 + 0 = 3 → lit"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[2]
 msgid "2 × Транзистор BC547B (NPN)"
-msgstr "2 × transistor BC547B (NPN)"
+msgstr "2 × BC547B transistors (NPN)"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[3]
 msgid "3 × превключвател (3 крачета)"
-msgstr "3 × changeover switch (3 legs)"
+msgstr "3 × 3-pin changeover switches"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "Резистори: 6 × 10k, 2 × 470&nbsp;Ω, 1k, 1.5k, 4.7k, 22k"
@@ -832,7 +832,7 @@ msgstr "Resistors: 6 × 10k, 2 × 470&nbsp;Ω, 1k, 1.5k, 4.7k, 22k"
 
 #: BI6:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "2 × червен светодиод"
-msgstr "2 × red LED"
+msgstr "2 × red LEDs"
 
 #: BI6:/article.sheet.back[2]/div.box.task[1]/ol[1]/li[1]
 msgid "Свържи превключвателите: едното крайно краче на „+“, другото на „−“. Средното е А, Б или В."
@@ -872,7 +872,7 @@ msgstr "Use red LEDs. Other colours need more voltage, and the second question d
 
 #: BI6:/article.sheet.back[2]/div.box.care[2]/ul[1]/li[3]
 msgid "Превключвателят винаги е на „+“ или на „−“, никога във въздуха."
-msgstr "A changeover switch is always on “+” or on “−”, never in the air."
+msgstr "Each changeover switch connects to either “+” or “−” — never leave an input floating."
 
 #: BI6:/article.sheet.back[2]/div.box.more[3]/ul[1]/li[1]
 msgid "Измери с мултиметър базата на Т1 при 1 и при 2 гласа. Съвпада ли със сметките?"
@@ -1015,8 +1015,8 @@ msgid "Пример: 3 + 1"
 msgstr "Example: 3 + 1"
 
 #: BI7:/article.sheet[1]/section.cols[2]/div.box[2]/p[2]
-msgid "Т5 е „НЕ“. Когато Т1 се отвори, той изпраща 1 към втората половина."
-msgstr "T5 is a “NOT”. When T1 opens, it sends a 1 to the second half."
+msgid "Т5 работи като инвертор („НЕ“): когато Т1 се отпуши, той подава пренос 1 към втората половина."
+msgstr "T5 acts as an inverter (“NOT”): when T1 turns on, T5 sends a carry of 1 into the second stage."
 
 #: BI7:/article.sheet[1]/section.cols[2]/div.box[2]/p[3]
 msgid "Лампичките струват 1, 2 и 4:"
@@ -1032,7 +1032,7 @@ msgstr "5 × BC547B in all"
 
 #: BI7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[4]
 msgid "4 × превключвател с три крачета"
-msgstr "4 × changeover switch with three legs"
+msgstr "4 × 3-pin changeover switches"
 
 #: BI7:/article.sheet[1]/section.cols[2]/div.box[3]/ul.parts[1]/li[5]
 msgid "Още 10&nbsp;kΩ и 1&nbsp;kΩ за Т5"
@@ -1088,7 +1088,7 @@ msgstr "&nbsp; <b>BI6</b> Voting&nbsp;· <b>BI1</b> Counting with lights"
 
 #: BI7:/article.sheet.back[2]/div.box.gloss[5]/div[2]
 msgid "<b>двуразрядно число</b> — две двоични цифри: от 0 до 3<br>\n      <b>„наум“</b> — пренос към следващия разряд"
-msgstr "<b>two-digit number</b> — two binary digits: from 0 to 3<br>\n      <b>“carry one”</b> — the carry to the next place"
+msgstr "<b>two-bit number</b> — two binary digits, representing 0 to 3<br>\n      <b>“carry one”</b> — passing a carry into the next bit position"
 
 #: BI7:/article.sheet.story[3]/header[1]/div.title[2]/h1[1]
 msgid "Синът на Иван от Бояджик"
